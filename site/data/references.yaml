@@ -18,3 +18,13 @@ li:
     authors: Zhengyu Li, Curtis Bright and Vijay Ganesh
     links:
         arxiv: https://arxiv.org/pdf/2306.13319.pdf
+li26:
+    title: 'SAT + nauty: Orderly Generation of Small Kochen-Specker Sets Containing the Smallest State-independent Contextuality Set'
+    authors: Zhengyu Li, Curtis Bright, Stefan Trandafir, Adán Cabello and Vijay Ganesh
+    links:
+        arxiv: https://arxiv.org/abs/2604.19947
+kernaghan26:
+    title: The Algebraic Landscape of Kochen-Specker Sets in Dimension Three
+    authors: Michael Kernaghan
+    links:
+        arxiv: https://arxiv.org/abs/2603.16988

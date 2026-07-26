@@ -1,0 +1,62 @@
+{{ define "main" }}
+<div id="home">
+<span id='nav'>&laquo; <a href="{{ "/" | relURL }}">home</a>  &laquo; <a href="{{ "smallGraphs" | relURL }}">small graphs</a></span>
+<h1>The graph <code>{{ .Title }}</code></h1>
+{{ with .Params.image }}
+<img class="graph" src="{{ (printf "/smallGraphs/%s" .) | relURL }}" />
+{{ end }}
+
+<p>
+{{ if eq .Params.embeddable true }}
+This graph is embeddable.
+{{ with .Params.gridEmbeddable }}
+It is even {{ . }}-grid embeddable.
+{{ else }}
+It is unknown whether this graph is grid embeddable.
+{{ end }}
+{{ else if eq .Params.embeddable false }}
+This graph is not embeddable.
+{{ else }}
+It is unknown whether this graph is embeddable or not.
+{{ end }}
+</p>
+
+{{ with .Params.embedding }}
+<h2>Embedding</h2>
+<p>An embedding of this graph is given by.
+<div class="embedding"><ol start="0">
+{{ range . }}
+<li>({{ index . 0 }}, {{ index . 1 }}, {{ index . 2 }})</li>
+{{ end }}
+</ol></div>
+</p>
+{{ end }}
+
+{{ with .Params.unembeddableSubgraph }}
+<h2>Unembeddable subgraph</h2>
+The graph <a href="{{ (printf "/smallGraphs/%s.html" (index . 1)) | relURL }}"><code>
+            {{ index . 0 }}</code></a>
+    is a subgraph of this graph.  It is not embeddable.  Hence, this
+    graph is not embeddable either.  One possible monomorphism
+    of the unembeddable graph into this one, is given by:
+    <div class="embedding"><ul>
+        {{ range $i, $v := index . 2 }}
+        <li>{{ $i }} -&gt; {{ $v }}</li>
+        {{ end }}
+    </ul></div>
+{{ end }}
+
+{{ with .Params.reduce_script }}
+<h2>Reduce script</h2>
+<p>Embeddability of the graph reduces to the truth of a formula over the reals,
+which can be decided with the
+<a href="http://reduce-algebra.com">reduce algebra</a> package
+using the following script.</p>
+{{ highlight . "text" "" }}
+{{ end }}
+
+<div class="post">
+{{ .Content }}
+</div>
+</div>
+{{ end }}

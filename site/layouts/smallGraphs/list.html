@@ -1,0 +1,40 @@
+{{ define "main" }}
+<div id="home">
+<span id='nav'>&laquo; <a href="{{ "/" | relURL }}">home</a></span>
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<table>
+    <thead><tr>
+            <th>#V</th>
+            <th>Canonical name</th>
+            <th>Embeddability</th>
+    </tr></thead>
+    <tbody>
+    {{ range .Pages.ByTitle }}
+    <tr>
+        <td>{{ .Params.n_vertices }}</td>
+        <td><a href="{{ .RelPermalink }}">
+                <code>{{ .Title }}</code></a></td>
+        <td>
+            {{ with .Params.gridEmbeddable }}
+                {{ . }}-grid embeddable
+            {{ else }}
+                {{ if eq .Params.embeddable true }}
+                embeddable
+                {{ else if eq .Params.embeddable false }}
+                    {{ if .Params.minimally_unembeddable }}
+                    minimally unembeddable
+                    {{ else }}
+                    unembeddable
+                    {{ end }}
+                {{ else }}
+                unknown
+                {{ end }}
+            {{ end }}
+        </td>
+    </tr>
+    {{ end }}
+    </tbody>
+</table>
+</div>
+{{ end }}

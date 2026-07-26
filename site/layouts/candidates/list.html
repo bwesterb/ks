@@ -1,0 +1,29 @@
+{{ define "main" }}
+<div id="home">
+<span id='nav'>&laquo; <a href="{{ "/" | relURL }}">home</a></span>
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<table>
+    <thead><tr>
+            <th>#V</th>
+            <th>Name</th>
+            <th>Unembeddable subgraph</th>
+    </tr></thead>
+    <tbody>
+    {{ range .Pages.ByTitle }}
+    <tr>
+        <td>{{ .Params.n_vertices }}</td>
+        <td><a href="{{ .RelPermalink }}">
+                <code>{{ .Title }}</code></a></td>
+        <td>
+        {{ with .Params.unembeddableSubgraph }}
+        <a href="{{ (printf "/smallGraphs/%s.html" (index . 1)) | relURL }}"><code>
+            {{ index . 0 }}</code></a>
+        {{ end }}
+        </td>
+    </tr>
+    {{ end }}
+    </tbody>
+</table>
+</div>
+{{ end }}

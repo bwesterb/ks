@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <title>{{ .Title }}</title>
+        <meta name="viewport" content="width=device-width">
+
+        <!-- syntax highlighting CSS -->
+        <link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}">
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+    </head>
+    <body>
+
+        <div class="site">
+          <div class="header">
+            <h1 class="title"><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></h1>
+            <a class="extra" href="{{ "/" | relURL }}">home</a>
+            <a class="extra" href="{{ "candidates" | relURL }}">candidates</a>
+            <a class="extra" href="{{ "references.html" | relURL }}">references</a>
+          </div>
+
+          {{ block "main" . }}{{ .Content }}{{ end }}
+
+          <div class="footer">
+            <div class="contact">
+              <p>contact@kochen-specker.info</p>
+            </div>
+            <div class="contact">
+                <p>
+                modified on {{ now.Format "02-01-2006" }}
+                </p>
+            </div>
+          </div>
+        </div>
+
+    </body>
+</html>

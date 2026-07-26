@@ -1,0 +1,22 @@
+baseURL = "https://kochen-specker.info/"
+locale = "en-us"
+title = "kochen-specker.info"
+
+# Emit each page as its own <name>.html file rather than <name>/index.html
+# (also matches the original Jekyll URLs).
+uglyURLs = true
+
+# The site defines no taxonomies; disable the default tags/categories so Hugo
+# does not warn about missing taxonomy templates.
+disableKinds = ['taxonomy', 'term']
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+# The home, list-intro and references pages are authored as raw HTML content
+# files; recent Hugo blocks text/html content by default, so allow it.
+[security]
+  allowContent = ['.*']
+
+[markup.highlight]
+  noClasses = false

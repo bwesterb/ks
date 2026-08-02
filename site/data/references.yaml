@@ -18,6 +18,11 @@ li:
     authors: Zhengyu Li, Curtis Bright and Vijay Ganesh
     links:
         arxiv: https://arxiv.org/pdf/2306.13319.pdf
+kps23:
+    title: Co-Certificate Learning with SAT Modulo Symmetries
+    authors: Markus Kirchweger, Tomáš Peitl and Stefan Szeider
+    links:
+        arxiv: https://arxiv.org/abs/2306.10427
 li26:
     title: 'SAT + nauty: Orderly Generation of Small Kochen-Specker Sets Containing the Smallest State-independent Contextuality Set'
     authors: Zhengyu Li, Curtis Bright, Stefan Trandafir, Adán Cabello and Vijay Ganesh

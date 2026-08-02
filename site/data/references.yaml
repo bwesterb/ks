@@ -13,6 +13,20 @@ uw:
     authors: Sander Uijlen and Bas Westerbaan
     links:
         paper: http://westerbaan.name/~bas/math/ks-extended-abstract.pdf
+        arxiv: https://arxiv.org/abs/1412.8544
+peres91:
+    title: Two simple proofs of the Kochen-Specker theorem
+    authors: Asher Peres
+    links:
+        iop: https://iopscience.iop.org/article/10.1088/0305-4470/24/4/003
+penrose00:
+    title: 'On Bell non-locality without probabilities: more curious geometry'
+    authors: Roger Penrose
+peres93:
+    title: 'Quantum Theory: Concepts and Methods (describes the Conway-Kochen 31-vector set)'
+    authors: Asher Peres
+    links:
+        springer: https://link.springer.com/book/10.1007/0-306-47120-5
 li:
     title: A SAT Solver and Computer Algebra Attack on the Minimum Kochen-Specker Problem
     authors: Zhengyu Li, Curtis Bright and Vijay Ganesh
@@ -33,3 +47,23 @@ kernaghan26:
     authors: Michael Kernaghan
     links:
         arxiv: https://arxiv.org/abs/2603.16988
+siddique26:
+    title: Machine-Checked Certificates for the Geometric Half of the Minimum Kochen-Specker Bound
+    authors: Shayaan Siddique and Ibrahim Mian
+    links:
+        arxiv: https://arxiv.org/abs/2607.26413
+trandafir25:
+    title: Two fundamental solutions to the rigid Kochen-Specker set problem and the solution to the minimal Kochen-Specker set problem under one assumption
+    authors: Stefan Trandafir and Adán Cabello
+    links:
+        arxiv: https://arxiv.org/abs/2501.11640
+williams25:
+    title: Maximal non-Kochen-Specker sets and a lower bound on the size of Kochen-Specker sets
+    authors: Tom Williams and Andrei Constantin
+    links:
+        arxiv: https://arxiv.org/abs/2403.05230
+cabello25:
+    title: The simplest Kochen-Specker set
+    authors: Adán Cabello
+    links:
+        arxiv: https://arxiv.org/abs/2508.07335

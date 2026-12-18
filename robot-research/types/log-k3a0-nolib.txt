@@ -1,0 +1,19 @@
+order 1 done: 255 searches, 0.2s
+order 2 done: 255 searches, 0.2s
+order 3 done: 255 searches, 0.3s
+order 4 done: 255 searches, 0.2s
+n=5 F={110} REALISED Dy_ b=(4, 3, 2) type={000,100,010,001,101,011,111} (0.0s)
+order 5 done: 253 searches, 0.3s
+n=6 F={111} REALISED ExQ? b=(5, 4, 3) type={000,100,010,110,001,101,011} (0.0s)
+order 6 done: 252 searches, 0.4s
+n=7 F={100} REALISED FwS[_ b=(6, 5, 2) type={000,010,110,001,101,011,111} (0.0s)
+order 7 done: 249 searches, 0.5s
+n=8 F={110,111} REALISED GwCyS_ b=(7, 6, 5) type={000,100,010,001,101,011} (0.0s)
+order 8 done: 246 searches, 0.7s
+n=9 F={110,101} REALISED H{c?YKS b=(8, 4, 2) type={000,100,010,001,011,111} (0.0s)
+order 9 done: 243 searches, 1.1s
+n=10 F={100,010} REALISED I{c@G[SPG b=(9, 7, 0) type={000,110,001,101,011,111} (0.0s)
+n=10 F={100,110} REALISED IwKWACJc_ b=(9, 8, 5) type={000,010,001,101,011,111} (0.0s)
+n=10 F={110,001} REALISED I{dAGGPGW b=(6, 4, 2) type={000,100,010,101,011,111} (0.0s)
+n=10 F={100,111} REALISED IwCw?TBc_ b=(9, 8, 5) type={000,010,110,001,101,011} (0.0s)
+order 10 done: 231 searches, 1.7s

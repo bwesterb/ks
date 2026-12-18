@@ -1,0 +1,380 @@
+--- /home/claude/scm/ks/code/comp8/ks.cpp	2026-12-18 03:45:56.934670362 +0100
++++ ks.cpp	2026-12-18 15:42:47.596915796 +0100
+@@ -23,6 +23,20 @@
+ //   -c LIMIT    conflict limit per SAT call; structures exceeding it are
+ //               printed as "HARD n m a,b,c ..." and skipped
+ //   -f FILE     instead of enumerating, read structures (in HARD format)
++//   -P FILE     stage 1: cut partial structures that contain a graph of FILE
++//   -X DEPTH    richer skeleton: before SAT, fix one X-edge at each of up to
++//               DEPTH pendant vertices (vertices in one basis), see skeleton()
++//   -B M        apply -X only to structures with at most M bases
++//   -A M        apply -X only to structures with at least M bases
++//   -V MODE     choice of the next pendant vertex (0: largest orbit,
++//               1: fewest branches, 2: largest orbit, prefer near pinned)
++//   -O SIZE     stop extending the skeleton when the orbit of the chosen
++//               pendant vertex is smaller than SIZE
++//   -W          orbital variant of -X: forbid whole orbits of edges
++//   -C          plain case split variant of -X: no symmetry in the skeleton,
++//               full lex-leader in the leaves
++//   -T          print time, leaves and models per structure
++//   -d M        do not solve; print structures with at most M bases
+ #define WORDSIZE 64
+ #define MAXN WORDSIZE
+ #include <nauty/nauty.h>
+@@ -35,6 +49,7 @@
+ #include <cstdio>
+ #include <cstdlib>
+ #include <cstring>
++#include <ctime>
+ #include <set>
+ #include <string>
+ #include <vector>
+@@ -48,6 +63,12 @@
+ static long conflictLimit = 0;   // per SAT call; 0 = none
+ static const char* structFile = nullptr;
+ static bool verbose = false;
++static int skelDepth = 0, skelMaxBases = 99, skelMode = 0, skelMinOrbit = 1, skelMinBases = 0, dumpBases = -1;
++static unsigned long long nSkelNoSat = 0;
++static bool filterMode = false, perStruct = false, orbital = false, plainSplit = false;
++static unsigned long long nPruned = 0, nSkelLeaves = 0, nSkelLib = 0, nSkelDead = 0, nSkelNodes = 0;
++static double tSkel = 0, tSat = 0, tSetup = 0;
++static double cpuNow() { timespec t; clock_gettime(CLOCK_PROCESS_CPUTIME_ID, &t); return t.tv_sec + 1e-9 * t.tv_nsec; }
+ 
+ struct Structure {
+     int nv = 0, m = 0;
+@@ -65,9 +86,9 @@
+     std::vector<std::vector<int>> back;    // earlier neighbours, in order
+     std::vector<std::pair<int,int>> edges; // edges, in matching positions
+ };
+-static std::vector<Pattern> lib;
++static std::vector<Pattern> lib, plib;
+ 
+-static void loadLib(const char* fn) {
++static void loadLib(const char* fn, std::vector<Pattern>& lib = ::lib) {
+     FILE* f = fopen(fn, "r");
+     if (!f) { perror(fn); exit(1); }
+     int nv, ne;
+@@ -119,10 +140,11 @@
+         return false;
+     }
+     // Returns index of a library graph contained in the graph, or -1.
+-    int find(const mask* a, int nn, int ne) {
++    int find(const mask* a, int nn, int ne, const std::vector<Pattern>& lib = ::lib) {
+         adj = a; n = nn;
+         for (int v = 0; v < n; v++) gdeg[v] = __builtin_popcount(a[v]);
+-        static std::vector<int> mtf;  // move-to-front order
++        static std::vector<int> mtfs[2];
++        std::vector<int>& mtf = mtfs[&lib == &plib];  // move-to-front order
+         if (mtf.size() != lib.size()) { mtf.resize(lib.size()); for (size_t i = 0; i < lib.size(); i++) mtf[i] = i; }
+         for (size_t k = 0; k < mtf.size(); k++) {
+             p = &lib[mtf[k]];
+@@ -166,9 +188,36 @@
+     gens.push_back(g);
+ }
+ 
+-static void process(const Structure& s) {
+-    nStruct++;
+-    if (enumOnly) return;
++// A skeleton: the structure with X-edges F fixed present, X-edges D fixed
++// absent, and the vertices in pin fixed pointwise by the symmetries used.
++struct Skel {
++    std::vector<std::pair<int,int>> F, D;
++    std::vector<int> pin;
++};
++
++// Aut of the structure fixing the vertices in pin pointwise: orbits and,
++// if wanted, generators (in gens).
++static void pinnedAut(const Structure& s, const std::vector<int>& pin, int* orbits, bool wantGens) {
++    int n = s.nv, tot = n + s.m;
++    graph g[MAXN]; int lab[MAXN], ptn[MAXN];
++    static DEFAULTOPTIONS_GRAPH(options); statsblk stats;
++    EMPTYGRAPH(g, 1, tot);
++    for (int i = 0; i < s.m; i++)
++        for (mask t = s.b[i]; t; t &= t - 1) ADDONEEDGE(g, n + i, __builtin_ctz(t), 1);
++    int k = 0; mask pm = 0;
++    for (int v : pin) if (!(pm >> v & 1)) { pm |= 1u << v; lab[k] = v; ptn[k++] = 0; }
++    for (int v = 0; v < n; v++) if (!(pm >> v & 1)) { lab[k] = v; ptn[k++] = 1; }
++    for (int i = n; i < tot; i++) { lab[i] = i; ptn[i] = 1; }
++    ptn[n - 1] = 0; ptn[tot - 1] = 0;
++    options.getcanon = FALSE; options.defaultptn = FALSE;
++    options.userautomproc = wantGens ? storeGen : NULL;
++    gens.clear(); gensNv = n;
++    densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
++    options.userautomproc = NULL;
++}
++
++static void process(const Structure& s, const Skel& sk) {
++    double t0 = cpuNow();
+     int n = s.nv;
+     const mask* adj = s.adj;
+     // Allowed X-edges: non-adjacent, no common neighbour, no path of length 3.
+@@ -241,11 +290,14 @@
+         if (c.empty()) dead = true;
+         clauses.push_back(c);
+     }
++    for (auto& e : sk.F) if (!var[e.first][e.second]) dead = true;
+     if (dead) { nPre++; return; }
+ 
+     CaDiCaL::Solver sol;
+     sol.set("quiet", 1);
+     for (auto& c : clauses) sol.clause(c);
++    for (auto& e : sk.F) sol.clause(var[e.first][e.second]);
++    for (auto& e : sk.D) if (var[e.first][e.second]) sol.clause(-var[e.first][e.second]);
+     // No triangle and no 4-cycle may use an X-edge.
+     auto st = [&](int u, int v) { return (adj[u] >> v & 1) ? -1 : var[u][v]; };  // -1: G_B, 0: forbidden
+     int c[4];
+@@ -280,19 +332,8 @@
+     }
+     // Symmetry breaking: lex-leader for generators of Aut(structure).
+     if (symBreak) {
+-        graph g[MAXN]; int lab[MAXN], ptn[MAXN], orbits[MAXN];
+-        static DEFAULTOPTIONS_GRAPH(options); statsblk stats;
+-        int tot = n + s.m;
+-        EMPTYGRAPH(g, 1, tot);
+-        for (int i = 0; i < s.m; i++)
+-            for (mask t = s.b[i]; t; t &= t - 1) ADDONEEDGE(g, n + i, __builtin_ctz(t), 1);
+-        for (int i = 0; i < tot; i++) { lab[i] = i; ptn[i] = 1; }
+-        ptn[n - 1] = 0; ptn[tot - 1] = 0;
+-        options.getcanon = FALSE; options.defaultptn = FALSE;
+-        options.userautomproc = storeGen;
+-        gens.clear(); gensNv = n;
+-        densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
+-        options.userautomproc = NULL;
++        int orbits[MAXN];
++        pinnedAut(s, sk.pin, orbits, true);
+         int aux = nvars;
+         for (auto& gp : gens) {
+             // x <=lex x^g, over variables in index order, chained encoding.
+@@ -324,6 +365,8 @@
+     nSolved++;
+     if (verbose) printStructure("STRUCT", s);
+     mask ga[MAXV];
++    double t1 = cpuNow(); tSetup += t1 - t0;
++    struct Timer { double t; ~Timer() { tSat += cpuNow() - t; } } timer{t1};
+     for (;;) {
+         nSatCalls++;
+         if (conflictLimit) sol.limit("conflicts", conflictLimit);
+@@ -375,6 +418,168 @@
+     }
+ }
+ 
++// Richer skeleton.  Invariant: H, the pointwise stabiliser of sk.pin in the
++// automorphism group of the structure, maps F to F (its edges join pinned
++// vertices) and D to D.  Take a pendant vertex v without edge in F.  Every
++// solution has an X-edge vw at v, with vw not in D and addable to G_B + F
++// without triangle or 4-cycle.  Let O_1, O_2, ... be the orbits of the
++// stabiliser H_v on those w, with representatives w_i.  Given a solution
++// containing F and avoiding D, let i be minimal with an X-edge from v to
++// O_i; some element of H_v maps that edge to v w_i, and the image is a
++// solution containing F + v w_i that avoids D and all edges from v to
++// O_1, ..., O_{i-1}.  So the children (F + v w_i, D + v O_1 + ... + v O_{i-1},
++// pin + v + w_i) cover all solutions up to isomorphism, and the invariant
++// holds for them, since their group is contained in H_v.  A skeleton whose
++// graph G_B + F contains an unembeddable graph has no embeddable solution.
++static void skeleton(const Structure& s, Skel& sk, int depth) {
++    double t0 = cpuNow();
++    int n = s.nv;
++    nSkelNodes++;
++    mask ga[MAXV], n2[MAXV], fm = 0;
++    memcpy(ga, s.adj, sizeof(mask) * n);
++    for (auto& e : sk.F) { ga[e.first] |= 1u << e.second; ga[e.second] |= 1u << e.first; fm |= 1u << e.first | 1u << e.second; }
++    if (!lib.empty() && !sk.F.empty() && matcher.find(ga, n, 3 * s.m + sk.F.size()) >= 0) {
++        nSkelLib++; tSkel += cpuNow() - t0; return;
++    }
++    mask pend = 0;
++    for (int v = 0; v < n; v++) if (s.deg[v] == 1 && !(fm >> v & 1)) pend |= 1u << v;
++    if (depth == 0 || !pend) {
++        tSkel += cpuNow() - t0;
++        nSkelLeaves++; process(s, sk); return;
++    }
++    for (int u = 0; u < n; u++) {
++        mask r = 0;
++        for (mask t = ga[u]; t; t &= t - 1) r |= ga[__builtin_ctz(t)];
++        n2[u] = r;
++    }
++    mask dm[MAXV] = {0};
++    for (auto& e : sk.D) { dm[e.first] |= 1u << e.second; dm[e.second] |= 1u << e.first; }
++    auto cands = [&](int v) {
++        mask c = 0;
++        for (int w = 0; w < n; w++) if (w != v)
++            if (!(ga[v] >> w & 1) && !(ga[v] & ga[w]) && !(n2[v] & ga[w]) && !(dm[v] >> w & 1)) c |= 1u << w;
++        return c;
++    };
++    int orbits[MAXN];
++    pinnedAut(s, sk.pin, orbits, false);
++    int osz[MAXN] = {0};
++    for (int v = 0; v < n; v++) osz[orbits[v]]++;
++    mask near = 0;
++    for (mask t = fm; t; t &= t - 1) near |= s.adj[__builtin_ctz(t)];
++    int v = -1; long best = -1;
++    for (mask t = pend; t; t &= t - 1) {
++        int u = __builtin_ctz(t);
++        if (orbits[u] != u && (pend >> orbits[u] & 1)) continue;   // one per orbit
++        long sc;
++        if (skelMode == 1) {
++            sk.pin.push_back(u);
++            int ob[MAXN]; pinnedAut(s, sk.pin, ob, false);
++            sk.pin.pop_back();
++            int k = 0;
++            for (mask c = cands(u); c; c &= c - 1) if (ob[__builtin_ctz(c)] == __builtin_ctz(c) || !(cands(u) >> ob[__builtin_ctz(c)] & 1)) k++;
++            sc = 1000000 - 1000 * k + osz[orbits[u]];
++        } else if (skelMode == 2) sc = osz[orbits[u]] + ((near >> u & 1) ? 1000 : 0);
++        else if (skelMode == 3) sc = osz[orbits[u]] + ((near >> u & 1) ? 0 : 1000);
++        else sc = osz[orbits[u]];
++        if (sc > best) { best = sc; v = u; }
++    }
++    if (osz[orbits[v]] < skelMinOrbit) {
++        tSkel += cpuNow() - t0;
++        nSkelLeaves++; process(s, sk); return;
++    }
++    mask c = cands(v);
++    if (!c) { nSkelDead++; tSkel += cpuNow() - t0; return; }
++    if (plainSplit) {
++        // Plain case split, no symmetry used: the first candidate edge at v
++        // (in index order) that is present.  Nothing is pinned, so the
++        // leaves keep the lex-leader constraints of the full group: these
++        // select one solution per orbit and that solution is in one leaf.
++        size_t d0 = sk.D.size();
++        tSkel += cpuNow() - t0;
++        for (mask t = c; t; t &= t - 1) {
++            int w = __builtin_ctz(t);
++            sk.F.push_back({v, w});
++            skeleton(s, sk, depth - 1);
++            sk.F.pop_back();
++            sk.D.push_back({v, w});
++        }
++        sk.D.resize(d0);
++        return;
++    }
++    if (orbital) {
++        // Orbital variant: the orbits E_1, E_2, ... of H (not H_v) on edges
++        // that contain a candidate edge at v.  Child i fixes one edge v w_i
++        // of E_i and forbids all of E_1, ..., E_{i-1}.  Same argument, with
++        // i minimal such that the solution meets E_i.
++        pinnedAut(s, sk.pin, orbits, true);
++        std::vector<std::array<int8_t, MAXV>> hg = gens;
++        struct EO { int w; std::vector<std::pair<int,int>> e; };
++        std::vector<EO> eo;
++        static int eid[MAXV][MAXV];
++        for (int a = 0; a < n; a++) for (int b = 0; b < n; b++) eid[a][b] = -1;
++        for (mask t = c; t; t &= t - 1) {
++            int w = __builtin_ctz(t);
++            if (eid[v][w] >= 0) continue;
++            int id = eo.size(); eo.push_back({w, {}});
++            std::vector<std::pair<int,int>>& q = eo.back().e;
++            q.push_back({v, w}); eid[v][w] = eid[w][v] = id;
++            for (size_t i = 0; i < q.size(); i++) for (auto& g : hg) {
++                int a = g[q[i].first], b = g[q[i].second];
++                if (eid[a][b] < 0) { eid[a][b] = eid[b][a] = id; q.push_back({a, b}); }
++            }
++        }
++        std::stable_sort(eo.begin(), eo.end(), [](const EO& a, const EO& b) { return a.e.size() > b.e.size(); });
++        size_t d0 = sk.D.size();
++        tSkel += cpuNow() - t0;
++        sk.pin.push_back(v);
++        for (auto& o : eo) {
++            sk.F.push_back({v, o.w}); sk.pin.push_back(o.w);
++            skeleton(s, sk, depth - 1);
++            sk.F.pop_back(); sk.pin.pop_back();
++            sk.D.insert(sk.D.end(), o.e.begin(), o.e.end());
++        }
++        sk.D.resize(d0);
++        sk.pin.pop_back();
++        return;
++    }
++    sk.pin.push_back(v);
++    pinnedAut(s, sk.pin, orbits, false);
++    // orbits of candidates, largest first
++    std::vector<std::pair<int,mask>> orb;
++    for (mask t = c; t; t &= t - 1) {
++        int w = __builtin_ctz(t);
++        size_t i = 0;
++        while (i < orb.size() && orbits[__builtin_ctz(orb[i].second)] != orbits[w]) i++;
++        if (i == orb.size()) orb.push_back({0, 0});
++        orb[i].first--; orb[i].second |= 1u << w;
++    }
++    std::stable_sort(orb.begin(), orb.end(), [](const std::pair<int,mask>& a, const std::pair<int,mask>& b) { return a.first < b.first; });
++    size_t d0 = sk.D.size();
++    tSkel += cpuNow() - t0;
++    for (auto& o : orb) {
++        int w = __builtin_ctz(o.second);
++        sk.F.push_back({v, w}); sk.pin.push_back(w);
++        skeleton(s, sk, depth - 1);
++        sk.F.pop_back(); sk.pin.pop_back();
++        for (mask t = o.second; t; t &= t - 1) sk.D.push_back({v, __builtin_ctz(t)});
++    }
++    sk.D.resize(d0);
++    sk.pin.pop_back();
++}
++
++static void process(const Structure& s) {
++    nStruct++;
++    if (dumpBases >= 0) { if (s.m <= dumpBases) printStructure("STRUCT", s); return; }
++    if (enumOnly) return;
++    Skel sk;
++    double t0 = cpuNow(); unsigned long long l0 = nSkelLeaves, m0 = nModels;
++    if (skelDepth > 0 && s.m <= skelMaxBases && s.m >= skelMinBases) {
++        skeleton(s, sk, skelDepth);
++        if (nSkelLeaves == l0) nSkelNoSat++;
++    } else process(s, sk);
++    if (perStruct) fprintf(stderr, "T %llu %d %.4f %llu %llu\n", nStruct, s.m, cpuNow() - t0, nSkelLeaves - l0, nModels - m0);
++}
++
+ static void printStructure(const char* tag, const Structure& s) {
+     printf("%s %d %d", tag, s.nv, s.m);
+     for (int i = 0; i < s.m; i++) {
+@@ -466,6 +671,7 @@
+     if (p.m == splitDepth) {
+         if ((int)(rootCounter++ % partCnt) != partId) return;
+     }
++    if (!plib.empty() && p.m >= 2 && matcher.find(p.adj, p.nv, 3 * p.m, plib) >= 0) { nPruned++; return; }
+     if (p.nv == N) { if (p.m >= splitDepth || partId == 0) process(p); }
+     std::set<std::vector<uint64_t>> seen;
+     int nv = p.nv;
+@@ -497,6 +703,21 @@
+     if (nv + 3 <= N) tryChild(p, 7u << nv, 3, seen);
+ }
+ 
++// -F: read graph6 from stdin; print the graphs that contain no graph of the
++// libraries given with -l and -P (used to validate -P).
++static void filterG6() {
++    char line[256];
++    while (fgets(line, sizeof line, stdin)) {
++        int n = line[0] - 63; mask a[MAXV] = {0};
++        int k = 0, ne = 0; const char* p = line + 1;
++        for (int j = 1; j < n; j++) for (int i = 0; i < j; i++) {
++            if ((p[k / 6] - 63) >> (5 - k % 6) & 1) { a[i] |= 1u << j; a[j] |= 1u << i; ne++; }
++            k++;
++        }
++        if ((lib.empty() || matcher.find(a, n, ne) < 0) && (plib.empty() || matcher.find(a, n, ne, plib) < 0)) fputs(line, stdout);
++    }
++}
++
+ int main(int argc, char** argv) {
+     if (argc < 2) { fprintf(stderr, "usage: ks n [-p id/P] [-s depth] [-l lib] [-e] [-a] [-S]\n"); return 1; }
+     N = atoi(argv[1]);
+@@ -511,10 +732,24 @@
+         else if (a == "-v") verbose = true;
+         else if (a == "-c") conflictLimit = atol(argv[++i]);
+         else if (a == "-f") structFile = argv[++i];
++        else if (a == "-P") loadLib(argv[++i], plib);
++        else if (a == "-X") skelDepth = atoi(argv[++i]);
++        else if (a == "-B") skelMaxBases = atoi(argv[++i]);
++        else if (a == "-A") skelMinBases = atoi(argv[++i]);
++        else if (a == "-V") skelMode = atoi(argv[++i]);
++        else if (a == "-O") skelMinOrbit = atoi(argv[++i]);
++        else if (a == "-T") perStruct = true;
++        else if (a == "-W") orbital = true;
++        else if (a == "-C") plainSplit = true;
++        else if (a == "-F") filterMode = true;
++        else if (a == "-d") dumpBases = atoi(argv[++i]);
+         else { fprintf(stderr, "unknown option %s\n", a.c_str()); return 1; }
+     }
++    if (filterMode) { filterG6(); return 0; }
+     Structure s;
+     if (structFile) processFile(structFile); else gen(s);
++    fprintf(stderr, "cpu=%.2f setup=%.2f sat=%.2f skel=%.2f pruned=%llu skelnodes=%llu leaves=%llu skellib=%llu skeldead=%llu skelnosat=%llu ",
++            cpuNow(), tSetup, tSat, tSkel, nPruned, nSkelNodes, nSkelLeaves, nSkelLib, nSkelDead, nSkelNoSat);
+     fprintf(stderr, "n=%d part=%d/%d structures=%llu precheck=%llu solved=%llu satcalls=%llu "
+             "models=%llu obsclauses=%llu libdead=%llu candidates=%llu hard=%llu nauty=%llu\n",
+             N, partId, partCnt, nStruct, nPre, nSolved, nSatCalls, nModels, nObsClauses,

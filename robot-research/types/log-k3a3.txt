@@ -1,0 +1,27 @@
+order 1 done: 4 searches, 0.0s
+order 2 done: 4 searches, 0.0s
+order 3 done: 4 searches, 0.0s
+order 4 done: 4 searches, 0.0s
+order 5 done: 4 searches, 0.0s
+order 6 done: 4 searches, 0.0s
+order 7 done: 4 searches, 0.0s
+order 8 done: 4 searches, 0.0s
+n=9 F={011} REALISED HwCyS_B b=(8, 7, 6) type={000,100,010,001} (0.1s)
+order 9 done: 4 searches, 0.1s
+n=10 F={010} REALISED IwCyOCBcG b=(8, 9, 7) type={000,100,001,011} (0.1s)
+order 10 done: 5 searches, 0.1s
+n=11 F={000} REALISED J{c?iKCCI@_ b=(0, 4, 2) type={100,010,001,011} (0.1s)
+order 11 done: 6 searches, 0.2s
+order 12 done: 5 searches, 0.2s
+order 13 done: 5 searches, 0.3s
+order 14 done: 5 searches, 0.5s
+order 15 done: 5 searches, 1.3s
+order 16 done: 5 searches, 3.9s
+n=17 F={010,001} REALISED P{dAG_T@?W`?A`?_AOH?aGPC b=(2, 1, 16) type={000,100,011} (3.0s)
+n=17 F={000,011} REALISED P{dAG_T@?W`?A`?_AOHAGGCS b=(2, 1, 16) type={100,010,001} (2.0s)
+n=17 F={010,011} none (5.2s)
+order 17 done: 5 searches, 16.3s
+n=18 F={100} none (245.5s)
+n=18 F={000,010} none (14.7s)
+n=18 F={010,011} none (40.4s)
+budget exhausted during order 18

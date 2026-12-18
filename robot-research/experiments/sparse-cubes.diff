@@ -1,0 +1,294 @@
+--- /home/claude/scm/ks/code/comp8/ks.cpp	2026-12-18 03:45:56.934670362 +0100
++++ ks.cpp	2026-12-18 13:29:50.056905639 +0100
+@@ -35,6 +35,7 @@
+ #include <cstdio>
+ #include <cstdlib>
+ #include <cstring>
++#include <ctime>
+ #include <set>
+ #include <string>
+ #include <vector>
+@@ -48,6 +49,11 @@
+ static long conflictLimit = 0;   // per SAT call; 0 = none
+ static const char* structFile = nullptr;
+ static bool verbose = false;
++static int relax = 0, lexLim = 40, cubeDeg = -1, maxDeg = -1, maxScope = 0, maxExact = 1, extraGens = 0, cubeMaxSeen = 0;
++static const char* dumpFile = nullptr;
++static std::vector<std::pair<std::string,int>> solOpts;
++static std::vector<std::vector<int>> dumpCl;
++#define CL(...) do { int _c[] = {__VA_ARGS__}; addc(_c, sizeof(_c)/sizeof(int)); } while (0)
+ 
+ struct Structure {
+     int nv = 0, m = 0;
+@@ -166,9 +172,53 @@
+     gens.push_back(g);
+ }
+ 
+-static void process(const Structure& s) {
++static int relabel = 0;
++static void process(const Structure& s0) {
+     nStruct++;
+     if (enumOnly) return;
++    Structure s = s0;
++    if (relabel) {
++        // put a pendant vertex of the largest orbit first, then bases in
++        // order of decreasing orbit sizes, so that the lex-leader order
++        // starts with the most symmetric part.
++        int n = s0.nv, tot = n + s0.m;
++        graph g[MAXN]; int lab[MAXN], ptn[MAXN], orbits[MAXN];
++        static DEFAULTOPTIONS_GRAPH(options); statsblk stats;
++        EMPTYGRAPH(g, 1, tot);
++        for (int i = 0; i < s0.m; i++)
++            for (mask t = s0.b[i]; t; t &= t - 1) ADDONEEDGE(g, n + i, __builtin_ctz(t), 1);
++        for (int i = 0; i < tot; i++) { lab[i] = i; ptn[i] = 1; }
++        ptn[n - 1] = 0; ptn[tot - 1] = 0;
++        options.getcanon = FALSE; options.defaultptn = FALSE; options.userautomproc = NULL;
++        densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
++        int osz[MAXN] = {0}; for (int v = 0; v < n; v++) osz[orbits[v]]++;
++        auto key = [&](int v) { return (s0.deg[v] == 1 ? 1000 : 0) + osz[orbits[v]]; };
++        int v0 = 0;
++        for (int v = 0; v < n; v++) if (key(v) > key(v0)) v0 = v;
++        std::vector<std::pair<int,int>> bo;
++        for (int i = 0; i < s0.m; i++) {
++            int sc = 0;
++            for (mask t = s0.b[i]; t; t &= t - 1) sc += key(__builtin_ctz(t));
++            if (s0.b[i] >> v0 & 1) sc += 1000000;
++            bo.push_back({-sc, i});
++        }
++        std::sort(bo.begin(), bo.end());
++        int nw[MAXV], k = 0; for (int v = 0; v < n; v++) nw[v] = -1;
++        nw[v0] = k++;
++        for (auto& pr : bo) {
++            int vs[3], c = 0;
++            for (mask t = s0.b[pr.second]; t; t &= t - 1) vs[c++] = __builtin_ctz(t);
++            std::stable_sort(vs, vs + 3, [&](int a, int b) { return key(a) > key(b); });
++            for (int q = 0; q < 3; q++) if (nw[vs[q]] < 0) nw[vs[q]] = k++;
++        }
++        for (int v = 0; v < n; v++) { s.adj[v] = 0; s.deg[v] = 0; }
++        for (int i = 0; i < s0.m; i++) {
++            mask nb = 0;
++            for (mask t = s0.b[bo[i].second]; t; t &= t - 1) nb |= 1u << nw[__builtin_ctz(t)];
++            s.b[i] = nb;
++            for (mask t = nb; t; t &= t - 1) { int v = __builtin_ctz(t); s.adj[v] |= nb & ~(1u << v); s.deg[v]++; }
++        }
++    }
+     int n = s.nv;
+     const mask* adj = s.adj;
+     // Allowed X-edges: non-adjacent, no common neighbour, no path of length 3.
+@@ -235,7 +285,7 @@
+         }
+     }
+     // Minimum degree three
+-    for (int v = 0; v < n && !dead; v++) if (s.deg[v] == 1) {
++    for (int v = 0; v < n && !dead && !(relax & 1); v++) if (s.deg[v] == 1) {
+         std::vector<int> c;
+         for (int w = 0; w < n; w++) if (var[v][w]) c.push_back(var[v][w]);
+         if (c.empty()) dead = true;
+@@ -245,7 +295,10 @@
+ 
+     CaDiCaL::Solver sol;
+     sol.set("quiet", 1);
+-    for (auto& c : clauses) sol.clause(c);
++    for (auto& o : solOpts) if (!sol.set(o.first.c_str(), o.second)) fprintf(stderr, "bad option %s\n", o.first.c_str());
++    dumpCl.clear();
++    auto addc = [&](const int* cc, int k) { sol.clause(cc, k); if (dumpFile) dumpCl.push_back(std::vector<int>(cc, cc + k)); };
++    for (auto& c : clauses) addc(c.data(), c.size());
+     // No triangle and no 4-cycle may use an X-edge.
+     auto st = [&](int u, int v) { return (adj[u] >> v & 1) ? -1 : var[u][v]; };  // -1: G_B, 0: forbidden
+     int c[4];
+@@ -258,7 +311,9 @@
+             if (a > 0) c[k++] = -a;
+             if (b > 0) c[k++] = -b;
+             if (d > 0) c[k++] = -d;
+-            if (k) sol.clause(c, k);
++            if (k == 3 && (relax & 2)) continue;
++            if (k == 2 && (relax & 4)) continue;
++            if (k) addc(c, k);
+         }
+     }
+     // 4-cycles u-v-w-x-u with u smallest and v < x.
+@@ -274,7 +329,10 @@
+                 if (b > 0) c[k++] = -b;
+                 if (d > 0) c[k++] = -d;
+                 if (e > 0) c[k++] = -e;
+-                if (k) sol.clause(c, k);
++                if (k == 4 && (relax & 8)) continue;
++                if (k == 3 && (relax & 16)) continue;
++                if (k == 2 && (relax & 32)) continue;
++                if (k) addc(c, k);
+             }
+         }
+     }
+@@ -292,8 +350,109 @@
+         options.userautomproc = storeGen;
+         gens.clear(); gensNv = n;
+         densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
++        int aux0 = nvars;
++        if (maxDeg >= 0) {
++            // cube on the maximum X-degree over all (maxScope 0) or pendant
++            // (maxScope 1) vertices: invariant under Aut, keeps all symmetry.
++            std::vector<int> wit; int mx = 0; bool any = false;
++            for (int v = 0; v < n; v++) {
++                if (maxScope == 1 && s.deg[v] != 1) continue;
++                any = true;
++                std::vector<int> xs;
++                for (int w = 0; w < n; w++) if (var[v][w]) xs.push_back(var[v][w]);
++                int L = xs.size(), k = maxDeg + 1; mx = std::max(mx, L);
++                if (L < maxDeg) continue;
++                std::vector<std::vector<int>> cn(L + 1, std::vector<int>(k + 1, 0));
++                for (int i = 1; i <= L; i++) for (int j = 1; j <= k && j <= i; j++) cn[i][j] = ++aux0;
++                for (int i = 1; i <= L; i++) for (int j = 1; j <= k && j <= i; j++) {
++                    int x = xs[i - 1], c = cn[i][j], a = cn[i - 1][j], b = j > 1 ? cn[i - 1][j - 1] : -1;
++                    if (a) CL(-a, c);
++                    if (b == -1) CL(-x, c); else if (b) CL(-x, -b, c);
++                    if (a) { CL(-c, a, x); if (b > 0) CL(-c, a, b); }
++                    else { CL(-c, x); if (b > 0) CL(-c, b); else if (b == 0) CL(-c); }
++                }
++                if (L > maxDeg) CL(-cn[L][maxDeg + 1]);
++                if (maxDeg > 0) wit.push_back(cn[L][maxDeg]);
++            }
++            cubeMaxSeen = std::max(cubeMaxSeen, mx);
++            if (any && maxExact && maxDeg > 0) { if (wit.empty()) { int e = ++aux0; CL(e); CL(-e); } else addc(wit.data(), wit.size()); }
++        }
++        if (cubeDeg >= 0) {
++            // v0: pendant vertex in the largest orbit.  WLOG v0 has maximal
++            // X-degree in its orbit; cube on that degree; break only the
++            // stabiliser of v0.
++            int osz[MAXN] = {0}; for (int v = 0; v < n; v++) osz[orbits[v]]++;
++            int v0 = -1;
++            for (int v = 0; v < n; v++) if (s.deg[v] == 1 && (v0 < 0 || osz[orbits[v]] > osz[orbits[v0]])) v0 = v;
++            if (v0 >= 0) {
++                int mx = 0;
++                for (int v = 0; v < n; v++) if (orbits[v] == orbits[v0]) {
++                    std::vector<int> xs;
++                    for (int w = 0; w < n; w++) if (var[v][w]) xs.push_back(var[v][w]);
++                    int L = xs.size(); mx = std::max(mx, L);
++                    int k = (v == v0) ? cubeDeg : cubeDeg + 1;  // counter width
++                    if (v != v0 && L <= cubeDeg) continue;
++                    if (v == v0 && L < cubeDeg) { int e = ++aux0; CL(e); CL(-e); continue; }
++                    // c[i][j] <-> at least j of the first i  (j = 1..k)
++                    std::vector<std::vector<int>> cn(L + 1, std::vector<int>(k + 1, 0));
++                    for (int i = 1; i <= L; i++) for (int j = 1; j <= k && j <= i; j++) cn[i][j] = ++aux0;
++                    for (int i = 1; i <= L; i++) for (int j = 1; j <= k && j <= i; j++) {
++                        int x = xs[i - 1], c = cn[i][j], a = cn[i - 1][j], b = j > 1 ? cn[i - 1][j - 1] : -1; // b=-1: true
++                        // c <-> a or (x and b)
++                        if (a) CL(-a, c);
++                        if (b == -1) CL(-x, c); else if (b) CL(-x, -b, c);
++                        if (a) { CL(-c, a, x); if (b > 0) CL(-c, a, b); }
++                        else { CL(-c, x); if (b > 0) CL(-c, b); else if (b == 0) CL(-c); }
++                    }
++                    if (v == v0) {
++                        if (cubeDeg > 0) CL(cn[L][cubeDeg]);
++                        // at most cubeDeg: x_i -> not c[i-1][cubeDeg]
++                        for (int i = 1; i <= L; i++) { if (cubeDeg == 0) CL(-xs[i-1]); else if (cn[i - 1][cubeDeg]) CL(-xs[i - 1], -cn[i - 1][cubeDeg]); }
++                    } else CL(-cn[L][cubeDeg + 1]);
++                }
++                cubeMaxSeen = std::max(cubeMaxSeen, mx);
++                int k = 0;
++                lab[k] = v0; ptn[k++] = 0;
++                for (int v = 0; v < n; v++) if (v != v0) { lab[k] = v; ptn[k++] = 1; }
++                ptn[n - 1] = 0;
++                for (int i = n; i < tot; i++) { lab[i] = i; ptn[i] = 1; }
++                ptn[tot - 1] = 0;
++                gens.clear();
++                densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
++            }
++        }
+         options.userautomproc = NULL;
+-        int aux = nvars;
++        if (extraGens) {
++            // more group elements: transpositions of vertices and aligned swaps
++            // of bases whenever they are automorphisms (fixing v0 in cube mode
++            // is guaranteed by checking against the orbits just computed)
++            auto isAut = [&](const std::array<int8_t, MAXV>& p) {
++                for (int i = 0; i < s.m; i++) {
++                    mask im = 0;
++                    for (mask t = s.b[i]; t; t &= t - 1) im |= 1u << p[__builtin_ctz(t)];
++                    bool f = false;
++                    for (int j = 0; j < s.m; j++) if (s.b[j] == im) f = true;
++                    if (!f) return false;
++                }
++                return true;
++            };
++            std::array<int8_t, MAXV> id; for (int i = 0; i < MAXV; i++) id[i] = i;
++            for (int u = 0; u < n; u++) for (int v = u + 1; v < n; v++) {
++                if (orbits[u] != orbits[v]) continue;
++                auto p = id; p[u] = v; p[v] = u;
++                if (isAut(p)) gens.push_back(p);
++            }
++            for (int i = 0; i < s.m; i++) for (int j = i + 1; j < s.m; j++) {
++                int a[3], b[3], k = 0;
++                for (mask t = s.b[i]; t; t &= t - 1) a[k++] = __builtin_ctz(t);
++                k = 0;
++                for (mask t = s.b[j]; t; t &= t - 1) b[k++] = __builtin_ctz(t);
++                auto p = id; bool ok = true;
++                for (k = 0; k < 3; k++) { p[a[k]] = b[k]; p[b[k]] = a[k]; if (orbits[a[k]] != orbits[b[k]]) ok = false; }
++                if (ok && isAut(p)) gens.push_back(p);
++            }
++        }
++        int aux = aux0;
+         for (auto& gp : gens) {
+             // x <=lex x^g, over variables in index order, chained encoding.
+             // y_i = var i, z_i = var of image pair.
+@@ -305,23 +464,34 @@
+             }
+             // drop pairs after cycles close is an optimisation; keep simple
+             int prev = 0;  // literal meaning "all earlier equal" (0 = true)
+-            size_t lim = std::min(pr.size(), (size_t)40);
++            size_t lim = std::min(pr.size(), (size_t)lexLim);
+             for (size_t k = 0; k < lim; k++) {
+                 int y = pr[k].first, z = pr[k].second;
+                 // prev -> (y <= z)   i.e.  prev -> (-y or z)
+-                if (prev) sol.clause(-prev, -y, z); else sol.clause(-y, z);
++                if (prev) CL(-prev, -y, z); else CL(-y, z);
+                 if (k + 1 < lim) {
+                     int e = ++aux;
+                     // prev and (y == z) -> e
+                     // (given y <= z, equality means y true or z false)
+-                    if (prev) { sol.clause(-prev, -y, e);  sol.clause(-prev, z, e); }
+-                    else { sol.clause(-y, e); sol.clause(z, e); }
++                    if (prev) { CL(-prev, -y, e);  CL(-prev, z, e); }
++                    else { CL(-y, e); CL(z, e); }
+                     prev = e;
+                 }
+             }
+         }
+     }
+     nSolved++;
++    if (dumpFile) {
++        int mv = nvars;
++        for (auto& c : dumpCl) for (int l : c) mv = std::max(mv, abs(l));
++        FILE* f = fopen(dumpFile, "w");
++        fprintf(f, "c nvars %d\n", nvars);
++        for (int i = 1; i <= nvars; i++) fprintf(f, "c var %d %d %d\n", i, vp[i].first, vp[i].second);
++        fprintf(f, "p cnf %d %zu\n", mv, dumpCl.size());
++        for (auto& c : dumpCl) { for (int l : c) fprintf(f, "%d ", l); fprintf(f, "0\n"); }
++        fclose(f);
++        return;
++    }
+     if (verbose) printStructure("STRUCT", s);
+     mask ga[MAXV];
+     for (;;) {
+@@ -511,10 +681,22 @@
+         else if (a == "-v") verbose = true;
+         else if (a == "-c") conflictLimit = atol(argv[++i]);
+         else if (a == "-f") structFile = argv[++i];
++        else if (a == "-D") cubeDeg = atoi(argv[++i]);
++        else if (a == "-G") extraGens = 1;
++        else if (a == "-r") relabel = 1;
++        else if (a == "-M") { maxDeg = atoi(argv[++i]); maxScope = 0; }
++        else if (a == "-P") { maxDeg = atoi(argv[++i]); maxScope = 1; }
++        else if (a == "-E") maxExact = 0;
++        else if (a == "-R") relax = atoi(argv[++i]);
++        else if (a == "-L") lexLim = atoi(argv[++i]);
++        else if (a == "-d") dumpFile = argv[++i];
++        else if (a == "-o") { std::string o = argv[++i]; size_t q = o.find('='); solOpts.push_back({o.substr(0, q), atoi(o.c_str() + q + 1)}); }
+         else { fprintf(stderr, "unknown option %s\n", a.c_str()); return 1; }
+     }
+     Structure s;
+     if (structFile) processFile(structFile); else gen(s);
++    if (cubeDeg >= 0 || maxDeg >= 0) fprintf(stderr, "cubemax=%d ", cubeMaxSeen);
++    fprintf(stderr, "cpu=%.3f ", (double)clock() / CLOCKS_PER_SEC);
+     fprintf(stderr, "n=%d part=%d/%d structures=%llu precheck=%llu solved=%llu satcalls=%llu "
+             "models=%llu obsclauses=%llu libdead=%llu candidates=%llu hard=%llu nauty=%llu\n",
+             N, partId, partCnt, nStruct, nPre, nSolved, nSatCalls, nModels, nObsClauses,

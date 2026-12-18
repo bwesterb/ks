@@ -1,0 +1,180 @@
+--- /home/claude/ks-results/agents/agentC/ks.orig.cpp	2026-12-18 13:24:20.211395424 +0100
++++ /home/claude/ks-results/agents/agentC/ks.cpp	2026-12-18 13:24:20.211519297 +0100
+@@ -48,6 +48,18 @@
+ static long conflictLimit = 0;   // per SAT call; 0 = none
+ static const char* structFile = nullptr;
+ static bool verbose = false;
++// Vertex-criticality (-C MODE):
++//  0 off
++//  1 eager: for every vertex v, variables for a 010-colouring of G - v
++//  2 eager, plus implied clauses (pendant mates are 0, a basis at v is empty)
++//  3 eager for pendant vertices (in one basis) only
++//  4 lazy: check each model, block with a minimised clause; then library
++//  5 lazy, but library first
++static int critMode = 0;
++static unsigned long long nCritClauses = 0, nNonCrit = 0;
++static double tFirst = 0, tFirstMax = 0;
++#include <ctime>
++static double cpuNow() { return (double)clock() / CLOCKS_PER_SEC; }
+ 
+ struct Structure {
+     int nv = 0, m = 0;
+@@ -166,6 +178,30 @@
+     gens.push_back(g);
+ }
+ 
++// Is G - v 010-colourable?  G has adjacency ga (bases and X); the triangles
++// of G - v are the bases not containing v.
++static bool colourableWithout(const Structure& s, const mask* ga, int v) {
++    int bs[MAXB], k = 0;
++    for (int i = 0; i < s.m; i++) if (!(s.b[i] >> v & 1)) bs[k++] = i;
++    struct R {
++        const Structure& s; const mask* ga; int* bs; int k;
++        bool go(int i, mask T) {
++            while (i < k && (s.b[bs[i]] & T)) {
++                if (__builtin_popcount(s.b[bs[i]] & T) != 1) return false;
++                i++;
++            }
++            if (i == k) return true;
++            for (mask t = s.b[bs[i]]; t; t &= t - 1) {
++                int u = __builtin_ctz(t);
++                if (ga[u] & T) continue;
++                if (go(i + 1, T | (1u << u))) return true;
++            }
++            return false;
++        }
++    } r{s, ga, bs, k};
++    return r.go(0, 0);
++}
++
+ static void process(const Structure& s) {
+     nStruct++;
+     if (enumOnly) return;
+@@ -278,6 +314,43 @@
+             }
+         }
+     }
++    int aux = nvars;
++    // Vertex-criticality, eager: cv[u] <=> u is 1 in a colouring of G - v.
++    if (critMode >= 1 && critMode <= 3) {
++        for (int v = 0; v < n; v++) {
++            if (critMode == 3 && s.deg[v] != 1) continue;
++            int cv[MAXV];
++            for (int u = 0; u < n; u++) cv[u] = u == v ? 0 : ++aux;
++            for (int i = 0; i < s.m; i++) {
++                int e[3], k = 0;
++                for (mask t = s.b[i]; t; t &= t - 1) { int u = __builtin_ctz(t); if (u != v) e[k++] = cv[u]; }
++                if (k == 3) sol.clause(e[0], e[1], e[2]);
++                for (int a = 0; a < k; a++) for (int b = a + 1; b < k; b++) sol.clause(-e[a], -e[b]);
++            }
++            for (int i = 1; i <= nvars; i++) {
++                int u = vp[i].first, w = vp[i].second;
++                if (u == v || w == v) continue;
++                sol.clause(-i, -cv[u], -cv[w]);
++            }
++            if (critMode == 2) {
++                // Implied (G itself has no colouring): not every basis at v
++                // has a 1 among its two other vertices.
++                if (s.deg[v] == 1) {
++                    for (mask t = adj[v]; t; t &= t - 1) sol.clause(-cv[__builtin_ctz(t)]);
++                } else {
++                    std::vector<int> big;
++                    for (int i = 0; i < s.m; i++) if (s.b[i] >> v & 1) {
++                        int e[2], k = 0;
++                        for (mask t = s.b[i] & ~(1u << v); t; t &= t - 1) e[k++] = cv[__builtin_ctz(t)];
++                        int z = ++aux;   // z -> both 0
++                        sol.clause(-z, -e[0]); sol.clause(-z, -e[1]);
++                        big.push_back(z);
++                    }
++                    sol.clause(big);
++                }
++            }
++        }
++    }
+     // Symmetry breaking: lex-leader for generators of Aut(structure).
+     if (symBreak) {
+         graph g[MAXN]; int lab[MAXN], ptn[MAXN], orbits[MAXN];
+@@ -293,7 +366,6 @@
+         gens.clear(); gensNv = n;
+         densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
+         options.userautomproc = NULL;
+-        int aux = nvars;
+         for (auto& gp : gens) {
+             // x <=lex x^g, over variables in index order, chained encoding.
+             // y_i = var i, z_i = var of image pair.
+@@ -324,10 +396,14 @@
+     nSolved++;
+     if (verbose) printStructure("STRUCT", s);
+     mask ga[MAXV];
++    bool first = true;
+     for (;;) {
+         nSatCalls++;
+         if (conflictLimit) sol.limit("conflicts", conflictLimit);
++        double t0 = first ? cpuNow() : 0;
+         int r = sol.solve();
++        if (first) { double d = cpuNow() - t0; tFirst += d; if (d > tFirstMax) tFirstMax = d; first = false;
++            if (verbose) fprintf(stderr, "first call: %d in %.2fs\n", r, d); }
+         if (r == 0) { nHard++; printStructure("HARD", s); break; }
+         if (r != 10) break;
+         nModels++;
+@@ -339,7 +415,34 @@
+             xe.push_back(i); ne++;
+             ga[vp[i].first] |= 1u << vp[i].second; ga[vp[i].second] |= 1u << vp[i].first;
+         }
++        // Lazy criticality: if G - v is not colourable, neither is G' - v for
++        // any G' (same structure) containing the X-edges of G not at v.  The
++        // set of those edges is first reduced to a minimal one.
++        auto lazyCrit = [&]() {
++            int added = 0;
++            for (int v = 0; v < n && added < 3; v++) {
++                if (colourableWithout(s, ga, v)) continue;
++                mask h[MAXV];
++                memcpy(h, ga, sizeof(mask) * n);
++                std::vector<int> keep;
++                for (int i : xe) {
++                    int u = vp[i].first, w = vp[i].second;
++                    if (u == v || w == v) { h[u] &= ~(1u << w); h[w] &= ~(1u << u); } else keep.push_back(i);
++                }
++                std::vector<int> cl;
++                for (int i : keep) {
++                    int u = vp[i].first, w = vp[i].second;
++                    h[u] &= ~(1u << w); h[w] &= ~(1u << u);
++                    if (colourableWithout(s, h, v)) { h[u] |= 1u << w; h[w] |= 1u << u; cl.push_back(-i); }
++                }
++                sol.clause(cl);   // empty clause: structure dead
++                nCritClauses++; added++;
++            }
++            if (added) nNonCrit++;
++            return added > 0;
++        };
+         if (allModels) {
++            if (critMode >= 4 && lazyCrit()) continue;
+             printG6(ga, n);
+             // block exactly this model
+             std::vector<int> bl;
+@@ -347,7 +450,9 @@
+             sol.clause(bl);
+             continue;
+         }
++        if (critMode == 4 && lazyCrit()) continue;
+         int idx = lib.empty() ? -1 : matcher.find(ga, n, ne);
++        if (idx < 0 && critMode == 5 && lazyCrit()) continue;
+         if (idx >= 0) {
+             const Pattern& p = lib[idx];
+             std::vector<int> cl;
+@@ -509,6 +614,7 @@
+         else if (a == "-a") allModels = true;
+         else if (a == "-S") symBreak = false;
+         else if (a == "-v") verbose = true;
++        else if (a == "-C") critMode = atoi(argv[++i]);
+         else if (a == "-c") conflictLimit = atol(argv[++i]);
+         else if (a == "-f") structFile = argv[++i];
+         else { fprintf(stderr, "unknown option %s\n", a.c_str()); return 1; }
+@@ -519,5 +625,7 @@
+             "models=%llu obsclauses=%llu libdead=%llu candidates=%llu hard=%llu nauty=%llu\n",
+             N, partId, partCnt, nStruct, nPre, nSolved, nSatCalls, nModels, nObsClauses,
+             nLibDead, nCand, nHard, nNauty);
++    fprintf(stderr, "crit=%d noncrit=%llu critclauses=%llu firstcall=%.1fs firstmax=%.1fs cpu=%.1fs\n",
++            critMode, nNonCrit, nCritClauses, tFirst, tFirstMax, cpuNow());
+     return 0;
+ }

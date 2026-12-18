@@ -1,0 +1,12 @@
+order 1 done: 15 searches, 0.0s
+order 2 done: 15 searches, 0.0s
+order 3 done: 15 searches, 0.0s
+order 4 done: 15 searches, 0.0s
+order 5 done: 15 searches, 0.0s
+order 6 done: 15 searches, 0.0s
+order 7 done: 15 searches, 0.0s
+n=8 F={11} REALISED GwCyS_ b=(7, 6) type={00,10,01} (0.0s)
+order 8 done: 15 searches, 0.0s
+order 9 done: 14 searches, 0.0s
+n=10 F={10} REALISED IwCwASBc_ b=(9, 8) type={00,01,11} (0.0s)
+order 10 done: 13 searches, 0.1s

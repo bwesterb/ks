@@ -42,6 +42,12 @@ li26:
     authors: Zhengyu Li, Curtis Bright, Stefan Trandafir, Adán Cabello and Vijay Ganesh
     links:
         arxiv: https://arxiv.org/abs/2604.19947
+lg26:
+    title: 'Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in ℝ³'
+    authors: Zhengyu Li and Vijay Ganesh
+    links:
+        arxiv: https://arxiv.org/abs/2611.35799
+        github: https://github.com/BrianLi009/KS24
 kernaghan26:
     title: The Algebraic Landscape of Kochen-Specker Sets in Dimension Three
     authors: Michael Kernaghan

@@ -1,0 +1,19 @@
+order 1 done: 2 searches, 0.0s
+order 2 done: 2 searches, 0.0s
+order 3 done: 2 searches, 0.0s
+order 4 done: 2 searches, 0.0s
+order 5 done: 2 searches, 0.0s
+order 6 done: 2 searches, 0.0s
+order 7 done: 2 searches, 0.0s
+order 8 done: 2 searches, 0.0s
+order 9 done: 2 searches, 0.0s
+order 10 done: 2 searches, 0.0s
+order 11 done: 2 searches, 0.0s
+order 12 done: 2 searches, 0.1s
+order 13 done: 2 searches, 0.1s
+order 14 done: 2 searches, 0.1s
+order 15 done: 2 searches, 0.3s
+order 16 done: 2 searches, 0.6s
+order 17 done: 2 searches, 2.5s
+n=18 F={10} none (14.0s)
+order 18 done: 2 searches, 18.6s

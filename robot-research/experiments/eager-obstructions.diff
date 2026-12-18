@@ -1,0 +1,84 @@
+--- robot-research/search/ks.cpp	2026-12-18 03:45:56.934670362 +0100
++++ /tmp/claude-1016/s/944439037767/scratchpad/mine/ks.cpp	2026-12-18 14:39:54.968616042 +0100
+@@ -25,6 +25,9 @@
+ //   -f FILE     instead of enumerating, read structures (in HARD format)
+ #define WORDSIZE 64
+ #define MAXN WORDSIZE
++#include <ctime>
++#include <set>
++#include <functional>
+ #include <nauty/nauty.h>
+ #include <cadical.hpp>
+ 
+@@ -67,7 +70,8 @@
+ };
+ static std::vector<Pattern> lib;
+ 
+-static void loadLib(const char* fn) {
++static std::vector<Pattern> elib; static int eagerR = 0; static clock_t tEager = 0; static unsigned long long nEager = 0, nEagerDead = 0;
++static void loadLib(const char* fn, std::vector<Pattern>& lib = ::lib) {
+     FILE* f = fopen(fn, "r");
+     if (!f) { perror(fn); exit(1); }
+     int nv, ne;
+@@ -321,6 +325,45 @@
+             }
+         }
+     }
++    if (eagerR) {
++        // All placements of the eager patterns using at most eagerR X-edges.
++        std::set<std::vector<int>> seen;
++        int img[MAXV]; bool edead = false; clock_t t0 = clock();
++        mask pot[MAXV]; for (int u = 0; u < n; u++) { pot[u] = adj[u]; for (int v = 0; v < n; v++) if (var[u][v]) pot[u] |= 1u << v; }
++        for (auto& p : elib) {
++            if (p.nv > n) continue;
++            std::function<void(int, mask, int)> rec = [&](int i, mask used, int cost) {
++                if (edead) return;
++                if (i == p.nv) {
++                    std::vector<int> cl;
++                    for (auto& e : p.edges) { int v = var[img[e.first]][img[e.second]]; if (v) cl.push_back(-v); }
++                    std::sort(cl.begin(), cl.end());
++                    if (cl.empty()) edead = true; else seen.insert(cl);
++                    return;
++                }
++                mask cm = ~used & ((1u << n) - 1);
++                for (int j : p.back[i]) cm &= (cost < eagerR ? pot[img[j]] : adj[img[j]]);
++                for (; cm; cm &= cm - 1) { int v = __builtin_ctz(cm);
++                    if (__builtin_popcount(pot[v]) < p.pdeg[i]) continue;
++                    int c2 = cost; bool ok = true;
++                    for (int j : p.back[i]) {
++                        int w = img[j];
++                        if (adj[w] >> v & 1) continue;
++                        if (var[w][v] && ++c2 <= eagerR) continue;
++                        ok = false; break;
++                    }
++                    if (!ok) continue;
++                    img[i] = v; rec(i + 1, used | (1u << v), c2);
++                }
++            };
++            rec(0, 0, 0);
++            if (edead) break;
++        }
++        tEager += clock() - t0;
++        if (edead) { nEagerDead++; return; }
++        nEager += seen.size();
++        for (auto& cl : seen) sol.clause(cl);
++    }
+     nSolved++;
+     if (verbose) printStructure("STRUCT", s);
+     mask ga[MAXV];
+@@ -505,6 +548,8 @@
+         if (a == "-p") sscanf(argv[++i], "%d/%d", &partId, &partCnt);
+         else if (a == "-s") splitDepth = atoi(argv[++i]);
+         else if (a == "-l") loadLib(argv[++i]);
++        else if (a == "-E") eagerR = atoi(argv[++i]);
++        else if (a == "-L") loadLib(argv[++i], elib);
+         else if (a == "-e") enumOnly = true;
+         else if (a == "-a") allModels = true;
+         else if (a == "-S") symBreak = false;
+@@ -519,5 +564,6 @@
+             "models=%llu obsclauses=%llu libdead=%llu candidates=%llu hard=%llu nauty=%llu\n",
+             N, partId, partCnt, nStruct, nPre, nSolved, nSatCalls, nModels, nObsClauses,
+             nLibDead, nCand, nHard, nNauty);
++    if (eagerR) fprintf(stderr, "eager clauses=%llu dead=%llu time=%.1f\n", nEager, nEagerDead, (double)tEager / CLOCKS_PER_SEC);
+     return 0;
+ }

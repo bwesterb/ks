@@ -1,0 +1,316 @@
+--- /home/claude/scm/ks/code/comp8/ks.cpp	2026-12-18 03:45:56.934670362 +0100
++++ ks.cpp	2026-12-18 12:15:31.419013562 +0100
+@@ -48,6 +48,18 @@
+ static long conflictLimit = 0;   // per SAT call; 0 = none
+ static const char* structFile = nullptr;
+ static bool verbose = false;
++// --- instrumentation (agentA) ---
++#include <time.h>
++#include <unordered_set>
++static FILE* census = nullptr;     // -C FILE: one line per structure
++static bool pruneLib = false;      // -P: cut partial structures whose G_B contains a library graph
++static bool coreCount = false;     // -K: count distinct cores
++static bool firstOnly = false; static long multiCap = 0; static unsigned long long nExtraCl = 0; static int extraGens = 0; static int dumpMax = 0; static int lexLim = 40;     // -1: stop after the first SAT call
++static unsigned long long nPruned = 0, nPruneTests = 0; static double pruneTime = 0;
++static double cpuNow() { timespec t; clock_gettime(CLOCK_PROCESS_CPUTIME_ID, &t); return t.tv_sec + 1e-9 * t.tv_nsec; }
++static const int EXC4[33] = {0,0,1,3,4,6,7,9,11,13,16,18,21,24,27,30,33,36,39,42,46,50,52,56,59,63,67,71,76,80,85,90,92};
++struct Rec { int nvars = 0, pre = 0, libgb = -1, outcome = 0; double aut = 0; unsigned long long calls = 0, models = 0, obs = 0;
++             long ntrans = 0, topK = 0, K = 0, maxc = 0; };
+ 
+ struct Structure {
+     int nv = 0, m = 0;
+@@ -65,9 +77,10 @@
+     std::vector<std::vector<int>> back;    // earlier neighbours, in order
+     std::vector<std::pair<int,int>> edges; // edges, in matching positions
+ };
+-static std::vector<Pattern> lib;
++static std::vector<Pattern> lib, plib;
++static std::vector<unsigned long long> plibHits;
+ 
+-static void loadLib(const char* fn) {
++static void loadLib(const char* fn, std::vector<Pattern>& lib = ::lib) {
+     FILE* f = fopen(fn, "r");
+     if (!f) { perror(fn); exit(1); }
+     int nv, ne;
+@@ -118,11 +131,25 @@
+         }
+         return false;
+     }
++    // all embeddings of pattern *p (up to cap): calls f() with img set
++    template <class F> void recAll(int i, mask used, long& left, F& f) {
++        if (left <= 0) return;
++        if (i == p->nv) { left--; f(); return; }
++        mask cand = ~used & ((n == 32) ? ~0u : ((1u << n) - 1));
++        for (int j : p->back[i]) cand &= adj[img[j]];
++        while (cand && left > 0) {
++            int v = __builtin_ctz(cand); cand &= cand - 1;
++            if (gdeg[v] < p->pdeg[i]) continue;
++            img[i] = v;
++            recAll(i + 1, used | (1u << v), left, f);
++        }
++    }
+     // Returns index of a library graph contained in the graph, or -1.
+-    int find(const mask* a, int nn, int ne) {
++    int find(const mask* a, int nn, int ne, const std::vector<Pattern>& lib = ::lib) {
+         adj = a; n = nn;
+         for (int v = 0; v < n; v++) gdeg[v] = __builtin_popcount(a[v]);
+-        static std::vector<int> mtf;  // move-to-front order
++        static std::vector<int> mtfs[2];
++        std::vector<int>& mtf = mtfs[&lib == &plib];  // move-to-front order
+         if (mtf.size() != lib.size()) { mtf.resize(lib.size()); for (size_t i = 0; i < lib.size(); i++) mtf[i] = i; }
+         for (size_t k = 0; k < mtf.size(); k++) {
+             p = &lib[mtf[k]];
+@@ -166,9 +193,28 @@
+     gens.push_back(g);
+ }
+ 
++static void processInner(const Structure& s, Rec& R);
++static void coreKeys(const Structure& s);
++static double autGroup(const Structure& s);
+ static void process(const Structure& s) {
+     nStruct++;
+-    if (enumOnly) return;
++    if (coreCount) coreKeys(s);
++    if (dumpMax && s.m <= dumpMax) printStructure("S", s);
++    if (enumOnly && !census) return;
++    Rec R; double t0 = cpuNow();
++    unsigned long long c0 = nSatCalls, m0 = nModels, o0 = nObsClauses;
++    if (!enumOnly) processInner(s, R);
++    double t1 = cpuNow();
++    if (census) {
++        int pend = 0; for (int v = 0; v < s.nv; v++) pend += s.deg[v] == 1;
++        if (R.aut == 0) R.aut = autGroup(s);
++        if (!lib.empty() && !getenv("NOLIBGB")) R.libgb = matcher.find(s.adj, s.nv, 3 * s.m) >= 0;
++        // columns: m pend nvars pre aut calls models obs time_us libgb outcome ntrans K topK maxc
++        fprintf(census, "%d %d %d %d %.0f %llu %llu %llu %.0f %d %d %ld %ld %ld %ld\n", s.m, pend, R.nvars, R.pre, R.aut,
++                nSatCalls - c0, nModels - m0, nObsClauses - o0, (t1 - t0) * 1e6, R.libgb, R.outcome, R.ntrans, R.K, R.topK, R.maxc);
++    }
++}
++static void processInner(const Structure& s, Rec& R) {
+     int n = s.nv;
+     const mask* adj = s.adj;
+     // Allowed X-edges: non-adjacent, no common neighbour, no path of length 3.
+@@ -241,7 +287,24 @@
+         if (c.empty()) dead = true;
+         clauses.push_back(c);
+     }
+-    if (dead) { nPre++; return; }
++    R.nvars = nvars;
++    if (census) {
++        // counting bound: transversals vs. the K edges that can still be added
++        std::vector<long> cnt(nvars + 1, 0); long nt = 0;
++        for (auto& c : clauses) { if (nt >= 0) {} }
++        size_t ntr = clauses.size();
++        for (int v = 0; v < n; v++) if (s.deg[v] == 1) ntr--;   // degree clauses are last (unless dead earlier)
++        (void)nt;
++        R.ntrans = -1;
++        if (!dead) {
++            for (size_t i = 0; i < ntr; i++) for (int x : clauses[i]) cnt[x]++;
++            std::sort(cnt.begin() + 1, cnt.end(), std::greater<long>());
++            long K = EXC4[n] - 3 * s.m, sum = 0;
++            for (long i = 1; i <= K && i <= nvars; i++) sum += cnt[i];
++            R.ntrans = ntr; R.K = K; R.topK = sum; R.maxc = nvars ? cnt[1] : 0;
++        }
++    }
++    if (dead) { nPre++; R.pre = 1; R.outcome = 1; return; }
+ 
+     CaDiCaL::Solver sol;
+     sol.set("quiet", 1);
+@@ -293,7 +356,22 @@
+         gens.clear(); gensNv = n;
+         densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
+         options.userautomproc = NULL;
++        R.aut = stats.grpsize1; for (int i = 0; i < stats.grpsize2; i++) R.aut *= 10;
+         int aux = nvars;
++        if (extraGens) {
++            // more group elements: products of what we have (BFS rounds), capped
++            std::set<std::array<int8_t, MAXV>> have;
++            std::array<int8_t, MAXV> z; z.fill(0);
++            auto norm = [&](std::array<int8_t, MAXV> g) { for (int i = n; i < MAXV; i++) g[i] = 0; return g; };
++            for (auto& g : gens) { g = norm(g); have.insert(g); }
++            size_t base = gens.size();
++            for (size_t i = 0; i < gens.size() && (int)gens.size() < extraGens; i++)
++                for (size_t j = 0; j < base && (int)gens.size() < extraGens; j++) {
++                    std::array<int8_t, MAXV> h = z; bool id = true;
++                    for (int v = 0; v < n; v++) { h[v] = gens[j][gens[i][v]]; id &= h[v] == v; }
++                    if (!id && have.insert(h).second) gens.push_back(h);
++                }
++        }
+         for (auto& gp : gens) {
+             // x <=lex x^g, over variables in index order, chained encoding.
+             // y_i = var i, z_i = var of image pair.
+@@ -305,7 +383,7 @@
+             }
+             // drop pairs after cycles close is an optimisation; keep simple
+             int prev = 0;  // literal meaning "all earlier equal" (0 = true)
+-            size_t lim = std::min(pr.size(), (size_t)40);
++            size_t lim = std::min(pr.size(), (size_t)lexLim);
+             for (size_t k = 0; k < lim; k++) {
+                 int y = pr[k].first, z = pr[k].second;
+                 // prev -> (y <= z)   i.e.  prev -> (-y or z)
+@@ -324,13 +402,15 @@
+     nSolved++;
+     if (verbose) printStructure("STRUCT", s);
+     mask ga[MAXV];
++    unsigned long long callsAtStart = nSatCalls;
+     for (;;) {
+         nSatCalls++;
+         if (conflictLimit) sol.limit("conflicts", conflictLimit);
+         int r = sol.solve();
+-        if (r == 0) { nHard++; printStructure("HARD", s); break; }
+-        if (r != 10) break;
++        if (r == 0) { nHard++; R.outcome = 6; printStructure("HARD", s); break; }
++        if (r != 10) { R.outcome = (nSatCalls - callsAtStart == 1) ? 2 : 4; break; }
+         nModels++;
++        if (firstOnly) { R.outcome = 7; break; }
+         if (verbose && nModels % 1000 == 0) { fprintf(stderr, "models=%llu obs=%llu cand=%llu\n", nModels, nObsClauses, nCand); }
+         std::vector<int> xe;
+         memcpy(ga, adj, sizeof(mask) * n);
+@@ -357,15 +437,29 @@
+                 if (var[u][v]) cl.push_back(-var[u][v]);
+             }
+             nObsClauses++;
+-            if (cl.empty()) { nLibDead++; break; }
++            if (cl.empty()) { nLibDead++; R.outcome = 3; break; }
+             sol.clause(cl);
++            if (multiCap) {
++                std::set<std::vector<int>> seenCl; std::sort(cl.begin(), cl.end()); seenCl.insert(cl);
++                bool deadNow = false; long left = multiCap;
++                auto f = [&]() {
++                    std::vector<int> c2;
++                    for (auto& e : p.edges) { int u = matcher.img[e.first], v = matcher.img[e.second]; if (var[u][v]) c2.push_back(-var[u][v]); }
++                    if (c2.empty()) { deadNow = true; left = 0; return; }
++                    std::sort(c2.begin(), c2.end());
++                    if (seenCl.insert(c2).second) { sol.clause(c2); nExtraCl++; }
++                };
++                matcher.p = &p;
++                matcher.recAll(0, 0, left, f);
++                if (deadNow) { nLibDead++; R.outcome = 3; break; }
++            }
+             // the same obstruction under the stored generators is NOT added:
+             // lex-leader clauses are consistent with any solution-preserving
+             // clause set only if that set is symmetric; see note below.
+             continue;
+         }
+         // Not excluded by the library: candidate.  Supergraphs are blocked.
+-        nCand++;
++        nCand++; R.outcome = 5;
+         printf("CAND ");
+         printG6(ga, n);
+         fflush(stdout);
+@@ -387,6 +481,75 @@
+     fflush(stdout);
+ }
+ 
++static double autGroup(const Structure& s) {
++    graph g[MAXN]; int lab[MAXN], ptn[MAXN], orbits[MAXN];
++    static DEFAULTOPTIONS_GRAPH(options); statsblk stats;
++    int n = s.nv, tot = n + s.m;
++    EMPTYGRAPH(g, 1, tot);
++    for (int i = 0; i < s.m; i++)
++        for (mask t = s.b[i]; t; t &= t - 1) ADDONEEDGE(g, n + i, __builtin_ctz(t), 1);
++    for (int i = 0; i < tot; i++) { lab[i] = i; ptn[i] = 1; }
++    ptn[n - 1] = 0; ptn[tot - 1] = 0;
++    options.getcanon = FALSE; options.defaultptn = FALSE;
++    densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
++    double a = stats.grpsize1; for (int i = 0; i < stats.grpsize2; i++) a *= 10;
++    return a;
++}
++
++// Cores.  Three definitions, each a subset of the bases of the structure
++// (with the vertices they cover):
++//  A: bases with at most one pendant vertex (pendant = in exactly one basis of S)
++//  B: bases with no pendant vertex
++//  C: repeat { delete every basis that has a vertex lying in no other remaining basis }
++struct H128 { uint64_t a, b; bool operator==(const H128& o) const { return a == o.a && b == o.b; } };
++struct H128h { size_t operator()(const H128& h) const { return h.a; } };
++static std::unordered_set<H128, H128h> coreSet[3];
++static void coreKey1(const Structure& s, const std::vector<int>& keep, int which) {
++    int id[MAXV]; int nv = 0; for (int v = 0; v < s.nv; v++) id[v] = -1;
++    for (int i : keep) for (mask t = s.b[i]; t; t &= t - 1) { int v = __builtin_ctz(t); if (id[v] < 0) id[v] = nv++; }
++    int m = keep.size(), tot = nv + m;
++    uint64_t h1 = 0x9e3779b97f4a7c15ull * (nv * 64 + m + 1), h2 = 0xc2b2ae3d27d4eb4full ^ (nv * 64 + m);
++    if (m) {
++        graph g[MAXN], cg[MAXN]; int lab[MAXN], ptn[MAXN], orbits[MAXN];
++        static DEFAULTOPTIONS_GRAPH(options); statsblk stats;
++        EMPTYGRAPH(g, 1, tot);
++        for (int k = 0; k < m; k++)
++            for (mask t = s.b[keep[k]]; t; t &= t - 1) ADDONEEDGE(g, nv + k, id[__builtin_ctz(t)], 1);
++        for (int i = 0; i < tot; i++) { lab[i] = i; ptn[i] = 1; }
++        ptn[nv - 1] = 0; ptn[tot - 1] = 0;
++        options.getcanon = TRUE; options.defaultptn = FALSE;
++        densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, cg);
++        for (int i = nv; i < tot; i++) {
++            uint64_t x = cg[i];
++            h1 = (h1 ^ x) * 0xff51afd7ed558ccdull; h1 ^= h1 >> 33;
++            h2 = (h2 + x) * 0xc4ceb9fe1a85ec53ull; h2 ^= h2 >> 29; h2 += 0x165667b19e3779f9ull;
++        }
++    }
++    coreSet[which].insert({h1, h2});
++}
++static void coreKeys(const Structure& s) {
++    std::vector<int> A, B, C;
++    for (int i = 0; i < s.m; i++) {
++        int p = 0;
++        for (mask t = s.b[i]; t; t &= t - 1) p += s.deg[__builtin_ctz(t)] == 1;
++        if (p <= 1) A.push_back(i);
++        if (p == 0) B.push_back(i);
++    }
++    int d[MAXV]; bool alive[MAXB];
++    for (int v = 0; v < s.nv; v++) d[v] = s.deg[v];
++    for (int i = 0; i < s.m; i++) alive[i] = true;
++    for (bool ch = true; ch;) {
++        ch = false;
++        for (int i = 0; i < s.m; i++) if (alive[i]) {
++            bool p = false;
++            for (mask t = s.b[i]; t; t &= t - 1) p |= d[__builtin_ctz(t)] == 1;
++            if (p) { alive[i] = false; ch = true; for (mask t = s.b[i]; t; t &= t - 1) d[__builtin_ctz(t)]--; }
++        }
++    }
++    for (int i = 0; i < s.m; i++) if (alive[i]) C.push_back(i);
++    coreKey1(s, A, 0); coreKey1(s, B, 1); coreKey1(s, C, 2);
++}
++
+ static void processFile(const char* fn) {
+     FILE* f = fopen(fn, "r");
+     if (!f) { perror(fn); exit(1); }
+@@ -466,6 +629,13 @@
+     if (p.m == splitDepth) {
+         if ((int)(rootCounter++ % partCnt) != partId) return;
+     }
++    if (pruneLib && p.m >= 2) {
++        double t0 = cpuNow(); nPruneTests++;
++        int hi = matcher.find(p.adj, p.nv, 3 * p.m, plib);
++        bool hit = hi >= 0; if (hit) plibHits[hi]++;
++        pruneTime += cpuNow() - t0;
++        if (hit) { nPruned++; return; }
++    }
+     if (p.nv == N) { if (p.m >= splitDepth || partId == 0) process(p); }
+     std::set<std::vector<uint64_t>> seen;
+     int nv = p.nv;
+@@ -511,6 +681,14 @@
+         else if (a == "-v") verbose = true;
+         else if (a == "-c") conflictLimit = atol(argv[++i]);
+         else if (a == "-f") structFile = argv[++i];
++        else if (a == "-C") census = fopen(argv[++i], "w");
++        else if (a == "-P") { pruneLib = true; loadLib(argv[++i], plib); plibHits.assign(plib.size(), 0); }
++        else if (a == "-K") coreCount = true;
++        else if (a == "-1") firstOnly = true;
++        else if (a == "-M") multiCap = atol(argv[++i]);
++        else if (a == "-G") extraGens = atoi(argv[++i]);
++        else if (a == "-D") dumpMax = atoi(argv[++i]);
++        else if (a == "-X") lexLim = atoi(argv[++i]);
+         else { fprintf(stderr, "unknown option %s\n", a.c_str()); return 1; }
+     }
+     Structure s;
+@@ -519,5 +697,10 @@
+             "models=%llu obsclauses=%llu libdead=%llu candidates=%llu hard=%llu nauty=%llu\n",
+             N, partId, partCnt, nStruct, nPre, nSolved, nSatCalls, nModels, nObsClauses,
+             nLibDead, nCand, nHard, nNauty);
++    if (pruneLib && verbose) for (size_t i = 0; i < plib.size(); i++) if (plibHits[i]) fprintf(stderr, "PHIT %zu %llu\n", i, plibHits[i]);
++    if (pruneLib) fprintf(stderr, "prune: tests=%llu pruned=%llu matchtime=%.2fs\n", nPruneTests, nPruned, pruneTime);
++    if (coreCount) fprintf(stderr, "cores n=%d structures=%llu A=%zu B=%zu C=%zu\n", N, nStruct, coreSet[0].size(), coreSet[1].size(), coreSet[2].size());
++    if (multiCap) fprintf(stderr, "extraclauses=%llu\n", nExtraCl);
++    if (census) fclose(census);
+     return 0;
+ }

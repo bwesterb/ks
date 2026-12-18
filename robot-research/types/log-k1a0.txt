@@ -1,0 +1,24 @@
+order 1 done: 2 searches, 0.0s
+order 2 done: 2 searches, 0.0s
+order 3 done: 2 searches, 0.0s
+order 4 done: 2 searches, 0.0s
+order 5 done: 2 searches, 0.0s
+order 6 done: 2 searches, 0.0s
+order 7 done: 2 searches, 0.0s
+order 8 done: 2 searches, 0.0s
+order 9 done: 2 searches, 0.0s
+order 10 done: 2 searches, 0.0s
+order 11 done: 2 searches, 0.0s
+order 12 done: 2 searches, 0.0s
+order 13 done: 2 searches, 0.0s
+order 14 done: 2 searches, 0.1s
+n=15 F={1} none (5.7s)
+order 15 done: 2 searches, 5.7s
+n=16 F={1} none (25.7s)
+order 16 done: 2 searches, 25.8s
+n=17 F={1} none (23.9s)
+order 17 done: 2 searches, 24.1s
+n=18 F={1} none (316.9s)
+order 18 done: 2 searches, 317.4s
+n=19 F={1} UNKNOWN budget
+budget exhausted during order 19

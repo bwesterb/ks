@@ -1,0 +1,52 @@
+order 1 done: 4 searches, 0.1s
+order 2 done: 4 searches, 0.1s
+order 3 done: 4 searches, 0.1s
+order 4 done: 4 searches, 0.1s
+n=5 F={110} REALISED Dy_ b=(4, 3, 2) type={000,100,010,001,101,011,111} (0.0s)
+order 5 done: 5 searches, 0.1s
+n=6 F={111} REALISED ExQ? b=(5, 4, 3) type={000,100,010,110,001,101,011} (0.0s)
+order 6 done: 5 searches, 0.1s
+n=7 F={100} REALISED FwS[_ b=(6, 5, 2) type={000,010,110,001,101,011,111} (0.0s)
+order 7 done: 8 searches, 0.2s
+n=8 F={110,111} REALISED GwCyS_ b=(7, 6, 5) type={000,100,010,001,101,011} (0.0s)
+order 8 done: 7 searches, 0.2s
+n=9 F={110,101} REALISED H{c?YKS b=(8, 4, 2) type={000,100,010,001,011,111} (0.1s)
+order 9 done: 8 searches, 0.2s
+n=10 F={100,110} REALISED IwKWACJc_ b=(9, 8, 5) type={000,010,001,101,011,111} (0.1s)
+n=10 F={110,001} REALISED I{dAGGPGW b=(6, 4, 2) type={000,100,010,101,011,111} (0.1s)
+order 10 done: 9 searches, 0.3s
+n=11 F={100,111} REALISED J{dAGCHGWg? b=(10, 6, 4) type={000,010,110,001,101} (0.1s)
+n=11 F={110,101,111} REALISED JwCw?DJ?Sc? b=(10, 9, 8) type={000,100,010,001,011} (0.1s)
+order 11 done: 8 searches, 0.3s
+n=12 F={100,110,101} REALISED K{c?HK?Og`oc b=(11, 10, 4) type={000,010,001,011,111} (0.1s)
+n=12 F={010,110,101} REALISED K{c?YKCAI@a? b=(11, 4, 2) type={000,100,001,011,111} (0.2s)
+n=12 F={110,101,011} REALISED K{dAH?`AgYAW b=(11, 10, 9) type={000,100,010,001} (0.1s)
+n=12 F={100,110,111} REALISED K{c?HK?CIDoc b=(11, 10, 4) type={000,010,001,101,011} (0.1s)
+order 12 done: 9 searches, 0.7s
+n=13 F={100,010} REALISED L{c?WKcDG@?HOB b=(9, 7, 0) type={000,110,001,101,011,111} (0.2s)
+n=13 F={100,010,110} REALISED L{c?XK?`G@aKOg b=(12, 11, 10) type={000,001,101,011,111} (0.1s)
+order 13 done: 9 searches, 0.8s
+n=14 F={000} REALISED M{dAH?`COc`_GB?@_ b=(3, 13, 8) type={100,010,110,001,101,011,111} (0.2s)
+n=14 F={100,110,001} REALISED M{c?YKCAI@a?G@?D_ b=(4, 13, 2) type={000,010,101,011,111} (1.0s)
+n=14 F={010,110,101,111} REALISED M{c?XK?AIHa_G@?H_ b=(4, 2, 13) type={000,100,001,011} (0.3s)
+order 14 done: 12 searches, 3.0s
+n=15 F={000,111} REALISED N{dAG_R@OG_IG@GA`?o b=(12, 5, 3) type={100,010,110,001,101,011} (0.4s)
+n=15 F={100,010,111} REALISED N{dAG_T??A`B?cA?cGW b=(4, 8, 6) type={000,110,001,011} (0.6s)
+n=15 F={100,110,101,011} REALISED N{eCI@@@OOcB?AC?c?W b=(2, 6, 8) type={000,010,001,111} (0.7s)
+order 15 done: 10 searches, 4.8s
+n=16 F={000,110} REALISED O{eCI@@CG_aG?pAOCAGGB b=(15, 12, 10) type={100,010,001,101,011,111} (2.0s)
+n=16 F={000,110,111} REALISED O{dAG_T@?WcAGPC_C@G?B b=(5, 12, 15) type={100,010,001,101,011} (0.9s)
+n=16 F={100,010,110,101} REALISED O{eCG?BGWG@@GB?_gGG_B b=(6, 4, 15) type={000,001,011,111} (5.3s)
+n=16 F={100,010,110,111} none (6.2s)
+order 16 done: 9 searches, 21.8s
+n=17 F={100,010,001} REALISED P{eCI@@@OQ_cAHGAC?WCACGS b=(6, 4, 1) type={000,110,101,111} (5.7s)
+n=17 F={010,110,001,101} REALISED P{dAG_T@?W`?A`?_AOHAGGCS b=(6, 16, 0) type={000,100,011,111} (5.9s)
+n=17 F={100,010,110,111} REALISED P{dAG_P@OGcIG@D?_?W@SA__ b=(16, 15, 14) type={000,001,101,011} (39.8s)
+n=17 F={100,110,101,111} none (18.2s)
+n=17 F={100,010,110,101,011} none (12.3s)
+n=17 F={010,110,001,101,111} none (6.7s)
+order 17 done: 10 searches, 103.0s
+n=18 F={000,100} none (20.5s)
+n=18 F={000,110,101} REALISED Q{eCI@@G@?aCCBCO?YGQ?G@CC?W b=(14, 12, 17) type={100,010,001,011} (11.8s)
+n=18 F={000,110,101,011} REALISED Q{dAG_P@OGcIG@AA@OG@Q?_G?_O b=(17, 16, 12) type={100,010,001,111} (10.2s)
+n=18 F={100,010,001,111} none (16.8s)

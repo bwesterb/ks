@@ -1,0 +1,10 @@
+order 1 done: 7 searches, 0.0s
+order 2 done: 7 searches, 0.0s
+order 3 done: 7 searches, 0.0s
+order 4 done: 7 searches, 0.0s
+order 5 done: 7 searches, 0.0s
+order 6 done: 7 searches, 0.0s
+order 7 done: 7 searches, 0.0s
+order 8 done: 7 searches, 0.0s
+order 9 done: 7 searches, 0.0s
+order 10 done: 7 searches, 0.0s

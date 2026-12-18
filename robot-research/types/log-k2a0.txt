@@ -1,0 +1,23 @@
+order 1 done: 3 searches, 0.0s
+order 2 done: 3 searches, 0.0s
+order 3 done: 3 searches, 0.0s
+order 4 done: 3 searches, 0.0s
+order 5 done: 3 searches, 0.0s
+order 6 done: 3 searches, 0.0s
+order 7 done: 3 searches, 0.0s
+n=8 F={11} REALISED GwCyS_ b=(7, 6) type={00,10,01} (0.0s)
+order 8 done: 3 searches, 0.1s
+order 9 done: 2 searches, 0.0s
+n=10 F={10} REALISED IwCwASBc_ b=(9, 8) type={00,01,11} (0.1s)
+order 10 done: 4 searches, 0.1s
+order 11 done: 3 searches, 0.1s
+order 12 done: 3 searches, 0.1s
+order 13 done: 3 searches, 0.1s
+order 14 done: 3 searches, 0.2s
+order 15 done: 3 searches, 0.5s
+order 16 done: 3 searches, 1.5s
+n=17 F={10,01} REALISED P{dAG_T@?W`?A`?_AOH?aGPC b=(16, 1) type={00,11} (2.1s)
+order 17 done: 3 searches, 7.1s
+n=18 F={10,11} none (33.8s)
+order 18 done: 2 searches, 38.4s
+n=19 F={00} UNKNOWN budget

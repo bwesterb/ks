@@ -1,0 +1,9 @@
+cores n=17 structures=310 A=76 B=24 C=2
+cores n=18 structures=650 A=168 B=39 C=4
+cores n=19 structures=1905 A=516 B=70 C=4
+cores n=20 structures=5423 A=1616 B=130 C=5
+cores n=21 structures=19620 A=6473 B=320 C=18
+cores n=22 structures=76192 A=28933 B=928 C=41
+cores n=23 structures=347189 A=147783 B=3290 C=197
+cores n=24 structures=1748733 A=828319 B=14171 C=1216
+cores n=25 structures=9897405 A=5137993 B=76043 C=8360

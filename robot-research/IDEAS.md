@@ -1,0 +1,390 @@
+Ideas towards 31
+================
+
+Brute force stops around order 27 or 28: the number of basis structures
+grows about 6x per order and CPU time about 20x.  Below are the ideas to
+get further.  Rule for experiments: test on orders 22 to 24 (17 seconds,
+2 minutes and 20 minutes of CPU; known answer: no candidates) and judge by
+the growth factor per order, not by a constant speedup.
+
+| # | idea | first experiment | status |
+|---|------|------------------|--------|
+| 1 | Census: which structures cost the time and which ever have a solution (by number of bases, number of vectors in a single basis, automorphisms) | instrument `ks`, orders 22 to 24 | done, see below |
+| 2 | Enumerate only the core (vectors in at least two bases); let SAT place the pendant bases | count cores against structures at orders 20 to 26 | dropped: constant factor only |
+| 3 | Prune in stage 1: a partial structure that contains an unembeddable graph kills its whole subtree | count subtrees cut at orders 22 to 24 | works, about 10% saving |
+| 4 | Kill sparse structures by a counting argument (few bases means many colourings to block with few possible extra edges) | bound from the census | tried: the obvious count kills nothing |
+| 5 | Symmetric systems only: prescribe an automorphism of prime order and enumerate orbit-wise up to order 30 | orders 22 to 24 must agree with the symmetric part of the full run | works, see below |
+| 6 | Degrees of freedom: an embedding has 2n-3, each orthogonality costs one.  Are non-colourable graphs always overconstrained? | statistics on the known candidates | observation only, see below |
+| 7 | Look for a smaller system: time-boxed sampling of dense or symmetric structures at orders 27 to 30 | follows from 5 | open |
+| 8 | Vertex-critical only: require that deleting any vector makes the graph colourable (fewer candidates, more structures dead) | add to SAT, orders 22 to 24 | dropped: 10% fewer solutions, no change in growth |
+| 10 | Sparse structures: find which constraints make them impossible, a lemma that transfers to all orders, or better symmetry breaking and splitting | 8 disjoint triangles at order 24 (160 s) | no lemma; pinning one pendant vector gives 35x on the most symmetric ones |
+| 11 | Scale embeddability: mine obstructions that kill many candidates at once, parameter-free cross-product propagation | open candidate sets of the symmetric search | in-loop oracle works for most; 64 graphs open, see below |
+| 12 | Types (section on connectivity of the 22-vector paper): the set of colourings a part allows on a small boundary.  Eliminate pendant vectors by their type; connectivity lemmas for boundaries of 3 vertices; size accounting as in the 17 + 17 = 34 argument | recompute the type table exactly, extend to 3 boundary vertices | tables done; no pruning and no counting argument, see below |
+| 13 | Richer skeleton: attach the first extra edge of each pendant vector during the canonical enumeration, so symmetry is removed exactly and subtree pruning by the library gets more edges to work with | 8 disjoint triangles at order 24 | dropped: slower in every variant |
+| 14 | Forbid small unembeddable graphs up front: a clause for every placement that needs at most one or two extra edges | order 22 | solutions down 17x, solving time down 29%, listing the placements costs more than that |
+| 9 | Certification: DRAT proofs per structure, independent check of the library | after the method settles | open |
+
+Observations
+------------
+
+ * Order 26: the part that also handles the sparsest structures (fewer
+   than 12 bases) ran for over 8 hours while the other 4799 parts took 4
+   hours of wall-clock time together on 24 cores.  Sparse structures are
+   few but expensive: ideas 2 and 4 aim at them.
+
+Results so far
+--------------
+
+Census (orders 22 to 24):
+
+ * Time is not where the count is.  At order 24, 74% of the structures have
+   14 or 15 bases and take under 20% of the time.  Time is spread evenly
+   over 8 to 14 bases: each sparser layer has 10x fewer structures that
+   are each 10x more expensive.  The single structure of 8 disjoint
+   triangles takes 12% of all time at order 24.
+ * The growth in CPU comes from structures that have solutions which the
+   library must kill one by one: 7.5%, 22% and 44% of the structures at
+   orders 22, 23 and 24, taking 10%, 43% and 66% of the time.  The number of
+   solutions grows 20x per order.  Adding a clause for every copy of the
+   unembeddable graph halves the solutions but hardly the time.
+ * Idea 2 (cores): the number of cores grows as fast as the number of
+   structures (ratio flat near 130x for the strictest definition).
+ * Idea 3 (prune partial structures containing a library graph): sound,
+   25 patterns suffice, leaves 28% of the structures at order 26.  But the
+   pruned ones are the cheap ones: about 10% of CPU saved.
+ * Idea 4: bounding the number of colourings an extra edge can block and
+   the number of extra edges (squarefree) kills no structure at all.
+ * Idea 8 (vertex-critical): validated against brute force up to order 21,
+   where it removes 70% of the solutions without library.  With the library
+   it removes only 10% (11.5%, 10.4%, 9.6% at orders 22 to 24) and the eager
+   encoding costs 1.6x CPU.  A lazy check is cost-neutral.  The slow sparse
+   structures are unaffected.
+ * Idea 6: every candidate of order 25 and 26 (non-colourable, no known
+   unembeddable subgraph) has between 4 and 7 edges more than the 2n-3
+   degrees of freedom of an embedding; the 33-vector system of Peres has 9
+   more.  So a Kochen-Specker system is never a generic embedding, but
+   this gives no pruning by itself: the library already contains the small
+   overconstrained graphs.
+ * Idea 5 (symmetric systems): orbit-wise generation for an automorphism
+   of prime order p with F fixed vertices, validated against the full
+   search up to order 22 (identical solution sets for p = 2, 3, 5, 7) and
+   on the 33-vector system of Peres.  With the library and z3:
+     - order 27: no Kochen-Specker graph with an automorphism of odd prime
+       order, nor with an involution with at most 9 fixed vertices;
+     - orders 28 and 29: none with an automorphism of odd prime order;
+     - so, given the full search up to 26, a Kochen-Specker system with at
+       most 27 vectors has no nontrivial geometric symmetry.
+   Odd primes take seconds to minutes up to order 30.  The limit is not the
+   enumeration but the library: candidates for p = 2 go 0, 4, 30, 301, 4514
+   at orders 24 to 28, and (order 30, p = 3, no fixed vertex) leaves 2798.
+   Open: p = 2 at orders 28 to 30, p = 3 and 5 at order 30.
+ * Idea 10 (sparse structures).  Disjoint triangles cannot be completed up
+   to 8 triangles (order 24), but 9 disjoint triangles (order 27) can, even
+   with the library: from order 26 on sparse structures yield candidates
+   and no combinatorial lemma can remove them.  Up to 7 triangles the
+   contradiction only uses that two disjoint bases have at most one edge
+   between them.  Assuming one pendant vector has the largest number of
+   extra edges in its orbit, splitting on that number and putting it first
+   in the lex-leader order takes 8 disjoint triangles at order 24 from 134 s
+   to 3.5 s.  It only pays if the pendant orbit is about two thirds of the
+   graph; otherwise it is a 2 to 4x loss.
+ * Idea 12 (types).  Search with boundary vertices validated against brute
+   force up to 10 vertices.  Lower bounds for orders above 14 rest partly
+   on a numerical embeddability test, as z3 cannot decide many of the
+   sparse graphs involved.
+     - A vertex with fixed colour 1 needs at least 22 vertices by the
+       library alone (the table in the paper says 17) and one with fixed
+       colour 0 at least 15, so a cut vertex needs 15 + 22 - 1 = 36
+       vertices: a minimal system is 2-vertex-connected.
+     - The non-trivial 2-type {00, 10, 01} occurs on 8 vertices (graph6
+       `GwCyS_`, last two vertices), not 10 as in the table of the paper.
+     - "Two non-adjacent vertices have the same colour" needs exactly 17.
+     - Boundaries of 3 vertices: small gadgets (4 to 11 vertices) already
+       carry non-trivial types, so separators of size 3 give nothing for
+       at most 30 vertices.
+   Separators are not visible in the basis structure and candidates are
+   highly connected anyway: no pruning of the main search, and the additive
+   argument is defeated by the cheap gadgets.
+ * Idea 14 (small unembeddable graphs up front; the 24 library graphs on
+   10 to 12 vertices, placements with at most r extra edges), on 396,136
+   structures of order 24 with at least 10 bases:
+
+   | r | solutions | SAT calls | solving | listing placements |
+   |---|----------:|----------:|--------:|-------------------:|
+   | - |   679,985 |   939,711 |   245 s |                  - |
+   | 1 |   183,963 |   339,617 |   217 s |              277 s |
+   | 2 |    40,659 |   196,332 |   173 s |             1244 s |
+
+   The solver hardly cares about the number of solutions: most of the time
+   per structure is setting up and the first call (about 0.4 ms).  Not
+   worth it unless the listing becomes nearly free, and then 30% at most.
+ * Idea 11 (embeddability).  An oracle called from the search for every
+   solution the library does not kill: it gives z3 only the violated
+   conditions, one at a time, and the conditions used form a small
+   unembeddable subgraph (median 0.4 s per call, against 200 s for greedy
+   minimisation with z3).  Obstructions are mostly 15 to 17 vertices.
+   The open classes of the symmetric search went from 14,922 to 867
+   candidates (122 up to isomorphism), of which 64 are undecided: these
+   need three free parameters and z3 does not get through.  The closures
+   use 144 obstructions that the plain check could not confirm.
+   Parameter-free cross-product propagation refutes none of the 6,991
+   open candidates and only 7% of the library.
+ * Idea 11, continued.  Singular (Groebner basis over Q, saturated by the
+   non-parallel conditions) decides what z3 cannot: all 64 open graphs of
+   the symmetric search and the one open candidate of order 26 are
+   unembeddable, at most 7 s each, cross-checked with msolve.  62 of the
+   64 have no embedding even over the complex numbers.  The choice of the
+   starting triangle (smallest equations) matters most.  Of the 144
+   unconfirmed obstructions 139 are confirmed, 5 remain open.  Caveat:
+   both engines use the same new encoding of the equations.
+ * Idea 13 (richer skeleton): three sound variants, validated on orders 19
+   to 21, all slower or break-even and none with lower growth.  Fixing
+   pendant edges before SAT shrinks the group the lex-leader can use and
+   each leaf then costs as much as the whole structure; the library almost
+   never fires on a sparse skeleton with one to three extra edges.  The
+   35x of idea 10 came from the split on the degree, not from pinning.
+ * Idea 3 measured end to end: 58% of the structures pruned at order 24
+   saves 7% of CPU (ratios 1.08, 0.80, 0.93 at orders 22 to 24).
+ * The structures with at most 11 bases are a third of all CPU at order 24.
+
+Second round: threads from left field
+-------------------------------------
+
+Six threads, one subagent each; raw work in `~/ks-results/agents/t1` to
+`t6` and `lp` (not in the repository).
+
+| # | thread | outcome |
+|---|--------|---------|
+| 15 | Arithmetic: colourings from parity (2-adic) | theorems for rational systems, bound 17; nothing for sqrt 2 |
+| 16 | Search over proofs of non-colourability | no: proofs are short but not local |
+| 17 | Fractional chromatic number and linear programming | no bound; a semidefinite test for embeddability |
+| 18 | Covering the sphere by failure regions | bound 16; edge constraint for few bases |
+| 19 | Smaller system in other number fields | nothing below 31; exact only for small master sets |
+| 20 | Extremal sandwich (edges) | fails; a linear program for embeddability |
+| 21 | That linear program inside the search | no early pruning; exact certificates for all candidates of orders 25 and 26 |
+
+ * 15.  Write a primitive integer ray by its number of odd coordinates.
+   All integer rays except those with three odd coordinates are coloured
+   by: one odd coordinate, colour 1 iff it is the first; two odd
+   coordinates, colour 1 iff the even coordinate is not the first and the
+   product of the two odd ones is 1 mod 4.  (Hand proof by the agent;
+   checked here on the 765 such rays with coordinates up to 6.)  So a
+   system over Q, or over a field that embeds in Q_2, contains a ray with
+   three odd coordinates, orthogonal triples of all three parity types, and
+   (known before) a ray with norm divisible by 3.  The quotient mod 4 has
+   28 classes and its smallest non-colourable part has 17: at least 17 rays
+   from arithmetic alone (computed).  The argument needs 2 unramified, so
+   it does not apply to Q(sqrt 2), where the system of Peres lives.
+   Closest earlier work found: Ben-Zvi, Ma, Reyes (arXiv:1509.03618);
+   Cortez, Morales, Reyes (arXiv:2211.13216).  Not a literature review.
+ * 16.  Every one of about 20,000 non-colourable graphs is refuted by a
+   case split with 5 to 13 leaves and depth 3 to 5, never by propagation
+   or one assumption.  Each leaf uses 60 to 80% of the vertices; only 5 to
+   19% of derived "not both 1" constraints are 8-vertex bugs.  In the
+   31-vector system each "this vertex is 0" argument uses about 25 vectors
+   and 17 are in all three.  141 proof shapes among the candidates of
+   order 26.  All 17 rational embeddable systems found share one shape: a
+   triangle in which each vertex fails after a short chain of case splits
+   (Peres: a longer variant).
+ * 17.  Non-colourable implies fractional chromatic number above 3, not
+   conversely (Yu-Oh completed by cross products: colourable, 35/11).
+   Peres 13/4, Conway-Kochen 16/5, candidates of order 25 all 13/4: no
+   separation.  Every embeddable graph has at most 2 + sqrt 2.
+   Semidefinite test: M_uv = (3<u,v>^2 - 1)/2 is positive semidefinite, is
+   -1/2 on edges, and M_ua + M_ub <= 1/2 for an edge ab.  Numerically it
+   excludes 31 of 31 candidates of order 25, 396 of 398 of order 26, 48 of
+   the 64 graphs only Singular decided, and almost no library graph.
+ * 18.  Colour 1 the rays within 45 degrees of a direction u: a basis fails
+   on exactly 3/sqrt 2 - 2 = 12.1% of the sphere, so at least 9 bases
+   (this is the covering lemma of Li and Ganesh).  No rule of this kind
+   beats 9, by the bound 0.2953 on sets without orthogonal pairs.  With a
+   lower threshold: T f(t) + E' q(t) >= 1 for T bases and E' edges outside
+   bases; 9 bases need at least 35 such edges, 10 bases at least 9
+   (constants from high-precision integrals, to be certified); pairwise
+   disjoint bases need at least 30 (Monte Carlo only).  Best bound on the
+   number of vectors: 16.
+ * 19.  Exact, by implicit hitting set with SAT and with integer
+   programming: 31 is the minimum inside the integer rays with coordinates
+   up to 2, 3 and 4; 33 inside a 289-ray set over Q(sqrt 2); nothing up to
+   30 in two sets over Q(sqrt 3), in sets over Q(sqrt 11) and Q(sqrt 13),
+   or in 184 sets {0, +-1, +-t, +-t^2} with t a root of a small polynomial.
+   Larger sets (cubic, quartic, closures up to 23,000 rays): heuristic
+   upper bounds only, 31 or 33 when they contain the known systems.
+   Every set below 33 found is the Conway-Kochen graph (71 edges, 17
+   bases).
+ * 20.  Without library the sparsest non-colourable graphs have 35, -, 39,
+   40, 43, 44, 45, 48 edges at orders 17 to 24 (exact), an excess over
+   2n-3 as low as 2: the excess of at least 4 seen on candidates is an
+   effect of the library.  Densest embeddable graphs: 16, 18, 21, 24, 26,
+   28 edges at orders 10 to 15 (exact).  Edge counts overlap from order 19.
+   Conjecture from master sets: an embeddable graph on 25 vertices with 16
+   triangles has at most 49 edges.
+ * 20, 21.  Linear program in y_uv = <u,v>^2: y = 0 on edges; for a
+   triangle T and w outside, the y_wx for x in T sum to 1; for an edge ab
+   and any w, y_wa + y_wb <= 1.  Extra cuts: y_wa + y_wb <= 1 + s/2 +
+   y_ab/(2s) for any a, b, w and s > 0; sum z_u z_v (y_uv - 1/3) >= 0 for
+   any z.  With the first cut all 31 candidates of order 25 and all 1067
+   of order 26 have exact rational certificates of about 1 kB, checked by
+   a 90-line program.  Without the library of Li and Ganesh it refutes
+   every solution up to order 22 and all but one at 23 (2366 patterns,
+   growing 8x per order; 23x slower than the library at order 24).
+   No early pruning: if the triangles are pairwise disjoint the program is
+   always feasible, whatever the extra edges; on bare structures it kills
+   1.3 to 7.5% at orders 21 to 24, only the densest; as a relaxation it
+   costs 150 ms per structure against under 1 ms for SAT.
+ * Lemma used above: if a non-colourable graph on n vertices has a
+   realisation with parallel vectors, identifying them gives a smaller
+   Kochen-Specker system.  So for candidates below the minimum the
+   non-parallel conditions are not needed.
+ * Symmetric search, order 29: no Kochen-Specker graph with an involution
+   with at most 9 fixed vertices (21,674,354 invariant structures, 11.8
+   CPU-hours, 665 candidates, all unembeddable; logs in
+   `~/ks-results/run29`).  Uses confirmed obstructions only.  Order 30 and
+   reruns of the conditional classes were started after it.
+
+Paths left to explore
+---------------------
+
+Could change the growth of the search:
+
+ 1. Parity labels inside the search.  For systems over Q every ray has one
+    of 28 residue classes mod 4, orthogonal rays have orthogonal classes
+    and bases have one of three types.  First test: the fraction of basis
+    structures of orders 22 to 24 that admit a labelling, and how it
+    changes with the order.  Would give: Conway-Kochen is the smallest
+    rational system.
+ 2. Signs.  The linear program is blind to the library graphs, perhaps
+    because their unembeddability is in the signs of the inner products.
+    Triples of vectors have an orientation: look for obstructions as
+    unrealisable oriented matroids of rank 3.
+ 3. Points and polar lines.  A vector is a point of the projective plane
+    and a line (its orthogonal complement); orthogonality is incidence.
+    Enumerate by the longest lines (vertices of high degree) first instead
+    of by triangles first; the structures with few triangles might be easy
+    in that order.  Speculative.
+
+Restricted theorems:
+
+ 4. The arithmetic of idea 15 for Q(sqrt 2), where 2 ramifies.
+ 5. Fields of definition: compute with Singular the coordinate fields of
+    small rigid embeddable graphs.  If only Q and Q(sqrt 2) occur, 1 and 4
+    come close to the full statement.
+ 6. The minimum number of bases of a Kochen-Specker system, between 9 and
+    14 and independent of the number of vectors.  A bound above 9 removes
+    the sparsest structures at every order.
+ 7. Two non-adjacent vertices both with fixed colour 1 need at least 25
+    vertices?  Then a minimal system below 31 is 3-connected.
+
+Constructive:
+
+ 8. One SAT problem for a squarefree graph on 27 to 30 vertices admitting
+    the proof shape shared by the rational systems (idea 16), with the
+    embeddability tools as a check.
+
+Consolidation:
+
+ 9. Finish order 26: degree split for the most symmetric sparse structures
+    and the edge constraint of idea 18 once its constants are certified.
+10. Linear certificates for all candidates; the semidefinite test as a
+    cross-check on what rests on Singular alone.
+11. Review `symmetric/kssym.cpp` and the hand lemmas on symmetries.
+12. Order 27 with proof logging; a costed plan for 28 to 30 (roughly 10^6
+    to 10^7 CPU-hours at the measured growth).
+
+Suggested order: 1 and 5 together, 2 as the long shot, 9 to 11 in any
+case.
+
+Third round: outcomes of the paths above
+----------------------------------------
+
+Raw work in `~/ks-results/agents/p1` to `p7` and `signs`.
+
+ * Path 1, parity labels: dropped.  The fraction of structures with a
+   labelling mod 4 whose image can be non-colourable is flat: 33, 44, 45,
+   41, 34% at orders 20 to 24 (sampled).  It removes every structure with
+   at least n-8 bases and keeps 85 to 97% of the sparser ones.  35 to
+   40 ms per structure for the filter; labelled stage 2 is 50 to 100 times
+   slower than the plain one.  Mod 8 removes nothing more.
+ * Path 4, Q(sqrt 2): a theorem, no use for the search.  The form
+   x^2+y^2+z^2 is isotropic over Q_2(sqrt 2), so SO(3) acts on a 3-regular
+   tree; unit rays are edges, orthonormal frames the three edges at a
+   vertex, and a perfect matching of the tree colours all rays with square
+   norm (so all unit rays of Q(sqrt 2)^3).  An explicit rule colours 10 of
+   the 16 square classes.  Residues mod powers of sqrt 2 are never
+   colourable (frames with three congruent rays exist at every level).
+   Peres: 21 unit rays on the edges within distance 3 of a vertex, 12
+   rays of norm class 3 on its neighbours.  Non-colourable sets without
+   class 3 exist.  Open: must a system over Q(sqrt 2) contain a unit ray?
+ * Path 2, signs: positive.  Of the 1038 library graphs only 59 are
+   unembeddable over C; 978 have complex but no real solutions, typically
+   one equation whose remaining factor is positive (x^2+2 and the like).
+   Sign test: unknowns sign<u,v> and sign det(u,v,w); main rule, for p
+   orthogonal to a, b and q orthogonal to c, d: <p,q>[abp][cdq] is a
+   positive multiple of <a,c><b,d> - <a,d><b,c>.  Unsatisfiable means
+   unembeddable.  Refutes 998 of 1038 library graphs, 840 of the 933 of
+   `graphs/min-unemb-fd3.g6`, all 16 candidates of order 26 that survive
+   the linear program, 63 of the 64 graphs only Singular decided; none of
+   371 embeddable controls.  Python and CaDiCaL: 0.4 s at 14 vertices, 4
+   to 28 s at orders 26 to 30.  Four graphs of `min-unemb-fd3.g6` minus
+   an edge are still unembeddable (confirmed by z3 and Singular).
+   Follow-up running: the test inside the SAT problem of stage 2.
+ * Path 3, other skeletons: dropped.  Lines first (the k vertices of
+   largest degree with their neighbourhoods and matchings): few skeletons
+   (k=2: 764 to 2921 at orders 17 to 24, 1.2x per order) but 300 to 1500
+   times slower than triangles first at orders 17 to 19 and growing 5 to
+   10x per order; validated against `ks -a` at orders 17 to 19 only.
+   Graphs with few triangles do not have longer lines.  With the triangles
+   unknown, non-colourability needs tens of thousands of long learned
+   clauses.  Embeddability first: library-free squarefree graphs with
+   every vertex in a triangle number 25, 67, 244, 1141, 6056, 42431,
+   352491 at 10 to 16 vertices; the library removes 4 to 28% of them.
+   Triangle structure plus a longest line: no change.
+ * Path 5, fields: the hypothesis "dense rigid graphs live over Q or
+   Q(sqrt 2)" is refuted.  Rigid embeddable squarefree graphs on at most
+   30 vertices with excess m-(2n-3) of 4 to 15 exist over Q(sqrt 3),
+   Q(sqrt 5) (30 of the icosahedral axes: 72 edges), Q(sqrt 6) and a cubic
+   field; flexible ones with excess up to 6.  Exhaustively (squarefree,
+   connected, minimum degree 3) the largest excess of an embeddable graph
+   is 0 up to 12 vertices, 1 at 13 to 15, 2 at 16 and 17, and the share
+   over Q rises with the excess.  The field of coordinates in the frame of
+   a base depends on the base (Conway-Kochen: Q, Q(sqrt 2), Q(sqrt 5),
+   Q(sqrt 2, sqrt 3)); the invariant is the field generated by the
+   normalised Gram matrix plus a quaternion obstruction.  Conway-Kochen
+   has exactly one embedding up to rotation, Peres two (conjugate).
+   Candidates of order 25 are far from embeddable: no deletion of one
+   edge (1616), and none of 620 sampled deletions of two, is embeddable.
+   Not contradicted: a rigid graph with excess at least 4 that is
+   realisable over Q_2 is rational (small sample).
+ * Signs inside the search (follow-up to path 2).  Fast test in C++:
+   rules L and N suffice (986 of 1038 library graphs), with gauge fixing
+   (the first nonzero inner product of each vertex is positive) and lazy
+   instantiation: 5 ms at 14 vertices, 50 to 100 ms at orders 25 to 30.
+   Refutes all 31 candidates of order 25, all 1067 of order 26, 63 of the
+   64 hard symmetric graphs, 4186 of 4193 and 2769 of 2798 of the open
+   symmetric sets; none of 1259 embeddable controls; 109 of 109 sampled
+   DRAT proofs check.  Gauge fixing is argued by hand and lightly tested.
+   Sign variables in the SAT problem of stage 2: 1.3 and 2.3 times the
+   baseline at orders 21 and 22, dropped.  Sign test as a generator of
+   obstructions (failed core becomes a pattern): baseline cost and no
+   candidates at orders 21 to 23 and on parts of 24 WITHOUT the library
+   of Li and Ganesh, with 47 learned patterns (19 confirmed by z3).
+   Growth per order unchanged.  Bare structures: refuted only when dense
+   (never with 10 or fewer bases).  8 disjoint triangles: no model ever,
+   so nothing to test.
+ * Path 6, number of bases: at least 10, by hand plus two certified
+   constants (not reviewed, literature not checked).  Every ray may be
+   assumed in a base.  An edge outside the bases joins two disjoint
+   bases, and two disjoint bases carry at most one such edge.  Rule for a
+   direction u and 1/3 <= t < 1/2: colour v with 1 iff <u,v>^2 > t and v
+   is the largest in every base through it.  It fails only if a base has
+   all three values at most t (probability z = 3c - 2 + 3q, c = sqrt t),
+   or an edge outside the bases has both ends above t (q), or a ray in
+   k >= 2 bases is beaten by a base-mate above t (q/2 each, 2k of them).
+   So T z(t) + (E' + S) q(t) >= 1, S the sum of k over rays in at least
+   two bases.  For T <= 9, E' + S <= 36 + 13 and 9 z + 49 q < 0.974 at
+   t = 607/1250.  Lower bounds on E' + S: 39, 31, 27, 24, 22 for T = 10
+   to 14.  Exactly 10 bases: no completion at all on up to 25 vectors;
+   none embeddable on 26, 27; four structures open on 28 to 30.  As a
+   cardinality constraint it closes the 10-base structures of order 24 in
+   7 s (187 s before).  Order 26 then needs only its 341 structures with
+   11 bases (run started; logs in `~/ks-results/order26/m11`).

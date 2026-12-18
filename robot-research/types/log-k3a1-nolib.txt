@@ -1,0 +1,14 @@
+order 1 done: 63 searches, 0.1s
+order 2 done: 63 searches, 0.1s
+order 3 done: 63 searches, 0.1s
+n=4 F={001} REALISED C{ b=(2, 1, 3) type={000,100,010,101,011} (0.0s)
+order 4 done: 63 searches, 0.1s
+order 5 done: 62 searches, 0.1s
+order 6 done: 62 searches, 0.1s
+order 7 done: 62 searches, 0.1s
+n=8 F={101} REALISED GwKYcG b=(7, 5, 6) type={000,100,010,001,011} (0.0s)
+order 8 done: 61 searches, 0.2s
+order 9 done: 60 searches, 0.3s
+n=10 F={100} REALISED IwKWQCBcG b=(9, 8, 5) type={000,010,001,101,011} (0.0s)
+n=10 F={001,101} REALISED IwCw?DJc_ b=(8, 7, 9) type={000,100,010,011} (0.0s)
+order 10 done: 58 searches, 0.4s

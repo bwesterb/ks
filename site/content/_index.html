@@ -47,7 +47,7 @@ title: Kochen-Specker
   <p>The smallest <em>known</em> Kochen-Specker system is due to Conway.
   It has 31 points and is shown on the right.
   We also know that the smallest Kochen-Specker system must have
-  at least 24 points.  A short history:</p>
+  at least 25 points.  A short history:</p>
   <p>
   <table>
       <thead><tr>
@@ -71,6 +71,16 @@ title: Kochen-Specker
             <td><a href="/references.html#peres93">Conway</a></td>
             <td>~1995</td>
             <td>&leq; 31</td>
+        </tr>
+        <tr>
+            <td>Fable 5.2 (<a href="#provisional">provisional</a>)</td>
+            <td>2026</td>
+            <td>&geq; 26</td>
+        </tr>
+        <tr>
+            <td><a href="/references.html#lg26">Li and Ganesh</a></td>
+            <td>2026</td>
+            <td>&geq; 25</td>
         </tr>
         <tr>
             <td><a href="/references.html#li">Li, Bright and Ganesh</a>,
@@ -111,7 +121,18 @@ title: Kochen-Specker
   They have shown there are no such graphs on less than 18 vertices.
   Uijlen and Westerbaan demonstrated that there is also no such graph
   on less than 21 vertices.</p>
-  <p>Although the bound has not moved since 2023, there has been further
+  <p>In 2023 two groups independently used SAT solvers to push the bound
+  to 24.  In 2026 Li and Ganesh
+  <a href="/references.html#lg26">showed</a> that the search becomes
+  dramatically cheaper if one first enumerates the possible configurations
+  of orthogonal triples (the <em>basis structures</em>) and only then
+  searches for the remaining orthogonalities.  This gave the bound of 25,
+  with certificates checked by programs proven correct in Lean.</p>
+  <p id="provisional"><strong>Provisional (December 2026).</strong>
+  Rerunning this approach without formal verification, Fable 5.2 finds no
+  Kochen-Specker system on 25 points, which would give a bound of 26; see
+  the 🤖 <a href="https://github.com/bwesterb/ks/tree/master/robot-research/writeup">write-up</a>.</p>
+  <p>There has been further
   progress in the field
   [ <a href="/references.html#li26">Li, Bright, Trandafir, Cabello and Ganesh</a> ]
   [ <a href="/references.html#kernaghan26">Kernaghan</a> ]

@@ -1,0 +1,80 @@
+LB1 (fixed colour c needs at least LB1[c] vertices): {1: 23, 0: 19}
+
+=== k=1, single vertex (adj=0): complete through order 18; feasible patterns {0,1}; unknown: {}
+  minimal F with N(F) > 18: {0} {1}
+  separator bound: n >= min_F N(F)+N(F^c)-1 >= 41 (attained e.g. F={0}: 23 + >=19)
+  smaller side a (a <= 18), bound on the other side: ; a > 18: not excluded below 19
+
+=== k=2, non-adjacent pair (adj=0): complete through order 18; feasible patterns {00,10,01,11}; unknown: {}
+  order  8: type subset of {00,10,01}                   (avoid F={11})  witness GwCyS_ b=[7, 6] exact type {00,10,01} [EMB]
+  order 10: type subset of {00,01,11}                   (avoid F={10})  witness IwCwASBc_ b=[9, 8] exact type {00,01,11} [EMB]
+  order 17: type subset of {00,11}                      (avoid F={10,01})  witness P{dAG_T@?W`?A`?_AOH?aGPC b=[16, 1] exact type {00,11} [EMB]
+  minimal F with N(F) > 18: {00} {10,11}
+  separator bound: n >= min_F N(F)+N(F^c)-2 >= 29 (attained e.g. F={00,10,01}: 23 + >=8)
+  smaller side a (a <= 18), bound on the other side: a>=8: other side >= 23; a>=17: other side >= 19; a > 18: not excluded below 19
+
+=== k=2, adjacent pair (adj=1): complete through order 18; feasible patterns {00,10,01}; unknown: {}
+  minimal F with N(F) > 18: {00} {10}
+  separator bound: n >= min_F N(F)+N(F^c)-2 >= 36 (attained e.g. F={00}: 19 + >=19)
+  smaller side a (a <= 18), bound on the other side: ; a > 18: not excluded below 19
+
+=== k=3, triangle (adj=7): complete through order 18; feasible patterns {100,010,001}; unknown: {}
+  minimal F with N(F) > 18: {100}
+  separator bound: n >= min_F N(F)+N(F^c)-3 >= 39 (attained e.g. F={100}: 19 + >=23)
+  smaller side a (a <= 18), bound on the other side: ; a > 18: not excluded below 19
+
+=== k=3, path v1-v0-v2 (adj=3): complete through order 17; feasible patterns {000,100,010,001,011}; unknown: {}
+  order  9: type subset of {000,100,010,001}            (avoid F={011})  witness HwCyS_B b=[8, 7, 6] exact type {000,100,010,001} [EMB]
+  order 10: type subset of {000,100,001,011}            (avoid F={010})  witness IwCyOCBcG b=[8, 9, 7] exact type {000,100,001,011} [EMB]
+  order 11: type subset of {100,010,001,011}            (avoid F={000})  witness J{c?iKCCI@_ b=[0, 4, 2] exact type {100,010,001,011} [EMB]
+  order 17: type subset of {000,100,011}                (avoid F={010,001})  witness P{dAG_T@?W`?A`?_AOH?aGPC b=[2, 1, 16] exact type {000,100,011} [EMB]
+  order 17: type subset of {100,010,001}                (avoid F={000,011})  witness P{dAG_T@?W`?A`?_AOHAGGCS b=[2, 1, 16] exact type {100,010,001} [EMB]
+  minimal F with N(F) > 17: {100} {000,010} {010,011}
+  separator bound: n >= min_F N(F)+N(F^c)-3 >= 27 (attained e.g. F={000}: 11 + >=19)
+  smaller side a (a <= 17), bound on the other side: a>=9: other side >= 23; a>=11: other side >= 19; a > 17: not excluded below 18
+
+=== k=3, triple with one edge v0v1 (adj=1): complete through order 17; feasible patterns {000,100,010,001,101,011}; unknown: {}
+  order  4: type subset of {000,100,010,101,011}        (avoid F={001})  witness C{ b=[2, 1, 3] exact type {000,100,010,101,011} [EMB]
+  order  8: type subset of {000,100,010,001,011}        (avoid F={101})  witness GwKYcG b=[7, 5, 6] exact type {000,100,010,001,011} [EMB]
+  order 10: type subset of {000,010,001,101,011}        (avoid F={100})  witness IwKWQCBcG b=[9, 8, 5] exact type {000,010,001,101,011} [EMB]
+  order 10: type subset of {000,100,010,011}            (avoid F={001,101})  witness IwCw?DJc_ b=[8, 7, 9] exact type {000,100,010,011} [EMB]
+  order 11: type subset of {100,010,001,101,011}        (avoid F={000})  witness J{c?hKOPG@_ b=[0, 4, 10] exact type {100,010,001,101,011} [EMB]
+  order 11: type subset of {000,010,101,011}            (avoid F={100,001})  witness J{c?YKCAI@_ b=[4, 3, 2] exact type {000,010,101,011} [EMB]
+  order 12: type subset of {000,100,010,001}            (avoid F={101,011})  witness K{dAH?`CGc`g b=[10, 9, 11] exact type {000,100,010,001} [EMB]
+  order 14: type subset of {000,100,001,011}            (avoid F={010,101})  witness M{c?hK?AI@_CO@B@_ b=[13, 4, 2] exact type {000,100,001,011} [EMB]
+  order 15: type subset of {100,010,001,011}            (avoid F={000,101})  witness N{dAG_T@?W`?A`GPCAG b=[4, 3, 14] exact type {100,010,001,011} [EMB]
+  order 17: type subset of {000,100,011}                (avoid F={010,001,101})  witness P{dAG_T@?W`?A`?_AOHAGGCS b=[1, 0, 16] exact type {000,100,011} [EMB]
+  order 17: type subset of {100,010,001}                (avoid F={000,101,011})  witness P{dAG_T@?W`?A`?_AOH?aGPC b=[6, 5, 16] exact type {100,010,001} [EMB]
+  minimal F with N(F) > 17: {000,100} {100,010} {000,001} {100,101} {001,101,011}
+  separator bound: n >= min_F N(F)+N(F^c)-3 >= 24 (attained e.g. F={001}: 4 + >=23)
+  smaller side a (a <= 17), bound on the other side: a>=4: other side >= 23; a>=11: other side >= 19; a>=14: other side >= 18; a > 17: not excluded below 18
+
+=== k=3, independent triple (adj=0): complete through order 17; feasible patterns {000,100,010,110,001,101,011,111}; unknown: {}
+  order  5: type subset of {000,100,010,001,101,011,111} (avoid F={110})  witness Dy_ b=[4, 3, 2] exact type {000,100,010,001,101,011,111} [EMB]
+  order  6: type subset of {000,100,010,110,001,101,011} (avoid F={111})  witness ExQ? b=[5, 4, 3] exact type {000,100,010,110,001,101,011} [EMB]
+  order  7: type subset of {000,010,110,001,101,011,111} (avoid F={100})  witness FwS[_ b=[6, 5, 2] exact type {000,010,110,001,101,011,111} [EMB]
+  order  8: type subset of {000,100,010,001,101,011}    (avoid F={110,111})  witness GwCyS_ b=[7, 6, 5] exact type {000,100,010,001,101,011} [EMB]
+  order  9: type subset of {000,100,010,001,011,111}    (avoid F={110,101})  witness H{c?YKS b=[8, 4, 2] exact type {000,100,010,001,011,111} [EMB]
+  order 10: type subset of {000,010,001,101,011,111}    (avoid F={100,110})  witness IwKWACJc_ b=[9, 8, 5] exact type {000,010,001,101,011,111} [EMB]
+  order 10: type subset of {000,100,010,101,011,111}    (avoid F={110,001})  witness I{dAGGPGW b=[6, 4, 2] exact type {000,100,010,101,011,111} [EMB]
+  order 11: type subset of {000,100,010,101,011}        (avoid F={110,001,111})  witness J{dAGCHGWg? b=[6, 4, 10] exact type {000,100,010,101,011} [EMB]
+  order 11: type subset of {000,100,010,001,011}        (avoid F={110,101,111})  witness JwCw?DJ?Sc? b=[10, 9, 8] exact type {000,100,010,001,011} [EMB]
+  order 12: type subset of {000,010,001,011,111}        (avoid F={100,110,101})  witness K{c?HK?Og`oc b=[11, 10, 4] exact type {000,010,001,011,111} [EMB]
+  order 12: type subset of {000,100,001,011,111}        (avoid F={010,110,101})  witness K{c?YKCAI@a? b=[11, 4, 2] exact type {000,100,001,011,111} [EMB]
+  order 12: type subset of {000,010,001,101,011}        (avoid F={100,110,111})  witness K{c?HK?CIDoc b=[11, 10, 4] exact type {000,010,001,101,011} [EMB]
+  order 12: type subset of {000,100,010,001}            (avoid F={110,101,011,111})  witness K{dAH?`AgYAW b=[11, 10, 9] exact type {000,100,010,001} [EMB]
+  order 13: type subset of {000,001,101,011,111}        (avoid F={100,010,110})  witness L{c?XK?`G@aKOg b=[12, 11, 10] exact type {000,001,101,011,111} [EMB]
+  order 14: type subset of {100,010,110,001,101,011,111} (avoid F={000})  witness M{dAH?`COc`_GB?@_ b=[3, 13, 8] exact type {100,010,110,001,101,011,111} [EMB]
+  order 14: type subset of {000,010,101,011,111}        (avoid F={100,110,001})  witness M{c?YKCAI@a?G@?D_ b=[4, 13, 2] exact type {000,010,101,011,111} [EMB]
+  order 14: type subset of {000,100,001,011}            (avoid F={010,110,101,111})  witness M{c?XK?AIHa_G@?H_ b=[4, 2, 13] exact type {000,100,001,011} [EMB]
+  order 15: type subset of {000,010,001,111}            (avoid F={100,110,101,011})  witness N{eCI@@@OOcB?AC?c?W b=[2, 6, 8] exact type {000,010,001,111} [EMB]
+  order 15: type subset of {100,010,110,001,101,011}    (avoid F={000,111})  witness N{dAG_R@OG_IG@GA`?o b=[12, 5, 3] exact type {100,010,110,001,101,011} [EMB]
+  order 15: type subset of {000,010,101,011}            (avoid F={100,110,001,111})  witness N{dAG_T??A`B?cA?cGW b=[4, 6, 8] exact type {000,010,101,011} [EMB]
+  order 16: type subset of {000,001,011,111}            (avoid F={100,010,110,101})  witness O{eCG?BGWG@@GB?_gGG_B b=[6, 4, 15] exact type {000,001,011,111} [EMB]
+  order 16: type subset of {100,010,001,101,011}        (avoid F={000,110,111})  witness O{dAG_T@?WcAGPC_C@G?B b=[5, 12, 15] exact type {100,010,001,101,011} [EMB]
+  order 17: type subset of {000,101,011,111}            (avoid F={100,010,110,001})  witness P{eCI@@@OQ_cAHGAC?WCACGS b=[4, 1, 6] exact type {000,101,011,111} [EMB]
+  order 17: type subset of {000,100,011,111}            (avoid F={010,110,001,101})  witness P{dAG_T@?W`?A`?_AOHAGGCS b=[6, 16, 0] exact type {000,100,011,111} [EMB]
+  order 17: type subset of {000,001,101,011}            (avoid F={100,010,110,111})  witness P{dAG_P@OGcIG@D?_?W@SA__ b=[16, 15, 14] exact type {000,001,101,011} [EMB]
+  minimal F with N(F) > 17: {000,100} {000,110,101} {100,010,110,001,101} {100,010,110,101,011} {100,010,001,111} {100,110,101,111} {010,110,001,101,111}
+  separator bound: n >= min_F N(F)+N(F^c)-3 >= 25 (attained e.g. F={110}: 5 + >=23)
+  smaller side a (a <= 17), bound on the other side: a>=5: other side >= 23; a>=10: other side >= 18; a > 17: not excluded below 18

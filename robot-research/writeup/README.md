@@ -39,26 +39,36 @@ Lower bound
 |-------|-----------|------------|------------|--------|
 | up to 24 | counts equal those of Li and Ganesh for 17 to 24 | 0 | | reproduces the bound 25 |
 | 25 | 9,897,405 | 37 (31 up to isomorphism) | 0 | complete |
-| 26 | 61,790,826 | 1067 so far | 0 | see below |
+| 26 | 61,790,826 | 1067 | 0 | complete, conditional on ten-bases.md for 19 structures |
 
-**Order 25: no Kochen-Specker system with 25 rays**, so at least 26.
+**Order 25: no Kochen-Specker system with 25 rays**, so at least 26,
+unconditionally (in the sense of this write-up: uncertified).
 Each candidate is refuted three ways: z3, an exact linear certificate,
 and the sign test (see embeddability.md).
 
-**Order 26** was run in 4800 parts.  4799 finished with 1067 candidates,
-all refuted three ways.  The last part also holds all structures with
-fewer than 12 bases and did not finish in 18 hours.  It splits as:
+**Order 26: no Kochen-Specker system with 26 rays, so at least 27,
+conditional on the inequality of ten-bases.md.**  The order was run in
+4800 parts.  4799 finished: 61,788,202 structures, 1065 candidates.  The
+last part also holds all structures with fewer than 12 bases and did not
+finish in 20 hours, so it was redone in pieces:
 
-| bases | structures | status |
-|-------|-----------|--------|
-| 12 or more, the part's own share | 2264 | rerun: no candidate |
-| 11 | 341 | running: 315 done, 2 candidates, both unembeddable (sign test and z3) |
-| 10 | 18 | no embeddable completion, **using the inequality of ten-bases.md** as a constraint (67 completions without library, all unembeddable by z3) |
-| 9 | 1 | impossible by ten-bases.md |
+| bases | structures | candidates | how |
+|-------|-----------|------------|-----|
+| 12 or more, the part's own share | 2264 | 0 | plain rerun |
+| 11 | 341 | 2 | plain rerun, one process per structure, about 3 hours on 8 cores |
+| 10 | 18 | 0 | with E' + S2 >= 39 from ten-bases.md as a constraint; without the library there are 67 completions, all unembeddable by z3 |
+| 9 | 1 | | impossible by ten-bases.md |
 
-If the 11-base run ends without an embeddable candidate, there is no
-system with 26 rays and the bound is 27, conditional on ten-bases.md
-for the structures with 9 and 10 bases.
+The pieces add up to the 61,790,826 structures counted independently.
+The 1065 candidates are refuted by z3 or Singular, by an exact linear
+certificate and by the sign test (see embeddability.md); the two with 11
+bases by z3 and by the sign test.  The unfinished part printed 6
+candidates before it was abandoned (those two and four with fewer
+bases); all 6 are unembeddable by z3 and by the
+sign test.
+
+What is conditional: the 19 structures with 9 and 10 bases rest on the
+hand proof in ten-bases.md, which nobody else has read.
 
 Symmetric systems
 -----------------
@@ -72,9 +82,9 @@ checked.
 | order | odd p | p = 2 |
 |-------|-------|-------|
 | 27 | none | none (F up to 9) |
-| 28 | none | none (F up to 10), relying on 5 obstructions with one proof each |
+| 28 | none | none (F up to 10), confirmed obstructions only |
 | 29 | none | none (F up to 9), confirmed obstructions only |
-| 30 | none for p >= 7; p = 3, 5 rely on the same 5 obstructions | interrupted: F = 0 at 6 of 8 parts, F = 2 at 12 of 32, F = 4 to 10 not started |
+| 30 | none for p >= 5; p = 3: 422 candidates, all unembeddable by Singular, 6 of them without the msolve cross-check | open: F = 0, 2, 4 partly run, F = 6, 8, 10 not started (projected 400 core-hours) |
 
 With the full search up to 26 this would give: a Kochen-Specker system
 with at most 29 rays has no symmetry.  Validated against the full search
@@ -95,9 +105,11 @@ Other results
  * **Rigidity**: the system of Conway and Kochen has one embedding up to
    rotation, that of Peres two (conjugate).  The 31 candidates of order
    25 stay unembeddable after deleting any one edge.
- * **Connectivity**: a minimal Kochen-Specker graph is 2-connected; a
-   vertex whose colour is forced to 1 needs at least 22 vertices.  The
-   attempt to get 3-connectivity below 31 was interrupted.
+ * **Connectivity**: a minimal Kochen-Specker graph on at most 29
+   vertices is 3-connected; on 30 vertices one case is open (a pair
+   separating an 8-vertex gadget from 24 vertices on which both are
+   forced to colour 1).  A vertex whose colour is forced to 1 needs at
+   least 23 vertices.  Relies on `../types/kst.cpp`, unreviewed.
  * **Fields**: rigid squarefree embeddable graphs on 30 vertices with
    many more edges than 2n-3 exist over Q(sqrt 3), Q(sqrt 5), Q(sqrt 6)
    and a cubic field, so there is no short list of fields to treat.

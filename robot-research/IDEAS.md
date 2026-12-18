@@ -388,3 +388,23 @@ Raw work in `~/ks-results/agents/p1` to `p7` and `signs`.
    cardinality constraint it closes the 10-base structures of order 24 in
    7 s (187 s before).  Order 26 then needs only its 341 structures with
    11 bases (run started; logs in `~/ks-results/order26/m11`).
+ * Path 7, connectivity: a minimal Kochen-Specker graph on at most 29
+   vertices is 3-vertex-connected.  On 30 vertices one case is open: a
+   non-adjacent separator {u,v} with the 8-vertex "not both 1" gadget
+   (`GwCyS_`) on one side and on the other 24 vertices with u and v both
+   of fixed colour 1.  Two non-adjacent vertices both of fixed colour 1
+   need at least 24 vertices (orders up to 23 run: 443,001 structures and
+   6.3 CPU-hours at 23, no candidate; order 24 would take about 60
+   CPU-hours).  A vertex of fixed colour 1 needs at least 23: the 17
+   candidates at order 22 are refuted by the sign test, by linear
+   certificates and by z3 or Singular.  No numerical embeddability test
+   is used any more.  Relies on `types/kst.cpp` (unreviewed), the library
+   of Li and Ganesh and the 7,257 obstructions of the order-29 run.  No
+   use for pruning.  Raw work in `~/ks-results/agents/p7`.
+ * Order 26 closed, conditionally.  The 341 structures with 11 bases:
+   about 3 hours on 8 cores, 2 candidates, both unembeddable.  With the 2264
+   structures with 12 or more bases of the unfinished part (no
+   candidate), the 18 with 10 bases (constraint E' + S >= 39) and the one
+   with 9 (excluded), the counts add up to 61,790,826.  The patch with
+   the constraint is `experiments/bases-constraint.diff`, the certified
+   constants `experiments/ten-bases-cert.py`.

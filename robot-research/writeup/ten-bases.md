@@ -106,9 +106,9 @@ to 23).
 | up to 25 | 4390 | no squarefree non-colourable completion at all; library not used |
 | 26 | 18 | 67 completions, all unembeddable (z3) |
 | 27 | 7 | all completions contain a library graph |
-| 28 | 3 | one done; two open |
-| 29 | 1 | open |
-| 30 | 1 | open (ten disjoint bases: needs 39 of the 45 pairs joined) |
+| 28 | 3 | one done; two running, no candidate so far |
+| 29 | 1 | running, no candidate so far |
+| 30 | 1 | running (ten disjoint bases: needs 39 of the 45 pairs joined); 66 candidates so far, all unembeddable by z3 and the sign test |
 
 So a system with exactly 10 bases has 28, 29 or 30 rays.  The open cases
 were stopped after 10 to 25 minutes each without a candidate; no estimate

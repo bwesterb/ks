@@ -25,12 +25,14 @@ Results
 |------|--------|-------|
 | Independent reproduction of the bound 25 (orders up to 24 give no candidate; structure counts agree with Li and Ganesh for orders 17 to 24) | done | `search/` |
 | No Kochen-Specker system with 25 vectors (9,897,405 structures, 37 candidates, all unembeddable by z3; 4 CPU-hours) | done | `search/`, `data/order25/` |
-| No Kochen-Specker system with 26 vectors | **unfinished**: 4799 of 4800 parts done, all 1067 candidates unembeddable; the part with the sparsest structures was still running after 13 hours | `data/order26/` |
+| No Kochen-Specker system with 26 vectors | done, **conditional** on the inequality in `writeup/ten-bases.md` for the 19 structures with 9 and 10 bases (61,790,826 structures, 1067 candidates, all unembeddable) | `data/order26/`, `writeup/` |
 | No Kochen-Specker graph with an automorphism of odd prime order on 27, 28 or 29 vertices | done | `symmetric/` |
-| The same on 30 vertices, and with an involution with at most 10 fixed vertices on 28 | done, but relies on 5 obstructions that have only one proof | `symmetric/`, `data/symmetric/`, `data/library/` |
+| The same with an involution with at most 10 fixed vertices on 28 | done, confirmed obstructions only | `symmetric/`, `data/symmetric/` |
+| Odd prime order on 30 vertices | done for p >= 5; p = 3 done except for a second check on 6 of 422 candidates | `symmetric/` |
 | No Kochen-Specker graph on 29 vertices with an involution with at most 9 fixed vertices | done, confirmed obstructions only | logs outside the repository |
-| Involutions on 30 vertices | running | |
-| A minimal Kochen-Specker graph is 2-vertex-connected; a vertex with fixed colour 1 needs at least 22 vertices | done (library only) | `types/` |
+| Involutions on 30 vertices | open: partly run, projected 400 core-hours | |
+| A Kochen-Specker system has at least 10 bases | hand proof, not reviewed | `writeup/ten-bases.md` |
+| A minimal Kochen-Specker graph on at most 29 vertices is 3-vertex-connected; a vertex with fixed colour 1 needs at least 23 vertices | done | `types/`, logs outside the repository |
 
 The statements on symmetric graphs are about graph automorphisms with a
 bound on the number of fixed vertices that every geometric symmetry

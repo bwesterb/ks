@@ -1,0 +1,148 @@
+--- /home/claude/scm/ks/robot-research/search/ks.cpp	2026-12-18 03:45:56.934670362 +0100
++++ s/ks.cpp	2026-12-18 20:43:23.081527658 +0100
+@@ -35,6 +35,8 @@
+ #include <cstdio>
+ #include <cstdlib>
+ #include <cstring>
++#include <csignal>
++#include <unistd.h>
+ #include <set>
+ #include <string>
+ #include <vector>
+@@ -48,6 +50,8 @@
+ static long conflictLimit = 0;   // per SAT call; 0 = none
+ static const char* structFile = nullptr;
+ static bool verbose = false;
++static int exactM = -1, minX = 0, dumpStruct = 0, bndK = 0, skipSmall = 0;
++static unsigned long long nCardDead = 0;
+ 
+ struct Structure {
+     int nv = 0, m = 0;
+@@ -166,8 +170,11 @@
+     gens.push_back(g);
+ }
+ 
++static void printStructure(const char* tag, const struct Structure& s);
+ static void process(const Structure& s) {
++    if (exactM >= 0 && s.m != exactM) return;
+     nStruct++;
++    if (dumpStruct) printStructure("S", s);
+     if (enumOnly) return;
+     int n = s.nv;
+     const mask* adj = s.adj;
+@@ -246,6 +253,57 @@
+     CaDiCaL::Solver sol;
+     sol.set("quiet", 1);
+     for (auto& c : clauses) sol.clause(c);
++    int cardAux = 0;
++    {
++        // Cap inequality: (number of X-edges) + S >= bndK, where S is the sum
++        // over the vertices in at least two bases of their number of bases.
++        int need = minX;
++        if (bndK > 0) {
++            int S = 0;
++            for (int v = 0; v < n; v++) if (s.deg[v] >= 2) S += s.deg[v];
++            need = std::max(need, bndK - S);
++        }
++        if (need > 0) {
++            // X-edges only join disjoint bases, at most one per pair (triangle
++            // and 4-cycle clauses).  With D disjoint pairs, at least `need`
++            // edges means at most D - need pairs are not joined.
++            // Each variable is given to the first pair of disjoint bases that
++            // contains it, so the number of pairs holding a true variable is
++            // exactly the number of X-edges (two edges between the same two
++            // bases are excluded by the triangle and 4-cycle clauses).
++            std::vector<std::vector<int>> pc;
++            std::vector<char> seen(nvars + 1, 0);
++            for (int i = 0; i < s.m; i++) for (int j = i + 1; j < s.m; j++) if (!(s.b[i] & s.b[j])) {
++                std::vector<int> c;
++                for (mask t = s.b[i]; t; t &= t - 1) for (mask t2 = s.b[j]; t2; t2 &= t2 - 1) {
++                    int x = var[__builtin_ctz(t)][__builtin_ctz(t2)];
++                    if (x && !seen[x]) { c.push_back(x); seen[x] = 1; }
++                }
++                pc.push_back(c);
++            }
++            for (int i = 1; i <= nvars; i++) if (!seen[i]) { fprintf(stderr, "variable outside pairs\n"); abort(); }
++            int L = pc.size(), k = L - need;      // at most k pairs unjoined
++            if (verbose) fprintf(stderr, "disjoint pairs %d, need %d, slack %d\n", L, need, k);
++            if (k < 0) { nCardDead++; return; }
++            if (k == 0) { for (auto& c : pc) sol.clause(c); }
++            else {
++                // u_i true if pair i is unjoined: (u_i or edges of pair i);
++                // sequential counter: at most k of the u_i.
++                int aux = nvars;
++                std::vector<int> u(L + 1);
++                for (int i = 1; i <= L; i++) { u[i] = ++aux; std::vector<int> c = pc[i - 1]; c.push_back(u[i]); sol.clause(c); }
++                std::vector<std::vector<int>> cn(L + 1, std::vector<int>(k + 2, 0));
++                for (int i = 1; i <= L; i++) for (int j = 1; j <= k + 1 && j <= i; j++) cn[i][j] = ++aux;
++                for (int i = 1; i <= L; i++) for (int j = 1; j <= k + 1 && j <= i; j++) {
++                    int c = cn[i][j], a = cn[i - 1][j], b = j > 1 ? cn[i - 1][j - 1] : -1;
++                    if (a) sol.clause(-a, c);
++                    if (b == -1) sol.clause(-u[i], c); else if (b) sol.clause(-u[i], -b, c);
++                }
++                if (L >= k + 1) sol.clause(-cn[L][k + 1]);
++                cardAux = aux - nvars;
++            }
++        }
++    }
+     // No triangle and no 4-cycle may use an X-edge.
+     auto st = [&](int u, int v) { return (adj[u] >> v & 1) ? -1 : var[u][v]; };  // -1: G_B, 0: forbidden
+     int c[4];
+@@ -293,7 +351,7 @@
+         gens.clear(); gensNv = n;
+         densenauty(g, lab, ptn, orbits, &options, &stats, 1, tot, NULL);
+         options.userautomproc = NULL;
+-        int aux = nvars;
++        int aux = nvars + cardAux;
+         for (auto& gp : gens) {
+             // x <=lex x^g, over variables in index order, chained encoding.
+             // y_i = var i, z_i = var of image pair.
+@@ -466,7 +524,8 @@
+     if (p.m == splitDepth) {
+         if ((int)(rootCounter++ % partCnt) != partId) return;
+     }
+-    if (p.nv == N) { if (p.m >= splitDepth || partId == 0) process(p); }
++    if (p.nv == N) { if (p.m >= splitDepth || (partId == 0 && !skipSmall)) process(p); }
++    if (exactM >= 0 && (p.m >= exactM || p.nv + 3 * (exactM - p.m) < N)) return;
+     std::set<std::vector<uint64_t>> seen;
+     int nv = p.nv;
+     // compat[u]: vertices v > u that may share a new basis with u
+@@ -497,7 +556,15 @@
+     if (nv + 3 <= N) tryChild(p, 7u << nv, 3, seen);
+ }
+ 
++static void onTerm(int) {
++    fprintf(stderr, "TERMINATED n=%d structures=%llu precheck=%llu solved=%llu satcalls=%llu "
++            "models=%llu obsclauses=%llu libdead=%llu candidates=%llu carddead=%llu\n",
++            N, nStruct, nPre, nSolved, nSatCalls, nModels, nObsClauses, nLibDead, nCand, nCardDead);
++    fflush(stdout); _exit(124);
++}
++
+ int main(int argc, char** argv) {
++    signal(SIGTERM, onTerm);
+     if (argc < 2) { fprintf(stderr, "usage: ks n [-p id/P] [-s depth] [-l lib] [-e] [-a] [-S]\n"); return 1; }
+     N = atoi(argv[1]);
+     for (int i = 2; i < argc; i++) {
+@@ -509,6 +576,11 @@
+         else if (a == "-a") allModels = true;
+         else if (a == "-S") symBreak = false;
+         else if (a == "-v") verbose = true;
++        else if (a == "-m") exactM = atoi(argv[++i]);
++        else if (a == "-E") minX = atoi(argv[++i]);
++        else if (a == "-K") bndK = atoi(argv[++i]);
++        else if (a == "-n") skipSmall = 1;
++        else if (a == "-d") dumpStruct = 1;
+         else if (a == "-c") conflictLimit = atol(argv[++i]);
+         else if (a == "-f") structFile = argv[++i];
+         else { fprintf(stderr, "unknown option %s\n", a.c_str()); return 1; }
+@@ -516,8 +588,8 @@
+     Structure s;
+     if (structFile) processFile(structFile); else gen(s);
+     fprintf(stderr, "n=%d part=%d/%d structures=%llu precheck=%llu solved=%llu satcalls=%llu "
+-            "models=%llu obsclauses=%llu libdead=%llu candidates=%llu hard=%llu nauty=%llu\n",
++            "models=%llu obsclauses=%llu libdead=%llu candidates=%llu hard=%llu nauty=%llu carddead=%llu\n",
+             N, partId, partCnt, nStruct, nPre, nSolved, nSatCalls, nModels, nObsClauses,
+-            nLibDead, nCand, nHard, nNauty);
++            nLibDead, nCand, nHard, nNauty, nCardDead);
+     return 0;
+ }

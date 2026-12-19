@@ -1,0 +1,26 @@
+mod8: the arithmetic bound b(m) for m = 8, 16   (agent run, 2026-12-19; not reviewed)
+
+b(m) = least number of vertices of a non-010-colourable induced subgraph of G(m); G(m) = points of P^2(Z/m), edges dot = 0 mod m,
+colouring: at most one 1 per edge, exactly one 1 per triangle (ALL edges and triangles of G(m)).
+
+RESULTS
+  b(8)  = 22.        witnesses: run_K22.log / w22_all.txt (z3-checked by check.py: non-colourable and vertex-critical)
+                     K = 21 UNSAT: run_K21.log (T index 0..819) + run_K21_E (820..939) + _D (940..1195) + _B (1196..1531)
+                     + _C (1532..8207, all T with |T| = 20, 21); no FOUND line; about 3170 core-seconds, CaDiCaL (libcadical from the
+                     Ubuntu package), no proof log.   K = 17, 18, 19, 20 UNSAT: run_K19.log, run_K20.log and earlier (seconds to 6 min).
+  22 <= b(16) <= 24. 24-vertex witness in G(16): lift144_e2.log (z3-checked).  No 22-vertex set found so far lifts with 0 or 1 extra.
+                     b(16) >= 23 NOT proved: the enumeration of the 22-sets of G(8) (all22_*.log) was stopped; it is complete
+                     for images in G(4) of size 17 and 18 (144 orbits) and partial for 19 (8 orbits so far); none of the 152 lifts.
+  b(32): nothing beyond 22 <= b(32) <= 31; the 37 sets of sizes 24..26 found in G(16) do not lift to G(32) with <= 2 extra vertices.
+  All 672 edges and 256 triangles of G(8) are images of integer orthogonal pairs / triples (real.py), so the "real-triple" version
+  of b(8) is the same number.
+
+FILES
+  g8.py      graphs G(m);  grp.py  the 1536 similitude permutations of G(8), fibre map to G(4), induced 48 perms; writes g8.txt, g4.txt
+  real.py    every edge / triangle of G(8) is real
+  t4.cpp     all non-colourable subsets T of G(4), 17 <= |T| <= 22, up to the 48 perms -> T4.txt (11158);  check_t4.py cross-check
+  hsT.cpp    the search for G(8) (per T; used for K = 19..22);  hsF.cpp same with generic extras + ALL mode (enumeration)
+  hs.cpp     first version without fibres (too slow, unused);  hs3.cpp three-level version for G(16) (works, slow at K = 22)
+  liftc.cpp  lifting a given set of G(8) to G(16) (or G(16) to G(32)) with a given number of extra vertices; lift16.py unused (slow)
+  check.py   z3 check of a witness;  dedupe.py orbit representatives;  grp16.py, mk32.py graphs for 16 and 32
+  aborted/   logs of runs that were stopped

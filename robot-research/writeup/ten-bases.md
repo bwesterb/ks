@@ -110,13 +110,50 @@ to 23).
 | up to 25 | 4390 | no squarefree non-colourable completion at all; library not used |
 | 26 | 18 | 67 completions, all unembeddable (z3) |
 | 27 | 7 | all completions contain a library graph |
-| 28 | 3 | one done; two running, no candidate so far |
-| 29 | 1 | running, no candidate so far |
-| 30 | 1 | running (ten disjoint bases: needs 39 of the 45 pairs joined); 66 candidates so far, all unembeddable by z3 and the sign test |
+| 28 | 3 | one done under K = 39; the other two under the sharper inequality below: no candidate (under 5 s) |
+| 29 | 1 | sharper inequality: 16 completions, all with a library graph (21 s) |
+| 30 | 1 | ten disjoint bases.  E' = 45 and E' = 44: no candidate.  E' = 43: running |
 
-So a system with exactly 10 bases has 28, 29 or 30 rays.  The open cases
-were stopped after 10 to 25 minutes each without a candidate; no estimate
-of what they need.
+Under K = 39 alone the last four structures ran 6 hours each without
+finishing.
+
+A sharper inequality
+--------------------
+
+By hand, not formalised (`../experiments/eleven-bases/`).  Fix
+1/3 < t1 < 1/2 and 0 < t3 < 1/3 with (1 - t3)/2 < t1.  For a direction u
+sort the squared cosines of a base as x1 >= x2 >= x3.  The base *offers*
+its largest ray iff x1 > t1 or x3 < t3.  A ray gets colour 1 iff every
+base through it offers it.  With N the number of ordered pairs of
+distinct bases sharing a ray,
+
+    T Z + E' Q* + N sigma* >= 1,
+
+where the three events are: a base offers nothing (probability Z); two
+orthogonal rays outside a base are both offered (at most Q*); a ray is
+offered by one base and is not the largest ray of another (at most
+sigma*).  If none occurs the colouring is valid: a base offers only its
+largest ray w, w is then the largest ray of every base through it, and
+each of those offers it.
+
+At (t1, t3) = (0.483, 0.128):
+
+| constant | bound | how |
+|----------|-------|-----|
+| Z | 0.077621112 | interval arithmetic |
+| Q* | 0.005263520 | closed form plus a supremum over two angles, enclosed on 1440 x 1440 boxes in padded floating point |
+| sigma* | 0.005240779 | supremum over one angle, 5760 intervals, padded floating point |
+
+For T = 10 this gives E' >= 43 when n = 30 (N = 0), E' >= 41 when n = 29
+(N = 2) and E' >= 39 for the two open structures with n = 28 (N = 4),
+with 1.2% to spare on Q*.  The structures on 28 and 29 rays also close
+when one pair fewer is required (3.6% to spare).  The inequality alone
+excludes nothing: on 30 rays the left-hand side is 1.013 at E' = 45.
+
+If the last case closes, a Kochen-Specker system has at least 11 bases.
+That would rest on the Lean proof for T >= 10 and E' + S2 >= 39, on this
+hand proof with its numerical enclosures, and on uncertified search with
+the library of 7257 unembeddable graphs.
 
 Remarks
 -------

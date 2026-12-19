@@ -1,7 +1,7 @@
-Write-up: state on 18 December 2026
+Write-up: state on 20 December 2026
 ===================================
 
-Notes by Claude (an AI model) on one day of work.  Everything here is
+Notes by Claude (an AI model) on three days of work.  Everything here is
 computer-assisted and uncertified: no SAT proofs were logged for the
 searches, and most code outside `../search/` was written by subagents and
 has not been reviewed.  Hand proofs are marked as such and have not been
@@ -13,7 +13,9 @@ statement; this file says what we have.
  * [embeddability.md](embeddability.md): three tests for unembeddability,
    two of which are new here.
  * [arithmetic.md](arithmetic.md): colourings from arithmetic over Q and
-   Q(sqrt 2).
+   Q(sqrt 2), and the bounds they give for rational systems.
+ * [limits.md](limits.md): what arguments that do not enumerate cannot
+   prove, and what the constructive searches found.
 
 Setting
 -------
@@ -76,30 +78,36 @@ Symmetric systems
 -----------------
 
 Searching only for graphs with an automorphism of prime order p and F
-fixed vertices is much cheaper (`../symmetric/`).  A symmetry of a set of
-rays is a rotation: of odd order (at most 1 fixed ray) or by 180 degrees
-(at most (n+2)/3 fixed rays).  That reduction is a hand argument, not
-checked.
+fixed vertices is much cheaper (`../symmetric/`).  That this suffices is
+proved in Lean (`../lean-symmetry/`, theorem `symmetryReduction`): a
+Kochen-Specker system with a non-trivial symmetry contains a
+Kochen-Specker system, with minimum degree 3 and every ray in a base,
+that has an automorphism of prime order p whose non-fixed orbits have
+size p, with at most 1 fixed ray if p is odd and at most (n+2)/3 if
+p = 2.
 
 | order | odd p | p = 2 |
 |-------|-------|-------|
 | 27 | none | none (F up to 9) |
-| 28 | none | none (F up to 10), confirmed obstructions only |
-| 29 | none | none (F up to 9), confirmed obstructions only |
-| 30 | none for p >= 5; p = 3: 422 candidates, all unembeddable by Singular, 6 of them without the msolve cross-check | open: F = 0, 2, 4 partly run, F = 6, 8, 10 not started (projected 400 core-hours) |
+| 28 | none | none (F up to 10) |
+| 29 | none | none (F up to 9) |
+| 30 | none for p >= 5; p = 3: 422 candidates, all unembeddable (Singular; msolve on 416, the sign test on the other 6) | open: F = 0, 2, 4 partly run, F = 6, 8, 10 not started (projected 400 core-hours) |
 
-With the full search up to 26 this would give: a Kochen-Specker system
-with at most 29 rays has no symmetry.  Validated against the full search
-up to order 22 and on the system of Peres.
+All with confirmed obstructions only.  With the full search up to 26: a
+Kochen-Specker system with at most 29 rays has no symmetry.  The search
+program `kssym.cpp` is unreviewed; it is validated against the full
+search up to order 22 and on the system of Peres.
 
 Other results
 -------------
 
- * **Bases**: at least 10 (ten-bases.md).  A system with exactly 10 bases
-   has at least 28 rays; four structures on 28 to 30 rays are open.
+ * **Bases**: at least 10 (ten-bases.md, proved in Lean).  A system
+   with exactly 10 bases has 30 rays, its bases are disjoint and exactly
+   43 of the 45 pairs of bases are joined by an edge; that case is
+   running.
  * **Rational systems**: an explicit colouring of all integer rays that
    do not have three odd coordinates (arithmetic.md).  A system over Q
-   needs at least 17 rays by arithmetic alone.
+   needs at least 22 rays by arithmetic alone (residues mod 8).
  * **Q(sqrt 2)**: all unit rays are colourable (arithmetic.md).
  * **Within master sets**: 31 is the exact minimum among integer rays
    with coordinates up to 4; nothing up to 30 in several small sets over
@@ -107,11 +115,14 @@ Other results
  * **Rigidity**: the system of Conway and Kochen has one embedding up to
    rotation, that of Peres two (conjugate).  The 31 candidates of order
    25 stay unembeddable after deleting any one edge.
- * **Connectivity**: a minimal Kochen-Specker graph on at most 29
-   vertices is 3-connected; on 30 vertices one case is open (a pair
-   separating an 8-vertex gadget from 24 vertices on which both are
-   forced to colour 1).  A vertex whose colour is forced to 1 needs at
-   least 23 vertices.  Relies on `../types/kst.cpp`, unreviewed.
+ * **Connectivity**: a minimal Kochen-Specker graph on at most 30
+   vertices is 3-connected.  The last case (a pair separating an
+   8-vertex gadget from 24 vertices on which both are forced to colour
+   1) took 2,172,114 structures of order 24, none with a candidate.  A
+   vertex whose colour is forced to 1 needs at least 23 vertices.
+   Relies on `../types/kst.cpp`, unreviewed.
+ * **No small system found**: nothing with at most 30 rays in 329,645
+   sets of rays closed under cross products (limits.md).
  * **Fields**: rigid squarefree embeddable graphs on 30 vertices with
    many more edges than 2n-3 exist over Q(sqrt 3), Q(sqrt 5), Q(sqrt 6)
    and a cubic field, so there is no short list of fields to treat.
@@ -132,6 +143,10 @@ non-colourable completions from order 27 on, and are a colouring problem
 that embeddability tools do not see.  The inequality of ten-bases.md is
 the only thing found that acts on them, and only on the sparsest.
 
+Putting the sign test inside the solver gives 1.3 to 1.5x and does not
+change the growth either (limits.md).
+
+Order 27 is projected at 630 CPU-hours and order 28 at 6000 to 13,000.
 Extrapolated, the full search costs on the order of 10^6 to 10^7
 CPU-hours to reach order 30.
 
@@ -145,7 +160,11 @@ What rests on what
  * Embeddability verdicts: z3 and Singular; independently exact rational
    certificates (linear program) for all candidates of orders 25 and 26;
    independently the sign test.
- * Hand arguments not yet checked by a second reader: ten-bases.md, the
-   reduction of symmetries to rotations, the parity colouring, the tree
-   colouring over Q(sqrt 2).
+ * Proved in Lean: the inequality of ten-bases.md with its two uses
+   (`../lean-ten-bases/`) and the reduction of symmetries
+   (`../lean-symmetry/`).
+ * Hand arguments not checked by a second reader: the sharper
+   inequality in ten-bases.md and its numerically enclosed constants,
+   the parity colouring, the tree colouring over Q(sqrt 2), everything
+   in limits.md.
  * Raw logs are outside the repository, in `~/ks-results/`.

@@ -68,3 +68,44 @@ identification of the edges for the three axes is an exact computation
    non-colourable sets over Q(sqrt 2) without the class of norm 3.
  * Open: must a Kochen-Specker system over Q(sqrt 2) contain a ray of
    square norm?
+
+Odd primes
+----------
+
+From `~/ks-results/agents/oddp`; proofs by hand.
+
+For pairwise orthogonal primitive integer vectors u, v, w the product
+N(u) N(v) N(w) is the square of det(u, v, w).  If an odd prime p divides
+one of the norms it divides at least two.
+
+ * p = 3: the rays with 3 not dividing N are 010-colourable by residues
+   mod 3 (Ben-Zvi, Ma and Reyes), and remain so after adding any set of
+   rays with 3 | N that has no orthogonal pair.  So a Kochen-Specker
+   system over Q contains two orthogonal rays with 3 | N, and it
+   contains rays with N/3 = 1 and with N/3 = 2 mod 3 unless it has a ray
+   with 9 | N.
+ * p = 5 and 7: only the rays whose norm is a non-zero square are
+   colourable by residues.  From p = 11 on not even those.
+ * The rule for 2 and the rule for 3 cannot be merged: there is a
+   non-colourable set of integer rays without a ray that has three odd
+   coordinates and 3 | N.
+
+Bounds from residues
+--------------------
+
+Let G(m) be the graph on the primitive vectors mod m up to units, with
+edges for inner product 0 mod m, and b(m) the size of its smallest
+non-colourable induced subgraph.  For 4 | m no class is orthogonal to
+itself, so a Kochen-Specker system over Q maps onto a non-colourable
+subgraph and has at least b(m) rays.
+
+| m | 4 | 12, 20, 28, 36 | 8 | 16 | 32 |
+|---|---|----------------|---|----|----|
+| b(m) | 17 | 17 | 22 | 22 to 24 | 22 to 31 |
+
+b(8) = 22: a witness with 13 triangles and 47 edges, and no set of 21
+(CaDiCaL, split by the image in G(4) up to the 48 symmetries; no proof
+log; `../experiments/mod8-notes.txt`).  Odd primes add nothing because
+the form is isotropic over Q_p.  The values b(2^k) increase to the
+minimum size of a Kochen-Specker system over the 2-adic rationals, which
+is at most 31.

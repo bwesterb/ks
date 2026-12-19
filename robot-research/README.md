@@ -1,7 +1,7 @@
 Robot research
 ==============
 
-Work done by Claude (an AI model) in one session on 18 December 2026,
+Work done by Claude (an AI model) from 18 to 20 December 2026,
 steered by questions from the repository owner.  Most of the code outside
 `search/` was written by subagents and has **not been reviewed**; every
 result here is computer-assisted and **uncertified**.  Treat it as a
@@ -16,7 +16,7 @@ small SAT problem per structure, using a library of 1107 unembeddable
 graphs.  Their library (`data/obstructions/libstarstar.txt` in their
 repository) is used throughout and is not copied here.
 
-`writeup/` has a write-up of the state at the end of the day.
+`writeup/` has a write-up of the current state.
 
 Results
 -------
@@ -28,24 +28,28 @@ Results
 | No Kochen-Specker system with 26 vectors | done; the 19 structures with 9 and 10 bases use the inequality in `writeup/ten-bases.md`, proved in Lean (`lean-ten-bases/`) (61,790,826 structures, 1067 candidates, all unembeddable) | `data/order26/`, `writeup/` |
 | No Kochen-Specker graph with an automorphism of odd prime order on 27, 28 or 29 vertices | done | `symmetric/` |
 | The same with an involution with at most 10 fixed vertices on 28 | done, confirmed obstructions only | `symmetric/`, `data/symmetric/` |
-| Odd prime order on 30 vertices | done for p >= 5; p = 3 done except for a second check on 6 of 422 candidates | `symmetric/` |
+| Odd prime order on 30 vertices | done | `symmetric/` |
 | No Kochen-Specker graph on 29 vertices with an involution with at most 9 fixed vertices | done, confirmed obstructions only | logs outside the repository |
 | Involutions on 30 vertices | open: partly run, projected 400 core-hours | |
 | A Kochen-Specker system has at least 10 bases | proved in Lean (`lean-ten-bases/`) | `writeup/ten-bases.md` |
-| A minimal Kochen-Specker graph on at most 29 vertices is 3-vertex-connected; a vertex with fixed colour 1 needs at least 23 vertices | done | `types/`, logs outside the repository |
+| A minimal Kochen-Specker graph on at most 30 vertices is 3-vertex-connected; a vertex with fixed colour 1 needs at least 23 vertices | done | `types/`, logs outside the repository |
+| A symmetric Kochen-Specker system contains one with an automorphism of prime order and few fixed rays | proved in Lean | `lean-symmetry/` |
+| A system with exactly 10 bases has 30 rays, disjoint bases and exactly 43 joined pairs of bases | done; that last case is running | `writeup/ten-bases.md`, `experiments/eleven-bases/` |
+| A Kochen-Specker system over Q has at least 22 rays, by residues mod 8 alone | done | `writeup/arithmetic.md` |
+| Arguments that use only the graph, or work over every field, cannot prove more than 20 | done | `writeup/limits.md` |
+| No system with at most 30 rays in 329,645 sets closed under cross products | done; evidence only | `writeup/limits.md` |
 
 The statements on symmetric graphs are about graph automorphisms with a
 bound on the number of fixed vertices that every geometric symmetry
 satisfies (a rotation of odd order fixes at most its axis; a rotation by
-180 degrees at most (n+2)/3 vectors).  That argument is by hand and not
-checked.
+180 degrees at most (n+2)/3 vectors); see `lean-symmetry/`.
 
 What the experiments taught us
 ------------------------------
 
-`IDEAS.md` has the list of ideas with the measurements, a second round
-of six threads from further afield, and the paths left to explore.  In
-short, for the first round:
+`IDEAS.md` has the list of ideas with the measurements, in five rounds;
+`writeup/limits.md` sums up the later ones.  In short, for the first
+round:
 
  * Nothing tried changes the growth per order of the full search (about
    6x in structures and 10 to 20x in CPU).  Dropped: enumerating cores,
@@ -83,6 +87,8 @@ Layout
    (`kst.cpp`, `drive.py`), the tables (`tables.txt`) and witnesses
    (`res-*.json`).  Lower bounds above order 14 rest partly on a numerical
    embeddability test.
+ * `lean-ten-bases/`, `lean-symmetry/` – Lean 4 proofs (Mathlib v4.34.0)
+   of the inequality on bases and of the reduction of symmetries.
  * `experiments/` – the failed or minor ideas as diffs against
    `search/ks.cpp`, with their analysis scripts.
  * `data/` – candidates of orders 25 and 26, new unembeddable graphs

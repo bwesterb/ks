@@ -1,0 +1,105 @@
+51a52
+> static const char* resumeFile = nullptr;   // -R: one structure only
+53c54
+< static int exactM = -1, minX = 0, dumpStruct = 0, bndK = 0, maxImages = 0;
+---
+> static int exactM = -1, minX = 0, dumpStruct = 0, bndK = 0, maxImages = 0, minOut2 = 0;
+251a253,264
+>     // -D: every vertex in exactly one basis has at least two X-edges (any
+>     // all-but-one subset of its possible X-edges contains an edge).
+>     if (minOut2) for (int v = 0; v < n && !dead; v++) if (s.deg[v] == 1) {
+>         std::vector<int> all;
+>         for (int w = 0; w < n; w++) if (var[v][w]) all.push_back(var[v][w]);
+>         if (all.size() < 2) { dead = true; break; }
+>         for (size_t i = 0; i < all.size(); i++) {
+>             std::vector<int> c;
+>             for (size_t j = 0; j < all.size(); j++) if (j != i) c.push_back(all[j]);
+>             clauses.push_back(c);
+>         }
+>     }
+384a398,449
+>     auto addObs = [&](const std::vector<int>& cl) {
+>             sol.clause(cl);
+>             if (maxImages > 0 && symBreak) {
+>                 // Images of the forbidden subgraph under automorphisms of the
+>                 // structure are forbidden subgraphs too.
+>                 std::set<std::vector<int>> seenCl;
+>                 std::vector<std::vector<int>> queue;
+>                 std::vector<int> c0; for (int x : cl) c0.push_back(-x);
+>                 std::sort(c0.begin(), c0.end()); seenCl.insert(c0); queue.push_back(c0);
+>                 for (size_t qi = 0; qi < queue.size() && (int)seenCl.size() <= maxImages; qi++) {
+>                     for (auto& gp : gens) {
+>                         std::vector<int> c1;
+>                         for (int x : queue[qi]) { int j = var[gp[vp[x].first]][gp[vp[x].second]]; assert(j); c1.push_back(j); }
+>                         std::sort(c1.begin(), c1.end());
+>                         if (!seenCl.insert(c1).second) continue;
+>                         queue.push_back(c1);
+>                         std::vector<int> neg; for (int x : c1) neg.push_back(-x);
+>                         sol.clause(neg); nImgClauses++;
+>                         if ((int)seenCl.size() > maxImages) break;
+>                     }
+>                 }
+>             }
+>     };
+>     // Resume: clauses of an earlier run on the same structure with the same
+>     // options ("O": obstruction, re-added with its images; "C": candidate block).
+>     FILE* rlog = nullptr;
+>     if (resumeFile) {
+>         FILE* f = fopen(resumeFile, "r");
+>         if (f) {
+>             char* line = nullptr; size_t cap = 0; unsigned long long nO = 0, nC = 0;
+>             while (getline(&line, &cap, f) > 0) {
+>                 size_t len = strlen(line);
+>                 if (len < 2 || line[len - 1] != '\n') { fprintf(stderr, "incomplete resume line\n"); exit(1); }
+>                 std::vector<int> cl; char* p = line + 1; char* q;
+>                 for (;;) { long x = strtol(p, &q, 10); if (q == p) break; cl.push_back((int)x); p = q; }
+>                 bool ok = !cl.empty() && *p == '\n';
+>                 for (int x : cl) if (x >= 0 || -x > nvars) ok = false;
+>                 if (!ok) { fprintf(stderr, "bad resume line\n"); exit(1); }
+>                 if (line[0] == 'O') { addObs(cl); nO++; } else if (line[0] == 'C') { sol.clause(cl); nC++; }
+>                 else { fprintf(stderr, "bad resume line\n"); exit(1); }
+>             }
+>             free(line); fclose(f);
+>             fprintf(stderr, "resumed: %llu obstruction clauses, %llu candidate blocks\n", nO, nC);
+>         }
+>         rlog = fopen(resumeFile, "a");
+>         if (!rlog) { fprintf(stderr, "cannot open resume file\n"); exit(1); }
+>     }
+>     auto logClause = [&](char tag, const std::vector<int>& cl) {
+>         if (!rlog) return;
+>         std::string ln(1, tag); for (int x : cl) { ln += ' '; ln += std::to_string(x); } ln += '\n';
+>         fwrite(ln.data(), 1, ln.size(), rlog); fflush(rlog);
+>     };
+420,440c485
+<             sol.clause(cl);
+<             if (maxImages > 0 && symBreak) {
+<                 // Images of the forbidden subgraph under automorphisms of the
+<                 // structure are forbidden subgraphs too.
+<                 std::set<std::vector<int>> seenCl;
+<                 std::vector<std::vector<int>> queue;
+<                 std::vector<int> c0; for (int x : cl) c0.push_back(-x);
+<                 std::sort(c0.begin(), c0.end()); seenCl.insert(c0); queue.push_back(c0);
+<                 for (size_t qi = 0; qi < queue.size() && (int)seenCl.size() <= maxImages; qi++) {
+<                     for (auto& gp : gens) {
+<                         std::vector<int> c1;
+<                         for (int x : queue[qi]) { int j = var[gp[vp[x].first]][gp[vp[x].second]]; assert(j); c1.push_back(j); }
+<                         std::sort(c1.begin(), c1.end());
+<                         if (!seenCl.insert(c1).second) continue;
+<                         queue.push_back(c1);
+<                         std::vector<int> neg; for (int x : c1) neg.push_back(-x);
+<                         sol.clause(neg); nImgClauses++;
+<                         if ((int)seenCl.size() > maxImages) break;
+<                     }
+<                 }
+<             }
+---
+>             addObs(cl); logClause('O', cl);
+453c498
+<         sol.clause(bl);
+---
+>         sol.clause(bl); logClause('C', bl);
+454a500
+>     if (rlog) fclose(rlog);
+604a651,652
+>         else if (a == "-R") resumeFile = argv[++i];
+>         else if (a == "-D") minOut2 = 1;

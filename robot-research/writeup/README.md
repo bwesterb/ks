@@ -39,15 +39,14 @@ Lower bound
 |-------|-----------|------------|------------|--------|
 | up to 24 | counts equal those of Li and Ganesh for 17 to 24 | 0 | | reproduces the bound 25 |
 | 25 | 9,897,405 | 37 (31 up to isomorphism) | 0 | complete |
-| 26 | 61,790,826 | 1067 | 0 | complete, conditional on ten-bases.md for 19 structures |
+| 26 | 61,790,826 | 1067 | 0 | complete; 19 structures use the inequality of ten-bases.md, proved in Lean |
 
-**Order 25: no Kochen-Specker system with 25 rays**, so at least 26,
-unconditionally (in the sense of this write-up: uncertified).
+**Order 25: no Kochen-Specker system with 25 rays**, so at least 26
+(uncertified, as everything in this write-up).
 Each candidate is refuted three ways: z3, an exact linear certificate,
 and the sign test (see embeddability.md).
 
-**Order 26: no Kochen-Specker system with 26 rays, so at least 27,
-conditional on the inequality of ten-bases.md.**  The order was run in
+**Order 26: no Kochen-Specker system with 26 rays, so at least 27.**  The order was run in
 4800 parts.  4799 finished: 61,788,202 structures, 1065 candidates.  The
 last part also holds all structures with fewer than 12 bases and did not
 finish in 20 hours, so it was redone in pieces:
@@ -67,8 +66,11 @@ candidates before it was abandoned (those two and four with fewer
 bases); all 6 are unembeddable by z3 and by the
 sign test.
 
-What is conditional: the 19 structures with 9 and 10 bases rest on the
-hand proof in ten-bases.md, which nobody else has read.
+The 19 structures with 9 and 10 bases rest on ten-bases.md.  The two
+facts used (at least 10 bases; E' + S2 >= 39 for exactly 10 bases) are
+proved in Lean in `../lean-ten-bases/`.  What is not checked there is
+that the search program encodes that constraint correctly; this was
+tested against unconstrained runs at orders 21 to 23.
 
 Symmetric systems
 -----------------

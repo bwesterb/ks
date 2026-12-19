@@ -401,7 +401,7 @@ Raw work in `~/ks-results/agents/p1` to `p7` and `signs`.
    is used any more.  Relies on `types/kst.cpp` (unreviewed), the library
    of Li and Ganesh and the 7,257 obstructions of the order-29 run.  No
    use for pruning.  Raw work in `~/ks-results/agents/p7`.
- * Order 26 closed, conditionally.  The 341 structures with 11 bases:
+ * Order 26 closed (the inequality it uses was later proved in Lean, `lean-ten-bases/`).  The 341 structures with 11 bases:
    about 3 hours on 8 cores, 2 candidates, both unembeddable.  With the 2264
    structures with 12 or more bases of the unfinished part (no
    candidate), the 18 with 10 bases (constraint E' + S >= 39) and the one

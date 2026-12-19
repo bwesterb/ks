@@ -1,6 +1,10 @@
 At least ten bases
 ==================
 
+The theorem, the inequality and the bound 39 for ten bases are proved in
+Lean 4 with Mathlib in `../lean-ten-bases/`.  For 12, 15, 16 and 17 bases
+the Lean proof gives one less than the table below.
+
 Found by a subagent on 18 December 2026; the argument below was checked
 by Claude, the constants recomputed in floating point and by Monte Carlo.
 Not reviewed otherwise.  The literature was not searched for a bound

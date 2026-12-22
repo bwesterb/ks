@@ -916,7 +916,7 @@ true minimum for all eps below some positive threshold.  Scripts in
 Ninth round (22 December): neighbourhood of the known systems, gadgets
 ----------------------------------------------------------------------
 
-Two agents, both still running when this was written; not reviewed.
+Two agents, both finished; not reviewed.
 
  * Local minimality (agent swap, ~/ks-results/agents/swap, NOTES.txt;
    sources in `experiments/local-minimality/`).  C = Conway-Kochen 31,
@@ -926,25 +926,35 @@ Two agents, both still running when this was written; not reviewed.
    enumerated exactly up to signature.
      - Any number of new rays: a system with at most 30 rays has at
        least 4 wild rays (W = 0, 1, 2, 3 all refuted).
-     - A system with at most 30 rays has at least 6 rays outside C.
-       With exactly 6, all wild, also refuted; 6 with 4 or 5 wild open.
+     - A system with at most 30 rays has at least 7 rays outside C, so
+       it shares at most 23 with any rotated copy: removing k <= 7 rays
+       of C cannot be repaired with k - 1 new ones.  (Copy means the
+       coordinates, not a different embedding of a part of the graph.)
      - C is the only system with at most 31 rays inside U.
      - Peres 33 (U has 217 rays): a system with at most 32 rays has at
-       least 4 wild rays; 5 new rays, all wild, refuted.  Exactly 4 wild
-       is open in one of five cases.
-     - Validation: Conway-Kochen is found again after deleting 1 to 3 of
-       its rays, also when the deleted rays are wild for the rest.
+       least 4 wild rays and at least 6 new ones.  Six new rays with
+       exactly 5 wild is the one case missing for 7 (`q13.sh`).
+     - Validation: Conway-Kochen is found again after deleting 2, 3,
+       4, 5 and 8 of its rays, also when some of them are wild for the
+       rest.  The completeness of the lists of wild groups is a hand
+       argument, unchecked; no SAT proofs.
    This is about all rotations of C at once: a system may be placed in
    any way relative to C.  It says nothing about systems far from C.
  * The 8-vertex 01-gadget as a case split (agent unavoid,
-   ~/ks-results/agents/unavoid, NOTES.txt).  No speed-up so far.
+   ~/ks-results/agents/unavoid, NOTES.txt).  No speed-up; dropped.
      - The gadget (two non-adjacent vertices that cannot both be 1) is in
-       all but 7 of about 1,600 candidates: missing in 0 of 31, 4 of 1067
-       (0 of 6 more) and 2 of 506 at orders 25, 26, 27, and in one graph
-       at order 23.  So it is not unavoidable, and the case without it
-       has to be run as well.
+       every completion of the search at orders 17 to 22 (computed) and
+       in all but 7 of about 1,600 candidates: missing in 0 of 31, 4 of
+       1073, 2 of 506 at orders 25, 26, 27, and in one non-embeddable
+       graph of order 23.  With one gadget on 11 vertices added it is
+       unavoidable up to order 23, and one of the two occurs in every
+       candidate.  Only "some gadget" is forced in general (short hand
+       proof, unchecked).
      - Minimal gadgets up to 11 vertices: one on 8, none on 9 and 10, two
-       on 11 without the first.  One of those two is in all 7 graphs.
-     - Time on order-26 structures: the case without the gadget took 63 s
-       of the 392 s of the plain search on s.326; the whole split on
-       s.159 took over 152 s against 119 s.  Loaded machine, single runs.
+       on 11 without the first.
+     - CPU, plain against split: 4.5 against 15 to 20 s; 119 against
+       over 152 s; 143 against over 222 s (the last two stopped
+       unfinished).  Loaded machine, single runs; the slowest structures
+       were not tried.  The case without the gadget takes 4 to 7% of the
+       plain time, but nearly all completions contain the gadget, so the
+       other case is as hard as before.

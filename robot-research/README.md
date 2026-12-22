@@ -36,7 +36,7 @@ Results
 | A symmetric Kochen-Specker system contains one with an automorphism of prime order and few fixed rays | proved in Lean | `lean-symmetry/` |
 | A Kochen-Specker system has at least 11 bases | done, computer-assisted, not in Lean | `writeup/ten-bases.md`, `experiments/eleven-bases/` |
 | No Kochen-Specker system with 27 vectors | **running**: 52 of 425,593,323 structures left, 506 candidates, all unembeddable | `data/order27/`, `writeup/` |
-| A system with at most 30 rays has at least 6 rays outside any rotated copy of Conway-Kochen | interim | `writeup/limits.md`, `experiments/local-minimality/` |
+| A system with at most 30 rays has at least 7 rays outside any rotated copy of Conway-Kochen | done, unreviewed | `writeup/limits.md`, `experiments/local-minimality/` |
 | A Kochen-Specker system over Q has at least 25 rays, by residues mod 32 alone | done | `writeup/arithmetic.md` |
 | Arguments that use only the graph, or work over every field, cannot prove more than 20 | done | `writeup/limits.md` |
 | No system with at most 30 rays in 329,645 sets closed under cross products | done; evidence only | `writeup/limits.md` |

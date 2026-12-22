@@ -42,7 +42,7 @@ Lower bound
 | up to 24 | counts equal those of Li and Ganesh for 17 to 24 | 0 | | reproduces the bound 25 |
 | 25 | 9,897,405 | 37 (31 up to isomorphism) | 0 | complete |
 | 26 | 61,790,826 | 1067 | 0 | complete; 19 structures use the inequality of ten-bases.md, proved in Lean |
-| 27 | 425,593,323 (independent count running) | 506 so far | 0 | **not complete**: 52 structures left |
+| 27 | 425,593,323 | 506 so far | 0 | **not complete**: 52 structures left |
 
 **Order 25: no Kochen-Specker system with 25 rays**, so at least 26
 (uncertified, as everything in this write-up).
@@ -81,7 +81,8 @@ refutes 505; the other one passes it and is refuted by z3 and by Singular
 0 and 840, hold 21,476 structures, which are redone one by one: 21,424
 done on 22 December at 01:40, without a candidate.  Most of the other 52
 have 11 bases and take hours each.  What remains for "at least 28" is
-those 52 and an independent count of the structures, which is running.
+those 52.  The number of structures was not confirmed by an independent
+count, as it was at orders 25 and 26.
 
 **Audit.**  A separate agent looked for a bug that wrongly excludes a
 case at orders 25 and 26 and found none.  It checked the library against
@@ -142,8 +143,7 @@ Other results
  * **No small system found**: nothing with at most 30 rays in 329,645
    sets of rays closed under cross products (limits.md).
  * **Near the known systems**: a system with at most 30 rays has at
-   least 6 rays outside any rotated copy of Conway-Kochen (interim,
-   limits.md).
+   least 7 rays outside any rotated copy of Conway-Kochen (limits.md).
  * **Degrees**: in a minimal system with at most 26 rays no base has two
    rays of degree 3 (hand proof plus the connectivity searches; it fails
    for larger systems).  It does not speed up the search.

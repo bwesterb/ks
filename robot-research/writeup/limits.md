@@ -148,15 +148,15 @@ the sparse part is a guess.  The growth stays at about 16x per order, so
 Near the known systems (`swap`)
 -------------------------------
 
-Interim, 22 December.  Let C be the system of Conway and Kochen.  A
+22 December, unreviewed.  Let C be the system of Conway and Kochen.  A
 Kochen-Specker system with at most 30 rays, however it is rotated
 against C, has
 
- * at least 6 rays that are not in C, and
+ * at least 7 rays that are not in C (so at most 23 in common), and
  * at least 4 rays that are orthogonal to at most one ray of C.
 
 For the system of Peres and at most 32 rays the second statement also
-holds.  Computed by SAT with exact geometry; it is evidence that 31 is a
+holds, and the first with 6 instead of 7.  Computed by SAT with exact geometry; it is evidence that 31 is a
 local minimum and says nothing about systems far from C.
 
 Approximate orthogonality (`tolerance`)

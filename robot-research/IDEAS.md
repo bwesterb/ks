@@ -894,9 +894,8 @@ true minimum for all eps below some positive threshold.  Scripts in
    Kochen-Specker sets at finite precision.  Known now: b = 4 down to
    1/3, 7 down to 0.2172, 10 down to 0.1604 (numerical, by the
    enumeration), then upper bounds only.  Open: whether the cone family
-   is optimal between 12 rays and the point (about 0.066) where
-   near-misses of real systems take over; n = 12 needs about 10
-   core-hours of geng.
+   is optimal between 13 rays and the point where near-misses of real
+   systems take over (0.063 at 26 rays against 0.069 for the cone).
  * The first step is a theorem up to the enumeration: four unit vectors
    with all |<u, v>| <= t < 1/3 have a Gram matrix with least eigenvalue
    at least 1 - 3t > 0, so they are independent, which is impossible in
@@ -904,6 +903,21 @@ true minimum for all eps below some positive threshold.  Scripts in
    on 4, 5 or 6 vertices (`crit.cpp`).  So b(eps) = 4 for eps >= 1/3
    and b(eps) >= 7 below.  The values 0.2172 and 0.1604 are optimiser
    estimates (the rank condition is not convex, so no easy certificate).
+ * Later runs (23 December).  All candidates: the least eps(G) is 0.0633
+   over the 1,071 of order 26 and 0.0421 (2.4 degrees) over the 506 of
+   order 27, so the figures above are superseded: b(eps) <= 27 for
+   eps >= 0.0421, and a bound of 28 by tolerance needs eps < 0.042.  A
+   sample of the symmetric candidates: least 0.0516 on 310 graphs with 28
+   vertices; on 355 with 30 vertices the least is 0.0073 (0.4 degrees;
+   stable over 150 starts; graph 57 of `data/symmetric/open_all.g6`,
+   refuted by Singular), the next 0.0225, the median 0.135.  So the last
+   steps of the staircase lie below 0.01.
+ * Twelve rays: all 11,321 edge-critical uncolourable K4-free graphs on
+   12 vertices (geng, 256 parts) have eps(G) >= 0.1604 (12 starts each;
+   11 reach that value).  So, numerically, b(eps) = 10 for
+   0.1604 <= eps < 0.2172 and b(eps) >= 13 below 0.1604: the cone family
+   is optimal up to 12 rays.  The 13-ray cone (0.1269) is the next step
+   it predicts; untested.
  * Literature (three web searches and two papers read by a subagent,
    not a proper search): nothing found that defines b(eps) or has the
    cone family.  Closest: Liu and Ramanathan, arXiv:2412.20126

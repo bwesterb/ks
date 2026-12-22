@@ -133,9 +133,11 @@ eps.  It is not a practical route:
    cos(2 pi (k+1)/n), k = floor(n/3); n eps(n) tends to pi/sqrt 3.  So
    b(eps) is at most about 1.74/eps: 4 at 1/3, 7 at 0.217, 10 at 0.160
    (these three are optimal by enumeration), 25 at 0.069, 28 at 0.062.
- * The candidates of orders 25 to 27 need tolerance 0.066 to 0.16.
- * So a bound of 27 or more needs eps < 0.066: a net of more than 2,200
-   points where mod 16 had 448 classes.
+ * The candidates of orders 25 to 27 need tolerance 0.042 to 0.16; one
+   symmetric candidate on 30 vertices needs only 0.0073.
+ * So a bound of 27 needs eps < 0.063 and 28 needs eps < 0.042: a net of
+   more than 2,400 or 5,400 points where mod 16 had 448 classes.
+ * By enumeration the cone family is optimal up to 12 rays (numerical).
 
 Details in `../IDEAS.md` (eighth round), scripts in
 `../experiments/tolerance/`.

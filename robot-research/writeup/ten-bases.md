@@ -168,3 +168,18 @@ Remarks
  * Effect on the search: with the constraint the 10-base structures of
    order 24 take 7 s instead of 187 s.  For 11 or more bases it binds
    only when the bases are nearly disjoint.
+
+Eleven bases (20 December)
+--------------------------
+
+The last ten-base case, ten disjoint bases on 30 rays with E' >= 43, is
+excluded without the search.  With at most two pairs not joined, eight
+of the ten bases are pairwise joined, and any seven of them contain no
+further base (it would be an eleventh).  But seven pairwise disjoint,
+pairwise joined bases whose 21 rays contain no other base do not exist:
+all 45,818 combinatorial patterns are unembeddable (library, sign test,
+Singular, z3; `~/ks-results/agents/frames`).  So a Kochen-Specker system
+has at least 11 bases.  This rests on the sharper inequality above (hand
+proof, constants enclosed numerically, not in Lean), on the searches for
+ten bases on at most 29 rays, and on that enumeration; none is certified
+or reviewed.

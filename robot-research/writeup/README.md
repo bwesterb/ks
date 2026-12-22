@@ -63,10 +63,9 @@ finish in 20 hours, so it was redone in pieces:
 The pieces add up to the 61,790,826 structures counted independently.
 The 1065 candidates are refuted by z3 or Singular, by an exact linear
 certificate and by the sign test (see embeddability.md); the two with 11
-bases by z3 and by the sign test.  The unfinished part printed 6
-candidates before it was abandoned (those two and four with fewer
-bases); all 6 are unembeddable by z3 and by the
-sign test.
+bases by z3 and by the sign test.  The unfinished part printed 10
+candidates before it was abandoned; all 10 are refuted by two
+implementations of the sign test, the first 6 also by z3.
 
 The 19 structures with 9 and 10 bases rest on ten-bases.md.  The two
 facts used (at least 10 bases; E' + S2 >= 39 for exactly 10 bases) are

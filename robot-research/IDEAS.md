@@ -594,3 +594,306 @@ Fifth round (19 December): more threads from left field
    30 vertices is 3-vertex-connected (uncertified; kst.cpp unreviewed).
    Ten bases at n = 30: E' >= 44 closed (run with -K 44 finished, 5,611
    models, 0 candidates); only E' = 43 exactly remains, running.
+
+ * 2-adic tower (20 December; ~/ks-results/agents/tower, NOTES.txt).
+   b(16) = 24 exactly and 25 <= b(32) <= 26 (new 26-vertex witness with
+   13 triangles and 54 edges).  UNSAT results are CaDiCaL runs without
+   proof logs; cross-checked without symmetry breaking at K = 22, 23.
+   Correction to the mod-8 notes: only a subgroup of order 384 of
+   Aut G(8) (order 1536) comes from G(16), so each orbit needs up to 4
+   lift tests; redone for all classes, conclusion unchanged.
+   Why sets fail to lift: lifting from m to 2m is affine over F_2 and a
+   set lifts iff every stress has even constant; the smallest stress is
+   the square.  Every minimum set of G(8) contains 2 to 6 odd squares.
+   Limit: O(3, Q_2) is compact, no Hensel bound on the level at which
+   the tower stabilises, and the limit is the minimum over Q_2, which
+   need not be real.  Verdict: the values 17, 22, 24, 25/26 gain 1 to 2
+   per level while the lists grow about 16-fold per vertex; exact b(32)
+   costs 100 to 150 core-hours, 28 is out of reach.  Route closed as a
+   way to 31.
+ * Ten bases at n = 30, E' = 43: both runs hit the 6-hour cap (5,322 and
+   4,142 models, 0 candidates).  Open; resumable.
+ * Order 27 run, 04:18 on 20 December: 1,605 of 24,000 parts, 44.6
+   million structures, 156 candidates, all UNSAT by the sign test.
+
+Sixth round (20 December): raising the bound on the number of bases
+-------------------------------------------------------------------
+
+ * Greedy rule (~/ks-results/agents/measure, NOTES.txt).  Sort rays by
+   decreasing x_v = <u,v>^2 and colour a greedy maximal independent set.
+   The only failure is a base with no chosen ray, and then each of its
+   rays e_i has a neighbour w outside the base with x_w > x_{e_i}.  So
+   sum over bases of G(d1,d2,d3) >= 1 with d_i = deg(e_i) - 2 and G the
+   supremum over d_i lines in each plane e_i-perp of the probability of
+   that event.  Hand proof, short; checked by Claude.  G(inf,inf,inf) =
+   3/sqrt2 - 2 = 0.1213; G(2,2,2) >= 0.0933; (1,inf,inf) about 0.061.
+   Constants numerical only (lower estimates of a supremum).
+   T = 10, n = 30: left side 1.0014, 0.9964, 0.9915 for E' = 45, 44, 43:
+   the open case E' = 43 would be excluded, by 0.9%, uncertified.
+   T = 11..14 disjoint: E' >= 33, 34, 35, 36 (table: 31 26 24 22).
+   Prunes sparse search graphs where the earlier inequality does not
+   (T = 11: 172/276 against 43; T = 12: 20/176 against 0); complementary.
+   Negative: failures are not forced to be multiple (minimum 1); finite
+   test directions add nothing beyond non-colourability; adapted
+   measures give nothing.
+   Side remark: with t = 1/2 the bases must cover the sphere by copies of
+   {max x_i <= 1/2}; 13 of the Peres bases do; covering number between 9
+   and 13.
+ * Covering, not area (~/ks-results/agents/cover2, NOTES.txt).  Nothing
+   proved for T = 10..12.  Numerical: at t = 1/2 there are no join
+   events, so T copies of K = {max x_i <= 1/2} must cover the projective
+   plane.  Best found: 10, 11, 12 copies leave 8.0%, 3.7%, 2.8%
+   uncovered; 13 cover exactly (13 of the Peres bases).  So cov(K) = 13
+   numerically: T >= 13 would follow from a proof, with no search, and
+   13 is this method's ceiling.  With joins, ten bases at t = 0.47..0.495
+   need more lens area than 45 joins provide.
+   Hand-proved (unchecked): cover iff rims covered (a 1-D problem on 3T
+   circles); rim inequality T z - 1 >= Phi at t = 1/2; "Phi > 0.2132 for
+   every ten bases" would give T >= 11 (smallest found 0.345).
+   Fail: re-weighting u (fractional covering number is exactly 1/z),
+   Euler characteristic, second-order Bonferroni (factor 4 short),
+   brute-force certification (about 7e6 rotations at 0.5 degrees).
+ * Upper bound on joins (~/ks-results/agents/frames, NOTES.txt).  A
+   k-clique is k pairwise disjoint, pairwise joined bases; strict if its
+   3k rays contain no other base.  R1: no strict 7-clique (45,818
+   classes enumerated, mass formula checked; 44,656 killed by the
+   library, 1,157 by 180 new unembeddable 6-classes (sign test and
+   Singular), 5 by z3/Singular).  R2: no 8-clique at all; a non-strict
+   7-clique exists over Q(t), t^3 - 2t^2 - 1 = 0 (21 rays, 11 bases).
+   Consequence: 10 disjoint bases on 30 rays with E' >= 42 contain a
+   strict 7-clique, so E' <= 41, against E' >= 43 from the sharper hand
+   inequality.  This closes the last ten-base case: AT LEAST 11 BASES,
+   resting on the sharper inequality (hand proof, numerically enclosed
+   constants), the searches at n <= 29, and R1 (uncertified).  The
+   stalled SAT run for E' = 43 is no longer needed (left running as an
+   independent check).
+   For T >= 11 joins alone exclude nothing: strict examples with 11
+   disjoint bases and 36 joins, 12 with 40.  Usable clauses: join graph
+   of disjoint bases is K8-free, and K7-free when no further base is
+   allowed; w6.g6 has 180 new unembeddable 18-vertex graphs.
+   Sanity: CK31 has 20 joins, largest joined disjoint clique 3; Peres
+   24 joins, clique 2.
+ * Greedy inequality as a solver constraint (~/ks-results/agents/
+   greedysat, NOTES.txt).  No speed-up.  CPU ratio with/without at
+   T = 11: eager tight encoding 7.9, 4.1, 2.15, 1.30 at orders 23, 24,
+   26, 27; coarse 1.3-1.7, 1.41, 1.2, 0.97; lazy (clause per failing
+   model) 1.0 throughout.  Removes 25-60% of models at T = 11 but time
+   does not follow the model count; barely bites at T = 12, 13.
+   Where the time goes at order 23 (solving CPU by T = 10..17): 2.5,
+   40.9, 66.5, 38.1, 16.6, 3.2, 1.1, 0 s: T <= 13 is 88% of solving
+   time with 43% of the structures.  Order 27 samples: 126 structures
+   with T = 11 (6 took 44 s), 2,904 with T = 12 (6 took 246 s).
+ * Greedy constants certified (~/ks-results/agents/greedycert,
+   NOTES.txt, table.json).  Inequality re-derived, no flaw.  Upper
+   bounds by a partition of the sphere (each plane's quadrants decouple;
+   1 to 3 angles per term) plus branch and bound in doubles with
+   explicit outward margins (no directed rounding): (3,3,3) <= 0.100304,
+   (2,3,3) <= 0.097743, (2,2,3) <= 0.095419, (2,2,2) <= 0.093342,
+   (1,inf,inf) <= 0.060676; all 84 patterns with d_i in {1..6, inf}.
+   Ten disjoint bases on 30 rays: left side 0.9930 (E' = 43), 0.9979
+   (E' = 44), <= 0.9935 (E' <= 42); only E' = 45 survives (1.0030), and
+   that is a 10-clique, excluded by the frames result.  So the n = 30
+   case of "at least 11 bases" now has a second route that does not use
+   the sharper threshold inequality.  Partition argument is a hand proof
+   checked by Monte Carlo only.
+ * Computer proof of the covering bound (~/ks-results/agents/cover3,
+   NOTES.txt): not feasible.  Slack: T copies of the region enlarged by
+   eps cover from eps* = 2.5, 1.7, 1.2 degrees for T = 10, 11, 12
+   (numerical; optimiser validated by finding a 13-cover from random
+   starts).  Rigorous branch and bound over SO(3)/O: 4 and 5 copies
+   certified not to cover (1.4e5 and 8.1e7 nodes); estimated 2e17 nodes
+   for 8 copies, 1e21 for 9, 1e24 for 10; ideal accounting 300 to 3000
+   core-years for T >= 11, a factor 1e3 more per further copy.
+   Certified by-product: the 1-degree collar of a copy cannot be covered
+   by 3 others.  No local obstruction with fewer than 9 neighbours.
+   Suggestion not tested: use the KS structure (>= 39 of 45 pairs
+   related) to cut the parameter space.
+ * Base-level generation instead of SAT on sparse structures
+   (~/ks-results/agents/sparsealg, NOTES.txt): fails, at least 100
+   times slower.  Diagnostic: nearly every SAT model on sparse
+   structures already contains a library graph within 4 or 5 bases, but
+   that is not where the time goes: order 23, T = 11 takes 39 s with the
+   library and 42 s with none; an order-26 structure replayed with all
+   its obstruction clauses loaded up front is still one 64 s UNSAT call.
+   The cost is the UNSAT proof about colourings and join counts.
+   Partial join patterns are sparse and embeddable (only 17-19 of 46-48
+   pairs must be joined at order 26, T = 11), so hereditary pruning does
+   not bite: 1e7 to 1e9 patterns per structure at 9-10 bases.  Nothing
+   is rigid before 6-7 of 11 bases.  Untested suggestion: shorten the
+   UNSAT proof (symmetry of free bases, cube-and-conquer).
+
+ * Symmetry handling on sparse structures (agent symsparse, 21 December;
+   ~/ks-results/agents/symsparse).  No change of growth.  ksr already
+   generates all colouring clauses up front and has one lex-leader per
+   nauty generator; 90 to 99.6% of the models found are pairwise
+   non-isomorphic, so stronger breaking has nothing to remove (more group
+   elements: slower, down to 0.04; complete lazy breaking: 0 to 14 extra
+   constraints ever needed).  What helps is the VARIABLE ORDER of the
+   lex-leaders: "vertices in many bases first", untruncated
+   (-LL 1 -LT 0 -LO 3) gives 1.26 to 4.32x on the seven timed structures
+   (1416 s -> 826 s, 1.71x), 2.13x on a 10-structure sample of order 27
+   T = 12 and 1.79x on 17 structures of order 26 T = 11; the four slowest
+   (390 to 600 s) get only 1.4 to 1.6x.  Orders differ by up to a factor
+   40 on one structure and the effect is irregular and unexplained.
+   Obstruction images under the generators (-G 5000): models drop 3 to
+   5x, time 1.2x.  Case splits on degree: all lose (0.13 to 0.61).
+   Validated (order 3, no library, all models) against ksr on all
+   T = 11, 12 structures of orders 21 to 23: identical.
+
+ * Cube-and-conquer on sparse structures (agent cubesparse, 21 December;
+   ~/ks-results/agents/cubesparse).  No factor 3.
+   Lookahead split on 8 to 12 edge variables, a NEW solver per cube:
+   0.46 to 0.59 of base CPU on the five order-26 structures above 60 s;
+   0.51, 0.76, 0.97, 1.01 at order 27 T = 12; loses below about 10 s.
+   Conflict counts change by 0 to 15%: the gain is cheaper conflicts in
+   small solvers, not a shorter proof, and does not grow with difficulty.
+   About 20 solver options and three cardinality encodings: within
+   +-20%.  The lookahead score matters most (0.55 against 1.0) and the
+   good one counts implied auxiliary literals (counter, lex-leader).
+   Useful by-product: bounded cubes of about a second, resumable through
+   "Q" lines, at 0.7 to 0.8 of base CPU.  Diagnosis: the work is finding
+   thousands of non-colourable completions (700 to 5000 conflicts each),
+   each killed by one library clause; the final UNSAT call is negligible.
+   Validated against ksr at orders 21 to 23 (T = 11, 12): identical.
+   Samples (with a first plain stage of 100,000 conflicts): order 26
+   T = 11, 18 structures, 1996 s -> 1277 s (0.64); order 27 T = 12, 10
+   structures, 398 s -> 312 s (0.78).  Bounded cubes with a budget of
+   100,000 to 400,000 conflicts: 0.54 to 0.60 on s.159, s.326, s.308,
+   largest piece 1.5 to 9 s.  Not combined with the lex-leader order.
+
+Seventh round (21 December): reassessment
+-----------------------------------------
+
+ * Forbidden local configurations (agent reducible, NOTES.txt in
+   ~/ks-results/agents/reducible).  Lemma: if a triangle {v,a,b} of a
+   vertex-minimal system has two vertices v, a of degree 3 with outside
+   neighbours w, y, then without v and a every colouring has w = y = 1,
+   b = 0.  Two non-adjacent vertices of fixed colour 1 need at least 25
+   vertices (path 7), so no triangle has two vertices of degree 3 when
+   n <= 26 (hand proof, plus the uncertified searches of path 7).  As
+   clauses: removes 5 to 20% of the models at orders 21 to 27, no change
+   in CPU (0.92 to 1.05).  Violated by 13 of 31, 251 of 1067 and 226 of
+   497 candidates of orders 25, 26, 27.  Not true in general: a 34-ray
+   integer system has such a triangle.  For n = 27 to 30 it needs the
+   forced-colour search at orders 25 to 28 (estimated 40 to 300,000
+   CPU-hours).  Other small configurations tested all have realisations
+   with at most 33 rays: nothing further to exclude cheaply.
+ * Correction: the "precheck" counter of ks.cpp counts structures in which
+   some colouring cannot be blocked by any allowed edge, not structures
+   killed by the library (that is "libdead").
+
+ * Fresh look at everything (agent fresh, ~/ks-results/agents/fresh,
+   NOTES.txt).  No idea that changes the growth.  Found:
+     - Numbering rays in many bases first (the order of symsparse) also
+       helps the dense bulk: 645 s -> 555 s on 9 random order-27 parts
+       (0.94 to 1.43x per part), 1.9x on one other part, 2.1x on 8 sparse
+       structures, 2.7x there with cubes.  Same 2,495 classes at order
+       21.  Not yet combined with the sign patterns of signsearch.
+     - A 25-ray integer set (54 edges, 14 bases) with one ray of fixed
+       colour 1, verified exactly; so that minimum is 23, 24 or 25.
+     - Splitting off a base that shares no ray: fails as a lemma (the
+       gadget exists with about 21 rays, heuristic) and as a search.
+     - Theorems minus one edge: Petersen in none of 1,610 candidates, the
+       two 14-vertex ones in 141.  Untested as a pruning rule.
+     - Five sparse graphs (18 rays, 30 edges; 19 rays) pass library and
+       sign test but do not embed numerically; undecided by z3, Singular.
+     - Literature (web pages, not full papers): arXiv:2610.27523 claims
+       the double-cap conjecture (density 1 - 1/sqrt 2), which would
+       prove optimality of the round cap; arXiv:2604.19947: the smallest
+       KS set containing the 25-ray completion of Yu-Oh has 33 rays.
+
+ * Soundness audit (agent audit, ~/ks-results/agents/audit, NOTES.txt):
+   no bug that wrongly excludes a case at orders 25 and 26.  Library: no
+   graph of the 7,257 lies in any of 23 large embeddable sets; 5,912 are
+   refuted by two independent sign tests, the other 1,345 by Singular
+   and/or z3 (one line rests on z3 plus an earlier Singular run).
+   ks.cpp read line by line; Conway-Kochen 31 is found through -f with
+   the full library; complete solution sets agree with a geng-based
+   generator at orders 10 to 15 (357 comparisons); own stage 2 agrees on
+   about 2,600 structures of orders 25 to 27.  Independent enumerator
+   confirms 9,897,405 and 61,790,826 structures.  The order-27 graph
+   that passes the sign test has no embedding even over C (two Singular
+   encodings).  Remarks: part.sh does not test hard=0 (it was 0
+   everywhere); the abandoned order-26 part printed 10 candidates, not 6
+   (1,075 in total, all refuted); 7,178 distinct library graphs.
+   ksr -D (every pendant ray has two outside neighbours) is not implied
+   by minimality; for ten disjoint bases it follows from the certified
+   greedy constants (9 x 0.100304 + 0.060676 < 1).
+   Still trusted: nauty, CaDiCaL, no SAT proofs.  Order-25 stage 2 not
+   rerun by the audit; full rerun started (~/ks-results/order25/rerun).
+
+ * Dense bulk (agent bulk, ~/ks-results/agents/bulk, NOTES.txt; program
+   kbH.cpp, mini.h, trie.h).  Stage 2 is 5.2, 7.6, 5.5, 6.2x faster at
+   orders 24 to 27 on random parts (4.0, 5.7, 3.8, 5.1x with the
+   generator); growth about 16x per order against 18x, within sampling
+   error.  A small dedicated CDCL solver (4-cycles and triangles on
+   bitmasks, bit-sliced colouring clauses, a library hit is a conflict),
+   20 library patterns matched on partial assignments (5 hardly help, 90
+   cost too much), the same patterns pruning the generator, lex-leader by
+   degree.  Old program: 82% of the time at order 27 is in SAT calls after
+   the first; T = 14 to 16 take 84% of it.  Only 1.7x on a slow sparse
+   structure.  Validated: model counts without library at orders 19 to
+   22, complete orders 22 and 23, a few parts of 26 and 27 (one part
+   lists 185 candidates against 145: all 145 are among them, the rest are
+   supergraphs, the full count is 185 with both).  Not reviewed.
+   Order 28: 850 +- 190 CPU-hours for the bulk, sparse tail unknown,
+   perhaps 1,100 more (14 of 15 sampled parts of 60,000 finished).
+
+Eighth round (22 December): tolerance instead of residues
+---------------------------------------------------------
+
+Suggested by a colleague: the real analogue of the tower mod 4, 8, 16.
+Call a set of rays eps-uncolourable when the graph of the pairs with
+|<u, v>| <= eps has no 010-colouring, and let b(eps) be the smallest
+size of such a set.  A Kochen-Specker system is eps-uncolourable for
+every eps, so b(eps) is a lower bound, and by compactness it equals the
+true minimum for all eps below some positive threshold.  Scripts in
+`experiments/tolerance/`, runs in `~/ks-results/agents/tolerance`
+(NOTES.txt).  Main session, about an hour; numerical; not reviewed.
+
+ * For a graph G let eps(G) be the least tolerance at which it can be
+   drawn: the minimum over unit vectors of the largest |<u_a, u_b>| on
+   an edge (`eps.py`: L-BFGS on a p-norm, then SLSQP, 12 to 40 starts;
+   upper estimates, about a second per graph).  Then b(eps) <= n as soon
+   as some uncolourable G on n vertices has eps(G) <= eps.
+ * The candidates of the search are 4 degrees or more from real:
+   eps(G) is 0.076 to 0.122 on the 31 of order 25, 0.066 to 0.159 on 535
+   of order 26 (median 0.104), 0.072 to 0.138 on 338 of order 27 (the
+   runs were stopped there).  The witnesses of the residue tower are
+   further off: 0.161 to 0.190 (17 classes mod 4), 0.134 and up (22 mod
+   8), 0.122 and up (24 to 26 mod 16).
+ * But the small eps-uncolourable sets are of another kind.  All
+   edge-critical uncolourable graphs on up to 11 vertices (1, 1, 5, 21,
+   133, 1087 on 4, 7, 8, 9, 10, 11 vertices; K4-free only at 11;
+   `crit.cpp` on geng): the least eps(G) is 1/3 for 4 to 6 rays, 0.2172
+   for 7 to 9, 0.1604 for 10 and 11.  The optima are circulants.
+ * **Cone family** (`cone.py`).  Take n rays equally spaced on a cone
+   around an axis, n not divisible by 3, k = floor(n/3), and join i to
+   i +- k and i +- (k+1).  The triangles {i, i+k, i+2k+1} cover every ray
+   three times, so a colouring would have n/3 rays of colour 1: there is
+   none.  With c1 = cos(2 pi k/n), c2 = cos(2 pi (k+1)/n) and the cone
+   chosen so that the two inner products are +eps and -eps,
+
+       eps(n) = (c1 - c2) / (2 - c1 - c2),   n eps(n) -> pi/sqrt 3 = 1.81.
+
+   n = 4 is K4.  eps(n) = 0.1269, 0.1050, 0.0895, 0.0780, 0.0691,
+   0.0620, 0.0563 for n = 13, 16, 19, 22, 25, 28, 31.  It is the frame
+   rotating about (1,1,1): a continuous obstruction that has nothing to
+   do with Kochen-Specker systems, and it caps b(eps) at about 1.74/eps.
+ * Consequence: b(eps) <= 26 for eps >= 0.0657 (a candidate of order 26)
+   and <= 28 for eps >= 0.0620, so a bound of 27 or 28 by tolerance
+   needs eps < 0.066, and 29 needs eps < 0.062.  The finite version (map
+   each ray to the nearest point of a net of covering radius eta; exactly
+   orthogonal rays land within sin 2 eta) then needs a net of more than
+   2,200 points of degree about 150, against 448 classes for mod 16,
+   which gave 24; a net of 448 points cannot give more than 13.  The
+   graph-first version is the exact search with a weaker library (4-cycles
+   are no longer forbidden), so it costs more than the exact search and
+   proves less.  **Not practical as a route to the bound.**
+ * What it does give: the staircase b(eps) itself, a statement about
+   Kochen-Specker sets at finite precision.  Known now: b = 4 down to
+   1/3, 7 down to 0.2172, 10 down to 0.1604 (numerical, by the
+   enumeration), then upper bounds only.  Open: whether the cone family
+   is optimal between 12 rays and the point (about 0.066) where
+   near-misses of real systems take over; n = 12 needs about 10
+   core-hours of geng.  No literature search was done.

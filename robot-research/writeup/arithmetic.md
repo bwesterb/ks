@@ -101,7 +101,7 @@ subgraph and has at least b(m) rays.
 
 | m | 4 | 12, 20, 28, 36 | 8 | 16 | 32 |
 |---|---|----------------|---|----|----|
-| b(m) | 17 | 17 | 22 | 22 to 24 | 22 to 31 |
+| b(m) | 17 | 17 | 22 | 24 | 25 or 26 |
 
 b(8) = 22: a witness with 13 triangles and 47 edges, and no set of 21
 (CaDiCaL, split by the image in G(4) up to the 48 symmetries; no proof
@@ -109,3 +109,33 @@ log; `../experiments/mod8-notes.txt`).  Odd primes add nothing because
 the form is isotropic over Q_p.  The values b(2^k) increase to the
 minimum size of a Kochen-Specker system over the 2-adic rationals, which
 is at most 31.
+
+b(16) = 24 and b(32) >= 25 come from listing all critical sets of G(8)
+with up to 24 vertices (48,074 orbits) and testing every lift; b(32) <= 26
+is a witness with 13 triangles and 54 edges.  So a Kochen-Specker system
+over Q has at least 25 rays by arithmetic alone.  The gain per level is
+down to 1 or 2 while the lists grow about 16-fold per vertex, so the
+tower does not reach 28 with this method.  The limit is a minimum over
+Q_2, which need not be realised over the reals.
+
+Tolerance instead of residues
+-----------------------------
+
+The same idea over the reals (22 December; numerical, main session, not
+reviewed): let b(eps) be the smallest set of rays without a
+010-colouring when every pair with |<u, v>| <= eps counts as orthogonal.
+It is a lower bound for every eps and equals the true minimum for small
+eps.  It is not a practical route:
+
+ * n rays equally spaced on a cone, each joined to the two rays nearest
+   to 120 degrees away, are uncolourable when 3 does not divide n, at
+   tolerance eps(n) = (c1 - c2)/(2 - c1 - c2) with c1, c2 = cos(2 pi k/n),
+   cos(2 pi (k+1)/n), k = floor(n/3); n eps(n) tends to pi/sqrt 3.  So
+   b(eps) is at most about 1.74/eps: 4 at 1/3, 7 at 0.217, 10 at 0.160
+   (these three are optimal by enumeration), 25 at 0.069, 28 at 0.062.
+ * The candidates of orders 25 to 27 need tolerance 0.066 to 0.16.
+ * So a bound of 27 or more needs eps < 0.066: a net of more than 2,200
+   points where mod 16 had 448 classes.
+
+Details in `../IDEAS.md` (eighth round), scripts in
+`../experiments/tolerance/`.

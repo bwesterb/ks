@@ -972,3 +972,35 @@ Two agents, both finished; not reviewed.
        were not tried.  The case without the gadget takes 4 to 7% of the
        plain time, but nearly all completions contain the gadget, so the
        other case is as hard as before.
+
+Tenth round (22 December): following the error to a smaller system
+------------------------------------------------------------------
+
+Main session, about two hours on 3 to 4 cores; numerical, not reviewed.
+Sources and logs in ~/ks-results/agents/nearmiss (NOTES.txt).
+
+ * The remaining tolerance runs of the eighth round finished.  Least
+   eps(G): 0.0421 among the first 506 order-27 candidates, 0.0633 at
+   order 26, 0.0516 and 0.0073 among 665 symmetric candidates on 28 and
+   30 vertices, 0.1604 over the 11,321 edge-critical graphs on 12
+   vertices.  So b(eps) <= 27 for eps >= 0.0421 and <= 30 for eps >=
+   0.0073, below the cone family.
+ * The graph with 0.0073 (30 vertices, 66 edges) is a real near miss: 32
+   starts give the same value, smallest angle between rays 19 degrees,
+   all 66 edges off by the same 0.42 degrees.
+ * Local search (`nm.cpp`): state = an edge-critical uncolourable graph
+   with its best drawing, energy = root of the sum of squared inner
+   products over the edges.  Move: remove up to 5 rays, add cross
+   products until uncolourable, make critical, minimise.  Energy 0 would
+   be a Kochen-Specker set, also when rays merge (collapse lemma).
+     - Calibration: Conway-Kochen is rebuilt after removing 4 or 10 rays
+       (1 minute each), not after 14 or 18 (4.5 minutes each).
+     - Blind at 31, from unrelated graphs: energy 0.034, and a set with
+       26 rays in common with Conway-Kochen, but never 0.
+     - At 30: least energy 0.0387, a set with 26 rays of Conway-Kochen;
+       many sets at 0.044 to 0.050 with 13 to 17 in common (10 for the
+       0.0073 graph, whose energy is 0.049).
+     - Moves that first remove rays until the rest is exact (`nm2.cpp`)
+       got no further in four rounds of 4 minutes.
+   Since the blind run misses the known zero at 31, finding none at 30 is
+   weak evidence only.

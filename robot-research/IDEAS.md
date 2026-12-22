@@ -896,4 +896,19 @@ true minimum for all eps below some positive threshold.  Scripts in
    enumeration), then upper bounds only.  Open: whether the cone family
    is optimal between 12 rays and the point (about 0.066) where
    near-misses of real systems take over; n = 12 needs about 10
-   core-hours of geng.  No literature search was done.
+   core-hours of geng.
+ * The first step is a theorem up to the enumeration: four unit vectors
+   with all |<u, v>| <= t < 1/3 have a Gram matrix with least eigenvalue
+   at least 1 - 3t > 0, so they are independent, which is impossible in
+   R^3; hence K4 needs 1/3, and there is no K4-free uncolourable graph
+   on 4, 5 or 6 vertices (`crit.cpp`).  So b(eps) = 4 for eps >= 1/3
+   and b(eps) >= 7 below.  The values 0.2172 and 0.1604 are optimiser
+   estimates (the rank condition is not convex, so no easy certificate).
+ * Literature (three web searches and two papers read by a subagent,
+   not a proper search): nothing found that defines b(eps) or has the
+   cone family.  Closest: Liu and Ramanathan, arXiv:2412.20126
+   ("eps-orthogonality graphs": odd cycles with nearly orthogonal
+   neighbours, for randomness from a single qubit; probabilistic models,
+   no 0/1 colouring, no count of vectors); Mermin, quant-ph/9912081, and
+   Appleby and Cabello in the finite-precision debate after Meyer, Kent
+   and Clifton argue by continuity without any finite set.

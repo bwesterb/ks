@@ -112,7 +112,7 @@ to 23).
 | 27 | 7 | all completions contain a library graph |
 | 28 | 3 | one done under K = 39; the other two under the sharper inequality below: no candidate (under 5 s) |
 | 29 | 1 | sharper inequality: 16 completions, all with a library graph (21 s) |
-| 30 | 1 | ten disjoint bases.  E' = 45 and E' = 44: no candidate.  E' = 43: running |
+| 30 | 1 | ten disjoint bases.  E' = 45 and E' = 44: no candidate.  E' = 43: excluded without the search, see "Eleven bases" |
 
 Under K = 39 alone the last four structures ran 6 hours each without
 finishing.
@@ -150,8 +150,8 @@ with 1.2% to spare on Q*.  The structures on 28 and 29 rays also close
 when one pair fewer is required (3.6% to spare).  The inequality alone
 excludes nothing: on 30 rays the left-hand side is 1.013 at E' = 45.
 
-If the last case closes, a Kochen-Specker system has at least 11 bases.
-That would rest on the Lean proof for T >= 10 and E' + S2 >= 39, on this
+The last case is closed below, so a Kochen-Specker system has at least
+11 bases.  That rests on the Lean proof for T >= 10 and E' + S2 >= 39, on this
 hand proof with its numerical enclosures, and on uncertified search with
 the library of 7257 unembeddable graphs.
 
@@ -183,3 +183,30 @@ has at least 11 bases.  This rests on the sharper inequality above (hand
 proof, constants enclosed numerically, not in Lean), on the searches for
 ten bases on at most 29 rays, and on that enumeration; none is certified
 or reviewed.
+
+The same case has a second route that avoids the sharper inequality.
+Colour greedily: go through the rays by decreasing <u, v>^2 and give a
+ray colour 1 unless an orthogonal ray already has it.  The only failure
+is a base without a chosen ray, and then every ray of that base has a
+neighbour outside it with a larger value.  So the sum over the bases of
+G(d1, d2, d3) is at least 1, where d_i is the number of neighbours of the
+i-th ray outside the base and G is the supremum of the probability of
+that event.  With upper bounds on G by branch and bound (doubles with
+outward margins, a hand-proved splitting of the sphere checked by Monte
+Carlo; `~/ks-results/agents/greedycert`), ten disjoint bases on 30 rays
+give at most 0.9979 for E' <= 44.  E' = 45 means ten pairwise joined
+bases, which the enumeration above excludes.
+
+For 11, 12, 13, 14 disjoint bases the greedy inequality asks for E' >=
+33, 34, 35, 36 with the uncertified constants.  As a constraint in the
+search it saves no time.
+
+Twelve and more
+---------------
+
+At threshold 1/2 orthogonal rays never both exceed it, so T bases must
+cover the sphere with T rotated copies of {max x_i <= 1/2}.  Numerically
+12 copies do not cover (2.8% is left) and 13 do (13 of the bases of
+Peres), so T >= 13 would follow from a proof, and no more than that.  A
+computer proof by brute force is out of reach: 5 copies are certified
+not to cover, 10 would take an estimated 10^24 nodes.

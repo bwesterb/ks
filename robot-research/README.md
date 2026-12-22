@@ -34,8 +34,10 @@ Results
 | A Kochen-Specker system has at least 10 bases | proved in Lean (`lean-ten-bases/`) | `writeup/ten-bases.md` |
 | A minimal Kochen-Specker graph on at most 30 vertices is 3-vertex-connected; a vertex with fixed colour 1 needs at least 23 vertices | done | `types/`, logs outside the repository |
 | A symmetric Kochen-Specker system contains one with an automorphism of prime order and few fixed rays | proved in Lean | `lean-symmetry/` |
-| A system with exactly 10 bases has 30 rays, disjoint bases and exactly 43 joined pairs of bases | done; that last case is running | `writeup/ten-bases.md`, `experiments/eleven-bases/` |
-| A Kochen-Specker system over Q has at least 22 rays, by residues mod 8 alone | done | `writeup/arithmetic.md` |
+| A Kochen-Specker system has at least 11 bases | done, computer-assisted, not in Lean | `writeup/ten-bases.md`, `experiments/eleven-bases/` |
+| No Kochen-Specker system with 27 vectors | **running**: 52 of 425,593,323 structures left, 506 candidates, all unembeddable | `data/order27/`, `writeup/` |
+| A system with at most 30 rays has at least 6 rays outside any rotated copy of Conway-Kochen | interim | `writeup/limits.md`, `experiments/local-minimality/` |
+| A Kochen-Specker system over Q has at least 25 rays, by residues mod 32 alone | done | `writeup/arithmetic.md` |
 | Arguments that use only the graph, or work over every field, cannot prove more than 20 | done | `writeup/limits.md` |
 | No system with at most 30 rays in 329,645 sets closed under cross products | done; evidence only | `writeup/limits.md` |
 
@@ -47,7 +49,7 @@ satisfies (a rotation of odd order fixes at most its axis; a rotation by
 What the experiments taught us
 ------------------------------
 
-`IDEAS.md` has the list of ideas with the measurements, in five rounds;
+`IDEAS.md` has the list of ideas with the measurements, in nine rounds;
 `writeup/limits.md` sums up the later ones.  In short, for the first
 round:
 
@@ -90,8 +92,10 @@ Layout
  * `lean-ten-bases/`, `lean-symmetry/` – Lean 4 proofs (Mathlib v4.34.0)
    of the inequality on bases and of the reduction of symmetries.
  * `experiments/` – the failed or minor ideas as diffs against
-   `search/ks.cpp`, with their analysis scripts.
- * `data/` – candidates of orders 25 and 26, new unembeddable graphs
+   `search/ks.cpp`, with their analysis scripts; also the faster solver
+   for the bulk (`bulk-solver/`, needs AVX-512), the independent checks
+   (`audit/`) and the search around known systems (`local-minimality/`).
+ * `data/` – candidates of orders 25, 26 and 27, new unembeddable graphs
    (`library/libE.txt`: 1655 with a z3 proof on exactly that graph;
    `library/libE_lazyonly.txt`: 144 from the oracle only, of which
    Singular confirms 139, see `libE_lazyonly.singular.res`), and the open

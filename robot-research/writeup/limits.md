@@ -13,7 +13,7 @@ well below that.
 |------------------|------------------------|-----|
 | uses the graph only (topology, cohomology, proof complexity) | 17 to 20 | non-colourable squarefree graphs exist from 17 vertices and look like the real systems |
 | works over every field | 20 | a 20-vertex graph embeds over C with the bilinear form |
-| arithmetic of rational coordinates | 17 mod 4, 22 mod 8; open beyond | see arithmetic.md |
+| arithmetic of rational coordinates | 17 mod 4, 22 mod 8, 24 mod 16, 25 or 26 mod 32 | see arithmetic.md |
 | random rotation and a colouring rule | 10 bases, about 16 rays | see ten-bases.md |
 
 So a proof that 31 is the minimum has to use the ordering of the reals.
@@ -135,4 +135,37 @@ Cost of the plain search
 
 Order 27: about 630 CPU-hours for the bulk (range 450 to 1300), plus
 the 3038 structures with at most 12 bases, which can take hours each.
-Order 28: 6000 to 13,000 CPU-hours.
+In practice the main pass took 47 hours on 18 processes, on a machine
+shared with other work.  Order 28: 6000 to 13,000 CPU-hours.
+
+A solver written for this problem (`../experiments/bulk-solver/`,
+unreviewed) is 4 to 6 times faster on random parts of orders 24 to 27
+and only 1.7 times on a slow sparse structure.  It would bring order 28
+to about 850 CPU-hours plus the sparse structures, 2000 or more in all;
+the sparse part is a guess.  The growth stays at about 16x per order, so
+29 and 30 remain out of reach.
+
+Near the known systems (`swap`)
+-------------------------------
+
+Interim, 22 December.  Let C be the system of Conway and Kochen.  A
+Kochen-Specker system with at most 30 rays, however it is rotated
+against C, has
+
+ * at least 6 rays that are not in C, and
+ * at least 4 rays that are orthogonal to at most one ray of C.
+
+For the system of Peres and at most 32 rays the second statement also
+holds.  Computed by SAT with exact geometry; it is evidence that 31 is a
+local minimum and says nothing about systems far from C.
+
+Approximate orthogonality (`tolerance`)
+---------------------------------------
+
+Count rays as orthogonal when |<u, v>| <= eps, and let b(eps) be the
+least size of an uncolourable set.  This is a lower bound for the size of
+a Kochen-Specker system, and equal to the minimum for small eps.  But n
+rays equally spaced on a suitable cone are uncolourable with n eps close
+to pi/sqrt 3, so a bound of 27 or 28 needs eps < 0.066, and there it
+costs more than the exact search.  Numerical; `../IDEAS.md`, eighth
+round.

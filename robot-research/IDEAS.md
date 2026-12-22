@@ -912,3 +912,39 @@ true minimum for all eps below some positive threshold.  Scripts in
    no 0/1 colouring, no count of vectors); Mermin, quant-ph/9912081, and
    Appleby and Cabello in the finite-precision debate after Meyer, Kent
    and Clifton argue by continuity without any finite set.
+
+Ninth round (22 December): neighbourhood of the known systems, gadgets
+----------------------------------------------------------------------
+
+Two agents, both still running when this was written; not reviewed.
+
+ * Local minimality (agent swap, ~/ks-results/agents/swap, NOTES.txt;
+   sources in `experiments/local-minimality/`).  C = Conway-Kochen 31,
+   U = C with all cross products of two of its rays (147 rays).  A ray
+   outside U is *wild*: it is orthogonal to at most one ray of C.  SAT
+   over the choice of rays, geometry of the wild rays learned lazily or
+   enumerated exactly up to signature.
+     - Any number of new rays: a system with at most 30 rays has at
+       least 4 wild rays (W = 0, 1, 2, 3 all refuted).
+     - A system with at most 30 rays has at least 6 rays outside C.
+       With exactly 6, all wild, also refuted; 6 with 4 or 5 wild open.
+     - C is the only system with at most 31 rays inside U.
+     - Peres 33 (U has 217 rays): a system with at most 32 rays has at
+       least 4 wild rays; 5 new rays, all wild, refuted.  Exactly 4 wild
+       is open in one of five cases.
+     - Validation: Conway-Kochen is found again after deleting 1 to 3 of
+       its rays, also when the deleted rays are wild for the rest.
+   This is about all rotations of C at once: a system may be placed in
+   any way relative to C.  It says nothing about systems far from C.
+ * The 8-vertex 01-gadget as a case split (agent unavoid,
+   ~/ks-results/agents/unavoid, NOTES.txt).  No speed-up so far.
+     - The gadget (two non-adjacent vertices that cannot both be 1) is in
+       all but 7 of about 1,600 candidates: missing in 0 of 31, 4 of 1067
+       (0 of 6 more) and 2 of 506 at orders 25, 26, 27, and in one graph
+       at order 23.  So it is not unavoidable, and the case without it
+       has to be run as well.
+     - Minimal gadgets up to 11 vertices: one on 8, none on 9 and 10, two
+       on 11 without the first.  One of those two is in all 7 graphs.
+     - Time on order-26 structures: the case without the gadget took 63 s
+       of the 392 s of the plain search on s.326; the whole split on
+       s.159 took over 152 s against 119 s.  Loaded machine, single runs.

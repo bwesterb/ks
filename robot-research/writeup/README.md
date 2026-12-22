@@ -16,6 +16,8 @@ statement; this file says what we have.
    Q(sqrt 2), and the bounds they give for rational systems.
  * [limits.md](limits.md): what arguments that do not enumerate cannot
    prove, and what the constructive searches found.
+ * [cells.md](cells.md): one cell per cusped piece and Euler's formula
+   gives at most 10 bases; free pieces cover with 84 to 92.
 
 Setting
 -------

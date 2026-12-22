@@ -972,3 +972,22 @@ Two agents, both finished; not reviewed.
        were not tried.  The case without the gadget takes 4 to 7% of the
        plain time, but nearly all completions contain the gadget, so the
        other case is as hard as before.
+ * One cell per piece and Euler's formula (agent fejes, 22 December;
+   ~/ks-results/agents/fejes, NOTES.txt; `writeup/cells.md`,
+   `experiments/free-pieces/`).  Gives at most 10 bases; nothing proved.
+     - At t = 1/2 a base leaves 8 cusped pieces of 0.19057 sr; T bases
+       need an average cell below 82.4, 74.9, 68.7, 63.4% of a piece for
+       T = 10, 11, 12, 13.
+     - Largest geodesic polygon in a piece (exact, Gauss-Bonnet; Monte
+       Carlo agrees): 76.9, 89.9, 94.3, 96.4% for 3, 6, 9, 12 sides.
+       With 6 sides on average: 73.4 pieces, T >= 10.
+     - Not valid as stated: a cell must follow its piece's concave side
+       where the piece covers alone, and with curved sides a cell with 3
+       neighbours can be the whole piece (hand argument).
+     - Free pieces (numerical, 400,000 grid points): 72, 76, 80, 84, 86,
+       88 leave 6.8, 4.2, 2.0, 0.48, 0.23, 0.03% uncovered; 92 cover the
+       grid, margin 0.02 degrees, not certified.  Ten whole bases leave
+       8%.  So single-piece arguments cannot give 12 bases; 11 has about
+       2% to spare, which the optimiser may not resolve.
+     - A 4,000-point grid is covered by 80 pieces: artefact, the spikes
+       pass between the points.

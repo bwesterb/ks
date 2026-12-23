@@ -65,16 +65,10 @@ Results
 
 The 37 candidates of order 25 (31 up to isomorphism, see
 `../data/order25/candidates.g6`) are all shown to be unembeddable by z3.
-**So there is no Kochen-Specker system with 25 vectors: a
-Kochen-Specker system has at least 26 vectors.**
+**So there is no Kochen-Specker system with 25 vectors.**
 
-Order 26 is not finished.  4799 of the 4800 parts are done (61.8 million
-structures in total, about 95 CPU-hours); they gave 1067 candidates
-(`../data/order26/candidates-partial.g6`), of which z3 shows 1066 to be
-unembeddable and Singular the last one
-(`../data/order26/last-candidate-certificate`).  The remaining part
-contains the structures with fewer than 12 bases and was still running
-after 13 hours.
+Orders 26 and 27 were finished later, also without a system, so the bound
+is now 28 (provisional): see `../writeup/README.md`.
 
 Caveats: this is a computer-assisted result that has not been certified.
 It relies on the correctness of this code, nauty, CaDiCaL (no proofs were

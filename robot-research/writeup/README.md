@@ -39,6 +39,10 @@ What is left (*candidates*) is tested for embeddability.
 Lower bound
 -----------
 
+**A Kochen-Specker system has at least 28 rays** (provisional: computer-
+assisted and uncertified).  The published bound is 25; the searches below
+exclude 25, 26 and 27.
+
 | order | structures | candidates | embeddable | status |
 |-------|-----------|------------|------------|--------|
 | up to 24 | counts equal those of Li and Ganesh for 17 to 24 | 0 | | reproduces the bound 25 |

@@ -122,7 +122,26 @@ need (104), about half comes from the shape of one piece (66 to about
 88) and half from the eight pieces of a base being rigidly joined.  The
 hexagon bound gets from 66 to 74.
 
-5. What is left
+5. Units between a piece and a base
+-----------------------------------
+
+Which part of a base carries the difference between 88 and 104?  The
+same optimiser was run on units made of some of the eight pieces of a
+base ([round 12](../notebook/12-units.md)).  Per cent left uncovered at
+equal numbers of pieces:
+
+| pieces | 80 | 88 | 96 | 104 |
+|--------|----|----|----|-----|
+| single pieces | 2.0 | 0.03 | | |
+| a piece and its opposite | 1.9 | 0.01 | 0 | 0 |
+| bow-ties: two pieces sharing a cusp | 7.4 | 3.9 | 1.0 | 0.02 |
+| whole bases | 8.0 | 3.7 | 2.8 | 0 |
+
+Opposite pieces add nothing.  Two pieces that meet tip to tip already
+behave like a whole base.  Units of four pieces gave no better covers
+than bow-ties, but the optimiser is one to two per cent off on them.
+
+6. What is left
 ---------------
 
  * Eleven bases from single pieces would need a local bound worth 81
@@ -132,7 +151,11 @@ hexagon bound gets from 66 to 74.
    with about 2% to spare.  That is not clearly easier than the search
    over ten bases (27 parameters, 8% to spare), which was estimated at
    10^16 to 10^24 cases.
- * Twelve and thirteen bases need the rigidity of a base.
+ * Twelve and thirteen bases need the rigidity of a base, but two
+   pieces sharing a cusp carry it: "44 bow-ties cannot cover" gives 12
+   bases and "48" gives 13, with 3.9% and 1.0% to spare.  A bow-tie
+   has three parameters.  Whether a local bound exists for it is open;
+   the objections of section 3 apply to it as well.
  * Not tried: the same statement for the caps.  A direction is missed by
    a base iff it lies in one of its six caps, so a cover is 6T convex
    caps of radius 45 degrees, tangent in sixes, with no point in more

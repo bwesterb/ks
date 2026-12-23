@@ -18,6 +18,7 @@ Still open
 | Order 28 by compute | bound 29; about 850 CPU-hours plus sparse structures that are not timed yet | [cost.md](writeup/cost.md) |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
+| Prove that 44 bow-ties (two pieces sharing a cusp) do not cover the sphere | at least 12 bases from a problem about one unit with three parameters; 48 would give 13 | [R12][r12] |
 | Use that nearly all pairs of bases are related in that covering problem | fewer parameters; suggested, not tried | [R6][r6] |
 | Symmetric systems on 30 rays, half-turns | no symmetric system below 31; about 400 core-hours | [symmetric.md](writeup/symmetric.md) |
 | Put the bound "at least 11 bases" in Lean | now rests on hand proofs and searches | [bases.md](writeup/bases.md) |
@@ -61,6 +62,7 @@ Number of bases
 | Covering at threshold 1/2 | 13 numerically, which is also the ceiling; proof by brute force infeasible | [R6][r6] |
 | Best possible colouring rules | no pure rule excludes 14 or more bases | [R4][r4] |
 | Cells and Euler's formula | nothing proved | [R10][r10], [cells.md](writeup/cells.md) |
+| Which part of a base makes it cover badly | two pieces sharing a cusp (a bow-tie) already behave like a whole base; opposite pieces add nothing; numerical | [R12][r12], [cells.md](writeup/cells.md) |
 
 Embeddability
 -------------
@@ -122,6 +124,7 @@ The notebook
 | [R9][r9] | 22 | neighbourhood of the known systems; gadgets |
 | [R10][r10] | 22 | near misses; cells |
 | [R11][r11] | 22 to 23 | review of the new solver; end of order 27 |
+| [R12][r12] | 22 to 23 | units between a piece and a base |
 
 New work: add a file for the round and a line in the tables above.
 
@@ -136,3 +139,4 @@ New work: add a file for the round and a line in the tables above.
 [r9]: notebook/09-known-systems-and-gadgets.md
 [r10]: notebook/10-near-misses.md
 [r11]: notebook/11-solver-review.md
+[r12]: notebook/12-units.md

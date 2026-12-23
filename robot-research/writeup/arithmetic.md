@@ -1,6 +1,8 @@
 Colourings from arithmetic
 ==========================
 
+[write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
+
 Hand proofs by subagents, checked by computation as stated; not reviewed.
 Closest earlier work found: Ben-Zvi, Ma and Reyes (arXiv:1509.03618);
 Cortez, Morales and Reyes (arXiv:2211.13216).  No proper literature
@@ -139,5 +141,5 @@ eps.  It is not a practical route:
    more than 2,400 or 5,400 points where mod 16 had 448 classes.
  * By enumeration the cone family is optimal up to 12 rays (numerical).
 
-Details in `../IDEAS.md` (eighth round), scripts in
+Details: [round 8](../notebook/08-tolerance.md), scripts in
 `../experiments/tolerance/`.

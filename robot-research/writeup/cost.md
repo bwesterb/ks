@@ -1,0 +1,90 @@
+Cost of the search, and what does not lower it
+==============================================
+
+[write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
+
+The number of structures and the time per structure both grow, and
+nothing tried here changes the growth; the best gain is a constant
+factor of about 5.
+
+Measured and projected
+----------------------
+
+CPU time per order.  Measured for 22 and 23 on an idle machine; the rest
+from run logs or, where marked, estimates.
+
+| order | structures | old program (`../search/`) | new solver (`../experiments/bulk-solver/`) |
+|-------|-----------|-------------|------------|
+| 22 | 76,192 | 17 s | 4 s |
+| 23 | 347,189 | 112 s | 22 s |
+| 24 | 1,748,733 | 20 to 30 min | 5 to 8 min (estimate) |
+| 25 | 9,897,405 | 4 h | 1 h (estimate) |
+| 26 | 61,790,826 | 100 h and at least 30 h for the sparse structures | |
+| 27 | 425,593,323 | at most 840 h, and about 560 h for the 83 hardest structures | |
+| 28 | | 6000 to 13,000 h (projected) | 850 h (projected) and the sparse structures |
+| 29 | | | 15,000 h (extrapolated), same |
+| 30 | | | 250,000 h (extrapolated, uncertain by a factor of 2 to 5), same |
+
+The hours of order 27 are running time times number of processes, on a
+machine shared with other work.  The factor in structures itself rises:
+4.6, 5.0, 5.7, 6.2, 6.9 from order 22 to 27.
+
+The new solver is 4 to 6 times faster on random parts of orders 24 to
+27.  On sparse structures the gain varies: 1.7 times on one, 7 to 18
+times on three of the slowest of order 27, where the old program took 28
+to 31 hours on a busier machine.  The growth is about 16x per order
+against 18x, which is within the sampling error.  The sparse structures
+of order 28 are not timed yet: of the 49 with 10 or 11 bases, 47 take
+more than 6 seconds and hardly any was run to the end.
+
+Changes to the enumeration
+--------------------------
+
+The number of structures grows about 6x per order and the CPU time 10 to
+20x.  Eleven changes to the enumeration were measured on orders 20 to 24
+and none changes that: enumerating cores; pruning partial structures by
+the library (7 to 20% saved); vertex-criticality; obstruction clauses up
+front; pendant edges in the skeleton; degree splits; parity labels;
+sign variables in the SAT problem; pruning bare structures by signs or
+by the linear program; lines instead of triangles; embeddability first.
+Whatever prunes, prunes the structures with many bases, which are cheap.
+The structures with few bases cost a third of the time, have real
+non-colourable completions from order 27 on, and are a colouring problem
+that embeddability tools do not see.  The inequality of [bases.md](bases.md) is
+the only thing found that acts on them, and only on the sparsest.
+
+Signs on partial graphs
+-----------------------
+
+The sign test ([embeddability.md](embeddability.md)) was put inside the SAT solver.
+
+ * On structures with 14 or 15 bases the bases alone are refuted; with
+   10 or 11 bases a refutation needs 3 to 6 further edges; with 8
+   disjoint triangles 8 to 17.
+ * 1180 minimal sign-unsatisfiable subgraphs are 128 graphs up to
+   isomorphism; two on 10 vertices make up half, ten make up 82%
+   (`../experiments/sign-patterns/`).
+ * Matching the first five to ten on partial assignments prunes as much
+   as the sign test itself: 1.7, 2.3, 2.8, 3.2 times fewer backtracks at
+   orders 23 to 26 on structures with many bases, 1.1 to 1.5 in time.
+   Sparse structures gain at most 1.2.
+ * The 128 patterns replace the library of Li and Ganesh as final filter
+   at order 22 and on part of order 24.  Only the first ten have a z3
+   proof.
+
+Sparse structures
+-----------------
+
+Structures with few bases are few, but each is expensive; they decide
+when an order finishes.  Tried on them
+([round 6](../notebook/06-number-of-bases.md)):
+
+ * The greedy inequality of [bases.md](bases.md) as a constraint: fewer
+   solutions, no gain in time.
+ * Building the joins base by base with embeddability tests: at least 100
+   times slower.
+ * More symmetry breaking: nothing left to break.  Numbering the rays in
+   many bases first gives 1.3 to 4 times, irregularly.
+ * Cube-and-conquer: about 1.6 times above a minute, a loss below 10 s.
+ * Splitting on the 8-vertex gadget: slower
+   ([round 9](../notebook/09-known-systems-and-gadgets.md)).

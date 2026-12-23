@@ -1,6 +1,8 @@
 Three tests for unembeddability
 ===============================
 
+[write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
+
 A graph is embeddable if its vertices can be given pairwise non-parallel
 vectors in R^3 with adjacent vertices orthogonal.  If a non-colourable
 graph on n vertices has a realisation with parallel vectors, identifying

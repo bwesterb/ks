@@ -1,7 +1,7 @@
 Lean proof of the ten-bases inequality
 ======================================
 
-A Lean 4 / Mathlib formalisation of `../writeup/ten-bases.md`, written by
+A Lean 4 / Mathlib formalisation of [../writeup/bases.md](../writeup/bases.md), written by
 an AI model.  Read `TenBases/Statement.lean` (definitions and statements
 only); everything else is proof.
 

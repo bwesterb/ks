@@ -1,6 +1,8 @@
 One cell per piece: what Euler's formula can give
 =================================================
 
+[write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
+
 Notes by Claude, 22 December 2026, on a suggestion to combine the
 covering picture with an Euler-formula argument in the style of Fejes
 Tóth.  Section 2 is exact; section 4 is numerical only; section 3 is a
@@ -12,7 +14,7 @@ Raw work: `~/ks-results/agents/fejes` (NOTES.txt); programs in
 -----------------
 
 Colour 1 the rays within 45 degrees of a direction u (threshold t = 1/2
-in [ten-bases.md](ten-bases.md)).  A base fails for u in the sphere minus
+in [bases.md](bases.md)).  A base fails for u in the sphere minus
 its six caps of radius 45 degrees: eight congruent cusped triangles
 (*pieces*), each with three sides that curve inwards and three cusps.  A
 Kochen-Specker system with T bases has 8T pieces that cover the sphere.

@@ -1,0 +1,24 @@
+Experiments
+===========
+
+Code behind the ideas in [../IDEAS.md](../IDEAS.md).  The `.diff` files
+are against `../search/ks.cpp`.  Written by subagents unless noted.
+Several scripts expect files that are not in the repository and will not
+run elsewhere as they are.
+
+| what | contents | notes |
+|------|----------|-------|
+| `bulk-solver/` | the new solver, 4 to 6 times faster (`kbH.cpp`, `mini.h`, `trie.h`); needs AVX-512; reviewed by a second agent | [cost](../writeup/cost.md), [round 7](../notebook/07-reassessment.md), [round 11](../notebook/11-solver-review.md) |
+| `audit/` | independent programs that check the search: enumerator, stage 2, sign test, algebra | [lower-bound](../writeup/lower-bound.md#audit-of-the-search-program) |
+| `bases-constraint.diff`, `ten-bases-cert.py` | the constraint on ten bases in the search, and its certified constants | [bases](../writeup/bases.md) |
+| `eleven-bases/` | the sharper inequality: constants, enclosures, validation | [bases](../writeup/bases.md) |
+| `free-pieces/` | programs for the cells page, by another session | [cells](../writeup/cells.md) |
+| `local-minimality/` | search around the systems of Conway-Kochen and Peres | [constructive](../writeup/constructive.md) |
+| `tolerance/` | approximate orthogonality (`eps.py`, `cone.py`, `crit.cpp`); main session | [round 8](../notebook/08-tolerance.md) |
+| `sign-patterns/` | sign test as patterns inside the solver (`ksp.cpp`), the 128 patterns and the ten most frequent | [cost](../writeup/cost.md) |
+| `graph-B-hermitian.py` | the 20-vertex graph B has no Hermitian embedding | [limits](../writeup/limits.md) |
+| `mod8-notes.txt` | the arithmetic bound mod 8 | [arithmetic](../writeup/arithmetic.md) |
+| `census-prune-cores.diff`, `an.py`, `xt.py`, `defi.py`, `cores.txt`, `prune-patterns-top25.txt` | census of the search, cores, pruning partial structures | [round 1](../notebook/01-ideas-and-census.md) |
+| `criticality.diff`, `criticality-check.py` | vertex-critical graphs only | [round 1](../notebook/01-ideas-and-census.md) |
+| `lemma.py` | counting argument against sparse structures | [round 1](../notebook/01-ideas-and-census.md) |
+| `sparse-cubes.diff`, `richer-skeleton.diff`, `eager-obstructions.diff` | splitting sparse structures, pendant edges first, obstruction clauses up front | [round 1](../notebook/01-ideas-and-census.md) |

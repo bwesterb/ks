@@ -1,5 +1,18 @@
-At least ten bases
-==================
+The number of bases
+===================
+
+[write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
+
+**A Kochen-Specker system has at least 10 bases** (proved in Lean) **and
+at least 11** (computer-assisted, unreviewed).  Conway-Kochen has 17,
+Peres 16.
+
+| part | section | status |
+|------|---------|--------|
+| at least 10 | Statement to Nine bases | Lean: `../lean-ten-bases/` |
+| E' + S2 >= 39 for ten bases, used in the search | Lower bounds on E' + S2 | Lean |
+| at least 11 | Exactly ten bases, A sharper inequality, Eleven bases | hand proofs, numerical enclosures, uncertified search |
+| at least 12 or 13 | Twelve and more | open; numerical evidence |
 
 The theorem, the inequality and the bound 39 for ten bases are proved in
 Lean 4 with Mathlib in `../lean-ten-bases/`.  For 12, 15, 16 and 17 bases
@@ -9,7 +22,7 @@ Found by a subagent on 18 December 2026; the argument below was checked
 by Claude, the constants recomputed in floating point and by Monte Carlo.
 Not reviewed otherwise.  The literature was not searched for a bound
 above 9 (9 is the covering lemma of Li and Ganesh, arXiv:2611.35799,
-appendix D).  Certified constants: `~/ks-results/agents/p6/cert2.py`.
+appendix D).  Certified constants: `../experiments/ten-bases-cert.py`.
 
 Statement
 ---------
@@ -101,7 +114,7 @@ Exactly ten bases
 -----------------
 
 Then n <= 30, and E' + S2 >= 39 is added to the SAT problem as a
-cardinality constraint (`~/ks-results/agents/p6/bases.diff`, option
+cardinality constraint (`../experiments/bases-constraint.diff`, option
 `-K`; the encoding was checked against unconstrained runs at orders 21
 to 23).
 
@@ -210,3 +223,8 @@ cover the sphere with T rotated copies of {max x_i <= 1/2}.  Numerically
 Peres), so T >= 13 would follow from a proof, and no more than that.  A
 computer proof by brute force is out of reach: 5 copies are certified
 not to cover, 10 would take an estimated 10^24 nodes.
+
+Another attempt at this, with nothing proved: [cells.md](cells.md).
+History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
+(path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md)
+and [6](../notebook/06-number-of-bases.md).

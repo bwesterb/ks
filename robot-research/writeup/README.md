@@ -1,7 +1,7 @@
-Write-up: state on 22 December 2026
+Write-up: state on 23 December 2026
 ===================================
 
-Notes by Claude (an AI model) on five days of work.  Everything here is
+Notes by Claude (an AI model) on six days of work.  Everything here is
 computer-assisted and uncertified: no SAT proofs were logged for the
 searches, and most code outside `../search/` was written by subagents and
 has not been reviewed.  Hand proofs are marked as such and have not been
@@ -44,7 +44,7 @@ Lower bound
 | up to 24 | counts equal those of Li and Ganesh for 17 to 24 | 0 | | reproduces the bound 25 |
 | 25 | 9,897,405 | 37 (31 up to isomorphism) | 0 | complete |
 | 26 | 61,790,826 | 1067 | 0 | complete; 19 structures use the inequality of ten-bases.md, proved in Lean |
-| 27 | 425,593,323 | 506 so far | 0 | **not complete**: 52 structures left |
+| 27 | 425,593,323 | 524 | 0 | complete; no independent count; two structures by the new solver only |
 
 **Order 25: no Kochen-Specker system with 25 rays**, so at least 26
 (uncertified, as everything in this write-up).
@@ -76,15 +76,22 @@ proved in Lean in `../lean-ten-bases/`.  What is not checked there is
 that the search program encodes that constraint correctly; this was
 tested against unconstrained runs at orders 21 to 23.
 
-**Order 27: running, no bound claimed yet.**  Of 24,000 parts 23,998
-finished, with 506 candidates (`../data/order27/`).  The sign test
-refutes 505; the other one passes it and is refuted by z3 and by Singular
-(no embedding even over C).  The two parts that hit the limit of 4 hours,
-0 and 840, hold 21,476 structures, which are redone one by one: 21,424
-done on 22 December at 01:40, without a candidate.  Most of the other 52
-have 11 bases and take hours each.  What remains for "at least 28" is
-those 52.  The number of structures was not confirmed by an independent
-count, as it was at orders 25 and 26.
+**Order 27: no Kochen-Specker system with 27 rays, so at least 28.**  Of
+24,000 parts 23,998 finished, with 506 candidates.  The other two, 0 and
+840, hit the limit of 4 hours; their 21,476 structures were solved one by
+one and gave 18 more candidates.  Of the 524 candidates
+(`../data/order27/`) the sign test refutes 523; the other one passes it
+and is refuted by z3 and by Singular (no embedding even over C).
+
+Different from orders 25 and 26:
+ * The number of structures was not confirmed by an independent count.
+ * Two structures, 0.18580 and 0.18582 (part.index), are settled by the
+   new solver (`../experiments/bulk-solver/`) only; the program used for
+   all others was still running on them when this was written.  Three
+   structures were finished by both programs, with the same outcome.
+ * Most candidates have a single exact refutation.
+ * Structures with 10 to 17 bases carry the constraint from the
+   inequality of ten-bases.md, proved in Lean.
 
 **Audit.**  A separate agent looked for a bug that wrongly excludes a
 case at orders 25 and 26 and found none.  It checked the library against
@@ -93,7 +100,8 @@ refuted 5912 of its graphs with two implementations of the sign test and
 the other 1345 by Singular or z3, compared complete solution sets with a
 separate generator at orders 10 to 15, and confirmed the two structure
 counts with its own enumerator (`../experiments/audit/`).  A rerun of
-order 25 is under way.
+order 25 with the larger library of order 27 found no candidate; each of
+the 31 graphs of the first run contains a graph of that library.
 
 Symmetric systems
 -----------------
@@ -172,10 +180,11 @@ the only thing found that acts on them, and only on the sparsest.
 Putting the sign test inside the solver gives 1.3 to 1.5x and does not
 change the growth either (limits.md).
 
-Order 28 is projected at 6000 to 13,000 CPU-hours, or 2000 and more with
-a new unreviewed solver (limits.md).
-Extrapolated, the full search costs on the order of 10^6 to 10^7
-CPU-hours to reach order 30.
+Order 28 is projected at 6000 to 13,000 CPU-hours with that program and
+at about 850 plus the sparse structures with the new solver (limits.md).
+At 16 to 18x per order, order 29 would take about 15,000 and order 30
+about 250,000 CPU-hours with the new solver, sparse structures not
+included; order 30 could be off by a factor of 2 to 5.
 
 What rests on what
 ------------------

@@ -139,6 +139,7 @@ struct Mini {
         ws[p[1]].push_back({c, p[2]}); ws[p[2]].push_back({c, p[1]});
     }
     int store(const std::vector<int>& c) {
+        if (ar.size() + c.size() + 1 > (size_t)INT32_MAX || c.size() > INT16_MAX) { fprintf(stderr, "mini: clause arena full\n"); abort(); }   // offsets are int
         int r = ar.size(); ar.push_back(c.size()); ar.insert(ar.end(), c.begin(), c.end()); return r;
     }
     // add a clause (internal literals) at level 0, before solving

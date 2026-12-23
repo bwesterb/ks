@@ -35,7 +35,7 @@ Results
 | A minimal Kochen-Specker graph on at most 30 vertices is 3-vertex-connected; a vertex with fixed colour 1 needs at least 23 vertices | done | `types/`, logs outside the repository |
 | A symmetric Kochen-Specker system contains one with an automorphism of prime order and few fixed rays | proved in Lean | `lean-symmetry/` |
 | A Kochen-Specker system has at least 11 bases | done, computer-assisted, not in Lean | `writeup/ten-bases.md`, `experiments/eleven-bases/` |
-| No Kochen-Specker system with 27 vectors | **running**: 52 of 425,593,323 structures left, 506 candidates, all unembeddable | `data/order27/`, `writeup/` |
+| No Kochen-Specker system with 27 vectors | done (425,593,323 structures, 524 candidates, all unembeddable); no independent count, two structures by the new solver only | `data/order27/`, `writeup/` |
 | A system with at most 30 rays has at least 7 rays outside any rotated copy of Conway-Kochen | done, unreviewed | `writeup/limits.md`, `experiments/local-minimality/` |
 | A Kochen-Specker system over Q has at least 25 rays, by residues mod 32 alone | done | `writeup/arithmetic.md` |
 | Arguments that use only the graph, or work over every field, cannot prove more than 20 | done | `writeup/limits.md` |

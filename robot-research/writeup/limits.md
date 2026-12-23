@@ -5,7 +5,7 @@ Notes from 19 December.  Uncertified; hand proofs unchecked unless a
 Lean proof is named.  Directories `~/ks-results/agents/<name>` are
 outside the repository.
 
-The lower bound from the search is 27.  Four kinds of argument that do
+The lower bound from the search is 28.  Four kinds of argument that do
 not enumerate were pushed until they stopped, and each has a ceiling
 well below that.
 
@@ -139,11 +139,14 @@ In practice the main pass took 47 hours on 18 processes, on a machine
 shared with other work.  Order 28: 6000 to 13,000 CPU-hours.
 
 A solver written for this problem (`../experiments/bulk-solver/`,
-unreviewed) is 4 to 6 times faster on random parts of orders 24 to 27
-and only 1.7 times on a slow sparse structure.  It would bring order 28
-to about 850 CPU-hours plus the sparse structures, 2000 or more in all;
-the sparse part is a guess.  The growth stays at about 16x per order, so
-29 and 30 remain out of reach.
+reviewed by a second agent, which found no soundness bug) is 4 to 6
+times faster on random parts of orders 24 to 27: all of order 23 takes
+22 s instead of 112.  On sparse structures it varies: 1.7 times on one, 7
+to 18 times on three of the slowest of order 27, where the old program
+took 28 to 31 hours on a busier machine.  It would bring order 28 to
+about 850 CPU-hours plus the sparse structures, which are not timed yet.
+The growth stays at about 16x per order: about 15,000 CPU-hours at order
+29 and 250,000 at order 30, the last uncertain by a factor of 2 to 5.
 
 Near the known systems (`swap`)
 -------------------------------

@@ -659,11 +659,12 @@ int main(int argc, char** argv) {
         else if (a == "-R") mini.restartInt = atol(argv[++i]);
         else if (a == "-D") mini.decay = atof(argv[++i]);
         else if (a == "-d") dumpStruct = 1;
-        else if (a == "-c") conflictLimit = atol(argv[++i]);
+        else if (a == "-c") { fprintf(stderr, "-c is not supported here (use -M, or a time limit)\n"); return 1; }
         else if (a == "-f") structFile = argv[++i];
         else { fprintf(stderr, "unknown option %s\n", a.c_str()); return 1; }
     }
     unsigned long long w0=__rdtsc(); timespec c0,c1; clock_gettime(CLOCK_MONOTONIC,&c0);
+    if (genPrune && !partK) { fprintf(stderr, "-G needs -Q\n"); return 1; }
     if (partK) {
         trieX.extraOnly = true;
         std::vector<int> top;
@@ -671,6 +672,7 @@ int main(int argc, char** argv) {
         else { top = {0,18,17,3,33,1,4,19,47,91,86,21,5,20,45,52,14,59,67,63,23,53,16}; if (partK < 23) top.resize(partK); }
         for (int k = 0; k < partK - 23; k++) if (std::find(top.begin(), top.end(), k) == top.end()) top.push_back(k);
         for (size_t k = 0; k < top.size(); k++) {
+            if (top[k] < 0 || top[k] >= (int)lib.size()) { fprintf(stderr, "-Q: pattern %d is not in the library\n", top[k]); return 1; }
             const Pattern& p = lib[top[k]]; std::vector<uint32_t> a(p.nv, 0);
             for (auto& e : p.edges) { a[e.first] |= 1u << e.second; a[e.second] |= 1u << e.first; }
             trie.addPattern(a); trieX.addPattern(a); patIdx.push_back(top[k]);

@@ -127,7 +127,7 @@ hexagon bound gets from 66 to 74.
 
 Which part of a base carries the difference between 88 and 104?  The
 same optimiser was run on units made of some of the eight pieces of a
-base ([round 12](../notebook/12-units.md)).  Per cent left uncovered at
+base ([round 13](../notebook/13-units.md)).  Per cent left uncovered at
 equal numbers of pieces:
 
 | pieces | 80 | 88 | 96 | 104 |

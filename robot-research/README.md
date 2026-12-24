@@ -31,7 +31,7 @@ uncertified; *evidence* = not exhaustive.
 | Orders up to 24 give no candidate; structure counts agree with Li and Ganesh for 17 to 24 | computed | [search](search/README.md) | `search/` |
 | No system with 25 rays (9,897,405 structures, 37 candidates) | computed | [lower-bound](writeup/lower-bound.md) | `data/order25/` |
 | No system with 26 rays (61,790,826 structures, 1067 candidates) | computed; uses the Lean bound on bases | [lower-bound](writeup/lower-bound.md) | `data/order26/` |
-| No system with 27 rays (425,593,323 structures, 524 candidates) | computed; no independent count, two structures by the new solver only | [lower-bound](writeup/lower-bound.md) | `data/order27/`, `experiments/bulk-solver/` |
+| No system with 27 rays (425,593,323 structures, 524 candidates) | computed; no independent count | [lower-bound](writeup/lower-bound.md) | `data/order27/`, `experiments/bulk-solver/` |
 | **Number of bases** (orthogonal triples) | | | |
 | At least 10 | Lean | [bases](writeup/bases.md) | `lean-ten-bases/` |
 | At least 11 | computed, with hand proofs | [bases](writeup/bases.md) | `experiments/eleven-bases/` |

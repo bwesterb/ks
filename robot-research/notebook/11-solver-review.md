@@ -1,7 +1,10 @@
 Eleventh round (22 to 23 December): review of the new solver, end of order 27
 =============================================================================
 
-[index](../IDEAS.md) | [previous](10-near-misses.md)
+[index](../IDEAS.md) | [previous](10-near-misses.md) | [next](12-order-28-timing.md)
+
+> Changed since: the old program also finished 0.18580 and 0.18582 on 23
+> December, after about 32 and 30 hours, both without candidates.
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

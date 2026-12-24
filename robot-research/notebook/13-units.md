@@ -1,7 +1,7 @@
-Twelfth round (22 to 23 December): units between a piece and a base
-===================================================================
+Thirteenth round (22 to 23 December): units between a piece and a base
+======================================================================
 
-[index](../IDEAS.md) | [previous](11-solver-review.md)
+[index](../IDEAS.md) | [previous](12-order-28-timing.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

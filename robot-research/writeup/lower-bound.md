@@ -12,7 +12,7 @@ bound is 25.  Program and method: [../search/](../search/README.md).
 | up to 24 | counts equal those of Li and Ganesh for 17 to 24 | 0 | | reproduces the bound 25 |
 | 25 | 9,897,405 | 37 (31 up to isomorphism) | 0 | complete |
 | 26 | 61,790,826 | 1067 | 0 | complete; 19 structures use the inequality of [bases.md](bases.md), proved in Lean |
-| 27 | 425,593,323 | 524 | 0 | complete; no independent count; two structures by the new solver only |
+| 27 | 425,593,323 | 524 | 0 | complete; no independent count |
 
 Order 25
 --------
@@ -62,10 +62,9 @@ and is refuted by z3 and by Singular (no embedding even over C).
 Different from orders 25 and 26:
 
  * The number of structures was not confirmed by an independent count.
- * Two structures, 0.18580 and 0.18582 (part.index), are settled by the
-   new solver (`../experiments/bulk-solver/`) only; the program used for
-   all others was still running on them when this was written.  Three
-   structures were finished by both programs, with the same outcome.
+ * The last five structures were also run with the new solver
+   (`../experiments/bulk-solver/`).  Both programs finished all five, with
+   the same outcome.
  * Most candidates have a single exact refutation.
  * Structures with 10 to 17 bases carry the constraint from the
    inequality of [bases.md](bases.md), proved in Lean.
@@ -86,8 +85,8 @@ the 31 graphs of the first run contains a graph of that library.
 Review of the new solver
 ------------------------
 
-The two structures of order 27 settled by the new solver alone, and any
-run of order 28, rest on `../experiments/bulk-solver/`.  A second agent
+No bound rests on the new solver (`../experiments/bulk-solver/`) alone;
+a run of order 28 would.  A second agent
 looked for a bug in it that loses solutions and found none: order 24
 agrees with the old program part by part, about 746,000 models agree with
 CaDiCaL when the library is small or absent, 327 known candidate classes

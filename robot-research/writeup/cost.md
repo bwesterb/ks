@@ -21,7 +21,7 @@ from run logs or, where marked, estimates.
 | 25 | 9,897,405 | 4 h | 1 h (estimate) |
 | 26 | 61,790,826 | 100 h and at least 30 h for the sparse structures | |
 | 27 | 425,593,323 | at most 840 h, and about 560 h for the 83 hardest structures | |
-| 28 | | 6000 to 13,000 h (projected) | 850 h (projected) and the sparse structures |
+| 28 | | 6000 to 13,000 h (projected) | 850 h (projected) and at least 1150 h for the sparse structures |
 | 29 | | | 15,000 h (extrapolated), same |
 | 30 | | | 250,000 h (extrapolated, uncertain by a factor of 2 to 5), same |
 
@@ -33,9 +33,14 @@ The new solver is 4 to 6 times faster on random parts of orders 24 to
 27.  On sparse structures the gain varies: 1.7 times on one, 7 to 18
 times on three of the slowest of order 27, where the old program took 28
 to 31 hours on a busier machine.  The growth is about 16x per order
-against 18x, which is within the sampling error.  The sparse structures
-of order 28 are not timed yet: of the 49 with 10 or 11 bases, 47 take
-more than 6 seconds and hardly any was run to the end.
+against 18x, which is within the sampling error.  
+The sparse structures of order 28 were sampled
+([notebook](../notebook/12-order-28-timing.md)): at least 32, 180 and 940
+CPU-hours for those with 11, 12 and 13 bases.  Many hit the time limit,
+so these are lower bounds.  Order 28 thus takes at least about 2000
+CPU-hours, perhaps one to two weeks on this machine (12 cores, 24
+threads), and was not run.  The figures for orders 29 and 30 leave out
+the sparse structures and are too low.
 
 Changes to the enumeration
 --------------------------

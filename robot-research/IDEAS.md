@@ -2,7 +2,7 @@ Ideas: what was tried, and what came of it
 ==========================================
 
 Every idea by subject, with its outcome as of 23 December 2026.  The
-last column says where the measurements are: R1 to R11 are the rounds of
+last column says where the measurements are: R1 to R12 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 
@@ -15,7 +15,7 @@ Still open
 
 | what | why it matters | notes |
 |------|----------------|-------|
-| Order 28 by compute | bound 29; about 850 CPU-hours plus sparse structures that are not timed yet | [cost.md](writeup/cost.md) |
+| Order 28 by compute | bound 29; at least 2000 CPU-hours, one to two weeks on this machine; not pursued for now | [cost.md](writeup/cost.md) |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
 | Use that nearly all pairs of bases are related in that covering problem | fewer parameters; suggested, not tried | [R6][r6] |
@@ -122,6 +122,7 @@ The notebook
 | [R9][r9] | 22 | neighbourhood of the known systems; gadgets |
 | [R10][r10] | 22 | near misses; cells |
 | [R11][r11] | 22 to 23 | review of the new solver; end of order 27 |
+| [R12][r12] | 23 | order 28: timing the sparse structures |
 
 New work: add a file for the round and a line in the tables above.
 
@@ -136,3 +137,4 @@ New work: add a file for the round and a line in the tables above.
 [r9]: notebook/09-known-systems-and-gadgets.md
 [r10]: notebook/10-near-misses.md
 [r11]: notebook/11-solver-review.md
+[r12]: notebook/12-order-28-timing.md

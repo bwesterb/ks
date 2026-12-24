@@ -2,7 +2,7 @@ Ideas: what was tried, and what came of it
 ==========================================
 
 Every idea by subject, with its outcome as of 23 December 2026.  The
-last column says where the measurements are: R1 to R12 are the rounds of
+last column says where the measurements are: R1 to R13 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 

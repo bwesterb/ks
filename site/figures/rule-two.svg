@@ -1,0 +1,8 @@
+<svg viewBox="0 0 260 260" role="img" aria-label="Two perpendicular directions, both orange: not allowed">
+<circle cx="130.0" cy="130.0" r="112" fill="var(--ball)" stroke="var(--axis)" stroke-width="1.2"/>
+<path d="M130.0 130.0L47.0 107.5" fill="none" stroke="var(--bad)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130.0 130.0L201.2 140.6" fill="none" stroke="var(--bad)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130.0" cy="130.0" r="4" fill="var(--ink)" stroke="none" stroke-width="0"/>
+<circle cx="47.0" cy="107.5" r="13" fill="var(--one)" stroke="var(--ink)" stroke-width="2"/>
+<circle cx="201.2" cy="140.6" r="13" fill="var(--one)" stroke="var(--ink)" stroke-width="2"/>
+</svg>

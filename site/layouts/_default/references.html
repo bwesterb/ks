@@ -1,6 +1,7 @@
 {{ define "main" }}
-<div id="home">
-    <ul>
+<div class="wrap">
+    <h1>References</h1>
+    <ul class="refs">
         {{ range $id, $ref := hugo.Data.references }}
             <li id="{{ $id }}"><em>{{ $ref.title }}</em>
                 by {{ $ref.authors }}

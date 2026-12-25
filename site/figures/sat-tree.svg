@@ -1,0 +1,23 @@
+<svg viewBox="0 0 560 300" role="img" aria-label="A tree of decisions of which most branches are cut off">
+<path d="M300.0 26.0L170.0 88.0" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.0 88.0L95.7 150.0" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86.7 141.0L104.7 159.0" fill="none" stroke="var(--bad)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86.7 159.0L104.7 141.0" fill="none" stroke="var(--bad)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.0 88.0L244.3 150.0" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M244.3 150.0L201.8 212.0" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192.8 203.0L210.8 221.0" fill="none" stroke="var(--bad)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192.8 221.0L210.8 203.0" fill="none" stroke="var(--bad)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M244.3 150.0L286.7 212.0" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286.7 212.0L262.5 274.0" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="262.5" cy="274.0" r="9" fill="var(--blue)" stroke="var(--paper)" stroke-width="2"/>
+<path d="M286.7 212.0L311.0 274.0" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302.0 265.0L320.0 283.0" fill="none" stroke="var(--bad)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302.0 283.0L320.0 265.0" fill="none" stroke="var(--bad)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="286.7" cy="212.0" r="9" fill="var(--blue)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="244.3" cy="150.0" r="9" fill="var(--blue)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="170.0" cy="88.0" r="9" fill="var(--blue)" stroke="var(--paper)" stroke-width="2"/>
+<path d="M300.0 26.0L430.0 88.0" fill="none" stroke="var(--axis)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M430.0 88.0L335.0 238.0L525.0 238.0Z" fill="var(--pale)" stroke="var(--axis)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="430.0" cy="88.0" r="9" fill="var(--paper)" stroke="var(--axis)" stroke-width="2"/>
+<circle cx="300.0" cy="26.0" r="9" fill="var(--blue)" stroke="var(--paper)" stroke-width="2"/>
+</svg>

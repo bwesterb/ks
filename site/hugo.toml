@@ -6,6 +6,9 @@ title = "kochen-specker.info"
 # (also matches the original Jekyll URLs).
 uglyURLs = true
 
+# Keep the capital in /smallGraphs/: those addresses are cited in the paper.
+disablePathToLower = true
+
 # The site defines no taxonomies; disable the default tags/categories so Hugo
 # does not warn about missing taxonomy templates.
 disableKinds = ['taxonomy', 'term']

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 150 150" role="img" aria-label="A graph on 12 vertices">
+<path d="M136.0 97.2L131.2 126.2L112.1 115.8Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106.6 35.4L84.0 44.0L69.3 23.8Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M21.6 113.4L14.0 86.1L45.0 96.3Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M33.5 27.5L49.6 45.2L69.3 23.8Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M131.2 126.2L71.9 110.9" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136.0 97.2L106.6 35.4" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71.9 110.9L21.6 113.4" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M14.0 86.1L33.5 27.5" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71.9 110.9L49.6 45.2" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112.1 115.8L45.0 96.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84.0 44.0L45.0 96.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="136.0" cy="97.2" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="131.2" cy="126.2" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="71.9" cy="110.9" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="106.6" cy="35.4" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="112.1" cy="115.8" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="21.6" cy="113.4" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="14.0" cy="86.1" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="33.5" cy="27.5" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="49.6" cy="45.2" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="84.0" cy="44.0" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="69.3" cy="23.8" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="45.0" cy="96.3" r="5" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+</svg>

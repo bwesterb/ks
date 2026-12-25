@@ -1,9 +1,40 @@
 ---
-title: Candidates
+title: What survived each search
+description: The uncolourable graphs with 17 to 27 vertices that the searches for a small Kochen-Specker system came across, and why none of them is one.
 ---
+<div class="text">
+<p class="lead">A smaller Kochen–Specker system would have shown up in one of these searches as an uncolourable graph that can be drawn on the sphere. Uncolourable graphs did turn up. None of them can be drawn.</p>
+<p>The word <em>candidate</em> has been used for two different things.</p>
+</div>
 
-<p>This is the start of the list of all non 010-colorable squarefree
-graphs of minimal vertex degree 3 ordered by vertex count.
-If there is a Kochen-Specker system on 20 graphs,
-then there will be an embeddable graphs in this list.
-At the moment, all graphs in this list are unembeddable.</p>
+<h2>Up to 21 vertices: all uncolourable graphs</h2>
+<div class="text">
+<p>For the bound of 22, <a href="/references.html#uw">Uijlen and Westerbaan</a> listed <em>every</em> graph without squares, with at least three edges at each vertex, that has no 010-colouring. Each contains one of the <a href="/smallGraphs/">small graphs that cannot be drawn</a>.</p>
+</div>
+<div class="two">
+<div class="scroll"><table>
+<thead><tr><th class="n">vertices</th><th class="n">uncolourable</th><th class="n">drawable</th></tr></thead>
+<tbody>
+<tr><td class="n">up to 16</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td class="n">17</td><td class="n">1</td><td class="n">0</td></tr><tr><td class="n">18</td><td class="n">2</td><td class="n">0</td></tr>
+<tr><td class="n">19</td><td class="n">19</td><td class="n">0</td></tr><tr><td class="n">20</td><td class="n">441</td><td class="n">0</td></tr>
+<tr><td class="n">21</td><td class="n">11,876</td><td class="n">0</td></tr>
+</tbody></table></div>
+<figure>{{< fig uncolourable >}}<figcaption>Those with 17, 18 and 19 vertices. Red: the part that cannot be drawn.</figcaption></figure>
+</div>
+<p>All 12,339 as <a href="https://github.com/bwesterb/ks/blob/master/graphs/candidates.g6">one file</a> in graph6 format. Those with up to 20 vertices each have a page, listed below.</p>
+
+<h2>From 22 vertices: what the known obstructions leave over</h2>
+<div class="text">
+<p>Later searches skip every graph with a known undrawable part from the start. What is left then are uncolourable graphs that nobody had a reason to reject yet, and each needs a new one. <span class="tag">25 to 27: provisional</span></p>
+</div>
+<div class="scroll"><table>
+<thead><tr><th class="n">vertices</th><th class="n">arrangements of triangles</th><th class="n">candidates</th><th>ruled out by</th><th>file</th></tr></thead>
+<tbody>
+<tr><td class="n">up to 24</td><td class="n">1,748,733 at 24</td><td class="n">0</td><td></td><td></td></tr>
+<tr><td class="n">25</td><td class="n">9,897,405</td><td class="n">31</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order25/candidates.g6">graph6</a></td></tr>
+<tr><td class="n">26</td><td class="n">61,790,826</td><td class="n">1067</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order26/candidates.g6">graph6</a></td></tr>
+<tr><td class="n">27</td><td class="n">425,593,323</td><td class="n">524</td><td>523 by signs, 1 by exact algebra</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order27/candidates.g6">graph6</a></td></tr>
+</tbody></table></div>
+<p class="text" style="margin-top:1rem"><em>By signs</em>: in a drawing every angle would be sharp or blunt, and no choice of these signs is consistent. The counts depend on the list of obstructions in use, so they say something about the method, not about mathematics. Details are in the 🤖 <a href="https://github.com/bwesterb/ks/blob/master/robot-research/writeup/lower-bound.md">write-up</a>.</p>
+<figure>{{< fig order-25 >}}<figcaption>The 31 candidates with 25 vertices. Blue: triangles. Green: the other edges.</figcaption></figure>

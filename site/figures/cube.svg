@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 444" role="img" aria-label="Conway and Kochen’s 31 directions, marked on a cube">
+<path d="M16.4 328.0L200.0 434.0L200.0 222.0L16.4 116.0Z" fill="var(--face2)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.3 354.5L62.3 142.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16.4 275.0L200.0 381.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108.2 381.0L108.2 169.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16.4 222.0L200.0 328.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M154.1 407.5L154.1 195.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M16.4 169.0L200.0 275.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383.6 328.0L200.0 434.0L200.0 222.0L383.6 116.0Z" fill="var(--face3)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337.7 354.5L337.7 142.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383.6 275.0L200.0 381.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291.8 381.0L291.8 169.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383.6 222.0L200.0 328.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.9 407.5L245.9 195.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383.6 169.0L200.0 275.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0 10.0L16.4 116.0L200.0 222.0L383.6 116.0Z" fill="var(--face1)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M154.1 36.5L337.7 142.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.9 36.5L62.3 142.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108.2 63.0L291.8 169.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291.8 63.0L108.2 169.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.3 89.5L245.9 195.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337.7 89.5L154.1 195.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

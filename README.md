@@ -49,5 +49,8 @@ Python 3 and `fdp` from Graphviz.
     cd code && python3 generateSite.py
     cd ../site && hugo
 
+The pictures on the main page are drawn by `site/figures/make.py`; its
+output is in the repository.
+
 The result is in `/site/public`.  Use `hugo server` instead of `hugo`
 to preview it locally.

@@ -1,0 +1,70 @@
+<svg viewBox="0 0 440 400" role="img" aria-label="The 31 directions as a graph: triangles are perpendicular triples">
+<path d="M209.0 253.9L276.6 270.9L178.1 129.7Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M209.0 253.9L257.3 125.4L141.9 194.5Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M209.0 253.9L257.5 356.8L156.2 377.2Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.6 56.9L111.9 33.0L178.1 129.7Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286.7 142.5L261.6 193.3L178.1 129.7Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286.7 142.5L325.2 84.2L395.4 171.9Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.6 270.9L420.0 285.8L362.4 208.8Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.6 270.9L147.3 246.3L163.0 321.4Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.6 270.9L383.2 350.6L315.4 327.2Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.6 193.3L320.5 194.2L361.4 265.8Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74.0 99.5L164.2 32.4L178.1 129.7Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132.0 126.7L71.2 186.7L141.9 194.5Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.6 289.7L91.5 237.0L141.9 194.5Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.6 289.7L163.0 321.4L50.8 335.9Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.3 125.4L295.8 22.8L325.2 84.2Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.3 125.4L320.5 194.2L347.7 118.5Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71.2 186.7L147.3 246.3L20.0 239.2Z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164.2 32.4L132.0 126.7" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M286.7 142.5L101.6 289.7" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.6 193.3L71.2 186.7" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M111.9 33.0L91.5 237.0" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M111.9 33.0L295.8 22.8" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M163.0 321.4L320.5 194.2" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147.3 246.3L325.2 84.2" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164.2 32.4L347.7 118.5" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M74.0 99.5L50.8 335.9" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46.6 56.9L20.0 239.2" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383.2 350.6L395.4 171.9" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.5 356.8L395.4 171.9" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50.8 335.9L156.2 377.2" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20.0 239.2L156.2 377.2" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420.0 285.8L361.4 265.8" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.5 356.8L361.4 265.8" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91.5 237.0L315.4 327.2" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347.7 118.5L315.4 327.2" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132.0 126.7L362.4 208.8" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M295.8 22.8L362.4 208.8" fill="none" stroke="var(--pair)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="209.0" cy="253.9" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="46.6" cy="56.9" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="286.7" cy="142.5" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="276.6" cy="270.9" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="261.6" cy="193.3" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="74.0" cy="99.5" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="164.2" cy="32.4" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="111.9" cy="33.0" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="132.0" cy="126.7" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="101.6" cy="289.7" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="257.3" cy="125.4" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="71.2" cy="186.7" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="91.5" cy="237.0" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="420.0" cy="285.8" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="147.3" cy="246.3" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="178.1" cy="129.7" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="163.0" cy="321.4" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="383.2" cy="350.6" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="295.8" cy="22.8" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="320.5" cy="194.2" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="141.9" cy="194.5" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="325.2" cy="84.2" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="347.7" cy="118.5" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="50.8" cy="335.9" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="257.5" cy="356.8" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="20.0" cy="239.2" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="395.4" cy="171.9" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="156.2" cy="377.2" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="361.4" cy="265.8" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="315.4" cy="327.2" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+<circle cx="362.4" cy="208.8" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="1.5"/>
+</svg>

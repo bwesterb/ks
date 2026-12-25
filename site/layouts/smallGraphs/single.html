@@ -1,6 +1,6 @@
 {{ define "main" }}
-<div id="home">
-<span id='nav'>&laquo; <a href="{{ "/" | relURL }}">home</a>  &laquo; <a href="{{ "smallGraphs" | relURL }}">small graphs</a></span>
+<div class="wrap">
+<span id='nav'>&laquo; <a href="{{ "/" | relURL }}">home</a>  &laquo; <a href="{{ "smallGraphs/" | relURL }}">small graphs</a></span>
 <h1>The graph <code>{{ .Title }}</code></h1>
 {{ with .Params.image }}
 <img class="graph" src="{{ (printf "/smallGraphs/%s" .) | relURL }}" />

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 560 190" role="img" aria-label="A particle flies through a magnet: it goes straight on, or it is deflected up or down">
+<path d="M20.0 95.0L190.0 95.0" fill="none" stroke="var(--soft)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="60.0" cy="95.0" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="2"/>
+<path d="M190 20h130v42l-65 18l-65 -18z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 170h130v-34h-130z" fill="var(--blue2)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 95C260 95 300 90 470 34" fill="none" stroke="var(--soft)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M190 95C260 95 300 100 470 156" fill="none" stroke="var(--soft)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M190.0 95.0L470.0 95.0" fill="none" stroke="var(--soft)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M482.0 14.0L482.0 176.0" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="482.0" cy="95.0" r="10" fill="var(--one)" stroke="var(--ink)" stroke-width="2"/>
+<circle cx="482.0" cy="30.0" r="10" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/>
+<circle cx="482.0" cy="160.0" r="10" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/>
+</svg>

@@ -1,40 +1,26 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-        <title>{{ .Title }}</title>
-        <meta name="viewport" content="width=device-width">
-
-        <!-- syntax highlighting CSS -->
-        <link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}">
-
-        <!-- Custom CSS -->
-        <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
-    </head>
-    <body>
-
-        <div class="site">
-          <div class="header">
-            <h1 class="title"><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></h1>
-            <a class="extra" href="{{ "/" | relURL }}">home</a>
-            <a class="extra" href="{{ "candidates" | relURL }}">candidates</a>
-            <a class="extra" href="{{ "references.html" | relURL }}">references</a>
-          </div>
-
-          {{ block "main" . }}{{ .Content }}{{ end }}
-
-          <div class="footer">
-            <div class="contact">
-              <p>contact@kochen-specker.info</p>
-            </div>
-            <div class="contact">
-                <p>
-                modified on {{ now.Format "02-01-2006" }}
-                </p>
-            </div>
-          </div>
-        </div>
-
-    </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Title }}{{ else }}{{ .Title }} – {{ .Site.Title }}{{ end }}</title>
+  {{ with .Params.description }}<meta name="description" content="{{ . }}">{{ end }}
+  {{ if .Params.reduce_script }}<link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}">{{ end }}
+  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+</head>
+<body>
+  <nav class="header">
+    <a class="title" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+    <a href="{{ "/#bounds" | relURL }}">the bounds</a>
+    <a href="{{ "candidates/" | relURL }}">what survived</a>
+    <a href="{{ "smallGraphs/" | relURL }}">small graphs</a>
+    <a href="{{ "references.html" | relURL }}">references</a>
+  </nav>
+  <main>{{ block "main" . }}<div class="wrap">{{ .Content }}</div>{{ end }}</main>
+  <footer class="footer">
+    <span>contact@kochen-specker.info</span>
+    <a href="https://github.com/bwesterb/ks">code, data and this site on GitHub</a>
+    <span>modified on {{ now.Format "2 January 2006" }}</span>
+  </footer>
+</body>
 </html>

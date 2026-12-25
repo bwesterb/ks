@@ -1,147 +1,181 @@
 ---
-title: Kochen-Specker
+title: How small can a Kochen–Specker system be?
+description: Colour 31 points and find out why it cannot be done. The smallest known Kochen-Specker system, and how the lower bounds are established, in pictures.
 ---
+<section class="band tint"><div class="two">
+  <div>
+    <h1>How small can a Kochen–Specker system be?</h1>
+    <p class="lead">Here are 31 directions in space, marked where they leave a cube. Colour each one orange or white, with two rules:</p>
+    <ul class="lead">
+      <li>of three mutually perpendicular directions, exactly one is orange;</li>
+      <li>two perpendicular directions are never both orange.</li>
+    </ul>
+    <p>It cannot be done, whatever you try. A set of directions like this is called a <strong>Kochen–Specker system</strong>, and this one, found by Conway and Kochen, is the smallest anybody knows.</p>
+    <p>Is there a smaller one? It would need <strong>at least 25</strong> directions. <span class="tag">Provisionally, at least 28</span></p>
+  </div>
+  <div class="puzzle" id="puzzle">
+    {{< fig cube >}}
+    <p class="says" aria-live="polite">The 31 directions of Conway and Kochen.</p>
+    <div class="keys" hidden><button type="button" class="undo">Undo</button><button type="button" class="again">Start again</button></div>
+  </div>
+</div></section>
 
-<div id="home">
-    <p>This website is dedicated <strong>the search
-        for the smallest
-        Kochen-Specker system</strong>.  See the
-    section <em>The experiment</em> below,
-  for an explanation what Kochen-Specker systems are and why they are
-  interesting.  At the moment, this website primarily lists
-  the results from <a href="/references.html#uw">a paper by Uijlen
-      and Westerbaan</a>.  Please feel
-  free to contribute: <a href="mailto:contact@kochen-specker.info">send
-      an e-mail</a> or <a href="http://github.com/bwesterb/ks">contribute
-              directly on github</a>.</p>
+<section class="band"><div class="two">
+  <div class="text">
+    <h2>Why anyone would want to colour directions</h2>
+    <p>Shoot a spin&nbsp;1 particle through a magnet that points in some direction. It goes straight on, or it is deflected. Quantum mechanics predicts only the odds. Did the particle know beforehand what it would do?</p>
+    <p>If so, it carries an answer for every direction: orange for “straight on”, white for “deflected”. Experiments that measure three perpendicular directions together always find exactly one “straight on”. So the answers would have to follow the two rules.</p>
+    <p>In 1967 <a href="/references.html#ks">Kochen and Specker</a> gave 117 directions for which that is impossible. The answers cannot all have been there beforehand, at least not if they are independent of which other directions are measured along.</p>
+  </div>
+  <figure>{{< fig spin >}}<figcaption>Straight on (orange) or deflected (white).</figcaption></figure>
+</div></section>
 
-  <h2>The experiment</h2>
-  <p>Consider the following experiment.  Measure the SPIN of a spin 1 particle
-  along a direction.  Or more concretely: shoot a deuterium atom
-  through a certain fixed inhomogeneous magnetic field.
-  Depending on the direction it was shot through the field,
-  the particle will move undisturbed
-  or deviate.</p>
-  <p>Quantum Mechanics only predicts the probability, given the
-  direction, whether the particle will deviate.  Its probabilistic
-  prediction has been tested thoroughly.  One wonders: is there a deterministic
-  theory predicting the outcome of this experiment?</p>
-  <p>Kochen and Specker <a href="/references.html#ks">have shown</a>
-  that any such deterministic theory
-  must be odd: it cannot
-  satisfy the plausible (non contextual) SPIN axiom,
-  that is: in exactly two out of three pairwise orthogonal directions
-  the particle will deviate.</p>
-  <p>They have proven this by giving 117 points on the sphere,
-  representing 117 directions,
-  for which there can be no special {0,1}-valued coloring
-  (called a 010-coloring),
-  which corresponds to the predictions of a deterministc theory.</p>
-  <img style="float: right; width: 25%" src="/misc/ks31.svg"
-        title="Conway's 31 Kochen-Specker system" />
-  <p>After Kochen and Speckers original paper,
-  several people have tried to give a smaller set of points to demonstrate
-  this fact.  Such a finite set of points is called a <strong>Kochen-Specker
-      system</strong>.</p>
-  <h2>Smallest Kochen-Specker system</h2>
-  <p>The smallest <em>known</em> Kochen-Specker system is due to Conway.
-  It has 31 points and is shown on the right.
-  We also know that the smallest Kochen-Specker system must have
-  at least 25 points.  A short history:</p>
-  <p>
-  <table>
-      <thead><tr>
-              <th>by</th>
-              <th>year</th>
-              <th>bound</th>
-        </tr></thead>
-      <tbody>
-        <tr>
-            <td><a href="/references.html#ks">Kochen and Specker</a></td>
-            <td>1975</td>
-            <td>&leq; 117</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#penrose00">Penrose</a>,
-                <a href="/references.html#peres91">Peres</a> (independently)</td>
-            <td>1991</td>
-            <td>&leq; 33</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#peres93">Conway</a></td>
-            <td>~1995</td>
-            <td>&leq; 31</td>
-        </tr>
-        <tr>
-            <td>Fable 5.2 (<a href="#provisional">provisional</a>)</td>
-            <td>2026</td>
-            <td>&geq; 28</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#lg26">Li and Ganesh</a></td>
-            <td>2026</td>
-            <td>&geq; 25</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#li">Li, Bright and Ganesh</a>,
-                <a href="/references.html#kps23">Kirchweger, Peitl and
-                    Szeider</a> (independently)</td>
-            <td>2023</td>
-            <td>&geq; 24</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#li">Li, Bright and Ganesh</a></td>
-            <td>2022</td>
-            <td>&geq; 23</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#uw">Uijlen and Westerbaan</a></td>
-            <td>2016</td>
-            <td>&geq; 22</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#uw">Uijlen and Westerbaan</a></td>
-            <td>2014</td>
-            <td>&geq; 21</td>
-        </tr>
-        <tr>
-            <td><a href="/references.html#aow11">Arends, Ouaknine and
-                        Wampler</a></td>
-            <td>2009</td>
-            <td>&geq; 18</td>
-        </tr>
-      </tbody>
-  </table>
-  </p>
-  <h3>The lower bounds</h3>
-  <p>Arends, Ouaknine and Wampler observed that a <em>n</em> point
-  Kochen-Specker system corresponds to a certain <em>n</em> vertex graph:
-  a graph that is both <em>(sphere) embeddable</em> and
-  not <em>010-colorable</em>.
-  They have shown there are no such graphs on less than 18 vertices.
-  Uijlen and Westerbaan demonstrated that there is also no such graph
-  on less than 21 vertices.</p>
-  <p>In 2023 two groups independently used SAT solvers to push the bound
-  to 24.  In 2026 Li and Ganesh
-  <a href="/references.html#lg26">showed</a> that the search becomes
-  dramatically cheaper if one first enumerates the possible configurations
-  of orthogonal triples (the <em>basis structures</em>) and only then
-  searches for the remaining orthogonalities.  This gave the bound of 25,
-  with certificates checked by programs proven correct in Lean.</p>
-  <p id="provisional"><strong>Provisional (December 2026).</strong>
-  Rerunning this approach without formal verification, Fable 5.2 finds no
-  Kochen-Specker system on 25, 26 or 27 points, which would give a bound of 28; see
-  the 🤖 <a href="https://github.com/bwesterb/ks/tree/master/robot-research/writeup">write-up</a>.</p>
-  <p>There has been further
-  progress in the field
-  [ <a href="/references.html#li26">Li, Bright, Trandafir, Cabello and Ganesh</a> ]
-  [ <a href="/references.html#kernaghan26">Kernaghan</a> ]
-  [ <a href="/references.html#williams25">Williams and Constantin</a> ]
-  [ <a href="/references.html#cabello25">Cabello</a> ].
-  Trandafir and Cabello
-  <a href="/references.html#trandafir25">conjecture</a> that Conway's
-  31-point system is in fact the smallest.
-  The geometric half of the 2023 lower-bound proof has since been
-  formally verified in Lean
-  [ <a href="/references.html#siddique26">Siddique and Mian</a> ].</p>
-</div>
+<section class="band grey">
+  <div class="text">
+    <h2>Why you got stuck</h2>
+    <p>One of the three axes of the cube has to be orange. Next to it there is always a second triple in which only two directions are left to choose from. That makes six cases. In each, the rules fill in the rest and run into a contradiction, marked in red.</p>
+  </div>
+  <div class="panels cases">
+    <figure>{{< fig case-00 >}}</figure><figure>{{< fig case-10 >}}</figure><figure>{{< fig case-20 >}}</figure>
+    <figure>{{< fig case-01 >}}</figure><figure>{{< fig case-11 >}}</figure><figure>{{< fig case-21 >}}</figure>
+  </div>
+  <p class="text">The two circled points are the choices; everything else is forced. The two points at the ends of the red line are perpendicular, and both have become orange. <strong>To show that a set works is easy. To show that no smaller set does is the hard part.</strong></p>
+</section>
+
+<section class="band">
+  <div class="text">
+    <h2>Forget the directions, keep the graph</h2>
+    <p>There are infinitely many ways to choose 24 directions, so they cannot be tried one by one. But the rules only ask which directions are perpendicular. Draw a dot for every direction and a line for every perpendicular pair: a triple becomes a triangle.</p>
+  </div>
+  <div class="panels of2">
+    <figure>{{< fig cube-31 >}}<figcaption>31 directions …</figcaption></figure>
+    <figure>{{< fig graph-31 >}}<figcaption>… and their graph, with 17 triangles and 20 further lines.</figcaption></figure>
+  </div>
+  <div class="two">
+    <div class="text">
+      <p>There are finitely many graphs of a given size. A Kochen–Specker system is a graph that is both</p>
+      <ul><li><strong>uncolourable</strong>: no colouring follows the rules, and</li><li><strong>drawable</strong>: there are real directions with exactly these right angles.</li></ul>
+      <p>The two pull in opposite directions. Many lines make a graph uncolourable, but every line is one more right angle to get right. One consequence is seen at once: a drawable graph contains <strong>no square</strong>.</p>
+    </div>
+    <figure>{{< fig no-square >}}<figcaption>Everything perpendicular to <em>a</em> lies on a circle, and so does everything perpendicular to <em>c</em>. The circles meet in one direction only, so <em>b</em> and <em>d</em> are the same.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band grey" id="bounds">
+  <div class="two wide">
+    <div class="text">
+      <h2>The gap is closing from below</h2>
+      <p>From above there was quick progress: 117, then 33, then 31 around 1995. Since then nobody has found a smaller system.</p>
+      <p>From below every step means ruling out all graphs of one more size. Each time it took a new idea.</p>
+    </div>
+    <figure>{{< fig history >}}<figcaption><b>Orange:</b> the smallest known system. <b>Blue:</b> proven, nothing smaller exists. The light blue area is open.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <article class="step">
+    <div><div class="num">18–22</div><p class="who"><a href="/references.html#aow11">Arends, Ouaknine and Wampler</a>, 2009<br><a href="/references.html#uw">Uijlen and Westerbaan</a>, 2014 and 2016</p></div>
+    <div>
+      <h3>List all graphs and look for a flaw</h3>
+      <p class="text">Generate every graph without squares in which each dot has at least three lines, and keep the uncolourable ones. There are surprisingly few: one with 17 dots, two with 18, nineteen with 19. Every one of them contains a small part that cannot be drawn, shown here in red.</p>
+      <figure>{{< fig uncolourable >}}<figcaption>The 22 smallest uncolourable graphs. The red parts are among the <a href="/smallGraphs/">small undrawable graphs</a>.</figcaption></figure>
+    </div>
+  </article>
+  <article class="step">
+    <div><div class="num">23–24</div><p class="who"><a href="/references.html#li">Li, Bright and Ganesh</a>, 2022 and 2023<br><a href="/references.html#kps23">Kirchweger, Peitl and Szeider</a>, 2023</p></div>
+    <div><div class="two">
+      <div class="text"><h3>Do not list them, let a solver search</h3>
+      <p>The lists soon get too long. A SAT solver builds the graph line by line instead, and gives up on a whole branch as soon as something is wrong: a square, or a part known to be undrawable.</p>
+      <p>The same graph can be numbered in very many ways. By dropping everything that is a renumbering of something else, most of the work disappears.</p></div>
+      <figure>{{< fig sat-tree >}}<figcaption>Every step decides one line. <b>Red:</b> stopped early. <b>Dashed:</b> only a renumbering of the other half.</figcaption></figure>
+    </div></div>
+  </article>
+  <article class="step">
+    <div><div class="num">25</div><p class="who"><a href="/references.html#lg26">Li and Ganesh</a>, 2026</p></div>
+    <div>
+      <h3>Place the triangles first</h3>
+      <p class="text">Every direction in a smallest system belongs to a triple. So first list all ways to fit triangles together, which are fairly few: 1.7 million with 24 dots. Only then add single lines until no colouring is left. The bound comes with certificates, checked by programs that were themselves proven correct.</p>
+      <div class="panels of2">
+        <figure>{{< fig triangles >}}<figcaption>First only triangles. This can still be coloured.</figcaption></figure>
+        <figure>{{< fig triangles-more >}}<figcaption>Four more lines (green) and it cannot. This one has 25 dots and turns out to be undrawable.</figcaption></figure>
+      </div>
+    </div>
+  </article>
+  <article class="step prov" id="provisional">
+    <div><div class="num">28</div><p class="who"><span class="tag">Provisional</span><br>Fable 5.2 (an AI), December 2026</p></div>
+    <div>
+      <h3>Few triangles are not enough, and signs give fakes away</h3>
+      <div class="note"><p><strong>Not yet established.</strong> This was computed by an AI model, building on the method for 25. The computer searches come without certificates, and apart from one part no human or proof checker has verified them. The full account is in the 🤖 <a href="https://github.com/bwesterb/ks/tree/master/robot-research/writeup">write-up</a>.</p></div>
+      <p class="text">The slowest cases are those with few triangles. They can be handled by colouring at random: pick any direction in space, and colour orange whatever lies within 45° of it. This breaks no rule, except when a triple happens to have none of its directions within reach. For one triple that happens for 12% of all choices.</p>
+      <div class="panels">
+        <figure>{{< fig spoil-1 >}}<figcaption><b>One triple</b> spoils 12% of the choices (blue).</figcaption></figure>
+        <figure>{{< fig spoil-10 >}}<figcaption><b>Ten triples</b>, placed as well as we could, leave gaps (orange). Any choice in a gap gives a valid colouring.</figcaption></figure>
+        <figure>{{< fig spoil-13 >}}<figcaption><b>Thirteen triples</b> of a system by Peres leave none.</figcaption></figure>
+      </div>
+      <p class="text">Eight triples spoil at most 97%, so at least nine are needed. A sharper version of the argument gives ten, and that part has been proven in the proof checker Lean.</p>
+      <p class="text">Then the search itself: every arrangement of triangles with 25, 26 and 27 dots. What survives is tested on signs. If a graph could be drawn, each angle would be sharp or blunt, and those signs have to fit together. They almost never do.</p>
+      <ol class="chain" aria-label="The search with 27 dots">
+        <li><b>425,593,323</b>arrangements of triangles with 27 dots</li>
+        <li><b>524</b>can be made uncolourable without a known undrawable part</li>
+        <li><b>1</b>passes the test on signs</li>
+        <li><b>0</b>are left after exact algebra</li>
+      </ol>
+      <p><a href="/candidates/">What survived each search, and what ruled it out</a></p>
+    </div>
+  </article>
+</section>
+
+<section class="band grey">
+  <div class="text">
+    <h2>And from above?</h2>
+    <p>Penrose and Peres independently found systems of 33 directions. Conway and Kochen’s has 31. No search for 30 has succeeded, and <a href="/references.html#trandafir25">Trandafir and Cabello</a> conjecture that there is nothing to find.</p>
+  </div>
+  <div class="panels">
+    <figure>{{< fig cube-33 >}}<figcaption><b>33 directions</b> of Peres. The grid lines are at 1/√2.</figcaption></figure>
+    <figure>{{< fig cube-31 >}}<figcaption><b>31 directions</b> of Conway and Kochen. The grid lines are at ½.</figcaption></figure>
+    <figure>{{< fig near-miss >}}<figcaption><b>30 directions, almost.</b> Uncolourable, but the right angles are off by up to 0.42°. Exact algebra shows that it cannot be repaired.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="two">
+    <div class="text">
+      <h2>What is left: 28, 29 and 30</h2>
+      <p>If the provisional bound holds up, three sizes remain. If it does not, there are six.</p>
+      <p>Each extra direction makes the search about 16 times as long, and no idea so far has changed that. The size 28 would take at least 2000 hours on one processor core with a faster program. The size 30, at the same pace, takes more than 25 years.</p>
+      <p>So to get all the way to 31 a new idea is probably needed. Contributions are welcome: <a href="mailto:contact@kochen-specker.info">send an e-mail</a> or see <a href="https://github.com/bwesterb/ks">the repository</a>.</p>
+    </div>
+    <figure>
+      <dl class="bars">
+        <dt>23</dt><dd><i style="width:12%"></i>2 minutes</dd>
+        <dt>24</dt><dd><i style="width:24%"></i>25 minutes</dd>
+        <dt>25</dt><dd><i style="width:36%"></i>4 hours</dd>
+        <dt>26</dt><dd><i class="p" style="width:51%"></i>5 days</dd>
+        <dt>27</dt><dd><i class="p" style="width:62%"></i>2 months</dd>
+      </dl>
+      <figcaption>Computing time for each number of directions on one core, all with the same program. The scale is logarithmic: equal steps are equal factors.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band grey">
+  <h2>History</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>year</th><th class="n">size</th><th>by</th></tr></thead>
+    <tbody>
+      <tr><td>1967</td><td class="n">≤ 117</td><td><a href="/references.html#ks">Kochen and Specker</a></td></tr>
+      <tr><td>1991</td><td class="n">≤ 33</td><td><a href="/references.html#penrose00">Penrose</a>, <a href="/references.html#peres91">Peres</a> (independently)</td></tr>
+      <tr><td>~1995</td><td class="n">≤ 31</td><td><a href="/references.html#peres93">Conway and Kochen</a></td></tr>
+      <tr><td>2009</td><td class="n">≥ 18</td><td><a href="/references.html#aow11">Arends, Ouaknine and Wampler</a></td></tr>
+      <tr><td>2014</td><td class="n">≥ 21</td><td><a href="/references.html#uw">Uijlen and Westerbaan</a></td></tr>
+      <tr><td>2016</td><td class="n">≥ 22</td><td><a href="/references.html#uw">Uijlen and Westerbaan</a></td></tr>
+      <tr><td>2022</td><td class="n">≥ 23</td><td><a href="/references.html#li">Li, Bright and Ganesh</a></td></tr>
+      <tr><td>2023</td><td class="n">≥ 24</td><td><a href="/references.html#li">Li, Bright and Ganesh</a>, <a href="/references.html#kps23">Kirchweger, Peitl and Szeider</a> (independently)</td></tr>
+      <tr><td>2026</td><td class="n">≥ 25</td><td><a href="/references.html#lg26">Li and Ganesh</a></td></tr>
+      <tr><td>2026</td><td class="n">≥ 28</td><td>Fable 5.2 <span class="tag">provisional</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="text" style="margin-top:1.4rem">Other recent work: <a href="/references.html#li26">Li, Bright, Trandafir, Cabello and Ganesh</a>; <a href="/references.html#kernaghan26">Kernaghan</a>; <a href="/references.html#williams25">Williams and Constantin</a>; <a href="/references.html#cabello25">Cabello</a>. <a href="/references.html#siddique26">Siddique and Mian</a> verified the geometric half of the 2023 bound in Lean.</p>
+</section>
+<script src="/js/puzzle-data.js"></script>
+<script src="/js/puzzle.js"></script>

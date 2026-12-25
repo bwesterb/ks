@@ -1,0 +1,57 @@
+<svg viewBox="0 0 280 312" role="img" aria-label="Case: axis 1 and a second choice lead to a contradiction">
+<path d="M18.8 226.0L140.0 296.0L140.0 156.0L18.8 86.0Z" fill="var(--face2)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M49.1 243.5L49.1 103.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18.8 191.0L140.0 261.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.4 261.0L79.4 121.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18.8 156.0L140.0 226.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M109.7 278.5L109.7 138.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M18.8 121.0L140.0 191.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.2 226.0L140.0 296.0L140.0 156.0L261.2 86.0Z" fill="var(--face3)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230.9 243.5L230.9 103.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.2 191.0L140.0 261.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.6 261.0L200.6 121.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.2 156.0L140.0 226.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.3 278.5L170.3 138.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.2 121.0L140.0 191.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.0 16.0L18.8 86.0L140.0 156.0L261.2 86.0Z" fill="var(--face1)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M109.7 33.5L230.9 103.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.3 33.5L49.1 103.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.4 51.0L200.6 121.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.6 51.0L79.4 121.0" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M49.1 68.5L170.3 138.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230.9 68.5L109.7 138.5" fill="none" stroke="var(--grid)" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.3 68.5L49.1 138.5" fill="none" stroke="var(--bad)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="79.4" cy="191.0" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="140.0" cy="86.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="109.7" cy="68.5" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="200.6" cy="261.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="200.6" cy="191.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="200.6" cy="121.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="170.3" cy="103.5" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="200.6" cy="226.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="200.6" cy="156.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="79.4" cy="261.0" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="18.8" cy="86.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="79.4" cy="121.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="140.0" cy="156.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="170.3" cy="173.5" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="49.1" cy="208.5" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="170.3" cy="208.5" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="109.7" cy="103.5" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="49.1" cy="173.5" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="79.4" cy="226.0" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="170.3" cy="243.5" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="79.4" cy="86.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="140.0" cy="121.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="18.8" cy="226.0" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="140.0" cy="226.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="18.8" cy="156.0" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="200.6" cy="86.0" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="140.0" cy="51.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="140.0" cy="296.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="79.4" cy="156.0" r="7" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="49.1" cy="138.5" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="170.3" cy="68.5" r="9" fill="var(--one)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="79.4" cy="191.0" r="14" fill="none" stroke="var(--one)" stroke-width="2.5"/>
+<circle cx="79.4" cy="261.0" r="14" fill="none" stroke="var(--one)" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Draw the figures of the website: python3 make.py  ->  *.svg in this directory.
+
+Python only.  Uses the drawing library of the robot-research write-up.  The
+figures carry almost no text (captions are HTML) and take their colours from
+the CSS variables of static/css/main.css, so that they follow dark mode.  The
+results are committed: building the site does not need this script."""
+import json, math, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.join(HERE, '../..')
+sys.path.insert(0, os.path.join(REPO, 'robot-research/writeup/figures'))
+from fig import *
+from bases import AX, peres13
+from lowerbound import cands, nice
+
+HERE = os.path.dirname(os.path.abspath(__file__))         # fig has its own
+
+VAR = {INK: 'ink', '#fff': 'paper', '#ffffff': 'paper', '#fafafa': 'ball', BLUE: 'blue', BLUE2: 'blue2', BLUE3: 'blue3', ORANGE: 'one', ORANGE2: 'one2',
+       AQUA: 'pair', RED: 'bad', RED2: 'bad2', AXIS: 'axis', GRID: 'grid', SOFT: 'soft', PALE: 'pale', '#fbfbfb': 'face1', '#f3f6fa': 'face2', '#eef1f5': 'face3', '#dfe3e8': 'grid', '#b9bfc6': 'axis'}
+class Art(Fig):
+    def save(s):
+        body = '\n'.join(s.o)
+        body = re.sub(r'"(#[0-9a-f]{3,6})"', lambda m: '"var(--%s)"' % VAR[m[1]], body)
+        open(os.path.join(HERE, s.name + '.svg'), 'w').write('<svg viewBox="0 0 %d %d" role="img" aria-label="%s">\n%s\n</svg>\n' % (s.w, s.h, s.title, body))
+
+CK = system('ck31'); E31 = graph(CK); T31, X31 = split(31, E31)
+N31 = [set() for _ in CK]
+for a, b in E31: N31[a].add(b); N31[b].add(a)
+assert len(T31) == 17 and len(E31) == 71
+
+def propagate(c, v):
+    """give v colour 1 and draw conclusions; the colours and the failure"""
+    c = dict(c); q = [(v, 1)]
+    while q:
+        v, x = q.pop(0)
+        if c.get(v, x) != x:
+            w = [u for u in N31[v] if c.get(u) == 1]; return c, (v, w[0]) if w else (v,)
+        if v in c: continue
+        c[v] = x
+        if x: q += [(w, 0) for w in N31[v]]
+        for t in T31:
+            z = [u for u in t if c.get(u) == 0]; r = [u for u in t if u not in c]
+            if len(z) == 3: return c, t
+            if len(z) == 2 and r: q.append((r[0], 1))
+    return c, None
+
+def puzzle():
+    """data for static/js/puzzle.js: places on the cube, orthogonal pairs, bases"""
+    f = Art('cube', 400, 444, 'Conway and Kochen’s 31 directions, marked on a cube'); c = Cube(f, 200, 222, 212); c.draw()
+    P = [c.at(v) for v in CK]; assert len({(round(x), round(y)) for x, y in P}) == 31
+    f.save()
+    d = {'name': [' '.join('%d' % x for x in v).replace('-', '−') for v in CK], 'at': [[round(x, 1), round(y, 1)] for x, y in P], 'pairs': E31, 'bases': T31}
+    open(os.path.join(HERE, '../static/js/puzzle-data.js'), 'w').write('// written by site/figures/make.py\nconst KS31 = %s;\n' % json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+
+def rules():
+    look = (1, .72, .5)
+    for name, V, ones, title in (('rule-three', AX, 1, 'Three perpendicular directions, one of them orange'), ('rule-two', [unit((1, -.35, .5)), None], 2, 'Two perpendicular directions, both orange: not allowed')):
+        f = Art(name, 260, 260, title); s = Sphere(f, 130, 130, 112, look); s.base()
+        if V[1] is None: V = [V[0], unit(cross(V[0], (.45, .1, -1)))]
+        V = [v if s.z(v) >= 0 else tuple(-x for x in v) for v in V]
+        for v in V: f.line((130, 130), s.xy(v), stroke=INK if ones == 1 else RED, sw=3)
+        f.dot((130, 130), 4, INK, 'none', 0)
+        for i, v in enumerate(V): f.dot(s.xy(v), 13, ORANGE if i < ones or ones == 2 else '#fff', INK, 2)
+        f.save()
+
+def spin():
+    f = Art('spin', 560, 190, 'A particle flies through a magnet: it goes straight on, or it is deflected up or down')
+    f.line((20, 95), (190, 95), stroke=SOFT, sw=2, dash='6 5'); f.dot((60, 95), 9, ORANGE, INK, 2)
+    f.path('M190 20h130v42l-65 18l-65 -18z', fill=BLUE2, stroke=BLUE, sw=2); f.path('M190 170h130v-34h-130z', fill=BLUE2, stroke=BLUE, sw=2)
+    f.path('M190 95C260 95 300 90 470 34', stroke=SOFT, sw=2, dash='6 5'); f.path('M190 95C260 95 300 100 470 156', stroke=SOFT, sw=2, dash='6 5'); f.line((190, 95), (470, 95), stroke=SOFT, sw=2, dash='6 5')
+    f.line((482, 14), (482, 176), stroke=INK, sw=4)
+    f.dot((482, 95), 10, ORANGE, INK, 2); f.dot((482, 30), 10, '#fff', INK, 2); f.dot((482, 160), 10, '#fff', INK, 2); f.save()
+
+def cases():
+    ax = {i: next(k for k, v in enumerate(CK) if [x != 0 for x in v] == [j == i for j in range(3)]) for i in range(3)}
+    for col, i in enumerate((2, 1, 0)):
+        a = ax[i]; c0, bad = propagate({}, a); assert bad is None
+        t, (p, q) = next((t, fr) for t in T31 for fr in [[u for u in t if u not in c0]] if len(fr) == 2 and all(propagate(c0, u)[1] for u in fr))
+        for row, u in enumerate((p, q)):
+            c, bad = propagate(c0, u); f = Art('case-%d%d' % (col, row), 280, 312, 'Case: axis %d and a second choice lead to a contradiction' % (3 - col))
+            k = Cube(f, 140, 156, 140); k.draw()
+            if len(bad) > 1: f.poly([k.at(CK[v]) for v in bad], close=len(bad) == 3, fill=RED2 if len(bad) == 3 else 'none', stroke=RED, sw=4)
+            for v in range(31):
+                if v not in c: f.dot(k.at(CK[v]), 4, '#b9bfc6', '#fff', 1)
+            for v, z in c.items(): f.dot(k.at(CK[v]), 9 if z else 7, ORANGE if z else '#fff', INK, 1.6)
+            for v in (a, u): f.dot(k.at(CK[v]), 14, 'none', ORANGE, 2.5)
+            f.save()
+
+def ckgraph():
+    from setting import crossing
+    f = Art('graph-31', 440, 400, 'The 31 directions as a graph: triangles are perpendicular triples')
+    P = min((fit(layout(31, E31, T31, seed=s, it=900), 20, 20, 400, 360) for s in range(1, 7)), key=lambda P: sum(crossing(P, a, b) for a in E31 for b in E31 if a < b))
+    draw_graph(f, P, T31, X31, r=7, sw=2); f.save()
+    f = Art('cube-31', 400, 444, 'The same 31 directions on a cube'); k = Cube(f, 200, 222, 212); k.draw()
+    for v in CK: f.dot(k.at(v), 9, INK)
+    f.save()
+
+def square():
+    f = Art('no-square', 560, 270, 'Two directions perpendicular to both a and c would have to be the same')
+    P = [(40, 85), (170, 85), (170, 215), (40, 215)]; f.poly(P, close=True, stroke=AQUA, sw=4)
+    for p, t, d in zip(P, 'abcd', ((-24, -8), (14, -8), (14, 24), (-24, 24))): f.dot(p, 10, INK); f.text(p[0] + d[0], p[1] + d[1], t, 24, italic=True)
+    f.arrow((232, 150), (268, 150), sw=3, head=11); s = Sphere(f, 420, 152, 108, look=(1, .45, .5)); s.base()
+    a, c = unit((1, -.35, .1)), unit((.55, .8, .05)); m = unit(cross(a, c))
+    for v in (a, c): s.circle(v, pi / 2, stroke=BLUE, sw=3); s.circle(v, pi / 2, back=True, stroke=BLUE3, sw=1.5, dash='5 5')
+    if s.z(m) < 0: m = tuple(-x for x in m)
+    for v, t in ((a, 'a'), (c, 'c')): v = v if s.z(v) > 0 else tuple(-x for x in v); q = s.xy(v); f.dot(q, 9, INK); f.text(q[0] + 13, q[1] + 20, t, 24, italic=True)
+    q = s.xy(m); f.dot(q, 11, ORANGE); f.text(q[0] + 4, q[1] - 16, 'b = d', 24, italic=True); f.save()
+
+def mini(f, g, box, mono=(), r=3, sw=1.4, it=350, seeds=(1, 2, 3)):
+    """a graph with the undrawable part in red; mono maps the part into the graph"""
+    n, E = g6(g); T, X = split(n, E); P = nice(n, E, T, X, box, seeds=seeds, it=it)
+    red = set()
+    if mono: sub, m = mono; red = {tuple(sorted((m[a], m[b]))) for a, b in g6(sub)[1]}; assert red <= set(E)
+    for t in T: f.poly([P[v] for v in t], close=True, fill=BLUE2)
+    for e in E: f.line(P[e[0]], P[e[1]], stroke=RED if e in red else BLUE3, sw=sw * 1.5 if e in red else sw)
+    hot = {v for e in red for v in e}
+    for v, p in enumerate(P): f.dot(p, r, RED if v in hot else INK, 'none', 0)
+def uncolourable():
+    L = []; d = os.path.join(REPO, 'graphs/candidates')
+    for fn in sorted(os.listdir(d)):
+        g = bytes.fromhex(fn[:-5]).decode()
+        if fn.endswith('.json') and ord(g[0]) - 63 <= 19:
+            r = json.load(open(os.path.join(d, fn))); m = r['mono']; m = json.loads(m) if isinstance(m, str) else m; L.append((g, (r['subgraph'], m)))
+    assert [sum(ord(g[0]) - 63 == n for g, _ in L) for n in (17, 18, 19)] == [1, 2, 19]
+    f = Art('uncolourable', 640, 392, 'The 22 smallest uncolourable graphs, each with an undrawable part in red')
+    for i, (g, m) in enumerate(L):
+        big = i < 3; x, y, w = (20 + 205 * i, 6, 180) if big else (12 + 62 * ((i - 3) % 10), 236 + 92 * ((i - 3) // 10), 52)
+        mini(f, g, (x + 8, y + 8, w - 16, w - 16), m, r=4.5 if big else 1.9, sw=2 if big else .9)
+    f.save()
+
+def undrawable():
+    """the minimal undrawable graphs on 10 to 12 vertices, one file each, and the drawable ones on 10"""
+    d = os.path.join(REPO, 'graphs/class'); out = []
+    for fn in sorted(os.listdir(d)):
+        if not fn.endswith('.json'): continue
+        g = bytes.fromhex(fn[:-5]).decode(); n = ord(g[0]) - 63
+        if n > 12: continue
+        r = json.load(open(os.path.join(d, fn))); m = r.get('embeddable') is False and r.get('reason') == 'quantifier-elimination'
+        if m or n == 10:
+            f = Art('small-' + fn[:-5], 150, 150, 'A graph on %d vertices' % n); k, E = g6(g); T, X = split(k, E)
+            P = nice(k, E, T, X, (14, 14, 122, 122), seeds=range(1, 25), it=400); draw_graph(f, P, T, X, r=5, sw=2, extra=RED if m else AQUA)
+            f.save(); out.append({'name': fn[:-5], 'n': n, 'drawable': not m})
+    assert [sum(o['n'] == n and not o['drawable'] for o in out) for n in (10, 11, 12)] == [2, 5, 10]
+    json.dump(out, open(os.path.join(HERE, '../data/gallery.json'), 'w'), indent=0)
+
+def tree():
+    f = Art('sat-tree', 560, 300, 'A tree of decisions of which most branches are cut off')
+    def node(x, y, w, d, path):
+        kill = path in ('LL', 'LRL', 'LRRR'); mirror = path == 'R'
+        if d and not kill and not mirror:
+            for k, s in (('L', -1), ('R', 1)):
+                q = (x + s * w, y + 62); f.line((x, y), q, stroke=AXIS if path + k == 'R' else BLUE, sw=2.5, dash='6 5' if path + k == 'R' else None); node(*q, w / 1.75, d - 1, path + k)
+        if kill: f.cross((x, y), 9, RED, 4)
+        elif mirror:
+            for r, op in ((44, .5),): f.poly([(x, y), (x - 95, y + 150), (x + 95, y + 150)], close=True, fill=PALE, stroke=AXIS, sw=1.5, dash='6 5')
+            f.dot((x, y), 9, '#fff', AXIS, 2)
+        else: f.dot((x, y), 9, BLUE)
+    node(300, 26, 130, 4, ''); f.save()
+
+def triangles_first():
+    n, E = cands(25)[0]; T, X = split(n, E); P = nice(n, E, T, X, (20, 20, 360, 300))
+    f = Art('triangles', 400, 340, 'Step one: only the triangles'); draw_graph(f, P, T, [], r=6.5, sw=2.2); f.save()
+    f = Art('triangles-more', 400, 340, 'Step two: single pairs added until no colouring is left'); draw_graph(f, P, T, X, r=6.5, sw=3); f.save()
+
+def cover():
+    look = (.3, .25, 1); whole = lambda b: (lambda p: .5 - max(dot(p, v) ** 2 for v in b))
+    f = Art('spoil-1', 260, 260, 'The directions one triple spoils: eight small curved triangles'); s = Sphere(f, 130, 130, 118, (1, .8, .72)); s.base(); s.region(whole(AX), step=.9, fill=BLUE3, stroke=BLUE, sw=2)
+    for a in AX: f.dot(s.xy(a), 8, INK)
+    f.save()
+    for name, B, t in (('spoil-10', DATA['covers']['10'], 'Ten triples: some directions, in orange, are left unspoiled'), ('spoil-13', peres13(), 'Thirteen triples from the system of Peres spoil every direction')):
+        f = Art(name, 260, 260, t); s = Sphere(f, 130, 130, 118, look, up=(0, 1, 0)); s.base()
+        for b in B: s.region(whole(b), step=1.4, fill=BLUE3, op=.55)
+        s.region(lambda p: min(max(dot(p, v) ** 2 for v in b) for b in B) - .5, step=1, fill=ORANGE); f.dot((130, 130), 118, 'none', AXIS, 1.5); f.save()
+
+def above():
+    f = Art('cube-33', 400, 444, 'The system of Peres on a cube'); k = Cube(f, 200, 222, 212); k.draw(grid=(-.7071, 0, .7071)); V = system('peres33'); assert len(V) == 33
+    for v in V: f.dot(k.at(v), 9, INK)
+    f.save()
+    d = DATA['nearmiss']; V = [unit(v) for v in d['rays']]; f = Art('near-miss', 400, 444, 'Thirty directions in which every right angle is off by 0.42 degrees'); s = Sphere(f, 200, 222, 188, (.3, .4, 1), up=(0, 1, 0)); s.base()
+    W = [v if s.z(v) >= 0 else tuple(-x for x in v) for v in V]
+    for a, b in d['edges']: s.arc(W[a], W[b], stroke=BLUE, sw=1.5)
+    for v in W: f.dot(s.xy(v), 8, INK)
+    f.save()
+
+def history():
+    f = Art('history', 640, 400, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25 from below, and provisionally 28')
+    a = Axes(f, 44, 20, 560, 340, (1988.5, 2027.5), (15, 35)); a.ygrid([15, 20, 25, 30, 35]); a.xticks([1990, 2000, 2010, 2020]); a.bottom()
+    steps = lambda L, end: [q for i, (x, y) in enumerate(L) for q in ((x, y), (L[i + 1][0] if i + 1 < len(L) else end, y))]
+    up = [(1991, 33), (1995, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25)]
+    f.poly([a.p(*q) for q in [(2009, 31), (2027.3, 31)] + steps(lo, 2027.3)[::-1]], close=True, fill=BLUE2)
+    a.plot(steps(up, 2027.3), ORANGE, 4); a.plot(steps(lo, 2027.3), BLUE, 4)
+    for (x, y), c in [(q, ORANGE) for q in up] + [(q, BLUE) for q in lo]: f.dot(a.p(x, y), 7, c)
+    for x, y, dx, dy, an in ((1991, 33, 0, -14, 'middle'), (1995, 31, 24, -14, 'middle'), (2009, 18, -12, 7, 'end'), (2014, 21, -12, 7, 'end'), (2016, 22, -8, -10, 'end'), (2022, 23, 0, 36, 'middle'), (2023, 24, -8, -10, 'end'), (2026, 25, -8, -12, 'end')):
+        p = a.p(x, y); f.text(p[0] + dx, p[1] + dy, y, 20, INK, an, bold=True)
+    p = a.p(2026.9, 28); f.add('<circle cx="%.1f" cy="%.1f" r="8" fill="var(--paper)" stroke="var(--prov)" stroke-width="4" stroke-dasharray="4 3"/>' % p)
+    f.add('<text x="%.1f" y="%.1f" font-size="20" font-weight="600" text-anchor="end" fill="var(--prov)">28 provisional</text>' % (p[0] - 16, p[1] + 7)); f.save()
+    svg = open(os.path.join(HERE, 'history.svg')).read().replace('font-size="12"', 'font-size="18"'); open(os.path.join(HERE, 'history.svg'), 'w').write(svg)
+
+def gallery25():
+    f = Art('order-25', 860, 500, 'All 31 candidates with 25 directions')
+    for i, (n, E) in enumerate(cands(25)):
+        T, X = split(n, E); x, y = 8 + 106 * (i % 8), 4 + 124 * (i // 8); P = nice(n, E, T, X, (x + 6, y + 6, 88, 108), seeds=(1,), it=350)
+        for t in T: f.poly([P[v] for v in t], close=True, fill=BLUE3)
+        f.path(''.join('M%.1f %.1fL%.1f %.1f' % (P[a] + P[b]) for a, b in X), stroke=AQUA, sw=1.6)
+        for p in P: f.dot(p, 2, INK, 'none', 0)
+    f.save()
+
+if __name__ == '__main__':
+    os.makedirs(os.path.join(HERE, '../static/js'), exist_ok=True)
+    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, undrawable, tree, triangles_first, cover, above, history, gallery25):
+        if len(sys.argv) < 2 or g.__name__ in sys.argv[1:]: g(); print(g.__name__)

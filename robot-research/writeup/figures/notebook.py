@@ -200,11 +200,36 @@ ORANGE3 = '#fbbd9b'
 
 def unitscover():                                                  # round 13
     f = Fig('units-cover', 860, 390, 'What the units leave uncovered')
-    f.text(24, 34, 'Two pieces that share a cusp already cover about as badly as a base', 16, bold=True)
+    f.text(24, 34, 'Bow-ties cover much better than whole bases', 16, bold=True)
     a = Axes(f, 66, 80, 540, 246, (78, 106), (0, 9)); a.ygrid([0, 2, 4, 6, 8], ['0%', '2%', '4%', '6%', '8%']); a.xticks([80, 88, 96, 104]); a.bottom(); a.titles('number of pieces', 'uncovered part of the sphere')
     a.plot([(80, 8.0), (88, 3.7), (96, 2.8), (104, 0)], BLUE, 2.2, 5)
-    a.plot([(80, 7.4), (88, 3.9), (96, 1.0), (100, .07), (104, .02)], ORANGE, 2.2, 5)
+    a.plot([(80, 7.4), (88, 3.9), (96, 1.0), (100, .07), (104, .02)], ORANGE3, 2.2, 5)
+    a.plot([(80, 3.34), (88, .88), (92, .43), (94, .06), (96, .006)], ORANGE, 2.2, 5)
     a.plot([(80, 1.9), (88, .01), (96, 0), (104, 0)], AQUA, 2.2, 5); a.plot([(80, 2.0), (88, .03), (92, 0)], SOFT, 1.8, 4, dash='5 4')
-    f.key(640, 104, [('line', BLUE, 'whole bases'), ('line', ORANGE, 'bow-ties'), ('line', AQUA, 'antipodal pairs'), ('dash', SOFT, 'single pieces')], gap=24)
-    f.lines(640, 222, ['Keeping opposite pieces', 'together costs nothing.', 'Rings and tetras are left out:', 'the optimiser did not do them', 'justice.', '', 'Numerical, best covers found.'], size=12.5); f.save()
-ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover]
+    f.key(640, 104, [('line', BLUE, 'whole bases'), ('line', ORANGE, 'bow-ties, round 14'), ('line', ORANGE3, 'bow-ties, round 13'), ('line', AQUA, 'antipodal pairs'), ('dash', SOFT, 'single pieces')], gap=24)
+    f.lines(640, 246, ['Keeping opposite pieces', 'together costs nothing.', 'Rings and tetras are left out:', 'the optimiser did not do them', 'justice.', '', 'Numerical, best covers found.'], size=12.5); f.save()
+def hubs():                                                        # round 14
+    f = Fig('hubs', 860, 400, 'Real systems have a hub base, candidates have none')
+    f.text(24, 34, 'Real systems have a hub, candidates do not', 16, bold=True)
+    f.text(24, 54, 'A hub base: its three rays lie in at least 4, 3 and 2 bases.  Area of a dot: number of graphs (logarithmic).', 12.5, SOFT)
+    a = Axes(f, 66, 84, 560, 246, (24, 47), (1.4, 6.8)); a.ygrid([2, 3, 4, 5, 6]); a.xticks([25, 30, 35, 40, 45]); a.bottom(); a.titles('rays', 'most bases through one ray')
+    H = DATA['hubs']; r = lambda c: 2.4 + 1.1 * math.log(c)
+    for n, k, h, c in H['cand']: f.dot(a.p(n, k), r(c), ORANGE, '#fff', 1)
+    for n, k, h, c in sorted(H['real'], key=lambda q: -q[2]): f.dot((a.X(n) - (5 if h else -5), a.Y(k)), r(c), BLUE if h else RED, '#fff', 1, op=.85)
+    f.key(652, 104, [('dot', BLUE, 'real, with a hub base'), ('dot', RED, 'real, without'), ('dot', ORANGE, 'candidates, all without')], gap=24)
+    f.lines(652, 200, ['Real: 21,153 critical sets', 'cut at random from about', '2050 larger ones, many', 'related to each other.', '', 'Up to 35 rays all 60 have', 'a hub base.'], size=12.5); f.save()
+
+def bowcover():                                                    # round 14
+    f = Fig('bow-tie-cover', 860, 380, 'What 44 bow-ties leave uncovered: separate and joined in bases')
+    f.text(24, 34, '44 bow-ties: joined in 11 bases, and each on its own', 16, bold=True)
+    B = [[float(x) for x in l.split()] for l in open(os.path.join(ROOT14, 'bow44.txt'))]; W = [[float(x) for x in l.split()] for l in open(os.path.join(ROOT14, 'bases11.txt'))]
+    assert len(B) == 44 and len(W) == 11
+    def bow(m, p): q = [m[3 * i] * p[0] + m[3 * i + 1] * p[1] + m[3 * i + 2] * p[2] for i in range(3)]; return min(q[0], q[1], R2 - q[0], R2 - q[1], R2 - abs(q[2]))
+    def base(m, p): return R2 - max(abs(m[3 * i] * p[0] + m[3 * i + 1] * p[1] + m[3 * i + 2] * p[2]) for i in range(3))
+    for i, (L, g, t) in enumerate(((W, base, 'whole bases: 3.9% uncovered'), (B, bow, 'free bow-ties: 0.88% uncovered'))):
+        s = Sphere(f, 180 + 330 * i, 200, 138, (1, .62, .42)); s.base()
+        s.region(lambda p: max(g(m, p) for m in L), step=1, fill=BLUE2, stroke='none', sw=0); s.region(lambda p: -max(g(m, p) for m in L), step=1, fill=ORANGE, stroke='none', sw=0)
+        f.text(s.cx, 362, t, 12.5, INK, 'middle', bold=True)
+    f.lines(690, 150, ['Orange: directions that', 'nothing covers.', '', 'Numerical, best covers', 'found.  One side of the', 'sphere; the percentages', 'are for all of it.'], size=12.5); f.save()
+ROOT14 = os.path.join(HERE, '../../experiments/free-pieces')
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover]

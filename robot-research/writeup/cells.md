@@ -146,15 +146,23 @@ equal numbers of pieces:
 |--------|----|----|----|-----|
 | single pieces | 2.0 | 0.03 | | |
 | a piece and its opposite | 1.9 | 0.01 | 0 | 0 |
-| bow-ties: two pieces sharing a cusp | 7.4 | 3.9 | 1.0 | 0.02 |
+| bow-ties: two pieces sharing a cusp | 3.3 | 0.9 | 0.006 | |
 | whole bases | 8.0 | 3.7 | 2.8 | 0 |
 
 ![The four units drawn on the sphere: antipodal pair, bow-tie, ring and tetra](img/units.svg)
 
-![Uncovered part of the sphere against the number of pieces: bow-ties behave like whole bases, antipodal pairs like single pieces](img/units-cover.svg)
+![Uncovered part of the sphere against the number of pieces: bow-ties lie between single pieces and whole bases](img/units-cover.svg)
 
-Opposite pieces add nothing.  Two pieces that meet tip to tip already
-behave like a whole base.  Units of four pieces gave no better covers
+The bow-ties are from [round 14](../notebook/14-hubs-and-covers.md); the
+other rows minimised the largest gap instead of the uncovered area and
+are probably too high, except the whole bases.
+
+![What 44 bow-ties leave uncovered: joined in 11 bases, and each on its own](img/bow-tie-cover.svg)
+
+Opposite pieces add nothing.  Two pieces that meet tip to tip cost
+something, but joining the four bow-ties of a base costs much more.
+An earlier version said that bow-ties behave like whole bases; that was
+an artefact of the optimiser.  Units of four pieces gave no better covers
 than bow-ties, but the optimiser is one to two per cent off on them.
 
 6. What is left
@@ -167,11 +175,10 @@ than bow-ties, but the optimiser is one to two per cent off on them.
    with about 2% to spare.  That is not clearly easier than the search
    over ten bases (27 parameters, 8% to spare), which was estimated at
    10^16 to 10^24 cases.
- * Twelve and thirteen bases need the rigidity of a base, but two
-   pieces sharing a cusp carry it: "44 bow-ties cannot cover" gives 12
-   bases and "48" gives 13, with 3.9% and 1.0% to spare.  A bow-tie
-   has three parameters.  Whether a local bound exists for it is open;
-   the objections of section 3 apply to it as well.
+ * Twelve and thirteen bases need the rigidity of a base, and
+   bow-ties do not carry it.  "44 bow-ties cannot cover" would give 12
+   bases, but has at most 0.9% to spare; "48" would give 13, but 48
+   bow-ties leave at most 0.006% and may well cover.
  * Not tried: the same statement for the caps.  A direction is missed by
    a base iff it lies in one of its six caps, so a cover is 6T convex
    caps of radius 45 degrees, tangent in sixes, with no point in more

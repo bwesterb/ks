@@ -7,34 +7,36 @@
 <text x="38.0" y="99.0" font-size="12" fill="#666666" text-anchor="start">triangles only</text>
 <path d="M279.0 84.0L298.0 84.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M291.7 81.0L298.0 84.0L291.7 87.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="38.0" y="124.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="46.0" y="138.0" font-size="12" fill="#191919" text-anchor="start">census-prune-cores.diff</text>
-<rect x="38.0" y="149.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="46.0" y="163.0" font-size="12" fill="#191919" text-anchor="start">criticality.diff</text>
-<rect x="38.0" y="174.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="46.0" y="188.0" font-size="12" fill="#191919" text-anchor="start">lemma.py</text>
+<rect x="38.0" y="122.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="46.0" y="136.0" font-size="12" fill="#191919" text-anchor="start">census-prune-cores.diff</text>
+<rect x="38.0" y="145.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="46.0" y="159.0" font-size="12" fill="#191919" text-anchor="start">criticality.diff</text>
+<rect x="38.0" y="168.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="46.0" y="182.0" font-size="12" fill="#191919" text-anchor="start">lemma.py</text>
 <rect x="302.0" y="58.0" width="250.0" height="52.0" rx="8" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
 <text x="316.0" y="80.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">2. completions</text>
 <text x="316.0" y="99.0" font-size="12" fill="#666666" text-anchor="start">SAT, library</text>
 <path d="M557.0 84.0L576.0 84.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M569.7 81.0L576.0 84.0L569.7 87.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="316.0" y="124.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="324.0" y="138.0" font-size="12" fill="#191919" text-anchor="start">bulk-solver/</text>
-<rect x="316.0" y="149.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="324.0" y="163.0" font-size="12" fill="#191919" text-anchor="start">bases-constraint.diff</text>
-<rect x="316.0" y="174.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="324.0" y="188.0" font-size="12" fill="#191919" text-anchor="start">sign-patterns/</text>
-<rect x="316.0" y="199.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="324.0" y="213.0" font-size="12" fill="#191919" text-anchor="start">sparse-cubes.diff</text>
-<rect x="316.0" y="224.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="324.0" y="238.0" font-size="12" fill="#191919" text-anchor="start">richer-skeleton.diff</text>
-<rect x="316.0" y="249.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="324.0" y="263.0" font-size="12" fill="#191919" text-anchor="start">eager-obstructions.diff</text>
+<rect x="316.0" y="122.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="136.0" font-size="12" fill="#191919" text-anchor="start">bulk-solver/</text>
+<rect x="316.0" y="145.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="159.0" font-size="12" fill="#191919" text-anchor="start">hub-base/</text>
+<rect x="316.0" y="168.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="182.0" font-size="12" fill="#191919" text-anchor="start">bases-constraint.diff</text>
+<rect x="316.0" y="191.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="205.0" font-size="12" fill="#191919" text-anchor="start">sign-patterns/</text>
+<rect x="316.0" y="214.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="228.0" font-size="12" fill="#191919" text-anchor="start">sparse-cubes.diff</text>
+<rect x="316.0" y="237.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="251.0" font-size="12" fill="#191919" text-anchor="start">richer-skeleton.diff</text>
+<rect x="316.0" y="260.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="274.0" font-size="12" fill="#191919" text-anchor="start">eager-obstructions.diff</text>
 <rect x="580.0" y="58.0" width="250.0" height="52.0" rx="8" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
 <text x="594.0" y="80.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">3. candidates</text>
 <text x="594.0" y="99.0" font-size="12" fill="#666666" text-anchor="start">sign test, exact algebra</text>
-<rect x="594.0" y="124.0" width="222.0" height="20.0" rx="4" fill="#f4f4f4"/>
-<text x="602.0" y="138.0" font-size="12" fill="#191919" text-anchor="start">audit/ (also steps 1, 2)</text>
+<rect x="594.0" y="122.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="602.0" y="136.0" font-size="12" fill="#191919" text-anchor="start">audit/ (also steps 1, 2)</text>
 <path d="M24.0 290.0L836.0 290.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="24.0" y="314.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Beside the search</text>
 <text x="38.0" y="338.0" font-size="12.5" fill="#666666" text-anchor="start">number of bases</text>
@@ -47,6 +49,8 @@
 <text x="316.0" y="338.0" font-size="12.5" fill="#666666" text-anchor="start">smaller systems</text>
 <rect x="316.0" y="346.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
 <text x="324.0" y="360.0" font-size="12" fill="#191919" text-anchor="start">local-minimality/</text>
+<rect x="316.0" y="369.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="324.0" y="383.0" font-size="12" fill="#191919" text-anchor="start">colourings-walk/</text>
 <text x="594.0" y="338.0" font-size="12.5" fill="#666666" text-anchor="start">limits and arithmetic</text>
 <rect x="594.0" y="346.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
 <text x="602.0" y="360.0" font-size="12" fill="#191919" text-anchor="start">graph-B-hermitian.py</text>

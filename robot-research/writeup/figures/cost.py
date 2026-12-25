@@ -25,14 +25,13 @@ def sparse():
 
 def order28():
     f = Fig('order-28', 860, 230, 'Estimated cost of order 28')
-    f.text(24, 34, 'Order 28: at least 2000 CPU-hours, more than half in sparse structures', 16, bold=True)
-    x = 40; k = 780 / 2002
-    for v, c, t, n in ((940, ORANGE, '13 bases', '27,473 structures'), (180, '#f8a578', '12', '1007'), (32, ORANGE2, '11', '46'), (850, BLUE, 'everything else', 'projected')):
+    f.text(24, 34, 'Order 28: at least 2400 CPU-hours, almost two thirds in sparse structures', 16, bold=True)
+    x = 40; k = 780 / 2372
+    for v, c, t, n in ((1310, ORANGE, '13 bases', '27,473 structures'), (180, '#f8a578', '12', '1007'), (32, ORANGE2, '11', '46'), (850, BLUE, 'everything else', 'projected')):
         w = v * k; f.rect(x + 1, 90, w - 2, 28, c, 4)
-        if w > 60: f.text(x + 10, 109, '%d h' % v, 12.5, '#fff' if c in (BLUE, ORANGE) else INK, bold=True)
+        if w > 100: f.text(x + 10, 109, '%d h' % v, 12.5, '#fff' if c in (BLUE, ORANGE) else INK, bold=True)
         if w > 100: f.text(x + 4, 78, t, 12.5); f.text(x + 4, 138, n, 12, SOFT)
-        elif w > 60: f.text(x + 4, 78, '12 bases', 12.5); f.text(x + 4, 138, n, 12, SOFT)
-        else: f.line((x + w / 2, 120), (x + w / 2, 152), stroke=SOFT, sw=1); f.text(x + w / 2, 168, '11 bases: 32 h, 46 structures', 12, SOFT, 'middle')
+        else: y = 146 if t == '12' else 168; f.line((x + w / 2, 120), (x + w / 2, y - 12), stroke=SOFT, sw=1); f.text(x + w / 2 + 4, y, '%s bases: %d h, %s structures' % (t, v, n), 12, SOFT, 'end')
         x += w
     f.text(40, 206, 'The three orange parts are lower bounds: 29 of the 46 structures with 11 bases hit the limit of one hour.', 12.5, SOFT); f.save()
 

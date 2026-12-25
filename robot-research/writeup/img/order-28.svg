@@ -1,21 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="860" height="230" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
 <title>Estimated cost of order 28</title>
 <rect width="860" height="230" rx="10" fill="#ffffff"/>
-<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Order 28: at least 2000 CPU-hours, more than half in sparse structures</text>
-<rect x="41.0" y="90.0" width="364.2" height="28.0" rx="4" fill="#f47230"/>
-<text x="50.0" y="109.0" font-size="12.5" fill="#fff" text-anchor="start" font-weight="600">940 h</text>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Order 28: at least 2400 CPU-hours, almost two thirds in sparse structures</text>
+<rect x="41.0" y="90.0" width="428.8" height="28.0" rx="4" fill="#f47230"/>
+<text x="50.0" y="109.0" font-size="12.5" fill="#fff" text-anchor="start" font-weight="600">1310 h</text>
 <text x="44.0" y="78.0" font-size="12.5" fill="#191919" text-anchor="start">13 bases</text>
 <text x="44.0" y="138.0" font-size="12" fill="#666666" text-anchor="start">27,473 structures</text>
-<rect x="407.2" y="90.0" width="68.1" height="28.0" rx="4" fill="#f8a578"/>
-<text x="416.2" y="109.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">180 h</text>
-<text x="410.2" y="78.0" font-size="12.5" fill="#191919" text-anchor="start">12 bases</text>
-<text x="410.2" y="138.0" font-size="12" fill="#666666" text-anchor="start">1007</text>
-<rect x="477.4" y="90.0" width="10.5" height="28.0" rx="4" fill="#fde0d1"/>
-<path d="M482.6 120.0L482.6 152.0" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="482.6" y="168.0" font-size="12" fill="#666666" text-anchor="middle">11 bases: 32 h, 46 structures</text>
-<rect x="489.8" y="90.0" width="329.2" height="28.0" rx="4" fill="#257de0"/>
-<text x="498.8" y="109.0" font-size="12.5" fill="#fff" text-anchor="start" font-weight="600">850 h</text>
-<text x="492.8" y="78.0" font-size="12.5" fill="#191919" text-anchor="start">everything else</text>
-<text x="492.8" y="138.0" font-size="12" fill="#666666" text-anchor="start">projected</text>
+<rect x="471.8" y="90.0" width="57.2" height="28.0" rx="4" fill="#f8a578"/>
+<path d="M500.4 120.0L500.4 134.0" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="504.4" y="146.0" font-size="12" fill="#666666" text-anchor="end">12 bases: 180 h, 1007 structures</text>
+<rect x="531.0" y="90.0" width="8.5" height="28.0" rx="4" fill="#fde0d1"/>
+<path d="M535.2 120.0L535.2 156.0" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="539.2" y="168.0" font-size="12" fill="#666666" text-anchor="end">11 bases: 32 h, 46 structures</text>
+<rect x="541.5" y="90.0" width="277.5" height="28.0" rx="4" fill="#257de0"/>
+<text x="550.5" y="109.0" font-size="12.5" fill="#fff" text-anchor="start" font-weight="600">850 h</text>
+<text x="544.5" y="78.0" font-size="12.5" fill="#191919" text-anchor="start">everything else</text>
+<text x="544.5" y="138.0" font-size="12" fill="#666666" text-anchor="start">projected</text>
 <text x="40.0" y="206.0" font-size="12.5" fill="#666666" text-anchor="start">The three orange parts are lower bounds: 29 of the 46 structures with 11 bases hit the limit of one hour.</text>
 </svg>

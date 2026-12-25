@@ -1,0 +1,74 @@
+--- bulk-solver/kbH.cpp
++++ hub-base/kbhc.cpp
+@@ -184,7 +184,7 @@
+     nStruct++;
+     if (dumpStruct) printStructure("S", s);
+     if (enumOnly) return;
+-    curT=s.m; Tm tt(0); NS[curT]++;
++    curT=0; for(int v=0;v<s.nv;v++) curT=std::max(curT,(int)s.deg[v]); { static int HB=getenv("HUB")?atoi(getenv("HUB")):0, HT=getenv("HUBT")?atoi(getenv("HUBT")):0; if(curT<HB||(HT&&s.m<HT)) return; } { static int BB=getenv("BASE")?atoi(getenv("BASE")):0; int hb=0; for(int i=0;i<s.m;i++){int d[3],k=0; for(mask t=s.b[i];t;t&=t-1)d[k++]=s.deg[__builtin_ctz(t)]; std::sort(d,d+3); if(d[2]>=4&&d[1]>=3&&d[0]>=2)hb=1;} if(BB&&!hb)return; if(hb)curT=20; } Tm tt(0); NS[curT]++;
+     int n = s.nv;
+     const mask* adj = s.adj;
+     // Allowed X-edges: non-adjacent, no common neighbour, no path of length 3.
+@@ -512,11 +512,18 @@
+ // --------------------------------------------------------------------------
+ // Stage 1: canonical augmentation
+ // --------------------------------------------------------------------------
++static int HBG=getenv("HBG")?1:0;
++static bool hasHB(const Structure& s, int skip) { // some base (not skip) with rays in >=4,>=3,>=2 bases, counted without skip
++    int deg[MAXV]; for(int v=0;v<s.nv;v++) deg[v]=s.deg[v];
++    if(skip>=0) for(mask t=s.b[skip];t;t&=t-1) deg[__builtin_ctz(t)]--;
++    for(int i=0;i<s.m;i++) if(i!=skip){ int a=0,b=0,c=0; for(mask t=s.b[i];t;t&=t-1){int d=deg[__builtin_ctz(t)]; a+=d>=4;b+=d>=3;c+=d>=2;} if(a>=1&&b>=2&&c>=3) return true; }
++    return false; }
++static int HG=getenv("HUB")?atoi(getenv("HUB")):0;
+ static inline uint32_t basisInv(const Structure& s, mask b) {
+     int d[3], k = 0;
+     for (mask t = b; t; t &= t - 1) d[k++] = s.deg[__builtin_ctz(t)];
+     std::sort(d, d + 3);
+-    return (uint32_t)(d[0] + d[1] + d[2]) << 24 | d[0] << 16 | d[1] << 8 | d[2];
++    return HG ? ((uint32_t)d[2] << 27 | (uint32_t)(d[0] + d[1] + d[2]) << 20 | d[0] << 12 | d[1] << 6 | d[2]) : ((uint32_t)(d[0] + d[1] + d[2]) << 24 | d[0] << 16 | d[1] << 8 | d[2]);
+ }
+ 
+ static unsigned long long rootCounter = 0, nNauty = 0;
+@@ -541,9 +548,9 @@
+             if (__builtin_popcount(c.adj[v] & c.adj[w]) > 1) return;
+     }
+     // cheap part of the canonical test: new basis has minimal invariant
+-    uint32_t inv = basisInv(c, nb);
++    uint32_t inv = basisInv(c, nb); if (HBG && !hasHB(c, c.m-1)) inv |= 1u<<31;
+     uint32_t invs[MAXB];
+-    for (int i = 0; i < c.m; i++) { invs[i] = basisInv(c, c.b[i]); if (invs[i] < inv) return; }
++    for (int i = 0; i < c.m; i++) { invs[i] = basisInv(c, c.b[i]); if (HBG && invs[i] < (inv & ~(1u<<31))) { if (!hasHB(c, i)) invs[i] |= 1u<<31; } else if (HBG && !hasHB(c, i)) invs[i] |= 1u<<31; if (invs[i] < inv) return; }
+     if (genPrune && c.m > splitDepth) {
+         Tm t(10); trie.setGraph(c.adj, c.nv); trie.setTri(c.deg, c.nv);
+         mask r = nb & (nb - 1); int x = __builtin_ctz(nb), y = __builtin_ctz(r), z = __builtin_ctz(r & (r - 1));
+@@ -580,6 +587,8 @@
+ }
+ 
+ static void gen(const Structure& p) {
++    if (HBG && p.m >= 7 && !hasHB(p, -1)) return;
++    if (HG && p.m >= 3*(HG-1)+1) { int mk=0; for(int v=0;v<p.nv;v++) mk=std::max(mk,(int)p.deg[v]); if(mk<HG) return; }
+     if (p.m == splitDepth) {
+         if ((int)(rootCounter++ % partCnt) != partId) return;
+         if (genPrune && contains(p)) { nPruned++; return; }
+@@ -659,12 +668,11 @@
+         else if (a == "-R") mini.restartInt = atol(argv[++i]);
+         else if (a == "-D") mini.decay = atof(argv[++i]);
+         else if (a == "-d") dumpStruct = 1;
+-        else if (a == "-c") { fprintf(stderr, "-c is not supported here (use -M, or a time limit)\n"); return 1; }
++        else if (a == "-c") conflictLimit = atol(argv[++i]);
+         else if (a == "-f") structFile = argv[++i];
+         else { fprintf(stderr, "unknown option %s\n", a.c_str()); return 1; }
+     }
+     unsigned long long w0=__rdtsc(); timespec c0,c1; clock_gettime(CLOCK_MONOTONIC,&c0);
+-    if (genPrune && !partK) { fprintf(stderr, "-G needs -Q\n"); return 1; }
+     if (partK) {
+         trieX.extraOnly = true;
+         std::vector<int> top;
+@@ -672,7 +680,6 @@
+         else { top = {0,18,17,3,33,1,4,19,47,91,86,21,5,20,45,52,14,59,67,63,23,53,16}; if (partK < 23) top.resize(partK); }
+         for (int k = 0; k < partK - 23; k++) if (std::find(top.begin(), top.end(), k) == top.end()) top.push_back(k);
+         for (size_t k = 0; k < top.size(); k++) {
+-            if (top[k] < 0 || top[k] >= (int)lib.size()) { fprintf(stderr, "-Q: pattern %d is not in the library\n", top[k]); return 1; }
+             const Pattern& p = lib[top[k]]; std::vector<uint32_t> a(p.nv, 0);
+             for (auto& e : p.edges) { a[e.first] |= 1u << e.second; a[e.second] |= 1u << e.first; }
+             trie.addPattern(a); trieX.addPattern(a); patIdx.push_back(top[k]);

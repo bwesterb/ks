@@ -14,7 +14,9 @@ run elsewhere as they are.
 | `audit/` | independent programs that check the search: enumerator, stage 2, sign test, algebra | [lower-bound](../writeup/lower-bound.md#audit-of-the-search-program) |
 | `bases-constraint.diff`, `ten-bases-cert.py` | the constraint on ten bases in the search, and its certified constants | [bases](../writeup/bases.md) |
 | `eleven-bases/` | the sharper inequality: constants, enclosures, validation | [bases](../writeup/bases.md) |
-| `free-pieces/` | programs for the cells page, by another session | [cells](../writeup/cells.md) |
+| `free-pieces/` | programs for the cells page, by another session; `area.c` and the bow-tie covers `bow44.txt`, `bow48.txt` are from round 14 | [cells](../writeup/cells.md), [round 14](../notebook/14-hubs-and-covers.md) |
+| `hub-base/kbhc.diff` | patch on `bulk-solver/kbH.cpp`: only structures with a hub base; unreviewed | [round 14](../notebook/14-hubs-and-covers.md) |
+| `colourings-walk/gs2.cpp` | random walk that lowers the number of colourings | [round 14](../notebook/14-hubs-and-covers.md) |
 | `local-minimality/` | search around the systems of Conway-Kochen and Peres | [constructive](../writeup/constructive.md) |
 | `tolerance/` | approximate orthogonality (`eps.py`, `cone.py`, `crit.cpp`); main session | [round 8](../notebook/08-tolerance.md) |
 | `sign-patterns/` | sign test as patterns inside the solver (`ksp.cpp`), the 128 patterns and the ten most frequent | [cost](../writeup/cost.md) |

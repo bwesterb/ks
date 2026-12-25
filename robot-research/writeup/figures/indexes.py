@@ -8,11 +8,11 @@ IDEAS = [
  ('Making the search faster', ['dedicated solver', 'ten-bases constraint'],
   ['rays in many bases first', 'cube-and-conquer', 'prune by library', 'sign patterns'],
   ['small graphs up front', 'cores only', 'vertex-critical', 'pendant edges', 'lines first', 'parity labels', 'greedy constraint', 'base by base', 'more symmetry', 'degree-3 rule', 'split on gadget', 'counting']),
- ('Number of bases', ['threshold: 10 bases', 'greedy: 11 bases'], ['covering: 13?', 'bow-ties'], ['best pure rules', 'cells and Euler']),
+ ('Number of bases', ['threshold: 10 bases', 'greedy: 11 bases'], ['covering: 13?'], ['best pure rules', 'cells and Euler', 'bow-ties']),
  ('Embeddability', ['z3, Singular, msolve', 'squared cosines', 'signs'], [], []),
  ('Restricted theorems', ['no symmetry', 'over Q: 25 rays', '3-connected'], ['Q(√2)', 'odd primes'], ['list of fields']),
  ('Arguments without enumeration', [], ['degeneration'], ['topology', 'finite fields', 'short proofs', 'fractional colouring', 'edge counts', 'tolerance']),
- ('Looking for a smaller system', ['7 rays outside C-K'], [], ['other fields', 'cross products', 'near misses'])]
+ ('Looking for a smaller system', ['7 rays outside C-K'], ['colourings left', 'hub bases'], ['other fields', 'cross products', 'near misses', 'surplus of pairs'])]
 def ideas():
     rows = {}
     for sec, body in re.findall(r'\n([^\n]+)\n-{5,}\n(.*?)(?=\n[^\n]+\n-{5,}\n|\Z)', open(ROOT + 'IDEAS.md').read(), re.S):
@@ -38,21 +38,21 @@ def ideas():
     f.h = int(y + 4); f.save()
 
 ROUNDS = [(1, 18, 18, 'first ideas'), (2, 18, 19, 'left field'), (3, 19, 19, 'ten bases, signs'), (4, 19, 19, 'Lean, sharper inequality'), (5, 19, 20, 'more left field'), (6, 20, 21, 'number of bases'), (7, 21, 21, 'reassessment, new solver'),
-          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units')]
+          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties')]
 def rounds():
     T = re.findall(r'^\| \[R(\d+)\]\[r\d+\] \| (\d+)(?: to (\d+))? \|', open(ROOT + 'IDEAS.md').read(), re.M)
     assert [(int(a), int(b), int(c or b)) for a, b, c in T] == [r[:3] for r in ROUNDS]
-    f = Fig('rounds', 860, 450, 'The rounds of the notebook')
-    f.text(24, 34, 'The notebook: thirteen rounds in six days', 16, bold=True); X = lambda d: 40 + 130 * (d - 18)
-    for d in range(18, 25): f.line((X(d), 66), (X(d), 392), stroke=GRID)
-    for d in range(18, 24): f.text(X(d) + 65, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
+    f = Fig('rounds', 860, 474, 'The rounds of the notebook')
+    f.text(24, 34, 'The notebook: fourteen rounds in eight days', 16, bold=True); X = lambda d: 40 + 97.5 * (d - 18)
+    for d in range(18, 27): f.line((X(d), 66), (X(d), 416), stroke=GRID)
+    for d in range(18, 26): f.text(X(d) + 48.75, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
     for i, (r, a, b, t) in enumerate(ROUNDS):
         y = 74 + 24.5 * i; f.rect(X(a) + 3, y, X(b + 1) - X(a) - 6, 19, BLUE2, 5); f.text(X(a) + 10, y + 14, 'R%d' % r, 12, bold=True)
-        out = b == a; f.text(X(b + 1) + 4 if out else X(a) + 40, y + 14, t, 12, INK) if not (out and a == 23) else f.text(X(a) - 4, y + 14, t, 12, INK, 'end')
-    f.text(24, 422, 'Bound:', 13, bold=True)
-    for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 24, '28', ORANGE)):
-        f.rect(X(a) + (40 if a == 18 else 0), 406, X(b) - X(a) - (40 if a == 18 else 0), 24, c, 0)
-        if t: f.text((X(a) + X(b)) / 2 + (20 if a == 18 else 0), 423, t, 13, INK, 'middle', bold=True)
+        out = b == a; f.text(X(b + 1) + 4 if out else X(a) + 40, y + 14, t, 12, INK) if not (out and a >= 23) else f.text(X(a) - 4, y + 14, t, 12, INK, 'end')
+    f.text(24, 446, 'Bound:', 13, bold=True)
+    for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 26, '28', ORANGE)):
+        f.rect(X(a) + (40 if a == 18 else 0), 430, X(b) - X(a) - (40 if a == 18 else 0), 24, c, 0)
+        if t: f.text((X(a) + X(b)) / 2 + (20 if a == 18 else 0), 447, t, 13, INK, 'middle', bold=True)
     f.save()
 
 def files():                                                       # data/README.md
@@ -81,16 +81,16 @@ def codemap():                                                     # experiments
     f = Fig('experiments-map', 860, 420, 'Which experiment belongs to which step')
     f.text(24, 34, 'Where the experiments attach to the search', 16, bold=True)
     B = [('1. structures', 'triangles only', ['census-prune-cores.diff', 'criticality.diff', 'lemma.py']),
-         ('2. completions', 'SAT, library', ['bulk-solver/', 'bases-constraint.diff', 'sign-patterns/', 'sparse-cubes.diff', 'richer-skeleton.diff', 'eager-obstructions.diff']),
+         ('2. completions', 'SAT, library', ['bulk-solver/', 'hub-base/', 'bases-constraint.diff', 'sign-patterns/', 'sparse-cubes.diff', 'richer-skeleton.diff', 'eager-obstructions.diff']),
          ('3. candidates', 'sign test, exact algebra', ['audit/ (also steps 1, 2)'])]
     for i, (h, s, L) in enumerate(B):
         x = 24 + 278 * i; f.rect(x, 58, 250, 52, BLUE2, 8, BLUE); f.text(x + 14, 80, h, 14, bold=True); f.text(x + 14, 99, s, 12, SOFT)
         if i < 2: f.arrow((x + 255, 84), (x + 274, 84))
         for j, t in enumerate(L):
             assert os.path.exists(ROOT + 'experiments/' + t.split()[0]), t
-            y = 124 + 25 * j; f.rect(x + 14, y, 222, 20, PALE, 4); f.text(x + 22, y + 14, t, 12)
+            y = 122 + 23 * j; f.rect(x + 14, y, 222, 19, PALE, 4); f.text(x + 22, y + 14, t, 12)
     f.line((24, 290), (836, 290), stroke=GRID); f.text(24, 314, 'Beside the search', 14, bold=True)
-    for i, (h, L) in enumerate((('number of bases', ['ten-bases-cert.py', 'eleven-bases/', 'free-pieces/']), ('smaller systems', ['local-minimality/']), ('limits and arithmetic', ['graph-B-hermitian.py', 'mod8-notes.txt', 'tolerance/']))):
+    for i, (h, L) in enumerate((('number of bases', ['ten-bases-cert.py', 'eleven-bases/', 'free-pieces/']), ('smaller systems', ['local-minimality/', 'colourings-walk/']), ('limits and arithmetic', ['graph-B-hermitian.py', 'mod8-notes.txt', 'tolerance/']))):
         x = 24 + 278 * i; f.text(x + 14, 338, h, 12.5, SOFT)
         for j, t in enumerate(L):
             assert os.path.exists(ROOT + 'experiments/' + t), t

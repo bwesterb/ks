@@ -5,6 +5,11 @@ Twelfth round (23 December): order 28, timing the sparse structures
 
 The conclusion is in [cost.md](../writeup/cost.md).
 
+**Changed since:**
+
+ * 1310 instead of 940 hours for 13 bases, so at least 2400 in all; see
+   [round 14](14-hubs-and-covers.md).
+
 New solver (`../experiments/bulk-solver/`), 22 threads, 2.5 hours.  The
 structures of order 28 with 11, 12 and 13 bases are listed in seconds:
 46, 1007 and 27,473.  Run: all with 11 bases, limit 1 h; 80 random ones

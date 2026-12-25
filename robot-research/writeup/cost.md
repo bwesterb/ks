@@ -21,7 +21,7 @@ from run logs or, where marked, estimates.
 | 25 | 9,897,405 | 4 h | 1 h (estimate) |
 | 26 | 61,790,826 | 100 h and at least 30 h for the sparse structures | |
 | 27 | 425,593,323 | at most 840 h, and about 560 h for the 83 hardest structures | |
-| 28 | | 6000 to 13,000 h (projected) | 850 h (projected) and at least 1150 h for the sparse structures |
+| 28 | | 6000 to 13,000 h (projected) | 850 h (projected) and at least 1500 h for the sparse structures |
 | 29 | | | 15,000 h (extrapolated), same |
 | 30 | | | 250,000 h (extrapolated, uncertain by a factor of 2 to 5), same |
 
@@ -37,14 +37,17 @@ times on three of the slowest of order 27, where the old program took 28
 to 31 hours on a busier machine.  The growth is about 16x per order
 against 18x, which is within the sampling error.  
 The sparse structures of order 28 were sampled
-([notebook](../notebook/12-order-28-timing.md)): at least 32, 180 and 940
+([notebook](../notebook/12-order-28-timing.md)): at least 32, 180 and 1310
 CPU-hours for those with 11, 12 and 13 bases.  Many hit the time limit,
-so these are lower bounds.  Order 28 thus takes at least about 2000
-CPU-hours, perhaps one to two weeks on this machine (12 cores, 24
+so these are lower bounds.  The last number was 940 until the 794
+structures with every ray in at most two bases, which the first sample
+had missed, were sampled separately: 17 of 20 hit the limit
+([round 14](../notebook/14-hubs-and-covers.md)).  Order 28 thus takes at
+least about 2400 CPU-hours, perhaps two weeks or more on this machine (12 cores, 24
 threads), and was not run.  The figures for orders 29 and 30 leave out
 the sparse structures and are too low.
 
-![The estimated 2000 hours of order 28 by number of bases](img/order-28.svg)
+![The estimated 2400 hours of order 28 by number of bases](img/order-28.svg)
 
 Changes to the enumeration
 --------------------------

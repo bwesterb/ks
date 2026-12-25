@@ -1,9 +1,16 @@
 Thirteenth round (22 to 23 December): units between a piece and a base
 ======================================================================
 
-[index](../IDEAS.md) | [previous](12-order-28-timing.md)
+[index](../IDEAS.md) | [previous](12-order-28-timing.md) | [next](14-hubs-and-covers.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
+
+**Changed since:**
+
+ * The numbers for bow-ties are too high: the optimiser minimised the
+   largest gap, not the uncovered area.  "Bow-ties behave like whole
+   bases" and the reading at the end are wrong; see
+   [round 14](14-hubs-and-covers.md).
 
 Follows the cells of round 10 ([writeup/cells.md](../writeup/cells.md)).
 Free pieces cover the sphere with 84 to 92 pieces, whole bases need 104
@@ -36,7 +43,7 @@ the sphere left uncovered, at equal numbers of pieces:
 | whole bases, these runs | | | 4.4 | | 0.01 |
 | whole bases, round 6 | 8.0 | 3.7 | 2.8 | | 0 (exact) |
 
-![Uncovered part of the sphere against the number of pieces: bow-ties behave like whole bases, antipodal pairs like single pieces](../writeup/img/units-cover.svg)
+![Uncovered part of the sphere against the number of pieces: the bow-ties of this round and of round 14](../writeup/img/units-cover.svg)
 
  * Antipodal pairs cover with 96 pieces with a margin of 0.2 to 0.3
    degrees (two runs) and with 104 with 0.5 degrees; the grid spacing is

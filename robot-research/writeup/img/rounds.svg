@@ -1,66 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 450" width="860" height="450" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 474" width="860" height="474" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
 <title>The rounds of the notebook</title>
-<rect width="860" height="450" rx="10" fill="#ffffff"/>
-<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The notebook: thirteen rounds in six days</text>
-<path d="M40.0 66.0L40.0 392.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M170.0 66.0L170.0 392.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M300.0 66.0L300.0 392.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M430.0 66.0L430.0 392.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M560.0 66.0L560.0 392.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M690.0 66.0L690.0 392.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M820.0 66.0L820.0 392.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="105.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">18 Dec</text>
-<text x="235.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">19 Dec</text>
-<text x="365.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">20 Dec</text>
-<text x="495.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">21 Dec</text>
-<text x="625.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">22 Dec</text>
-<text x="755.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">23 Dec</text>
-<rect x="43.0" y="74.0" width="124.0" height="19.0" rx="5" fill="#cce3fd"/>
+<rect width="860" height="474" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The notebook: fourteen rounds in eight days</text>
+<path d="M40.0 66.0L40.0 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M137.5 66.0L137.5 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.0 66.0L235.0 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M332.5 66.0L332.5 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 66.0L430.0 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M527.5 66.0L527.5 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M625.0 66.0L625.0 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M722.5 66.0L722.5 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M820.0 66.0L820.0 416.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="88.8" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">18 Dec</text>
+<text x="186.2" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">19 Dec</text>
+<text x="283.8" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">20 Dec</text>
+<text x="381.2" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">21 Dec</text>
+<text x="478.8" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">22 Dec</text>
+<text x="576.2" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">23 Dec</text>
+<text x="673.8" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">24 Dec</text>
+<text x="771.2" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">25 Dec</text>
+<rect x="43.0" y="74.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
 <text x="50.0" y="88.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R1</text>
-<text x="174.0" y="88.0" font-size="12" fill="#191919" text-anchor="start">first ideas</text>
-<rect x="43.0" y="98.5" width="254.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="141.5" y="88.0" font-size="12" fill="#191919" text-anchor="start">first ideas</text>
+<rect x="43.0" y="98.5" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
 <text x="50.0" y="112.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R2</text>
 <text x="80.0" y="112.5" font-size="12" fill="#191919" text-anchor="start">left field</text>
-<rect x="173.0" y="123.0" width="124.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="180.0" y="137.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R3</text>
-<text x="304.0" y="137.0" font-size="12" fill="#191919" text-anchor="start">ten bases, signs</text>
-<rect x="173.0" y="147.5" width="124.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="180.0" y="161.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R4</text>
-<text x="304.0" y="161.5" font-size="12" fill="#191919" text-anchor="start">Lean, sharper inequality</text>
-<rect x="173.0" y="172.0" width="254.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="180.0" y="186.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R5</text>
-<text x="210.0" y="186.0" font-size="12" fill="#191919" text-anchor="start">more left field</text>
-<rect x="303.0" y="196.5" width="254.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="310.0" y="210.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R6</text>
-<text x="340.0" y="210.5" font-size="12" fill="#191919" text-anchor="start">number of bases</text>
-<rect x="433.0" y="221.0" width="124.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="440.0" y="235.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R7</text>
-<text x="564.0" y="235.0" font-size="12" fill="#191919" text-anchor="start">reassessment, new solver</text>
-<rect x="563.0" y="245.5" width="254.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="570.0" y="259.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R8</text>
-<text x="600.0" y="259.5" font-size="12" fill="#191919" text-anchor="start">tolerance</text>
-<rect x="563.0" y="270.0" width="124.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="570.0" y="284.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R9</text>
-<text x="694.0" y="284.0" font-size="12" fill="#191919" text-anchor="start">known systems</text>
-<rect x="563.0" y="294.5" width="124.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="570.0" y="308.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R10</text>
-<text x="694.0" y="308.5" font-size="12" fill="#191919" text-anchor="start">near misses, cells</text>
-<rect x="563.0" y="319.0" width="254.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="570.0" y="333.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R11</text>
-<text x="600.0" y="333.0" font-size="12" fill="#191919" text-anchor="start">review, end of order 27</text>
-<rect x="693.0" y="343.5" width="124.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="700.0" y="357.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R12</text>
-<text x="686.0" y="357.5" font-size="12" fill="#191919" text-anchor="end">timing order 28</text>
-<rect x="563.0" y="368.0" width="254.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="570.0" y="382.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R13</text>
-<text x="600.0" y="382.0" font-size="12" fill="#191919" text-anchor="start">units</text>
-<text x="24.0" y="422.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Bound:</text>
-<rect x="80.0" y="406.0" width="83.5" height="24.0" rx="0" fill="#cce3fd"/>
-<text x="121.7" y="423.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">25</text>
-<rect x="163.5" y="406.0" width="15.6" height="24.0" rx="0" fill="#b4d5fb"/>
-<text x="171.3" y="423.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">26</text>
-<rect x="179.1" y="406.0" width="601.9" height="24.0" rx="0" fill="#9dc8f7"/>
-<text x="480.0" y="423.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">27</text>
-<rect x="781.0" y="406.0" width="39.0" height="24.0" rx="0" fill="#f47230"/>
-<text x="800.5" y="423.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">28</text>
+<rect x="140.5" y="123.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="147.5" y="137.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R3</text>
+<text x="239.0" y="137.0" font-size="12" fill="#191919" text-anchor="start">ten bases, signs</text>
+<rect x="140.5" y="147.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="147.5" y="161.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R4</text>
+<text x="239.0" y="161.5" font-size="12" fill="#191919" text-anchor="start">Lean, sharper inequality</text>
+<rect x="140.5" y="172.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="147.5" y="186.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R5</text>
+<text x="177.5" y="186.0" font-size="12" fill="#191919" text-anchor="start">more left field</text>
+<rect x="238.0" y="196.5" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="245.0" y="210.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R6</text>
+<text x="275.0" y="210.5" font-size="12" fill="#191919" text-anchor="start">number of bases</text>
+<rect x="335.5" y="221.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="342.5" y="235.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R7</text>
+<text x="434.0" y="235.0" font-size="12" fill="#191919" text-anchor="start">reassessment, new solver</text>
+<rect x="433.0" y="245.5" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="259.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R8</text>
+<text x="470.0" y="259.5" font-size="12" fill="#191919" text-anchor="start">tolerance</text>
+<rect x="433.0" y="270.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="284.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R9</text>
+<text x="531.5" y="284.0" font-size="12" fill="#191919" text-anchor="start">known systems</text>
+<rect x="433.0" y="294.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="308.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R10</text>
+<text x="531.5" y="308.5" font-size="12" fill="#191919" text-anchor="start">near misses, cells</text>
+<rect x="433.0" y="319.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="333.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R11</text>
+<text x="470.0" y="333.0" font-size="12" fill="#191919" text-anchor="start">review, end of order 27</text>
+<rect x="530.5" y="343.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="537.5" y="357.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R12</text>
+<text x="523.5" y="357.5" font-size="12" fill="#191919" text-anchor="end">timing order 28</text>
+<rect x="433.0" y="368.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="382.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R13</text>
+<text x="470.0" y="382.0" font-size="12" fill="#191919" text-anchor="start">units</text>
+<rect x="725.5" y="392.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="732.5" y="406.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R14</text>
+<text x="718.5" y="406.5" font-size="12" fill="#191919" text-anchor="end">hubs, sparse, bow-ties</text>
+<text x="24.0" y="446.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Bound:</text>
+<rect x="80.0" y="430.0" width="52.6" height="24.0" rx="0" fill="#cce3fd"/>
+<text x="106.3" y="447.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">25</text>
+<rect x="132.6" y="430.0" width="11.7" height="24.0" rx="0" fill="#b4d5fb"/>
+<text x="138.5" y="447.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">26</text>
+<rect x="144.3" y="430.0" width="451.4" height="24.0" rx="0" fill="#9dc8f7"/>
+<text x="370.0" y="447.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">27</text>
+<rect x="595.7" y="430.0" width="224.3" height="24.0" rx="0" fill="#f47230"/>
+<text x="707.9" y="447.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">28</text>
 </svg>

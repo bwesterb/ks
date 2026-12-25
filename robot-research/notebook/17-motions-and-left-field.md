@@ -1,7 +1,7 @@
 Seventeenth round (25 December): motions, and ten left-field agents
 ===================================================================
 
-[index](../IDEAS.md) | [previous](16-minimal-systems.md)
+[index](../IDEAS.md) | [previous](16-minimal-systems.md) | [next](18-proposals.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

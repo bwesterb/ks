@@ -38,17 +38,17 @@ def ideas():
     f.h = int(y + 4); f.save()
 
 ROUNDS = [(1, 18, 18, 'first ideas'), (2, 18, 19, 'left field'), (3, 19, 19, 'ten bases, signs'), (4, 19, 19, 'Lean, sharper inequality'), (5, 19, 20, 'more left field'), (6, 20, 21, 'number of bases'), (7, 21, 21, 'reassessment, new solver'),
-          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23')]
+          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23'), (18, 25, 25, '35 proposals')]
 def rounds():
     T = re.findall(r'^\| \[R(\d+)\]\[r\d+\] \| (\d+)(?: to (\d+))? \|', open(ROOT + 'IDEAS.md').read(), re.M)
     assert [(int(a), int(b), int(c or b)) for a, b, c in T] == [r[:3] for r in ROUNDS]
     f = Fig('rounds', 860, 498, 'The rounds of the notebook')
     f.h = 522
-    f.text(24, 34, 'The notebook: seventeen rounds in eight days', 16, bold=True); X = lambda d: 40 + 97.5 * (d - 18)
+    f.text(24, 34, 'The notebook: eighteen rounds in eight days', 16, bold=True); X = lambda d: 40 + 97.5 * (d - 18)
     for d in range(18, 27): f.line((X(d), 66), (X(d), 464), stroke=GRID)
     for d in range(18, 26): f.text(X(d) + 48.75, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
     for i, (r, a, b, t) in enumerate(ROUNDS):
-        y = 74 + 23.2 * i; f.rect(X(a) + 3, y, X(b + 1) - X(a) - 6, 19, BLUE2, 5); f.text(X(a) + 10, y + 14, 'R%d' % r, 12, bold=True)
+        y = 74 + 21.8 * i; f.rect(X(a) + 3, y, X(b + 1) - X(a) - 6, 19, BLUE2, 5); f.text(X(a) + 10, y + 14, 'R%d' % r, 12, bold=True)
         out = b == a; f.text(X(b + 1) + 4 if out else X(a) + 40, y + 14, t, 12, INK) if not (out and a >= 23) else f.text(X(a) - 4, y + 14, t, 12, INK, 'end')
     f.text(24, 494, 'Bound:', 13, bold=True)
     for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 26, '28', ORANGE)):

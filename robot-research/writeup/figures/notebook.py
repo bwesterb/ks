@@ -285,5 +285,31 @@ def rule23():                                                      # round 17
     f.lines(600, 228, ['adds 1 ray, 2 pairs and 1 base,', 'so the number stays the same.', 'With all third rays it is', '2 bases - rays.'], size=12.5, dy=20)
     f.key(70, 432, [('dot', BLUE, '21,153 real critical sets'), ('dot', ORANGE, '1781 candidates, none embeddable')], horizontal=True); f.save()
 
+def proposals():                                                   # round 18: read from the tables of the page
+    import re
+    S = ['14 counting identity', 'plant graphs', 'public spot check', 'signs alone', "others' program at 27", 'hide known systems', 'geometry or size', 'odd at equality', 'loops, any size', 'cost per type',
+         'law per colourings', 'disjoint, flat bases', 'dimension 4', 'parity blocks', 'rule of 23 as filter', 'seeds', 'learn more per failure', 'solve families', 'no high degree', "Pavi\u010di\u0107's count",
+         "Gauss's pentagram", 'limit of averaging', 'grow from one ray', 'without the 13 rays', 'complex, 28 to 30', 'fewest bases', 'slanted systems', 'question game', 'exactly one colouring', 'three rays never 1',
+         'fewest cases', 'fields of odd degree', 'rigidity', 'complexity', 'irrational needed']; S[0] = 'count order 27 again'
+    t = open(os.path.join(HERE, '../../notebook/18-proposals.md')).read()
+    sec = re.findall(r'\n([^\n]+)\n-{5,}\n\n\| # .*?\n\|-.*?\n(.*?)\n(?=\n)', t, re.S); R = [(h, [[c.strip() for c in l.strip('|').split('|')] for l in b.split('\n')]) for h, b in sec]
+    assert [int(r[0]) for h, b in R for r in b] == list(range(1, 36))
+    f = Fig('proposals', 860, 640, 'The 35 ideas, who proposed them and which were started')
+    f.text(24, 34, '51 proposals, 35 ideas', 16, bold=True); f.text(24, 54, 'One dot for each agent that proposed it.  Shaded: being worked out now.', 12.5, SOFT)
+    cols = [R[:2] + R[3:4], R[2:3] + R[4:]]
+    for j, C in enumerate(cols):
+        x, y = 24 + 424 * j, 86
+        for h, b in C:
+            f.text(x, y, h, 13, bold=True); y += 10
+            for r in b:
+                on = r[5].startswith('chosen')
+                if on: f.rect(x, y, 400, 21, BLUE2, 4)
+                f.text(x + 26, y + 15, r[0], 12, SOFT, 'end'); f.text(x + 36, y + 15, S[int(r[0]) - 1], 12.5)
+                for k, a in enumerate(r[2].split()): f.dot((x + 206 + 17 * k, y + 10.5), 5, ORANGE if a[0] == 'F' else BLUE, sw=1)
+                if r[5].startswith('no'): f.text(x + 396, y + 15, 'not wanted', 11.5, SOFT, 'end')
+                y += 23
+            y += 22
+    f.key(24, 618, [('dot', ORANGE, 'Fable'), ('dot', BLUE, 'Opus')], horizontal=True); f.save()
+
 ROOT14 = os.path.join(HERE, '../../experiments/free-pieces')
-ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23]
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23, proposals]

@@ -18,6 +18,8 @@ judge by the growth per order, not by a constant speed-up.
 Still open
 ----------
 
+More proposals, not tried yet: [round 18](notebook/18-proposals.md).
+
 | what | why it matters | notes |
 |------|----------------|-------|
 | Order 28 by compute | bound 29; at least 2400 CPU-hours, two weeks or more on this machine; not pursued for now | [cost.md](writeup/cost.md) |
@@ -129,7 +131,7 @@ Looking for a smaller system
 The notebook
 ------------
 
-![The seventeen rounds from 18 to 25 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
+![The eighteen rounds from 18 to 25 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -150,6 +152,7 @@ The notebook
 | [R15][r15] | 25 | must a ray lie in three bases? greedy and matching rules on flat sets |
 | [R16][r16] | 25 | properties of a smallest system; what was known; proofs by rotation |
 | [R17][r17] | 25 | motions; the rule of 23; the 13 rays of Yu and Oh; ten left-field agents |
+| [R18][r18] | 25 | a list of 35 proposals; ten started |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -172,3 +175,4 @@ which draw the two figures on this page.
 [r15]: notebook/15-flat-systems.md
 [r16]: notebook/16-minimal-systems.md
 [r17]: notebook/17-motions-and-left-field.md
+[r18]: notebook/18-proposals.md

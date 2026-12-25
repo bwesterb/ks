@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" width="860" height="640" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The 35 ideas, who proposed them and which were started</title>
+<rect width="860" height="640" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">51 proposals, 35 ideas</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">One dot for each agent that proposed it.  Shaded: being worked out now.</text>
+<text x="24.0" y="86.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Trust in the bound of 28</text>
+<text x="50.0" y="111.0" font-size="12" fill="#666666" text-anchor="end">1</text>
+<text x="60.0" y="111.0" font-size="12.5" fill="#191919" text-anchor="start">count order 27 again</text>
+<circle cx="230.0" cy="106.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="106.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="264.0" cy="106.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="281.0" cy="106.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="298.0" cy="106.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="315.0" cy="106.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<circle cx="332.0" cy="106.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="420.0" y="111.0" font-size="11.5" fill="#666666" text-anchor="end">not wanted</text>
+<rect x="24.0" y="119.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="134.0" font-size="12" fill="#666666" text-anchor="end">2</text>
+<text x="60.0" y="134.0" font-size="12.5" fill="#191919" text-anchor="start">plant graphs</text>
+<circle cx="230.0" cy="129.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="129.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<circle cx="264.0" cy="129.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="50.0" y="157.0" font-size="12" fill="#666666" text-anchor="end">3</text>
+<text x="60.0" y="157.0" font-size="12.5" fill="#191919" text-anchor="start">public spot check</text>
+<circle cx="230.0" cy="152.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="50.0" y="180.0" font-size="12" fill="#666666" text-anchor="end">4</text>
+<text x="60.0" y="180.0" font-size="12.5" fill="#191919" text-anchor="start">signs alone</text>
+<circle cx="230.0" cy="175.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="175.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="50.0" y="203.0" font-size="12" fill="#666666" text-anchor="end">5</text>
+<text x="60.0" y="203.0" font-size="12.5" fill="#191919" text-anchor="start">others' program at 27</text>
+<circle cx="230.0" cy="198.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="211.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="226.0" font-size="12" fill="#666666" text-anchor="end">6</text>
+<text x="60.0" y="226.0" font-size="12.5" fill="#191919" text-anchor="start">hide known systems</text>
+<circle cx="230.0" cy="221.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="221.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<circle cx="264.0" cy="221.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="24.0" y="256.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">The rule of 23</text>
+<rect x="24.0" y="266.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="281.0" font-size="12" fill="#666666" text-anchor="end">7</text>
+<text x="60.0" y="281.0" font-size="12.5" fill="#191919" text-anchor="start">geometry or size</text>
+<circle cx="230.0" cy="276.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="276.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="289.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="304.0" font-size="12" fill="#666666" text-anchor="end">8</text>
+<text x="60.0" y="304.0" font-size="12.5" fill="#191919" text-anchor="start">odd at equality</text>
+<circle cx="230.0" cy="299.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="312.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="327.0" font-size="12" fill="#666666" text-anchor="end">9</text>
+<text x="60.0" y="327.0" font-size="12.5" fill="#191919" text-anchor="start">loops, any size</text>
+<circle cx="230.0" cy="322.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="335.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="350.0" font-size="12" fill="#666666" text-anchor="end">10</text>
+<text x="60.0" y="350.0" font-size="12.5" fill="#191919" text-anchor="start">cost per type</text>
+<circle cx="230.0" cy="345.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="358.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="373.0" font-size="12" fill="#666666" text-anchor="end">11</text>
+<text x="60.0" y="373.0" font-size="12.5" fill="#191919" text-anchor="start">law per colourings</text>
+<circle cx="230.0" cy="368.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="381.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="396.0" font-size="12" fill="#666666" text-anchor="end">12</text>
+<text x="60.0" y="396.0" font-size="12.5" fill="#191919" text-anchor="start">disjoint, flat bases</text>
+<circle cx="230.0" cy="391.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="391.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="404.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="419.0" font-size="12" fill="#666666" text-anchor="end">13</text>
+<text x="60.0" y="419.0" font-size="12.5" fill="#191919" text-anchor="start">dimension 4</text>
+<circle cx="230.0" cy="414.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="414.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<circle cx="264.0" cy="414.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="427.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="442.0" font-size="12" fill="#666666" text-anchor="end">14</text>
+<text x="60.0" y="442.0" font-size="12.5" fill="#191919" text-anchor="start">parity blocks</text>
+<circle cx="230.0" cy="437.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="50.0" y="465.0" font-size="12" fill="#666666" text-anchor="end">15</text>
+<text x="60.0" y="465.0" font-size="12.5" fill="#191919" text-anchor="start">rule of 23 as filter</text>
+<circle cx="230.0" cy="460.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="247.0" cy="460.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="24.0" y="495.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Smaller systems</text>
+<text x="50.0" y="520.0" font-size="12" fill="#666666" text-anchor="end">23</text>
+<text x="60.0" y="520.0" font-size="12.5" fill="#191919" text-anchor="start">grow from one ray</text>
+<circle cx="230.0" cy="515.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="24.0" y="528.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="50.0" y="543.0" font-size="12" fill="#666666" text-anchor="end">24</text>
+<text x="60.0" y="543.0" font-size="12.5" fill="#191919" text-anchor="start">without the 13 rays</text>
+<circle cx="230.0" cy="538.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="50.0" y="566.0" font-size="12" fill="#666666" text-anchor="end">25</text>
+<text x="60.0" y="566.0" font-size="12.5" fill="#191919" text-anchor="start">complex, 28 to 30</text>
+<circle cx="230.0" cy="561.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="448.0" y="86.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">The lower bound</text>
+<rect x="448.0" y="96.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="474.0" y="111.0" font-size="12" fill="#666666" text-anchor="end">16</text>
+<text x="484.0" y="111.0" font-size="12.5" fill="#191919" text-anchor="start">seeds</text>
+<circle cx="654.0" cy="106.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<circle cx="671.0" cy="106.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="448.0" y="119.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="474.0" y="134.0" font-size="12" fill="#666666" text-anchor="end">17</text>
+<text x="484.0" y="134.0" font-size="12.5" fill="#191919" text-anchor="start">learn more per failure</text>
+<circle cx="654.0" cy="129.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<rect x="448.0" y="142.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="474.0" y="157.0" font-size="12" fill="#666666" text-anchor="end">18</text>
+<text x="484.0" y="157.0" font-size="12.5" fill="#191919" text-anchor="start">solve families</text>
+<circle cx="654.0" cy="152.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="180.0" font-size="12" fill="#666666" text-anchor="end">19</text>
+<text x="484.0" y="180.0" font-size="12.5" fill="#191919" text-anchor="start">no high degree</text>
+<circle cx="654.0" cy="175.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="203.0" font-size="12" fill="#666666" text-anchor="end">20</text>
+<text x="484.0" y="203.0" font-size="12.5" fill="#191919" text-anchor="start">Pavičić's count</text>
+<circle cx="654.0" cy="198.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<rect x="448.0" y="211.0" width="400.0" height="21.0" rx="4" fill="#cce3fd"/>
+<text x="474.0" y="226.0" font-size="12" fill="#666666" text-anchor="end">21</text>
+<text x="484.0" y="226.0" font-size="12.5" fill="#191919" text-anchor="start">Gauss's pentagram</text>
+<circle cx="654.0" cy="221.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="249.0" font-size="12" fill="#666666" text-anchor="end">22</text>
+<text x="484.0" y="249.0" font-size="12.5" fill="#191919" text-anchor="start">limit of averaging</text>
+<circle cx="654.0" cy="244.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="448.0" y="279.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Neighbouring questions</text>
+<text x="474.0" y="304.0" font-size="12" fill="#666666" text-anchor="end">26</text>
+<text x="484.0" y="304.0" font-size="12.5" fill="#191919" text-anchor="start">fewest bases</text>
+<circle cx="654.0" cy="299.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="327.0" font-size="12" fill="#666666" text-anchor="end">27</text>
+<text x="484.0" y="327.0" font-size="12.5" fill="#191919" text-anchor="start">slanted systems</text>
+<circle cx="654.0" cy="322.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="350.0" font-size="12" fill="#666666" text-anchor="end">28</text>
+<text x="484.0" y="350.0" font-size="12.5" fill="#191919" text-anchor="start">question game</text>
+<circle cx="654.0" cy="345.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="373.0" font-size="12" fill="#666666" text-anchor="end">29</text>
+<text x="484.0" y="373.0" font-size="12.5" fill="#191919" text-anchor="start">exactly one colouring</text>
+<circle cx="654.0" cy="368.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="396.0" font-size="12" fill="#666666" text-anchor="end">30</text>
+<text x="484.0" y="396.0" font-size="12.5" fill="#191919" text-anchor="start">three rays never 1</text>
+<circle cx="654.0" cy="391.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="419.0" font-size="12" fill="#666666" text-anchor="end">31</text>
+<text x="484.0" y="419.0" font-size="12.5" fill="#191919" text-anchor="start">fewest cases</text>
+<circle cx="654.0" cy="414.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="442.0" font-size="12" fill="#666666" text-anchor="end">32</text>
+<text x="484.0" y="442.0" font-size="12.5" fill="#191919" text-anchor="start">fields of odd degree</text>
+<circle cx="654.0" cy="437.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="465.0" font-size="12" fill="#666666" text-anchor="end">33</text>
+<text x="484.0" y="465.0" font-size="12.5" fill="#191919" text-anchor="start">rigidity</text>
+<circle cx="654.0" cy="460.5" r="5" fill="#257de0" stroke="#fff" stroke-width="1"/>
+<circle cx="671.0" cy="460.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="488.0" font-size="12" fill="#666666" text-anchor="end">34</text>
+<text x="484.0" y="488.0" font-size="12.5" fill="#191919" text-anchor="start">complexity</text>
+<circle cx="654.0" cy="483.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<text x="474.0" y="511.0" font-size="12" fill="#666666" text-anchor="end">35</text>
+<text x="484.0" y="511.0" font-size="12.5" fill="#191919" text-anchor="start">irrational needed</text>
+<circle cx="654.0" cy="506.5" r="5" fill="#f47230" stroke="#fff" stroke-width="1"/>
+<circle cx="31.0" cy="614.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="46.0" y="618.0" font-size="12.5" fill="#666666" text-anchor="start">Fable</text>
+<circle cx="105.5" cy="614.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="120.5" y="618.0" font-size="12.5" fill="#666666" text-anchor="start">Opus</text>
+</svg>

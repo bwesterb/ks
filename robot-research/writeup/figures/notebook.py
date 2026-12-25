@@ -231,5 +231,45 @@ def bowcover():                                                    # round 14
         s.region(lambda p: max(g(m, p) for m in L), step=1, fill=BLUE2, stroke='none', sw=0); s.region(lambda p: -max(g(m, p) for m in L), step=1, fill=ORANGE, stroke='none', sw=0)
         f.text(s.cx, 362, t, 12.5, INK, 'middle', bold=True)
     f.lines(690, 150, ['Orange: directions that', 'nothing covers.', '', 'Numerical, best covers', 'found.  One side of the', 'sphere; the percentages', 'are for all of it.'], size=12.5); f.save()
+def flat():                                                        # round 15
+    f = Fig('flat-greedy', 860, 400, 'Average number of failing bases under the greedy rule, for the worst sets found')
+    f.text(24, 34, 'Flat sets on 30 rays reach one failing base when their angles are tuned', 16, bold=True)
+    f.text(24, 54, 'Average number of bases that the greedy rule leaves without a 1, for the worst real sets found.', 12.5, SOFT)
+    a = Axes(f, 66, 90, 540, 240, (22, 76), (0, 2)); a.ygrid([0, .5, 1.5, 2]); a.xticks([24, 30, 40, 50, 60, 72]); a.bottom(); a.titles('rays', 'failing bases on average')
+    a.ref(1, 'below 1: the set has a colouring'); H = DATA['flat']
+    for K, c in (('9', SOFT), ('3', ORANGE), ('2', BLUE)): a.plot(H[K], c, 2.2, 5)
+    for n, y, t in ((31, 1.27, None), (33, 1.34, None), (72, 1.84, None)): f.dot(a.p(n, y), 6, RED)
+    for n, T, y in H['tuned']: f.dot(a.p(n, y), 4, AQUA)
+    f.key(640, 110, [('line', BLUE, 'at most 2 bases per ray'), ('dot', AQUA, 'the same, angles tuned'), ('line', ORANGE, 'at most 3'), ('line', SOFT, 'no limit'), ('dot', RED, 'real systems')], gap=24)
+    f.lines(640, 250, ['Red: Conway-Kochen (31),', 'Peres (33) and the smallest', 'flat system found (72).', 'Worse sets may exist.'], size=12.5); f.save()
+def tworules():                                                    # round 15
+    f = Fig('two-rules', 860, 420, 'Average failures of the greedy rule and of the matching rule on flat sets')
+    f.text(24, 34, 'No flat set found is bad for both rules', 16, bold=True)
+    f.text(24, 54, 'One dot per flat set on at most 30 rays, the worst found.  A Kochen-Specker system must lie in the red corner.', 12.5, SOFT)
+    a = Axes(f, 66, 90, 480, 262, (0, 3.2), (0, 4)); f.rect(a.X(1), a.Y(4), a.X(3.2) - a.X(1), a.Y(1) - a.Y(4), '#fde8e8'); a.ygrid([0, 1, 2, 3, 4]); a.xticks([0, 1, 2, 3]); a.bottom()
+    a.titles('greedy rule: bases without a 1, on average', 'matching rule: orthogonal pairs with two 1s, on average')
+    H = DATA['tworules']
+    for k, c in (('special', BLUE), ('tuned', AQUA)):
+        for q in H[k]: f.dot(a.p(*q), 4.5, c, '#fff', 1, op=.85)
+    for q in ((1.85, 2.61), (2.89, 3.69)): f.dot(a.p(*q), 7, RED)
+    f.key(580, 112, [('dot', BLUE, 'special coordinates'), ('dot', AQUA, 'angles tuned to be bad'), ('dot', RED, 'flat systems, 72 and 96 rays')], gap=24)
+    f.lines(580, 214, ['Below 1 on either axis,', 'the set has a colouring.'], size=12.5); f.save()
+def rotate():                                                      # round 16
+    f = Fig('rotate', 860, 400, 'Turning one part of a system until two rays coincide')
+    f.text(24, 34, 'Loosely connected parts can be turned until two rays coincide', 16, bold=True)
+    f.text(24, 54, 'Parts A (blue) and B (orange) share only x.  Lines are orthogonal pairs.  Turning B about x keeps them all.', 12.5, SOFT)
+    x = (0, 0, 1); A = [(math.cos(t), math.sin(t), 0) for t in (-.35,)]; al = A[0]; a2 = unit(cross(al, (.0, .5, 1)))
+    def turn(v, t): return (math.cos(t) * v[0] - math.sin(t) * v[1], math.sin(t) * v[0] + math.cos(t) * v[1], v[2])
+    be = turn(al, 1.35); b2 = turn(unit(cross(al, (0, -1.4, 1))), 1.35)
+    for cx, w in ((210, 0), (630, -1.35)):
+        S = Sphere(f, cx, 210, 125); S.base(); S.circle(x, pi / 2, stroke=AXIS, dash='4 4')
+        B, C = turn(be, w), turn(b2, w); sg = lambda v: v if S.z(v) >= 0 else tuple(-t for t in v); p2, q2 = sg(a2), sg(C)
+        for p, q, c in ((x, al, BLUE), (al, p2, BLUE), (x, B, ORANGE), (B, q2, ORANGE)): S.arc(p, q, stroke=c, sw=2.4)
+        f.dot(S.xy(p2), 7, BLUE); f.dot(S.xy(q2), 7, ORANGE); f.dot(S.xy(x), 8, INK); X, Y = S.xy(x); f.text(X, Y - 14, 'x', 14, INK, 'middle', italic=True)
+        X, Y = S.xy(al)
+        if w: f.dot((X, Y), 10, ORANGE); f.dot((X, Y), 5, BLUE, sw=0); f.text(X - 14, Y + 30, 'a = b', 14, INK, 'end', italic=True)
+        else: f.dot((X, Y), 7, BLUE); f.text(X, Y + 24, 'a', 14, INK, 'middle', italic=True); X, Y = S.xy(B); f.dot((X, Y), 7, ORANGE); f.text(X, Y + 24, 'b', 14, INK, 'middle', italic=True)
+    f.arrow((372, 210), (468, 210)); f.text(420, 198, 'turn B about x', 12.5, SOFT, 'middle')
+    f.text(24, 380, 'What remains is still uncolourable but has one ray fewer.  So a smallest system has no such cut.', 12.5); f.save()
 ROOT14 = os.path.join(HERE, '../../experiments/free-pieces')
-ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover]
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate]

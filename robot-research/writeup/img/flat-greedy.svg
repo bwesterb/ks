@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Average number of failing bases under the greedy rule, for the worst sets found</title>
+<rect width="860" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Flat sets on 30 rays reach one failing base when their angles are tuned</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">Average number of bases that the greedy rule leaves without a 1, for the worst real sets found.</text>
+<path d="M66.0 330.0L606.0 330.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="334.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<path d="M66.0 270.0L606.0 270.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="274.0" font-size="12" fill="#666666" text-anchor="end">0.5</text>
+<path d="M66.0 150.0L606.0 150.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="154.0" font-size="12" fill="#666666" text-anchor="end">1.5</text>
+<path d="M66.0 90.0L606.0 90.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="94.0" font-size="12" fill="#666666" text-anchor="end">2</text>
+<text x="86.0" y="348.0" font-size="12" fill="#666666" text-anchor="middle">24</text>
+<text x="146.0" y="348.0" font-size="12" fill="#666666" text-anchor="middle">30</text>
+<text x="246.0" y="348.0" font-size="12" fill="#666666" text-anchor="middle">40</text>
+<text x="346.0" y="348.0" font-size="12" fill="#666666" text-anchor="middle">50</text>
+<text x="446.0" y="348.0" font-size="12" fill="#666666" text-anchor="middle">60</text>
+<text x="566.0" y="348.0" font-size="12" fill="#666666" text-anchor="middle">72</text>
+<path d="M66.0 330.0L606.0 330.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="336.0" y="368.0" font-size="12.5" fill="#666666" text-anchor="middle">rays</text>
+<text x="58.0" y="76.0" font-size="12.5" fill="#666666" text-anchor="start">failing bases on average</text>
+<path d="M66.0 210.0L606.0 210.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="606.0" y="204.0" font-size="12" fill="#666666" text-anchor="end">below 1: the set has a colouring</text>
+<path d="M86.0 234.6L106.0 223.2L126.0 188.9L146.0 184.6L186.0 146.9" fill="none" stroke="#666666" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.0" cy="234.6" r="5" fill="#666666" stroke="#fff" stroke-width="2"/>
+<circle cx="106.0" cy="223.2" r="5" fill="#666666" stroke="#fff" stroke-width="2"/>
+<circle cx="126.0" cy="188.9" r="5" fill="#666666" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="184.6" r="5" fill="#666666" stroke="#fff" stroke-width="2"/>
+<circle cx="186.0" cy="146.9" r="5" fill="#666666" stroke="#fff" stroke-width="2"/>
+<path d="M86.0 207.0L106.0 222.4L126.0 202.7L146.0 192.2L186.0 172.7" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.0" cy="207.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="106.0" cy="222.4" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="126.0" cy="202.7" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="192.2" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="186.0" cy="172.7" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M86.0 258.0L106.0 249.6L126.0 231.6L146.0 228.0L186.0 223.2L246.0 184.8" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.0" cy="258.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="106.0" cy="249.6" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="126.0" cy="231.6" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="228.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="186.0" cy="223.2" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="246.0" cy="184.8" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="156.0" cy="177.6" r="6" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<circle cx="176.0" cy="169.2" r="6" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<circle cx="566.0" cy="109.2" r="6" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<circle cx="126.0" cy="261.6" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="126.0" cy="252.0" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="126.0" cy="236.4" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="126.0" cy="218.4" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="259.2" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="237.6" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="218.4" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="213.6" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="146.0" cy="206.4" r="4" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<path d="M640.0 106.0L655.0 106.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="662.0" y="110.0" font-size="12.5" fill="#666666" text-anchor="start">at most 2 bases per ray</text>
+<circle cx="647.0" cy="130.0" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<text x="662.0" y="134.0" font-size="12.5" fill="#666666" text-anchor="start">the same, angles tuned</text>
+<path d="M640.0 154.0L655.0 154.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="662.0" y="158.0" font-size="12.5" fill="#666666" text-anchor="start">at most 3</text>
+<path d="M640.0 178.0L655.0 178.0" fill="none" stroke="#666666" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="662.0" y="182.0" font-size="12.5" fill="#666666" text-anchor="start">no limit</text>
+<circle cx="647.0" cy="202.0" r="6" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<text x="662.0" y="206.0" font-size="12.5" fill="#666666" text-anchor="start">real systems</text>
+<text x="640.0" y="250.0" font-size="12.5" fill="#191919" text-anchor="start">Red: Conway-Kochen (31),</text>
+<text x="640.0" y="267.0" font-size="12.5" fill="#191919" text-anchor="start">Peres (33) and the smallest</text>
+<text x="640.0" y="284.0" font-size="12.5" fill="#191919" text-anchor="start">flat system found (72).</text>
+<text x="640.0" y="301.0" font-size="12.5" fill="#191919" text-anchor="start">Worse sets may exist.</text>
+</svg>

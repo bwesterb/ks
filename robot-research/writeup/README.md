@@ -87,12 +87,15 @@ Not covered by a page of their own.
  * **Rigidity**: the system of Conway and Kochen has one embedding up to
    rotation, that of Peres two (conjugate).  The 31 candidates of order
    25 stay unembeddable after deleting any one edge.
- * **Connectivity**: a minimal Kochen-Specker graph on at most 30
-   vertices is 3-connected.  The last case (a pair separating an
+ * **Connectivity**: the paper shows with *types* that no two edges
+   disconnect a minimal Kochen-Specker graph.  In the same way, one on
+   at most 30 vertices is 3-connected.  The last case (a pair separating an
    8-vertex gadget from 24 vertices on which both are forced to colour
    1) took 2,172,114 structures of order 24, none with a candidate.  A
    vertex whose colour is forced to 1 needs at least 23 vertices.
-   Relies on `../types/kst.cpp`, unreviewed.
+   Relies on `../types/kst.cpp`, unreviewed.  For a smallest system
+   there is a proof without computation that no single ray and no two
+   edges disconnect it: [round 16](../notebook/16-minimal-systems.md).
 
 ![Cutting a system at one ray needs 15 + 23 - 1 = 37 rays, at two rays 8 + 25 - 2 = 31](img/separators.svg)
 

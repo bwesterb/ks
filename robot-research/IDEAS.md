@@ -10,7 +10,7 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
-![All 44 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+![All 49 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
 
 Still open
 ----------
@@ -21,6 +21,7 @@ Still open
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
 | Prove that 44 bow-ties (two pieces sharing a cusp) do not cover the sphere | at least 12 bases from a problem about one unit with three parameters; at most 0.9% to spare | [R14][r14] |
+| Prove that a system on at most 30 rays has a ray in at least 3 bases | would follow if the matching rule leaves less than one bad pair on average, which holds on every set found; removes the slowest structures of order 28 | [R15][r15] |
 | Systems with a hub base on 29 rays | a cheap place to look for a smaller system (about 60 CPU-hours); gives no bound; program to be reviewed first | [R14][r14] |
 | A search that finds Peres by itself, then 28 to 30 rays away from Conway-Kochen | the present one falls back on Conway-Kochen | [R14][r14] |
 | Use that nearly all pairs of bases are related in that covering problem | fewer parameters; suggested, not tried | [R6][r6] |
@@ -66,6 +67,7 @@ Number of bases
 | Covering at threshold 1/2 | 13 numerically, which is also the ceiling; proof by brute force infeasible | [R6][r6] |
 | Best possible colouring rules | no pure rule excludes 14 or more bases | [R4][r4] |
 | Cells and Euler's formula | nothing proved | [R10][r10], [cells.md](writeup/cells.md) |
+| Must a small system have a ray in 3 bases? | probably, up to 30 rays: a matching rule colours every flat set found; no proof | [R15][r15] |
 | Which part of a base makes it cover badly | not two pieces sharing a cusp (a bow-tie), as first thought: 48 of them nearly cover; numerical | [R13][r13], [R14][r14], [cells.md](writeup/cells.md) |
 
 Embeddability
@@ -86,7 +88,7 @@ Restricted theorems
 | Parity and residues mod 2^k over Q | **at least 25 rays** by arithmetic alone; does not reach 28 | [R2][r2], [R5][r5], [arithmetic.md](writeup/arithmetic.md) |
 | Q(sqrt 2) | all unit rays are colourable; no bound | [R3][r3], [arithmetic.md](writeup/arithmetic.md) |
 | Odd primes | theorems, no bound | [R5][r5], [arithmetic.md](writeup/arithmetic.md) |
-| Types and connectivity | **3-connected up to 30 rays**; no pruning | [R1][r1], [R3][r3], [R5][r5] |
+| Types (from the paper) and connectivity | **3-connected up to 30 rays**; 2-connected and 3-edge-connected for a smallest system of any size, by rotation; no pruning | [R1][r1], [R3][r3], [R5][r5], [R16][r16] |
 | Short list of coordinate fields | refuted: many fields occur | [R3][r3] |
 
 Arguments without enumeration
@@ -113,12 +115,13 @@ Looking for a smaller system
 | Lowering the error of near misses | nothing; weak evidence | [R10][r10], [constructive.md](writeup/constructive.md) |
 | Surplus of orthogonal pairs as a guide | leads away from the known systems | [R14][r14] |
 | Lowering the number of colourings | finds Conway-Kochen by itself, not Peres; nothing on 28 to 30 rays | [R14][r14] |
+| Moving a flexible system until rays coincide | finds Conway-Kochen; nothing below 31 | [R16][r16] |
 | Only structures with a hub base | nothing up to 28 rays, in 5 CPU-hours; no bound, unreviewed | [R14][r14] |
 
 The notebook
 ------------
 
-![The fourteen rounds from 18 to 25 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
+![The sixteen rounds from 18 to 25 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -136,6 +139,8 @@ The notebook
 | [R12][r12] | 23 | order 28: timing the sparse structures |
 | [R13][r13] | 22 to 23 | units between a piece and a base |
 | [R14][r14] | 25 | hub bases; surplus; sparse structures of order 28 again; better bow-tie covers |
+| [R15][r15] | 25 | must a ray lie in three bases? greedy and matching rules on flat sets |
+| [R16][r16] | 25 | properties of a smallest system; what was known; proofs by rotation |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -155,3 +160,5 @@ which draw the two figures on this page.
 [r12]: notebook/12-order-28-timing.md
 [r13]: notebook/13-units.md
 [r14]: notebook/14-hubs-and-covers.md
+[r15]: notebook/15-flat-systems.md
+[r16]: notebook/16-minimal-systems.md

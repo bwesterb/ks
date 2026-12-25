@@ -1,7 +1,7 @@
 Fourteenth round (25 December): hubs, sparse structures again, bow-ties
 =======================================================================
 
-[index](../IDEAS.md) | [previous](13-units.md)
+[index](../IDEAS.md) | [previous](13-units.md) | [next](15-flat-systems.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

@@ -28,7 +28,7 @@ orthogonality equations.
    matters.
 
 Of the 1038 library graphs of Li and Ganesh only 59 are unembeddable
-over C.  The other 978 have complex solutions and no real ones:
+over C.  978 have complex solutions and no real ones:
 typically one equation remains whose last factor is positive, such as
 x^2 + 2.
 
@@ -87,8 +87,10 @@ searched.
 
 *Two bases {v, a, a'}, {v, b, b'} through v and two through w cannot all
 be joined by four pairs that avoid v and w.*  The rays joined to a, a',
-b, b' are their cross products with w; say those of a and b lie in one
-base at w, those of a' and b' in the other.  With w a unit vector and
+b, b' are their cross products with w.  Those of a and a' lie in
+different bases at w, otherwise there would be a square; the same holds
+for b and b'.  Say those of a and b lie in one base, those of a' and b'
+in the other.  With w a unit vector and
 <w x a, w x b> = <a,b> - <w,a><w,b> this gives <a,b> = <w,a><w,b> and
 <a',b'> = <w,a'><w,b'>.  In the plane orthogonal to v let A be the angle
 from a to b'; with suitable signs <a',b'> = sin A = -<a,b>.  Subtracting,

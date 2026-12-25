@@ -34,7 +34,7 @@ def petersen():
     f.text(P['h'][0] + 13, P['h'][1] + 16, 'h', 14, bold=True, italic=True)
     f.text(520, 384, 'the same as orthogonalities: Petersen', 12.5, SOFT, 'middle')
     f.key(690, 120, [('dot', INK, 'three free rays'), ('dot', BLUE, 'cross products'), ('dot', ORANGE, 'on all altitudes')], size=12)
-    f.lines(690, 210, ['h is built from two', 'altitudes; the third edge', 'at h comes for free. Gifts', 'like this make a small', 'system possible: 39', 'copies sit in', 'Conway-Kochen.'], size=12.5); f.save()
+    f.lines(690, 210, ['h is built from two', 'altitudes; the third edge', 'at h comes for free. Gifts', 'like this make a small', 'system possible.  Conway-', 'Kochen contains it once.'], size=12.5); f.save()
 
 def closure():
     f = Fig('closure', 860, 330, 'Three rays and cross products give Conway-Kochen')

@@ -18,7 +18,7 @@ reached 26 and 27 in December 2026, before our 28
 | [lower-bound.md](lower-bound.md) | the searches of orders 25, 26 and 27, their candidates, the audits |
 | [bases.md](bases.md) | at least 10 bases (orthogonal triples), with a Lean proof; at least 11, computer-assisted |
 | [symmetric.md](symmetric.md) | no system with at most 29 rays has a symmetry |
-| [embeddability.md](embeddability.md) | three tests for unembeddability; two found here, others had close relatives of them days before or after |
+| [embeddability.md](embeddability.md) | four tests for unembeddability; for two of them others had close relatives days before or after |
 | [arithmetic.md](arithmetic.md) | colourings over Q and Q(sqrt 2); a rational system has at least 25 rays by arithmetic alone |
 | [limits.md](limits.md) | what arguments that do not enumerate cannot prove |
 | [constructive.md](constructive.md) | searches for a system below 31: none found |

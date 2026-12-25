@@ -1,4 +1,4 @@
-Three tests for unembeddability
+Four tests for unembeddability
 ===============================
 
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
@@ -154,3 +154,35 @@ A remark on `graphs/min-unemb-fd3.g6`: 4 of 150 sampled graphs remain
 unembeddable after deleting an edge (z3 and Singular agree), so the list
 is not edge-minimal.  Kirchweger, Peitl and Szeider noted this for two
 graphs ([literature](literature.md#known-before-us)).
+
+4. Products of sines
+--------------------
+
+Added 25 December 2026.  For unit vectors with p, q orthogonal, q, r
+orthogonal and r, t orthogonal:
+
+    cos^2(p,t) = sin^2(p,r) sin^2(q,t)
+
+![Four rays in a row: with q and r on two axes the inner product of p and t is a single product of sines](img/four-in-a-row.svg)
+
+Round five rays, each orthogonal to the next, this holds five times.
+This is the pentagramma mirificum of Gauss, where the idea came from.
+
+![Five rays, each orthogonal to the next, and the star with five right angles](img/pentagram.svg)
+
+Take one such equation for every path of three edges and multiply powers
+of them.  If everything cancels except sines and cosines of angles that
+are not 0 or 90 degrees, a product of numbers below 1 equals 1, and the
+graph is unembeddable.  The powers are found by a linear program in the
+logarithms and checked with whole numbers.
+
+![A graph on 10 vertices refuted by multiplying three equations](img/sine-proof.svg)
+
+ * Refutes 1777 of the 1781 candidates of orders 25 to 28 (order 28 is a
+   sample of 159), also the one of order 27 that the sign test leaves.
+   The other four are of order 26.  Recomputed with a second program.
+ * Refutes 845 of the 1038 library graphs; the sign test 986; together
+   1011.
+ * Refutes none of 212 real systems, as it should.
+ * The relation also holds for complex rays.
+ * Whether others used it before has not been searched for properly.

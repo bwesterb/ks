@@ -16,9 +16,10 @@ read.  "Nothing found" always means: not in the searches listed under
 ([Zch]) gave a computation for at least 27 rays, over C and so also over
 R.  That is before our orders 25 and 26 (18 and 19 December).  Its author
 says that every surviving graph has an exact certificate and that the
-search itself has no proof log.  A preprint of 23 December ([Yu]) proves
-26 under two stated hypotheses, and 27 under a third.  We do not know of
-another claim of 28; ours is provisional.
+search itself has no proof log.  [Yu], a draft
+of 22 December, independently proves 26 under two stated hypotheses, and
+27 under a third; its computations at order 26 ran from 12 to 22
+December.  We do not know of another claim of 28; ours is provisional.
 
 Timeline
 --------
@@ -45,7 +46,7 @@ Lower bounds.
 | 2026, Nov | 25 | R | Li and Ganesh [LG] | certificates for the search and the geometry, run through checkers proved correct in Lean; the runs themselves are trusted |
 | 2026, 13 Dec | 27 | C | archive [Zch] | search without proof log; exact certificate for every surviving graph |
 | 2026, 17 Dec | 25 | C | Bu, Wu and Xu [BWX] | another enumeration; exact certificates |
-| 2026, 23 Dec | 26 (27) | R | Yu [Yu] | conditional, see above |
+| 2026, 23 Dec | 26 (27) | R | Yu [Yu] | a certificate accepted for every structure; hypotheses on the recorded runs and the enumeration |
 | 2026, 23 Dec | 28, provisional | R | [these notes](lower-bound.md) | uncertified |
 
 For complete systems, Pavičić and others scanned all systems with up to
@@ -84,6 +85,26 @@ Lower bounds: methods
    satisfy linear equations modulo 2 pi.  All 25,114 graphs left at order
    26 have an exact contradiction (phases, lengths or ranks of
    projectors).
+ * **[Yu].**  Also first the bases, with programs of its own, and over R.
+   Every structure is excluded as a whole by a certificate that a
+   separate checker accepted.  Eight disjoint bases on 24 rays, where a
+   direct proof of 65 GB could not be verified, are split by hand into 86
+   cases with small certificates.  That the lists are complete is
+   tested with a mass identity, proved by hand; the counts at orders 24
+   to 26 equal those of [Zch] and ours.
+    - *For 26* it assumes that the lists up to order 25 are complete
+      (7.1), and that the checkers are correct and accepted every
+      certificate (7.2).
+    - *For 27* it assumes the same at order 26 (7.3).  The formulas were
+      rebuilt by a second program for 61,785,439 of the 61,790,826
+      structures.  For 5,292 they were not, and a report of each run is
+      kept; the paper calls this the weakest part of the evidence.  The
+      last 95, with few bases and much symmetry, were closed on 20 and
+      21 December by breaking the symmetry during the search.
+    - Yu found [Zch] on 22 December, after the computations, and claims
+      no priority for the numbers.  Our search went through the same
+      number of structures at order 26 and found nothing either, but
+      without certificates.
  * **[BWX].**  Give a ray v the colour 1 and delete it with its
    neighbours.  What is left is a contradiction for the state v, and
    needs at least 14 rays in dimension 3.  So a ray in a system on n rays
@@ -229,7 +250,7 @@ Known before us
 
 | in our notes | published in |
 |--------------|--------------|
-| bounds 26 and 27 | 27 by [Zch] on 13 December, also over C; ours came later |
+| bounds 26 and 27 | 27 by [Zch] on 13 December, also over C; ours came later.  [Yu] has both independently, with certificates |
 | at least 9 bases, 45 degree rule | [LG] appendix D |
 | a random direction gives a bound on rays | [WC] (10 rays; ours 16) |
 | no flat system, small cases | 20 rays: [LG] theorem 3; part of 24 rays, over C: [BWX] B.2.  Between and above: ours or open |
@@ -372,7 +393,7 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | WC | Williams, Constantin, *Maximal non-Kochen-Specker sets and a lower bound on the size of Kochen-Specker sets*, [2403.05230](https://arxiv.org/abs/2403.05230) | full |
 | Win | Winter, *What does an experimental test of quantum contextuality prove or disprove?*, 2014, [1408.0945](https://arxiv.org/abs/1408.0945) | abstract |
 | YO | Yu, Oh, *State-independent proof of Kochen-Specker theorem with 13 rays*, 2011, [1109.4396](https://arxiv.org/abs/1109.4396) | cited |
-| Yu | Yi Yu, *A computer-assisted proof that Kochen-Specker sets in R^3 have at least 26 vectors*, version 11, 23 December 2026, [doi](https://doi.org/10.5281/zenodo.25514052) | description only: the site refused our downloads |
+| Yu | Yi Yu, *A computer-assisted proof that Kochen-Specker sets in R^3 have at least 26 vectors*, version 11, 23 December 2026, [doi](https://doi.org/10.5281/zenodo.25514052) | draft of 22 December: introduction, order 26, hypotheses and limitations; not the proofs; its files are restricted |
 | Zch | user ZchengH20, *Kochen-Specker-Complex-3D-Lower-Bound-27*, 13 December 2026, [repository](https://github.com/ZchengH20/Kochen-Specker-Complex-3D-Lower-Bound-27) | report and README; nothing run |
 
 Not accessible or not looked up: the book of Peres (1993), Hales and

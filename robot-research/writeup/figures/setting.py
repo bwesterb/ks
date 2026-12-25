@@ -181,7 +181,7 @@ def literature():                                                  # literature.
          ('2023', 'Li, Bright, Ganesh', 24, 'R and C', 'SAT proofs checked; geometry by z3', 1), ('2023', 'Kirchweger, Peitl, Szeider', 24, 'R', 'SAT, proofs in part; geometry by z3', 1),
          ('Nov 26', 'Li, Ganesh', 25, 'R', 'certificates checked in Lean', 1), ('13 Dec 26', 'archive of ZchengH20', 27, 'C', 'graphs certified; no log of the search', 0),
          ('17 Dec 26', 'Bu, Wu, Xu', 25, 'C', 'enumeration, exact certificates', 1),
-         ('23 Dec 26', 'Yu', 26, 'R', '27 under a further hypothesis', 0),
+         ('23 Dec 26', 'Yu', 26, 'R', '27 with a third hypothesis', 0),
          ('23 Dec 26', 'here', 28, 'R', 'provisional, computed by an AI', 0)]
     a = Axes(f, 290, 84, 300, 330, (15, 32), (0, 1)); y = lambda i: 92 + 36 * i
     for v in (20, 25, 30): f.line((a.X(v), 78), (a.X(v), 414), stroke=GRID); f.text(a.X(v), 70, v, 12, SOFT, 'middle')

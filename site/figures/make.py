@@ -184,7 +184,7 @@ def above():
     f.save()
 
 def history():
-    f = Art('history', 640, 500, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25 from below; in December 2026 also 26 (Yi Yu) and 27 (ZchengH20) under stated assumptions, and provisionally 28')
+    f = Art('history', 640, 500, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25 from below; in December 2026 also 26 (Yi Yu) and 27 (ZchengH20), and provisionally 28')
     a = Axes(f, 44, 20, 560, 440, (1988.5, 2027.5), (15, 35)); a.ygrid([15, 20, 25, 30, 35]); a.xticks([1990, 2000, 2010, 2020]); a.bottom()
     steps = lambda L, end: [q for i, (x, y) in enumerate(L) for q in ((x, y), (L[i + 1][0] if i + 1 < len(L) else end, y))]
     up = [(1991, 33), (1993, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25)]

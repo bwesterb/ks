@@ -171,7 +171,7 @@ def timeline():
     T(2009, 18, 'Arends, Ouaknine, Wampler: 18', -8, 5, 'end'); T(2014, 21, 'Uijlen and Westerbaan: 21, then 22', -10, 2, 'end')
     T(2022, 23, 'Li, Bright, Ganesh; Kirchweger, Peitl, Szeider: 23, 24', -10, -4, 'end'); T(2026, 25, 'Li and Ganesh: 25', 24, 10); T(2026.8, 26, 'Yu: 26', 12, 4); T(2026.8, 27, 'ZchengH20: 27', 12, 4)
     T(2026.8, 28, 'provisional: 28', 12, 4); T(2017.4, 28, 'open', 0, 0, 'middle', c=SOFT)
-    f.key(60, 386, [('line', ORANGE, 'smallest known system'), ('line', BLUE, 'proved lower bound'), ('ring', BLUE, 'December 2026, under stated assumptions or provisional')], horizontal=True)
+    f.key(60, 386, [('line', ORANGE, 'smallest known system'), ('line', BLUE, 'proved lower bound'), ('ring', BLUE, 'new in December 2026; 28 is ours, provisional')], horizontal=True)
     f.save()
 
 def literature():                                                  # literature.md
@@ -179,9 +179,9 @@ def literature():                                                  # literature.
     f.text(24, 34, 'The lower bounds and what they rest on', 16, bold=True)
     R = [('2009', 'Arends, Ouaknine, Wampler', 18, 'R', 'computer search', 1), ('2014', 'Uijlen, Westerbaan', 22, 'R', 'computer search', 1),
          ('2023', 'Li, Bright, Ganesh', 24, 'R and C', 'SAT proofs checked; geometry by z3', 1), ('2023', 'Kirchweger, Peitl, Szeider', 24, 'R', 'SAT, proofs in part; geometry by z3', 1),
-         ('Nov 26', 'Li, Ganesh', 25, 'R', 'certificates checked in Lean', 1), ('13 Dec 26', 'archive of ZchengH20', 27, 'C', 'graphs certified; no log of the search', 0),
+         ('Nov 26', 'Li, Ganesh', 25, 'R', 'certificates checked in Lean', 1), ('13 Dec 26', 'archive of ZchengH20', 27, 'C', 'graphs certified; no log of the search', 1),
          ('17 Dec 26', 'Bu, Wu, Xu', 25, 'C', 'enumeration, exact certificates', 1),
-         ('23 Dec 26', 'Yu', 26, 'R', '27 with a third hypothesis', 0),
+         ('23 Dec 26', 'Yu', 26, 'R', 'certificates; also 27', 1),
          ('23 Dec 26', 'here', 28, 'R', 'provisional, computed by an AI', 0)]
     a = Axes(f, 290, 84, 300, 330, (15, 32), (0, 1)); y = lambda i: 92 + 36 * i
     for v in (20, 25, 30): f.line((a.X(v), 78), (a.X(v), 414), stroke=GRID); f.text(a.X(v), 70, v, 12, SOFT, 'middle')
@@ -191,7 +191,7 @@ def literature():                                                  # literature.
         f.rect(a.X(15), y(i), a.X(n) - a.X(15), 22, BLUE if pub else BLUE2, 4, BLUE)
         f.text(a.X(n) - 8, y(i) + 16, n, 13, '#fff' if pub else INK, 'end', bold=True); f.text(a.X(15) + 8, y(i) + 16, k, 12, '#fff' if pub else INK)
         f.text(612, y(i) + 15, how, 12, SOFT)
-    f.key(24, 448, [('box', BLUE, 'without further assumptions'), ('box', BLUE2, 'with stated assumptions'), ('line', ORANGE, 'smallest known')], horizontal=True)
+    f.key(24, 448, [('box', BLUE, 'results of others'), ('box', BLUE2, 'ours, provisional'), ('line', ORANGE, 'smallest known')], horizontal=True)
     f.save()
 
 ALL = [rules, cubes, sixcases, ckgraph, squarefree, gadget, timeline, literature]

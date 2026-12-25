@@ -50,7 +50,10 @@ Lower bounds.
 | 2026, 23 Dec | 28, provisional | R | [these notes](lower-bound.md) | uncertified |
 
 For complete systems, Pavičić and others scanned all systems with up to
-30 rays and 20 bases and found none [PMMM].
+30 rays and 20 bases and found none [PMMM].  [PM] generated 1,464,539
+critical complete systems from simple coordinates.  The smallest are
+Schütte's (49 rays, 36 bases), the only one of that size, and nine with
+51 rays and 37 bases, among them Conway-Kochen.
 
 Lower bounds: methods
 ---------------------
@@ -148,7 +151,8 @@ Sets without orthogonal pairs
    [round 2](../notebook/02-left-field.md) (every embeddable graph has at
    most 2 + sqrt 2) and on "no rule of this kind beats 9".
  * **[CKP]**: at least 13 rays for state-independent contextuality; the
-   set of Yu and Oh [YO] attains it.
+   set of Yu and Oh [YO] attains it.  It uses all 166,122,463,890 graphs
+   on at most 12 vertices.
 
 Embeddability
 -------------
@@ -176,6 +180,8 @@ Embeddability
 Rigidity and families
 ---------------------
 
+ * **[YO]**: their 13 rays are determined by the graph up to a unitary
+   map, also over C, with a proof in a few lines.
  * **[TC]**: Conway-Kochen and Schütte's system are rigid, also over C
    (theorems 1 and 2).  If a smallest system is rigid and contains the
    13 rays of Yu and Oh, then under their construction 31 is the minimum;
@@ -183,8 +189,9 @@ Rigidity and families
    of the cube contain exactly six copies of Conway-Kochen.
  * **[GA]**: the graph of Peres has a three-parameter family of complex
    realisations, with Peres and Penrose as members.  Over R only two are
-   left (our computation).  **[Bla]** found no other family among the
-   sets she tried.
+   left (our computation).  **[Bla]** found no other family among seven
+   sets, of which Conway-Kochen and Schütte are the others in
+   dimension 3.
  * **[Ker]**: which small sets of coordinates give a system.  With
    {0, ±1, ±x}: only x or 1/x = ±2, ±sqrt 2, ±sqrt -2 and roots of unity
    of order 3 and 6, never below 31.  With {0, ±1, ±x, ±y}, x and y real:
@@ -208,6 +215,11 @@ Colourings from arithmetic
  * **[CMR]**: an uncolourable set of 85 integer vectors with norms
    dividing powers of 462, so 5 is not needed.  Open: is the set of all
    integer vectors with norm 2^a 3^b uncolourable?
+ * **[HL]**: colourings of the sphere by 4 colours without an orthogonal
+   pair in one class.  They come from an octahedron if every class has
+   interior points; whether others exist is open.  By Hales and Straus,
+   colourings of a projective plane with at most two colours on every
+   line correspond to non-archimedean valuations.
  * Nothing found: the colouring of weights 1 and 2 together, the mod 4
    quotient, the bounds b(2^k), the tree for Q(sqrt 2), the smallest
    uncolourable sets over F_q.
@@ -308,6 +320,15 @@ Where the literature and our notes disagree
    upper bound for that set.
  * **Counting.**  Pavičić counts complete systems: 51 for Conway-Kochen
    and 49 for Schütte's, so there the latter is the smaller.
+ * **Pairs of Conway-Kochen.**  [Bla] lists 70 orthogonal pairs, we count
+   71.  The 37 bases of the complete system in [Pav10] agree with 71:
+   17 bases with 51 pairs, and 20 more pairs.
+ * **An open problem of [PM], over R.**  Their uncolourable system with 39
+   rays and 27 bases ("39-27") is left open there: can it be realised by
+   vectors?  Not over R.  Without the rays in one base only it has 32
+   rays and 67 pairs, and it contains eight graphs of our
+   [library](../data/README.md), each refuted by z3 on its own.  Over C
+   we did not look.
 
 Ideas from the literature not tried here
 ----------------------------------------
@@ -321,6 +342,12 @@ Ideas from the literature not tried here
    degree at most 3), as [LG] and [BWX] do.
  * A search for at most 30 rays that assumes the 13 rays of Yu and Oh;
    [LTC] assumed all 25.
+ * The quantity 2 (bases) - (rays) of a complete system.  It equals
+   pairs - bases - rays of the system without the rays in one base only,
+   and is 23 for Conway-Kochen, Peres and Schütte alike.  The systems
+   printed in [PM] and [Pav21] have 23 to 25, and "39-27" has 15.  A
+   conjecture from our own experiments, not in these papers: every real
+   system has at least 23.  Their list of 1.46 million would be a test.
  * The triple products of [BWX] in our linear program, which is always
    feasible when the bases are disjoint.
  * Certificates: [LG] and [SM] have checkers in Lean that could take our
@@ -356,23 +383,26 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | AOW | Arends, Ouaknine, Wampler, *On searching for small Kochen-Specker vector systems*, 2011, [1111.3301](https://arxiv.org/abs/1111.3301) | nearly full |
 | App | Appleby, *The Bell-Kochen-Specker theorem*, 2003, [quant-ph/0308114](https://arxiv.org/abs/quant-ph/0308114) | part |
 | Are | Arends, *A lower bound on the size of the smallest Kochen-Specker vector system in three dimensions*, thesis, Oxford 2009, [pdf](http://www.cs.ox.ac.uk/people/joel.ouaknine/download/arends09.pdf) | full, without the data |
-| Bla | Blanchfield, *How orthogonalities set Kochen-Specker sets*, [1008.4453](https://arxiv.org/abs/1008.4453) | abstract |
+| Bla | Blanchfield, *How orthogonalities set Kochen-Specker sets*, [1008.4453](https://arxiv.org/abs/1008.4453) | full |
 | BMR | Ben-Zvi, Ma, Reyes, *A Kochen-Specker theorem for integer matrices and noncommutative spectrum functors*, [1509.03618](https://arxiv.org/abs/1509.03618) | part (section 3) |
-| Bre | Breuer, *The Kochen-Specker theorem for finite precision spin 1-measurements*, 2002, [quant-ph/0206035](https://arxiv.org/abs/quant-ph/0206035) | abstract, introduction |
+| BCGKL | Budroni, Cabello, Gühne, Kleinmann, Larsson, *Kochen-Specker contextuality*, review, 2021, [2102.13036](https://arxiv.org/abs/2102.13036) | searched for dimension 3 |
+| Bre | Breuer, *The Kochen-Specker theorem for finite precision spin 1-measurements*, 2002, [quant-ph/0206035](https://arxiv.org/abs/quant-ph/0206035) | part (sections 1 to 3) |
 | Bub | Bub, *Schütte's tautology and the Kochen-Specker theorem*, Found. Phys. 26 (1996) 787, [doi](https://doi.org/10.1007/BF02058633) | abstract |
 | BWX | Bu, Wu, Xu, *Complete proof of the Peres conjecture for contextuality*, 17 December 2026, [2612.27917](https://arxiv.org/abs/2612.27917) | part (dimension 3) |
 | Cab | Cabello, *Simplest Kochen-Specker set*, 2025, [2508.07335](https://arxiv.org/abs/2508.07335) | part |
-| CK | Clifton, Kent, *Simulating quantum mechanics by non-contextual hidden variables*, 1999, [quant-ph/9908031](https://arxiv.org/abs/quant-ph/9908031) | abstract |
-| CKP | Cabello, Kleinmann, Portillo, *Quantum state-independent contextuality requires 13 rays*, 2016, [1606.01848](https://arxiv.org/abs/1606.01848) | abstract, introduction |
+| CK | Clifton, Kent, *Simulating quantum mechanics by non-contextual hidden variables*, 1999, [quant-ph/9908031](https://arxiv.org/abs/quant-ph/9908031) | searched for dimension 3 |
+| CKP | Cabello, Kleinmann, Portillo, *Quantum state-independent contextuality requires 13 rays*, 2016, [1606.01848](https://arxiv.org/abs/1606.01848) | full |
 | Cli | Clifton, *Getting contextual and nonlocal elements-of-reality the easy way*, Am. J. Phys. 61 (1993) 443 | cited |
 | CMR | Cortez, Morales, Reyes, *Minimal ring extensions of the integers exhibiting Kochen-Specker contextuality*, [2211.13216](https://arxiv.org/abs/2211.13216) | part (section 2) |
+| CoK | Conway, Kochen, *The strong free will theorem*, 2008, [0807.3286](https://arxiv.org/abs/0807.3286) | searched; it uses the 33 rays of Peres |
 | CPSS | Cabello, Portillo, Solís, Svozil, *Minimal true-implies-false and true-implies-true sets of propositions in noncontextual hidden-variable theories*, 2018, [1805.00796](https://arxiv.org/abs/1805.00796) | part |
-| DP | DeCorte, Pikhurko, *Spherical sets avoiding a prescribed set of angles*, 2015, [1502.05030](https://arxiv.org/abs/1502.05030) | abstract |
+| DP | DeCorte, Pikhurko, *Spherical sets avoiding a prescribed set of angles*, 2015, [1502.05030](https://arxiv.org/abs/1502.05030) | searched for dimension 3 |
 | GA | Gould, Aravind, *Isomorphism between the Peres and Penrose proofs of the BKS theorem in three dimensions*, [0909.4502](https://arxiv.org/abs/0909.4502) | part |
 | Gra | Granström, *An incomplete Kochen-Specker colouring*, 2007, [quant-ph/0612103](https://arxiv.org/abs/quant-ph/0612103) | part (dimension 3) |
 | GZ | Godsil, Zaks, *Colouring the sphere*, 1988, [1201.0486](https://arxiv.org/abs/1201.0486) | full |
 | HKSS | Havlicek, Krenn, Summhammer, Svozil, *Colouring the rational quantum sphere and the Kochen-Specker theorem*, [quant-ph/9911040](https://arxiv.org/abs/quant-ph/9911040) | part |
-| IGP | Ibiapina, Gomes, Pio, Belo, Ferreira, *An orthogonality inequality in RP^(n-1) and the double-cap conjecture*, October 2026, [2610.27523](https://arxiv.org/abs/2610.27523) | introduction; proof not checked |
+| HL | Holmsen, Lee, *Orthogonal colorings of the sphere*, 2015, [1505.02514](https://arxiv.org/abs/1505.02514) | full; proofs not checked |
+| IGP | Ibiapina, Gomes, Pio, Belo, Ferreira, *An orthogonality inequality in RP^(n-1) and the double-cap conjecture*, October 2026, [2610.27523](https://arxiv.org/abs/2610.27523) | introduction, corollaries; proof not checked |
 | Ker | Kernaghan, *The algebraic landscape of Kochen-Specker sets in dimension three*, 2026, [2603.16988](https://arxiv.org/abs/2603.16988) | part |
 | KPS | Kirchweger, Peitl, Szeider, *Co-certificate learning with SAT modulo symmetries*, 2023, [2306.10427](https://arxiv.org/abs/2306.10427) | part (sections 4 to 6) |
 | KS | Kochen, Specker, *The problem of hidden variables in quantum mechanics*, J. Math. Mech. 17 (1967) 59 | cited |
@@ -384,6 +414,10 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | Mey | Meyer, *Finite precision measurement nullifies the Kochen-Specker theorem*, 1999, [quant-ph/9905080](https://arxiv.org/abs/quant-ph/9905080) | part |
 | NS | Navara, Svozil, *Complex coordinates forced by finite orthogonality hypergraphs in dimension three*, 2026, [2609.20205](https://arxiv.org/abs/2609.20205) | part |
 | Pav | Pavičić, *On simplest Kochen-Specker sets*, [2512.10483](https://arxiv.org/abs/2512.10483) | most |
+| Pav10 | Pavičić, McKay, Megill, Fresl, *Graph approach to quantum systems*, 2010, [1004.0776](https://arxiv.org/abs/1004.0776) | searched for dimension 3 |
+| Pav19 | Pavičić, *Hypergraph contextuality*, 2019, [1911.06448](https://arxiv.org/abs/1911.06448) | searched for dimension 3 |
+| Pav21 | Pavičić, *Quantum contextuality*, 2021, [2108.00967](https://arxiv.org/abs/2108.00967) | searched for dimension 3 |
+| PM | Pavičić, Megill, *Automated generation of arbitrarily many Kochen-Specker and other contextual sets in odd dimensional Hilbert spaces*, 2022, [2202.08197](https://arxiv.org/abs/2202.08197) | part (dimension 3) |
 | Per | Peres, *Two simple proofs of the Kochen-Specker theorem*, J. Phys. A 24 (1991) L175 | cited |
 | PMMM | Pavičić, Merlet, McKay, Megill, *Kochen-Specker vectors*, 2005, [quant-ph/0409014](https://arxiv.org/abs/quant-ph/0409014) | part (dimension 3) |
 | RRHP | Ramanathan and others, *Gadget structures in proofs of the Kochen-Specker theorem*, 2020, [1807.00113](https://arxiv.org/abs/1807.00113) | part (sections 1 to 4) |
@@ -391,16 +425,13 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | TC | Trandafir, Cabello, *Two fundamental solutions to the rigid Kochen-Specker set problem and the solution to the minimal Kochen-Specker set problem under one assumption*, [2501.11640](https://arxiv.org/abs/2501.11640) | full |
 | UW | Uijlen, Westerbaan, *A Kochen-Specker system has at least 22 vectors*, New Gener. Comput. 34 (2016) 3, [1412.8544](https://arxiv.org/abs/1412.8544) | full, from `../../paper` |
 | WC | Williams, Constantin, *Maximal non-Kochen-Specker sets and a lower bound on the size of Kochen-Specker sets*, [2403.05230](https://arxiv.org/abs/2403.05230) | full |
-| Win | Winter, *What does an experimental test of quantum contextuality prove or disprove?*, 2014, [1408.0945](https://arxiv.org/abs/1408.0945) | abstract |
-| YO | Yu, Oh, *State-independent proof of Kochen-Specker theorem with 13 rays*, 2011, [1109.4396](https://arxiv.org/abs/1109.4396) | cited |
+| Win | Winter, *What does an experimental test of quantum contextuality prove or disprove?*, 2014, [1408.0945](https://arxiv.org/abs/1408.0945) | searched |
+| YO | Yu, Oh, *State-independent proof of Kochen-Specker theorem with 13 rays*, 2011, [1109.4396](https://arxiv.org/abs/1109.4396) | full |
 | Yu | Yi Yu, *A computer-assisted proof that Kochen-Specker sets in R^3 have at least 26 vectors*, version 11, 23 December 2026, [doi](https://doi.org/10.5281/zenodo.25514052) | draft of 22 December: introduction, order 26, hypotheses and limitations; not the proofs; its files are restricted |
 | Zch | user ZchengH20, *Kochen-Specker-Complex-3D-Lower-Bound-27*, 13 December 2026, [repository](https://github.com/ZchengH20/Kochen-Specker-Complex-3D-Lower-Bound-27) | report and README; nothing run |
 
 Not accessible or not looked up: the book of Peres (1993), Hales and
 Straus (1982), Jost (1976), Zimba and Penrose (1993), Kochen and Specker
-(1965, 1967), Tkadlec.  Not read, though relevant: the free will theorem
-(it uses the 33 rays of Peres, arXiv:0807.3286), the review of Budroni
-and others (arXiv:2102.13036), Megill and others on random generation
-(arXiv:1105.1840), Holmsen and Lee on 4-colourings of the sphere beyond
-its introduction (arXiv:1505.02514), and Pavičić's papers on hypergraphs
-between 2005 and 2025.
+(1965, 1967), Tkadlec.  Searched for dimension 3 without a find for these
+notes: Megill and others (arXiv:1105.1840, dimension 4), Pavičić and
+Megill (arXiv:1905.01784) and Pavičić (arXiv:2307.16339).

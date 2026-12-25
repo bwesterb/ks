@@ -93,9 +93,15 @@ Not covered by a page of their own.
    1) took 2,172,114 structures of order 24, none with a candidate.  A
    vertex whose colour is forced to 1 needs at least 23 vertices.
    Relies on `../types/kst.cpp`, unreviewed.
+
+![Cutting a system at one ray needs 15 + 23 - 1 = 37 rays, at two rays 8 + 25 - 2 = 31](img/separators.svg)
+
  * **Degrees**: in a minimal system with at most 26 rays no base has two
    rays of degree 3 (hand proof plus the connectivity searches; it fails
    for larger systems).  It does not speed up the search.
+
+![Two rays of degree 3 in one base force two other rays to be 1, which takes 25 further rays](img/degree-three.svg)
+
  * **Fields**: rigid squarefree embeddable graphs on 30 vertices with
    many more edges than 2n-3 exist over Q(sqrt 3), Q(sqrt 5), Q(sqrt 6)
    and a cubic field, so there is no short list of fields to treat.

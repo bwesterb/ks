@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Two pairs of bases that cannot be fully joined</title>
+<rect width="860" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Two bases at v and two at w cannot all be joined</text>
+<path d="M150.0 100.0L220.0 100.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 260.0L220.0 260.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.0 84.0Q185 40 308.0 84.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.0 276.0Q185 320 308.0 276.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110.0 180.0L62.0 84.0L150.0 100.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110.0 180.0L150.0 260.0L62.0 276.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308.0 84.0L260.0 180.0L308.0 276.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220.0 100.0L260.0 180.0L220.0 260.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="110.0" cy="180.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="260.0" cy="180.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="150.0" cy="100.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="62.0" cy="84.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="220.0" cy="100.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="308.0" cy="84.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="150.0" cy="260.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="62.0" cy="276.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="220.0" cy="260.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="308.0" cy="276.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="94.0" y="185.0" font-size="15" fill="#191919" text-anchor="end" font-weight="600" font-style="italic">v</text>
+<text x="277.0" y="185.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">w</text>
+<text x="48.0" y="86.0" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">a</text>
+<text x="152.0" y="126.0" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">a'</text>
+<text x="48.0" y="284.0" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">b</text>
+<text x="152.0" y="246.0" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">b'</text>
+<text x="185.0" y="346.0" font-size="12.5" fill="#666666" text-anchor="middle">10 rays, 16 pairs: the commonest sign pattern</text>
+<circle cx="475.0" cy="190.0" r="78" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.4"/>
+<circle cx="475.0" cy="190.0" r="110.309" fill="none" stroke="#dc3c3d" stroke-width="1.8"/>
+<path d="M475.0 190.0L553.0 190.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="553.0" cy="190.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="568.6" y="195.0" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">a</text>
+<path d="M475.0 190.0L475.0 112.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="475.0" cy="112.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="475.0" y="101.4" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">a'</text>
+<path d="M475.0 190.0L430.3 126.1" fill="none" stroke="#9dc8f7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="430.3" cy="126.1" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="421.3" y="118.3" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">b</text>
+<path d="M475.0 190.0L538.9 145.3" fill="none" stroke="#9dc8f7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="538.9" cy="145.3" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="551.7" y="141.3" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">b'</text>
+<circle cx="475.0" cy="190.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="463.0" y="206.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">v</text>
+<circle cx="526.8" cy="92.6" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="537.8" y="87.6" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">w</text>
+<text x="475.0" y="346.0" font-size="12.5" fill="#666666" text-anchor="middle">seen along v; the disc is the unit sphere</text>
+<text x="625.0" y="98.0" font-size="12.5" fill="#191919" text-anchor="start">The four rays at w are the</text>
+<text x="625.0" y="116.0" font-size="12.5" fill="#191919" text-anchor="start">cross products of w with a, a',</text>
+<text x="625.0" y="134.0" font-size="12.5" fill="#191919" text-anchor="start">b, b'.  Two of them must be</text>
+<text x="625.0" y="152.0" font-size="12.5" fill="#191919" text-anchor="start">orthogonal, and so must the</text>
+<text x="625.0" y="170.0" font-size="12.5" fill="#191919" text-anchor="start">other two:</text>
+<text x="625.0" y="188.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="625.0" y="206.0" font-size="12.5" fill="#191919" text-anchor="start">⟨a, b⟩ = ⟨w, a⟩⟨w, b⟩</text>
+<text x="625.0" y="224.0" font-size="12.5" fill="#191919" text-anchor="start">⟨a', b'⟩ = ⟨w, a'⟩⟨w, b'⟩</text>
+<text x="625.0" y="242.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="625.0" y="260.0" font-size="12.5" fill="#191919" text-anchor="start">Subtract: seen along v, w</text>
+<text x="625.0" y="278.0" font-size="12.5" fill="#191919" text-anchor="start">has squared length 2.</text>
+<text x="625.0" y="296.0" font-size="12.5" fill="#191919" text-anchor="start">A unit vector cannot.</text>
+</svg>

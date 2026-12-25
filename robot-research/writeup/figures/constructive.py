@@ -34,7 +34,7 @@ def petersen():
     f.text(P['h'][0] + 13, P['h'][1] + 16, 'h', 14, bold=True, italic=True)
     f.text(520, 384, 'the same as orthogonalities: Petersen', 12.5, SOFT, 'middle')
     f.key(690, 120, [('dot', INK, 'three free rays'), ('dot', BLUE, 'cross products'), ('dot', ORANGE, 'on all altitudes')], size=12)
-    f.lines(690, 210, ['h is built from two', 'altitudes; the third edge', 'at h comes for free. Gifts', 'like this make a small', 'system possible: 39', 'copies sit in', 'Conway-Kochen.'], size=12.5); f.save()
+    f.lines(690, 210, ['h is built from two', 'altitudes; the third edge', 'at h comes for free. Gifts', 'like this make a small', 'system possible.  Conway-', 'Kochen contains it once.'], size=12.5); f.save()
 
 def closure():
     f = Fig('closure', 860, 330, 'Three rays and cross products give Conway-Kochen')
@@ -83,4 +83,31 @@ def nearmiss():
     p = (a.X(math.degrees(math.asin(d['eps']))), 131 + 42 * 4); f.dot(p, 6, ORANGE); 
     f.text(420, 82, 'Best possible error of the candidates, one dot each', 13, bold=True); f.text(620, 366, 'largest deviation from a right angle', 12.5, SOFT, 'middle')
     f.text(420, 388, 'Orange: the graph on the left.  Exact algebra rules out 0.', 12.5, SOFT); f.save()
-ALL = [petersen, closure, near, nearmiss]
+
+CATALOGUE = {'A': 'IsP@OkWHG', 'B': 'Mo?OQ_cQ@CO?CrBL?'}   # two of the twelve theorems: Petersen, and one on 14 rays
+def copies(g, n, E):
+    """copies of the graph g in (n, E), as sets of edges"""
+    m, F = g6(g); adj = [{a + b - v for a, b in E if v in (a, b)} for v in range(n)]; pa = [{a + b - v for a, b in F if v in (a, b)} for v in range(m)]
+    order = [0]; seen = set(); phi = {}
+    while len(order) < m: order.append(max((v for v in range(m) if v not in order), key=lambda v: len(pa[v] & set(order))))
+    def rec(i):
+        if i == m: seen.add(frozenset(tuple(sorted((phi[a], phi[b]))) for a, b in F)); return
+        v = order[i]; prev = [adj[phi[u]] for u in pa[v] if u in phi]
+        for c in (set.intersection(*prev) if prev else set(range(n))) - set(phi.values()):
+            if len(adj[c]) >= len(pa[v]): phi[v] = c; rec(i + 1); del phi[v]
+    rec(0); return sorted(seen, key=sorted)
+def glued():
+    V = system('ck31'); E = graph(V); P = copies(CATALOGUE['A'], 31, E); Q = copies(CATALOGUE['B'], 31, E); assert len(P) == 1 and len(Q) == 2
+    vs = lambda c: {v for e in c for v in e}
+    a, b = next((x, y) for x, y in combinations(Q, 2) if len(vs(P[0]) | vs(x) | vs(y)) == 31)
+    f = Fig('glued-theorems', 860, 408, 'Three theorems whose rays make up Conway-Kochen')
+    f.text(24, 34, 'Conway-Kochen as three theorems glued together', 16, bold=True)
+    f.text(24, 54, 'The 31 rays on a cube.  A line is an orthogonal pair that belongs to the theorem.', 12.5, SOFT)
+    done = set()
+    for i, (c, t) in enumerate(((P[0], 'altitudes (Petersen): 10 rays, 15 pairs'), (a, 'a theorem on 14 rays, 23 pairs'), (b, 'another copy of the second'))):
+        q = Cube(f, 145 + 285 * i, 200, 128); q.draw(grid=()); X = [q.at(v) for v in V]; assert len(c) == (15, 23, 23)[i]
+        for x, y in sorted(c): f.line(X[x], X[y], stroke=AQUA, sw=1.5)
+        for v in range(31): on = v in vs(c); f.dot(X[v], 6 if on else 3, (ORANGE if v not in done else INK) if on else '#aab1b8', '#fff', 1.2)
+        new = len(vs(c) - done); done |= vs(c); f.text(145 + 285 * i, 350, t, 12.5, INK, 'middle', bold=True); f.text(145 + 285 * i, 368, '%d new rays, %d in all' % (new, len(done)), 12.5, SOFT, 'middle')
+    assert len(done) == 31 and len(P[0] | a | b) == 57 and len(E) == 71; f.key(24, 392, [('dot', ORANGE, 'new'), ('dot', INK, 'already in an earlier theorem'), ('dot', '#aab1b8', 'not in this theorem')], horizontal=True); f.save()
+ALL = [petersen, closure, near, nearmiss, glued]

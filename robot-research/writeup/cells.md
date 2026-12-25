@@ -149,6 +149,10 @@ equal numbers of pieces:
 | bow-ties: two pieces sharing a cusp | 7.4 | 3.9 | 1.0 | 0.02 |
 | whole bases | 8.0 | 3.7 | 2.8 | 0 |
 
+![The four units drawn on the sphere: antipodal pair, bow-tie, ring and tetra](img/units.svg)
+
+![Uncovered part of the sphere against the number of pieces: bow-ties behave like whole bases, antipodal pairs like single pieces](img/units-cover.svg)
+
 Opposite pieces add nothing.  Two pieces that meet tip to tip already
 behave like a whole base.  Units of four pieces gave no better covers
 than bow-ties, but the optimiser is one to two per cent off on them.

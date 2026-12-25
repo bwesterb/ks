@@ -44,6 +44,8 @@ The system of Conway and Kochen is the 37 rays of the cube with
 coordinates in {0, ±1, ±2} minus 6; exactly six 31-subsets of those 37
 are non-colourable and no 30-subset.
 
+![The 37 rays on a cube; Conway-Kochen leaves out three rays in a line on each of two adjacent faces, and the six ways to do so are the only ones](img/conway-kochen-37.svg)
+
 **In the search** the labelling does not help: the share of structures
 that admit one is flat (33 to 45% at orders 20 to 24), and it removes the
 structures with many bases, which are cheap.

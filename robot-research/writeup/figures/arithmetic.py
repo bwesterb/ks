@@ -123,4 +123,45 @@ def staircase():
     f.text(a.X(30) - 12, a.Y(K[-1][1]) + 4, 'near miss on 30 rays: 0.4°', 12, INK, 'end'); f.text(a.X(27) - 12, a.Y(K[2][1]) + 8, 'order 27: 2.4°', 12, INK, 'end')
     f.key(620, 130, [('dot', BLUE, 'rays on a cone'), ('dot', ORANGE, 'best candidate of the search')], gap=26)
     f.lines(620, 210, ['A bound of 28 by tolerance', 'would need less than 0.042, a', 'net of more than 5,400 points.', 'Working mod 16 took 448', 'classes and gave 24.'], size=12.5); f.save()
-ALL = [classes, parity, tower, perestree, cone, staircase]
+
+def minus_six():
+    """the 37 rays with coordinates in {0, 1, -1, 2, -2} and the six ways to leave out six of them"""
+    from itertools import permutations
+    prim = lambda v: v if next(x for x in v if x) > 0 else tuple(-x for x in v)
+    R = [v for v in rays(2) if sorted(map(abs, v)) != [1, 2, 2]]; n = len(R); assert n == 37
+    E = [(i, j) for j in range(n) for i in range(j) if dot(R[i], R[j]) == 0]; T = triangles(n, E); adj = [0] * n
+    for a, b in E: adj[a] |= 1 << b; adj[b] |= 1 << a
+    M = [sum(1 << v for v in t) for t in T]; full = (1 << n) - 1
+    def colourable(keep, one=0, zero=0):
+        best = None
+        for m in M:
+            if m & ~keep or m & one: continue
+            free = m & ~zero
+            if not free: return False
+            if best is None or free.bit_count() < best.bit_count(): best = free
+        if best is None: return True
+        for v in range(n):
+            if best >> v & 1:
+                if colourable(keep, one | 1 << v, zero | adj[v]): return True
+                zero |= 1 << v
+        return False
+    L = {0}; sizes = []                              # sets that can be left out, by size
+    while L:
+        sizes.append(len(L)); last = L; L = {r | 1 << v for r in L for v in range(n) if not r >> v & 1 and not colourable(full & ~(r | 1 << v))}
+    assert len(sizes) == 7 and sizes[6] == 6         # six ways to leave out six, none to leave out seven
+    CK = {prim(tuple(map(int, v))) for v in system('ck31')}; sets = [{R[v] for v in range(n) if r >> v & 1} for r in last]
+    D = set(R) - CK; assert CK <= set(R) and D in sets
+    G = [lambda v, p=p, s=s: prim(tuple(s[i] * v[p[i]] for i in range(3))) for p in permutations(range(3)) for s in product((1, -1), repeat=3)]
+    assert {frozenset(map(g, D)) for g in G} == {frozenset(s) for s in sets}
+    sets.sort(key=lambda s: (s != D, sorted(s)))
+    f = Fig('conway-kochen-37', 860, 420, 'Conway-Kochen as 37 rays minus six')
+    f.text(24, 34, 'Conway-Kochen: a symmetric set of 37 rays with two columns left out', 16, bold=True)
+    c = Cube(f, 185, 222, 160); c.draw()
+    for v in R: f.dot(c.at(v), 6.5, ORANGE if v in D else INK)
+    f.text(185, 408, '37 rays; without the orange six: Conway-Kochen', 12.5, SOFT, 'middle')
+    for k, s in enumerate(sets):
+        c = Cube(f, 400 + 95 * (k % 3), 145 + 130 * (k // 3), 48); c.draw(grid=())
+        for v in R: f.dot(c.at(v), 3.2 if v in s else 1.8, ORANGE if v in s else '#8d949b', '#fff', .6)
+    f.text(495, 408, 'the only six ways', 12.5, SOFT, 'middle')
+    f.lines(664, 110, ['The 37 rays have all the', 'symmetries of the cube.', '', 'Left out: three rays in a', 'line on one face and three', 'on the next.  The six ways', 'differ by a symmetry of', 'the cube.', '', 'Leaving out any seven gives', 'a set that can be coloured.'], size=12.5); f.save()
+ALL = [classes, parity, tower, perestree, cone, staircase, minus_six]

@@ -65,4 +65,95 @@ def library():
     w = 812 / 1037; a = 978 * w; f.rect(24, 76, a - 2, 28, BLUE, 4); f.rect(24 + a, 76, 59 * w, 28, ORANGE, 4)
     f.text(36, 95, '978 have complex solutions but no real ones', 12.5, '#fff', bold=True); f.text(836, 122, '59 have none at all', 12.5, SOFT, 'end')
     f.lines(24, 150, ['Typical end of the algebra: x² + 2 = 0.  No real x, but x = i√2 is fine over the complex numbers.', 'So the ordering of the real numbers has to be used, which is what the sign test does.  (1038 graphs in all; one is in neither group.)'], size=12.5, fill=SOFT, dy=19); f.save()
-ALL = [building, cosines, signs, power, library]
+
+def cut():
+    f = Fig('cosine-cut', 860, 380, 'The cut of the linear program as a tangent')
+    f.text(24, 34, 'The first cut: a curve replaced by its tangents', 16, bold=True)
+    a = Axes(f, 60, 86, 420, 230, (0, 1), (.8, 2.2)); a.ygrid([1, 1.5, 2]); a.xticks([0, .25, .5, .75, 1]); a.bottom(); a.titles('y_ab, squared cosine between a and b', 'y_wa + y_wb')
+    import random
+    R = random.Random(1); ray = lambda: unit([R.gauss(0, 1) for _ in range(3)]); N = 0
+    for _ in range(20000):
+        u, v, w = ray(), ray(), ray(); y = dot(u, v) ** 2; z = dot(w, u) ** 2 + dot(w, v) ** 2; assert z <= 1 + math.sqrt(y) + 1e-12
+        if z > .8 and N < 500: f.dot(a.p(y, z), 1.8, '#9aa2aa', 'none', 0); N += 1
+    C = [(t * t, 1 + t) for t in (i / 100 for i in range(101))]
+    for s in (.2, .5, 1):
+        g = lambda y: 1 + s / 2 + y / (2 * s); assert all(g(y) >= z - 1e-12 for y, z in C) and abs(g(s * s) - 1 - s) < 1e-12
+        a.plot([(0, g(0)), (min(1, (2.2 - 1 - s / 2) * 2 * s), min(2.2, g(1)))], ORANGE, 1.8); f.dot(a.p(s * s, 1 + s), 4.5, ORANGE)
+        x, y = {.2: (.29, 2.07), .5: (.80, 2.12), 1: (.10, 1.60)}[s]; f.text(a.X(x), a.Y(y), 's = %g' % s, 12.5, INK, 'middle')
+    a.plot(C, BLUE, 3)
+    f.key(520, 104, [('line', BLUE, 'the true maximum, 1 + |cos(a, b)|'), ('line', ORANGE, 'cuts, one for every s'), ('dot', '#9aa2aa', '500 random triples a, b, w')], size=12.5, gap=24)
+    f.lines(520, 196, ['How near can w be to both a and b?  At most', 'y_wa + y_wb = 1 + √y_ab, reached half way', 'between them.  The square root is not linear,', 'but its tangents are, and they lie above it.', '',
+                       'At y_ab = 0 (a ⟂ b) the maximum is 1, the', 'condition for an edge; at y_ab = 1 it is 2.'], size=12.5); f.save()
+
+BOWTIES = '0-1 0-2 1-2 0-3 0-4 3-4 1-5 2-6 5-7 6-7 4-8 5-8 7-8 3-9 6-9 7-9'     # lines 1 and 2 of
+COPLANAR = '0-1 0-2 0-3 2-3 3-4 5-4 2-6 5-6 5-7 6-7 1-8 7-8 1-9 4-9 8-9'        # experiments/sign-patterns/top10.txt
+def pattern(k, text):
+    L = open(os.path.join(HERE, '../../experiments/sign-patterns/top10.txt')).read().split('\n')
+    assert L[k].split()[2:] == text.split(); return split(10, sorted(tuple(sorted(map(int, e.split('-')))) for e in text.split()))
+def bowties():
+    T, X = pattern(0, BOWTIES); assert len(T) == 4 and len(X) == 4
+    f = Fig('joined-bow-ties', 860, 400, 'Two pairs of bases that cannot be fully joined')
+    f.text(24, 34, 'Two bases at v and two at w cannot all be joined', 16, bold=True)
+    # columns are chosen so that the four further pairs run along the top and the bottom
+    y = 180; P = {0: (110, y), 7: (260, y), 2: (150, 100), 1: (62, 84), 6: (220, 100), 5: (308, 84), 3: (150, 260), 4: (62, 276), 9: (220, 260), 8: (308, 276)}
+    for a, b in X:
+        if a in (2, 3): f.line(P[a], P[b], stroke=AQUA, sw=2.6)
+    for a, b, h in ((1, 5, 62), (4, 8, 298)): assert (a, b) in X; f.path('M%.1f %.1fQ185 %d %.1f %.1f' % (P[a] + (2 * h - P[a][1],) + P[b]), stroke=AQUA, sw=2.6)
+    for t in T: f.poly([P[v] for v in t], close=True, fill=BLUE2, stroke=BLUE, sw=2)
+    for v, p in P.items(): f.dot(p, 8 if v in (0, 7) else 6.5, ORANGE if v == 7 else INK)
+    f.text(94, y + 5, 'v', 15, INK, 'end', bold=True, italic=True); f.text(277, y + 5, 'w', 15, bold=True, italic=True)
+    for v, t, dx, dy in ((1, 'a', -14, 2), (2, "a'", 2, 26), (4, 'b', -14, 8), (3, "b'", 2, -14)): f.text(P[v][0] + dx, P[v][1] + dy, t, 14, INK, 'middle', italic=True)
+    f.text(185, 346, '10 rays, 16 pairs: the commonest sign pattern', 12.5, SOFT, 'middle')
+    # the plane orthogonal to v: a, a', b, b' and the projection of w
+    c = (475, 190); r = 78; al = math.radians(35); ph = math.radians(62); q = lambda t, l=1: (c[0] + r * l * math.cos(t), c[1] - r * l * math.sin(t))
+    import random
+    R = random.Random(1)
+    for _ in range(200):                             # the identity behind the proof, for any w and angle
+        A, F, h = R.uniform(0, pi), R.uniform(0, 2 * pi), R.uniform(0, 1.5)
+        w = (h * math.cos(F), h * math.sin(F)); e = lambda t: (math.cos(t), math.sin(t)); D = lambda s, t: s[0] * t[0] + s[1] * t[1]
+        a, a2, b2, b = e(0), e(pi / 2), e(A), e(A + pi / 2)
+        assert abs(D(a, b) + math.sin(A)) < 1e-12 and abs(D(a2, b2) - math.sin(A)) < 1e-12
+        assert abs(D(w, a2) * D(w, b2) - D(w, a) * D(w, b) - h * h * math.sin(A)) < 1e-12
+    f.dot(c, r, '#fafafa', AXIS, 1.4); f.dot(c, r * math.sqrt(2), 'none', RED, 1.8)
+    for t, l, col in ((0, 'a', BLUE), (pi / 2, "a'", BLUE), (al + pi / 2, 'b', BLUE3), (al, "b'", BLUE3)):
+        f.line(c, q(t), stroke=col, sw=2.4); p = q(t); f.dot(p, 5.5, INK); p = q(t, 1.2); f.text(p[0], p[1] + 5, l, 14, INK, 'middle', italic=True)
+    f.dot(c, 7, INK); f.text(c[0] - 12, c[1] + 16, 'v', 14, bold=True, italic=True)
+    p = q(ph, math.sqrt(2)); f.dot(p, 7, ORANGE); f.text(p[0] + 11, p[1] - 5, 'w', 15, bold=True, italic=True)
+    f.text(475, 346, 'seen along v; the disc is the unit sphere', 12.5, SOFT, 'middle')
+    f.lines(625, 98, ['The four rays at w are the', "cross products of w with a, a',", "b, b'.  Two of them must be", 'orthogonal, and so must the', 'other two:', '', '⟨a, b⟩ = ⟨w, a⟩⟨w, b⟩', "⟨a', b'⟩ = ⟨w, a'⟩⟨w, b'⟩", '', 'Subtract: seen along v, w', 'has squared length 2.', 'A unit vector cannot.'], size=12.5, dy=18); f.save()
+
+def coplanar():
+    T, X = pattern(1, COPLANAR); assert len(T) == 3 and [e for e in X if 4 in e] == [(3, 4), (4, 5), (4, 9)]
+    f = Fig('three-joined-bases', 860, 400, 'Three pairwise joined bases: the rays left over are not coplanar')
+    f.text(24, 34, 'Three pairwise joined bases: the three rays left over have no common normal', 16, bold=True)
+    c = (170, 205); at = lambda t, r: (c[0] + r * math.sin(math.radians(t)), c[1] - r * math.cos(math.radians(t)))
+    P = {4: c}
+    for k, (t, (l, m, n)) in enumerate(zip((0, 120, 240), ((3, 2, 0), (5, 7, 6), (9, 1, 8)))): P[l] = at(t, 52); P[m] = at(t + 22, 122); P[n] = at(t - 22, 122)
+    for a, b in X: f.line(P[a], P[b], stroke=ORANGE if 4 in (a, b) else AQUA, sw=2.6)
+    assert sum(4 not in e for e in X) == 3
+    for t in T: f.poly([P[v] for v in t], close=True, fill=BLUE2, stroke=BLUE, sw=2)
+    for v, p in P.items(): f.dot(p, 8 if v == 4 else 6.5, ORANGE if v == 4 else INK)
+    f.text(c[0] + 14, c[1] + 4, 'n', 15, bold=True, italic=True)
+    for v, t, dx, dy in ((3, 'a', 15, 4), (5, 'b', 4, 21), (9, 'c', -4, 21)): f.text(P[v][0] + dx, P[v][1] + dy, t, 14, INK, 'middle', italic=True)
+    f.text(170, 362, '10 rays, 15 pairs: the second pattern', 12.5, SOFT, 'middle')
+    import random
+    R = random.Random(2)
+    for _ in range(200):                             # the three relations between the turning angles
+        z = lambda t: (math.cos(t), math.sin(t), 0); p = lambda t: (-math.sin(t), math.cos(t), 0); N = (0, 0, 1)
+        s, t = R.uniform(0, 2 * pi), R.uniform(0, 2 * pi); x, y = R.uniform(0, 2 * pi), R.uniform(0, 2 * pi)
+        fst = lambda t, x: tuple(math.cos(x) * i + math.sin(x) * j for i, j in zip(N, p(t))); snd = lambda t, x: tuple(-math.sin(x) * i + math.cos(x) * j for i, j in zip(N, p(t)))
+        C = math.cos(s - t); assert abs(dot(z(t), fst(t, x))) + abs(dot(z(t), snd(t, x))) + abs(dot(fst(t, x), snd(t, x))) < 1e-12
+        assert abs(dot(snd(s, x), fst(t, y)) - (math.cos(x) * math.sin(y) * C - math.sin(x) * math.cos(y))) < 1e-12
+        assert abs(dot(fst(s, x), fst(t, y)) - (math.cos(x) * math.cos(y) + math.sin(x) * math.sin(y) * C)) < 1e-12
+        assert abs(dot(snd(s, x), snd(t, y)) - (math.sin(x) * math.sin(y) + math.cos(x) * math.cos(y) * C)) < 1e-12
+    s = Sphere(f, 460, 205, 118, (1, .25, .5)); s.base(); s.circle((0, 0, 1), pi / 2, stroke=AXIS, sw=1.4); s.circle((0, 0, 1), pi / 2, back=True, stroke=AXIS, sw=1, dash='3 4')
+    for t, x, l in ((-38, 50, 'a'), (18, 28, 'b'), (62, 65, 'c')):
+        t, x = math.radians(t), math.radians(x); a = (math.cos(t), math.sin(t), 0); b = (-math.sin(t), math.cos(t), 0)
+        for k in range(4):
+            g = x + k * pi / 2; v = tuple(math.cos(g) * i + math.sin(g) * j for i, j in zip((0, 0, 1), b)); e = unit(tuple(p + .42 * q for p, q in zip(a, v)))
+            s.arc(a, e, stroke=BLUE if k % 2 else BLUE3, sw=2.6)
+        q = s.xy(a); f.dot(q, 6.5, INK); f.text(q[0] + 13, q[1] + 19, l, 15, INK, 'middle', italic=True)
+    q = s.xy((0, 0, 1)); f.dot(q, 7.5, ORANGE); f.text(q[0] + 13, q[1] - 5, 'n', 15, bold=True, italic=True)
+    f.text(460, 362, 'each base can only turn about its ray', 12.5, SOFT, 'middle')
+    f.lines(612, 94, ['With α, β, γ the turning angles,', 'the three joins say', '', 'tan α = tan β cos(a, b)', 'tan α tan γ cos(a, c) = −1', 'tan β tan γ = −cos(b, c)', '', 'and together', '', 'cos(a, b) cos(b, c) cos(a, c) = 1.', '', 'Then a, b and c are one ray.'], size=12.5, dy=18); f.save()
+ALL = [building, cosines, signs, power, library, cut, bowties, coplanar]

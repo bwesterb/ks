@@ -154,7 +154,7 @@ def timeline():
     f = Fig('history', 860, 400, 'Bounds on the size of a Kochen-Specker system')
     f.text(24, 34, 'How many rays are needed?', 16, bold=True)
     a = Axes(f, 60, 70, 660, 270, (1990, 2027), (14, 36))
-    up = [(1991, 33), (1995, 31), (2027, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25)]
+    up = [(1991, 33), (1993, 31), (2027, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25)]
     def steps(L, end):
         P = []
         for i, (x, y) in enumerate(L): P += [(x, y), (L[i + 1][0] if i + 1 < len(L) else end, y)]
@@ -165,13 +165,13 @@ def timeline():
     a.plot(U, ORANGE); a.plot(L, BLUE)
     for q in up[:2]: f.dot(a.p(*q), 5, ORANGE)
     for q in lo: f.dot(a.p(*q), 5, BLUE)
-    f.dot(a.p(2026.8, 28), 6, '#fff', BLUE, 2.5)
+    for y in (26, 27, 28): f.dot(a.p(2026.8, y), 4.5, '#fff', BLUE, 2.5)
     T = lambda x, y, t, dx, dy, an='start', **k: f.text(a.X(x) + dx, a.Y(y) + dy, t, 12, k.get('c', INK), an)
-    T(1991, 33, 'Penrose; Peres: 33', 8, -8); T(1995, 31, 'Conway and Kochen: 31', 10, -10)
+    T(1991, 33, 'Penrose; Peres: 33', 8, -8); T(1993, 31, 'Conway and Kochen: 31', 10, -10)
     T(2009, 18, 'Arends, Ouaknine, Wampler: 18', -8, 5, 'end'); T(2014, 21, 'Uijlen and Westerbaan: 21, then 22', -10, 2, 'end')
-    T(2022, 23, 'Li, Bright, Ganesh; Kirchweger, Peitl, Szeider: 23, 24', -10, -4, 'end'); T(2026, 25, 'Li and Ganesh: 25', 24, 10)
+    T(2022, 23, 'Li, Bright, Ganesh; Kirchweger, Peitl, Szeider: 23, 24', -10, -4, 'end'); T(2026, 25, 'Li and Ganesh: 25', 24, 10); T(2026.8, 26, 'Yu: 26', 12, 4); T(2026.8, 27, 'ZchengH20: 27', 12, 4)
     T(2026.8, 28, 'provisional: 28', 12, 4); T(2017.4, 28, 'open', 0, 0, 'middle', c=SOFT)
-    f.key(60, 386, [('line', ORANGE, 'smallest known system'), ('line', BLUE, 'proved lower bound')], horizontal=True)
+    f.key(60, 386, [('line', ORANGE, 'smallest known system'), ('line', BLUE, 'proved lower bound'), ('ring', BLUE, 'December 2026, under stated assumptions or provisional')], horizontal=True)
     f.save()
 
 def literature():                                                  # literature.md

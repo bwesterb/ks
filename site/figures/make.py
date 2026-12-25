@@ -184,17 +184,19 @@ def above():
     f.save()
 
 def history():
-    f = Art('history', 640, 400, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25 from below, and provisionally 28')
-    a = Axes(f, 44, 20, 560, 340, (1988.5, 2027.5), (15, 35)); a.ygrid([15, 20, 25, 30, 35]); a.xticks([1990, 2000, 2010, 2020]); a.bottom()
+    f = Art('history', 640, 500, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25 from below; in December 2026 also 26 (Yi Yu) and 27 (ZchengH20) under stated assumptions, and provisionally 28')
+    a = Axes(f, 44, 20, 560, 440, (1988.5, 2027.5), (15, 35)); a.ygrid([15, 20, 25, 30, 35]); a.xticks([1990, 2000, 2010, 2020]); a.bottom()
     steps = lambda L, end: [q for i, (x, y) in enumerate(L) for q in ((x, y), (L[i + 1][0] if i + 1 < len(L) else end, y))]
-    up = [(1991, 33), (1995, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25)]
+    up = [(1991, 33), (1993, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25)]
     f.poly([a.p(*q) for q in [(2009, 31), (2027.3, 31)] + steps(lo, 2027.3)[::-1]], close=True, fill=BLUE2)
     a.plot(steps(up, 2027.3), ORANGE, 4); a.plot(steps(lo, 2027.3), BLUE, 4)
     for (x, y), c in [(q, ORANGE) for q in up] + [(q, BLUE) for q in lo]: f.dot(a.p(x, y), 7, c)
-    for x, y, dx, dy, an in ((1991, 33, 0, -14, 'middle'), (1995, 31, 24, -14, 'middle'), (2009, 18, -12, 7, 'end'), (2014, 21, -12, 7, 'end'), (2016, 22, -8, -10, 'end'), (2022, 23, 0, 36, 'middle'), (2023, 24, -8, -10, 'end'), (2026, 25, -8, -12, 'end')):
+    for x, y, dx, dy, an in ((1991, 33, 0, -14, 'middle'), (1993, 31, 24, -14, 'middle'), (2009, 18, -12, 7, 'end'), (2014, 21, -12, 7, 'end'), (2016, 22, -8, -10, 'end'), (2022, 23, 0, 36, 'middle'), (2023, 24, -8, -10, 'end'), (2026, 25, 6, 45, 'middle')):
         p = a.p(x, y); f.text(p[0] + dx, p[1] + dy, y, 20, INK, an, bold=True)
-    p = a.p(2026.9, 28); f.add('<circle cx="%.1f" cy="%.1f" r="8" fill="var(--paper)" stroke="var(--prov)" stroke-width="4" stroke-dasharray="4 3"/>' % p)
-    f.add('<text x="%.1f" y="%.1f" font-size="20" font-weight="600" text-anchor="end" fill="var(--prov)">28 provisional</text>' % (p[0] - 16, p[1] + 7)); f.save()
+    for y, t, c, ink in ((26, '26 Yi Yu', BLUE, INK), (27, '27 ZchengH20', BLUE, INK), (28, '28 provisional', 'var(--prov)', 'var(--prov)')):
+        p = a.p(2026.95, y); f.add('<circle cx="%.1f" cy="%.1f" r="5.5" fill="var(--paper)" stroke="%s" stroke-width="3.5"/>' % (*p, c))
+        f.add('<text x="%.1f" y="%.1f" font-size="17" font-weight="600" text-anchor="end" fill="%s">%s</text>' % (p[0] - 13, p[1] + 6, ink, t))
+    f.save()
     svg = open(os.path.join(HERE, 'history.svg')).read().replace('font-size="12"', 'font-size="18"'); open(os.path.join(HERE, 'history.svg'), 'w').write(svg)
 
 def gallery25():

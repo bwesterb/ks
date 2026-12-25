@@ -14,10 +14,11 @@ read.  "Nothing found" always means: not in the searches listed under
 
 **The main news for these notes.**  On 13 December a public archive
 ([Zch]) gave a computation for at least 27 rays, over C and so also over
-R.  That is before our orders 25 and 26 (18 and 19 December).  A preprint
-of 23 December ([Yu]) has 26 under two hypotheses, and 27 under a third.
-Neither is reviewed.  We do not know of another claim of 28, and ours is
-provisional.
+R.  That is before our orders 25 and 26 (18 and 19 December).  Its author
+says that every surviving graph has an exact certificate and that the
+search itself has no proof log.  A preprint of 23 December ([Yu]) proves
+26 under two stated hypotheses, and 27 under a third.  We do not know of
+another claim of 28; ours is provisional.
 
 Timeline
 --------
@@ -228,7 +229,7 @@ Known before us
 
 | in our notes | published in |
 |--------------|--------------|
-| bounds 26 and 27 | claimed on 13 December, over C, by [Zch], unreviewed; ours came later and are uncertified too |
+| bounds 26 and 27 | 27 by [Zch] on 13 December, also over C; ours came later |
 | at least 9 bases, 45 degree rule | [LG] appendix D |
 | a random direction gives a bound on rays | [WC] (10 rays; ours 16) |
 | no flat system, small cases | 20 rays: [LG] theorem 3; part of 24 rays, over C: [BWX] B.2.  Between and above: ours or open |

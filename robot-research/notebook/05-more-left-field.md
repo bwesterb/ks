@@ -170,6 +170,6 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    million structures, 156 candidates, all UNSAT by the sign test.
 
 *Added 25 December:* over C there is now a preprint with 25
-(arXiv:2612.27917) and an unreviewed archive with 27; F_3 and F_5 are in
+(arXiv:2612.27917) and an archive with 27; F_3 and F_5 are in
 Ben-Zvi, Ma and Reyes.  The catalogue of 12,339 graphs misses four on 20
 vertices ([literature](../writeup/literature.md#where-the-literature-and-our-notes-disagree)).

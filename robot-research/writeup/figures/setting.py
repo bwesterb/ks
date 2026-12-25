@@ -175,11 +175,11 @@ def timeline():
     f.save()
 
 def literature():                                                  # literature.md
-    f = Fig('literature-bounds', 860, 470, 'Published and claimed lower bounds, and what each rests on')
+    f = Fig('literature-bounds', 860, 470, 'Lower bounds, and what each rests on')
     f.text(24, 34, 'The lower bounds and what they rest on', 16, bold=True)
     R = [('2009', 'Arends, Ouaknine, Wampler', 18, 'R', 'computer search', 1), ('2014', 'Uijlen, Westerbaan', 22, 'R', 'computer search', 1),
          ('2023', 'Li, Bright, Ganesh', 24, 'R and C', 'SAT proofs checked; geometry by z3', 1), ('2023', 'Kirchweger, Peitl, Szeider', 24, 'R', 'SAT, proofs in part; geometry by z3', 1),
-         ('Nov 26', 'Li, Ganesh', 25, 'R', 'certificates checked in Lean', 1), ('13 Dec 26', 'archive of ZchengH20', 27, 'C', 'graphs certified, search itself not', 0),
+         ('Nov 26', 'Li, Ganesh', 25, 'R', 'certificates checked in Lean', 1), ('13 Dec 26', 'archive of ZchengH20', 27, 'C', 'graphs certified; no log of the search', 0),
          ('17 Dec 26', 'Bu, Wu, Xu', 25, 'C', 'enumeration, exact certificates', 1),
          ('23 Dec 26', 'Yu', 26, 'R', '27 under a further hypothesis', 0),
          ('23 Dec 26', 'here', 28, 'R', 'provisional, computed by an AI', 0)]
@@ -191,7 +191,7 @@ def literature():                                                  # literature.
         f.rect(a.X(15), y(i), a.X(n) - a.X(15), 22, BLUE if pub else BLUE2, 4, BLUE)
         f.text(a.X(n) - 8, y(i) + 16, n, 13, '#fff' if pub else INK, 'end', bold=True); f.text(a.X(15) + 8, y(i) + 16, k, 12, '#fff' if pub else INK)
         f.text(612, y(i) + 15, how, 12, SOFT)
-    f.key(24, 448, [('box', BLUE, 'paper or preprint, computation described in full'), ('box', BLUE2, 'conditional or uncertified claim'), ('line', ORANGE, 'smallest known')], horizontal=True)
+    f.key(24, 448, [('box', BLUE, 'without further assumptions'), ('box', BLUE2, 'with stated assumptions'), ('line', ORANGE, 'smallest known')], horizontal=True)
     f.save()
 
 ALL = [rules, cubes, sixcases, ckgraph, squarefree, gadget, timeline, literature]

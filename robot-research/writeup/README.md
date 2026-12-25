@@ -8,7 +8,7 @@ marked as such and have not been read by anyone else.
 
 **A Kochen-Specker system has at least 28 rays** (provisional).  The
 certified bound is 25; our searches exclude 25, 26 and 27.  Others
-claimed 26 and 27 in December 2026, unreviewed
+reached 26 and 27 in December 2026, before our 28
 ([literature.md](literature.md)).  The smallest known system has 31.
 
 ![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 28](img/history.svg)

@@ -154,7 +154,7 @@ def timeline():
     f = Fig('history', 860, 400, 'Bounds on the size of a Kochen-Specker system')
     f.text(24, 34, 'How many rays are needed?', 16, bold=True)
     a = Axes(f, 60, 70, 660, 270, (1990, 2027), (14, 36))
-    up = [(1991, 33), (1993, 31), (2027, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25)]
+    up = [(1991, 33), (1993, 31), (2027, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25), (2026.8, 27)]
     def steps(L, end):
         P = []
         for i, (x, y) in enumerate(L): P += [(x, y), (L[i + 1][0] if i + 1 < len(L) else end, y)]
@@ -164,14 +164,14 @@ def timeline():
     a.ygrid([15, 20, 25, 30, 35]); a.xticks([1990, 2000, 2010, 2020]); a.bottom(); a.titles(y='rays')
     a.plot(U, ORANGE); a.plot(L, BLUE)
     for q in up[:2]: f.dot(a.p(*q), 5, ORANGE)
-    for q in lo: f.dot(a.p(*q), 5, BLUE)
-    for y in (26, 27, 28): f.dot(a.p(2026.8, y), 4.5, '#fff', BLUE, 2.5)
+    for q in lo + [(2026.8, 26)]: f.dot(a.p(*q), 5, AQUA if q[1] == 25 else BLUE)
+    f.dot(a.p(2026.8, 28), 4.5, '#fff', BLUE, 2.5)
     T = lambda x, y, t, dx, dy, an='start', **k: f.text(a.X(x) + dx, a.Y(y) + dy, t, 12, k.get('c', INK), an)
     T(1991, 33, 'Penrose; Peres: 33', 8, -8); T(1993, 31, 'Conway and Kochen: 31', 10, -10)
     T(2009, 18, 'Arends, Ouaknine, Wampler: 18', -8, 5, 'end'); T(2014, 21, 'Uijlen and Westerbaan: 21, then 22', -10, 2, 'end')
     T(2022, 23, 'Li, Bright, Ganesh; Kirchweger, Peitl, Szeider: 23, 24', -10, -4, 'end'); T(2026, 25, 'Li and Ganesh: 25', 24, 10); T(2026.8, 26, 'Yu: 26', 12, 4); T(2026.8, 27, 'ZchengH20: 27', 12, 4)
     T(2026.8, 28, 'provisional: 28', 12, 4); T(2017.4, 28, 'open', 0, 0, 'middle', c=SOFT)
-    f.key(60, 386, [('line', ORANGE, 'smallest known system'), ('line', BLUE, 'proved lower bound'), ('ring', BLUE, 'new in December 2026; 28 is ours, provisional')], horizontal=True)
+    f.key(60, 386, [('line', ORANGE, 'smallest known system'), ('line', BLUE, 'lower bound'), ('dot', AQUA, 'fully verified by computer'), ('ring', BLUE, 'ours, provisional')], horizontal=True)
     f.save()
 
 def literature():                                                  # literature.md
@@ -188,10 +188,10 @@ def literature():                                                  # literature.
     f.line((a.X(31), 78), (a.X(31), 414), stroke=ORANGE, sw=2.5); f.text(a.X(31) + 6, 70, '31', 12.5, INK, bold=True)
     for i, (d, w, n, k, how, pub) in enumerate(R):
         f.text(24, y(i) + 15, d, 12, SOFT); f.text(104, y(i) + 15, w, 12.5)
-        f.rect(a.X(15), y(i), a.X(n) - a.X(15), 22, BLUE if pub else BLUE2, 4, BLUE)
+        f.rect(a.X(15), y(i), a.X(n) - a.X(15), 22, AQUA if w == 'Li, Ganesh' else BLUE if pub else BLUE2, 4, AQUA if w == 'Li, Ganesh' else BLUE)
         f.text(a.X(n) - 8, y(i) + 16, n, 13, '#fff' if pub else INK, 'end', bold=True); f.text(a.X(15) + 8, y(i) + 16, k, 12, '#fff' if pub else INK)
         f.text(612, y(i) + 15, how, 12, SOFT)
-    f.key(24, 448, [('box', BLUE, 'results of others'), ('box', BLUE2, 'ours, provisional'), ('line', ORANGE, 'smallest known')], horizontal=True)
+    f.key(24, 448, [('box', BLUE, 'results of others'), ('box', AQUA, 'fully verified by computer'), ('box', BLUE2, 'ours, provisional'), ('line', ORANGE, 'smallest known')], horizontal=True)
     f.save()
 
 ALL = [rules, cubes, sixcases, ckgraph, squarefree, gadget, timeline, literature]

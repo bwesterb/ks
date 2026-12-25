@@ -36,7 +36,7 @@
 <text x="612.0" y="215.0" font-size="12" fill="#666666" text-anchor="start">SAT, proofs in part; geometry by z3</text>
 <text x="24.0" y="251.0" font-size="12" fill="#666666" text-anchor="start">Nov 26</text>
 <text x="104.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="start">Li, Ganesh</text>
-<rect x="290.0" y="236.0" width="176.5" height="22.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1"/>
+<rect x="290.0" y="236.0" width="176.5" height="22.0" rx="4" fill="#00b894" stroke="#00b894" stroke-width="1"/>
 <text x="458.5" y="252.0" font-size="13" fill="#fff" text-anchor="end" font-weight="600">25</text>
 <text x="298.0" y="252.0" font-size="12" fill="#fff" text-anchor="start">R</text>
 <text x="612.0" y="251.0" font-size="12" fill="#666666" text-anchor="start">certificates checked in Lean</text>
@@ -66,8 +66,10 @@
 <text x="612.0" y="395.0" font-size="12" fill="#666666" text-anchor="start">provisional, computed by an AI</text>
 <rect x="24.0" y="437.0" width="14.0" height="14.0" rx="3" fill="#257de0"/>
 <text x="46.0" y="448.0" font-size="12.5" fill="#666666" text-anchor="start">results of others</text>
-<rect x="181.3" y="437.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
-<text x="203.3" y="448.0" font-size="12.5" fill="#666666" text-anchor="start">ours, provisional</text>
-<path d="M338.6 444.0L353.6 444.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="360.6" y="448.0" font-size="12.5" fill="#666666" text-anchor="start">smallest known</text>
+<rect x="181.3" y="437.0" width="14.0" height="14.0" rx="3" fill="#00b894"/>
+<text x="203.3" y="448.0" font-size="12.5" fill="#666666" text-anchor="start">fully verified by computer</text>
+<rect x="400.7" y="437.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
+<text x="422.7" y="448.0" font-size="12.5" fill="#666666" text-anchor="start">ours, provisional</text>
+<path d="M558.0 444.0L573.0 444.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580.0" y="448.0" font-size="12.5" fill="#666666" text-anchor="start">smallest known</text>
 </svg>

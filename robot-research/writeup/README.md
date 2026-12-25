@@ -10,6 +10,8 @@ marked as such and have not been read by anyone else.
 published bound is 25; our searches exclude 25, 26 and 27.  The smallest
 known system has 31.
 
+![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 28](img/history.svg)
+
 | page | what it says |
 |------|--------------|
 | [lower-bound.md](lower-bound.md) | the searches of orders 25, 26 and 27, their candidates, the audits |
@@ -21,6 +23,12 @@ known system has 31.
 | [constructive.md](constructive.md) | searches for a system below 31: none found |
 | [cost.md](cost.md) | CPU time per order, projections for 28 to 30, and what does not make the search faster |
 | [cells.md](cells.md) | an attempt at the number of bases by another session; nothing proved |
+
+The figures use the same colours everywhere: blue for bases, aqua for
+orthogonal pairs in no base, orange for colour 1 or for what the figure
+is about.  They are drawn from the data by `figures/make.py` (Python
+only; `python3 make.py bases` redraws one page).  `figures/data.json`
+holds the numbers taken from the raw logs, collected by `extract.py`.
 
 All results with their status are in one table in
 [../README.md](../README.md); every idea tried, with its outcome, is in
@@ -37,6 +45,28 @@ every vertex in a triangle.  The smallest known system has 31 rays
 (Conway and Kochen).  The published lower bound is 25 (Li and Ganesh,
 arXiv:2611.35799, certified in Lean).
 
+![The two rules: a base has exactly one ray of colour 1, and two orthogonal rays are never both 1](img/rules.svg)
+
+The two best-known small systems.  A ray is a point on the surface of a
+cube:
+
+![The systems of Conway-Kochen and Peres as points on a cube](img/known-systems.svg)
+
+That Conway-Kochen has no colouring takes six cases, found by a small
+program (`figures/setting.py`).  One axis must be 1; then one of the two
+remaining rays of a second base must be; the rest follows:
+
+![Six cubes, one per case: each choice of colours in two bases of Conway-Kochen forces two orthogonal rays of colour 1](img/six-cases.svg)
+
+The search forgets the coordinates and keeps the graph:
+
+![The orthogonality graph of Conway-Kochen: 17 triangles and 20 further edges](img/ck31-graph.svg)
+
+Two facts of geometry survive in the graph.  A base is a triangle, and
+there is no four-cycle:
+
+![Why the graph has no four-cycle: two great circles meet in a single ray](img/squarefree.svg)
+
 Method of Li and Ganesh, reimplemented in
 [../search/](../search/README.md): enumerate up to
 isomorphism the unions of triangles on n vertices (*basis structures*),
@@ -51,6 +81,8 @@ Smaller results
 ---------------
 
 Not covered by a page of their own.
+
+![The 8-vertex gadget: if its two end vertices are both 1, two orthogonal rays are forced to be 1](img/gadget.svg)
 
  * **Rigidity**: the system of Conway and Kochen has one embedding up to
    rotation, that of Peres two (conjugate).  The 31 candidates of order

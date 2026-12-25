@@ -19,6 +19,8 @@ its six caps of radius 45 degrees: eight congruent cusped triangles
 (*pieces*), each with three sides that curve inwards and three cusps.  A
 Kochen-Specker system with T bases has 8T pieces that cover the sphere.
 
+![The eight cusped triangles outside the six caps of a base, and one of them enlarged](img/cusped-piece.svg)
+
 Give every piece a cell inside it so that the cells tile the sphere.  By
 Euler's formula a cell has fewer than six neighbours on average.  So a
 bound on the area of a cell with six neighbours bounds the number of
@@ -48,6 +50,8 @@ corner in each spike.  Its area follows from the angles (Gauss-Bonnet);
 the tangent points were optimised (`poly.py`) and the areas for 3, 6 and
 9 sides confirmed by Monte Carlo (`polycheck.py`).
 
+![The largest polygons with 3, 6 and 9 geodesic sides inside a piece](img/polygons-in-piece.svg)
+
 | sides | largest area found (sr) | part of a piece | pieces needed | bases |
 |-------|-------------------------|-----------------|---------------|-------|
 | 3 | 0.14658 | 76.9% | 85.7 | 10.72 |
@@ -56,6 +60,8 @@ the tangent points were optimised (`poly.py`) and the areas for 3, 6 and
 | 6 | 0.17131 | 89.9% | 73.4 | 9.17 |
 | 9 | 0.17979 | 94.3% | 69.9 | 8.74 |
 | 12 | 0.18369 | 96.4% | 68.4 | 8.55 |
+
+![Bases needed against the number of sides of a cell: 9.17 at six sides](img/cell-sides.svg)
 
 The hexagon has two tangents per cap, at 30 and 60 degrees along each
 side.  With six sides on average the argument gives 74 pieces: at least
@@ -73,6 +79,8 @@ the whole piece, with a thin crescent from a nearly identical piece
 against each side.  What such a cover wastes is in the neighbours (each
 crescent uses up a whole piece), so the local problem is about a piece
 together with its neighbours, three parameters each.
+
+![A piece on top of three nearly identical pieces, of which only thin crescents show](img/crescents.svg)
 
 Two further remarks.  The classical bound for coverings by convex discs
 (area of the disc over the area of its largest hexagon) is proved for
@@ -100,9 +108,13 @@ the enlargement, in degrees, that the worst point still needs.
 | uncovered | 6.8% | 5.4% | 4.2% | 3.3% | 2.0% | 0.48% | 0.23% | 0.03% | 0 |
 | gap (degrees) | 1.06 | 0.93 | 0.84 | 0.72 | 0.58 | 0.32 | 0.26 | 0.12 | -0.02 |
 
+![Uncovered part of the sphere against the number of pieces, for free pieces and for whole bases](img/free-pieces.svg)
+
 For 80 pieces two independent starts gave 2.06% and 1.95%.  Whole bases
 do much worse: 10, 11 and 12 bases leave 8.0%, 3.7% and 2.8% and need
 2.5, 1.75 and 1.24 degrees.
+
+![The cover by 92 free pieces, front and back](img/free-cover.svg)
 
  * 92 free pieces cover the grid (`cover92.txt`), with a margin of 0.02
    degrees where the grid spacing is 0.3 degrees: not a certified cover.

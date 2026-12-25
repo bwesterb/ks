@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>What made the search faster, and what did not</title>
+<rect width="860" height="480" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What helped and what did not</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">Factor in time against the plain program, on the structures named (logarithmic scale).</text>
+<path d="M278.9 84.0L278.9 424.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="278.9" y="442.0" font-size="12" fill="#666666" text-anchor="middle">1/100</text>
+<path d="M370.8 84.0L370.8 424.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="370.8" y="442.0" font-size="12" fill="#666666" text-anchor="middle">1/10</text>
+<path d="M462.7 84.0L462.7 424.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="462.7" y="442.0" font-size="12" fill="#666666" text-anchor="middle">1</text>
+<path d="M554.7 84.0L554.7 424.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="554.7" y="442.0" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<path d="M462.7 84.0L462.7 424.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="258.0" y="106.0" font-size="12.5" fill="#191919" text-anchor="end">constraint on ten bases</text>
+<text x="626.0" y="106.0" font-size="12" fill="#666666" text-anchor="start">structures with 10 bases, order 24</text>
+<path d="M593.9 102.0L593.9 102.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="593.9" cy="102.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="593.9" cy="102.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="139.0" font-size="12.5" fill="#191919" text-anchor="end">new solver, sparse</text>
+<text x="626.0" y="139.0" font-size="12" fill="#666666" text-anchor="start">three of the slowest of order 27</text>
+<path d="M540.4 135.0L578.1 135.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="540.4" cy="135.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="578.1" cy="135.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="172.0" font-size="12.5" fill="#191919" text-anchor="end">new solver, ordinary</text>
+<text x="626.0" y="172.0" font-size="12" fill="#666666" text-anchor="start">orders 24 to 27</text>
+<path d="M518.1 168.0L534.3 168.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="518.1" cy="168.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="534.3" cy="168.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="205.0" font-size="12.5" fill="#191919" text-anchor="end">rays in many bases first</text>
+<text x="626.0" y="205.0" font-size="12" fill="#666666" text-anchor="start">sparse structures</text>
+<path d="M473.2 201.0L518.1 201.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="473.2" cy="201.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="518.1" cy="201.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="238.0" font-size="12.5" fill="#191919" text-anchor="end">cube-and-conquer</text>
+<text x="626.0" y="238.0" font-size="12" fill="#666666" text-anchor="start">above a minute</text>
+<path d="M481.5 234.0L481.5 234.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="481.5" cy="234.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="481.5" cy="234.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="271.0" font-size="12.5" fill="#191919" text-anchor="end">sign patterns in the old solver</text>
+<text x="626.0" y="271.0" font-size="12" fill="#666666" text-anchor="start">many bases</text>
+<path d="M466.5 267.0L478.9 267.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="466.5" cy="267.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="478.9" cy="267.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="304.0" font-size="12.5" fill="#191919" text-anchor="end">prune partial structures</text>
+<text x="626.0" y="304.0" font-size="12" fill="#666666" text-anchor="start">orders 20 to 24</text>
+<path d="M465.8 300.0L471.7 300.0" fill="none" stroke="#257de0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="465.8" cy="300.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="471.7" cy="300.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="337.0" font-size="12.5" fill="#191919" text-anchor="end">sign variables in the SAT problem</text>
+<text x="626.0" y="337.0" font-size="12" fill="#666666" text-anchor="start">orders 21 and 22</text>
+<path d="M429.5 333.0L452.3 333.0" fill="none" stroke="#dc3c3d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="429.5" cy="333.0" r="5" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<circle cx="452.3" cy="333.0" r="5" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="370.0" font-size="12.5" fill="#191919" text-anchor="end">split on the 8-vertex gadget</text>
+<text x="626.0" y="370.0" font-size="12" fill="#666666" text-anchor="start">one timed case</text>
+<path d="M402.3 366.0L414.7 366.0" fill="none" stroke="#dc3c3d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="402.3" cy="366.0" r="5" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<circle cx="414.7" cy="366.0" r="5" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="403.0" font-size="12.5" fill="#191919" text-anchor="end">build base by base</text>
+<text x="626.0" y="403.0" font-size="12" fill="#666666" text-anchor="start">at least 100 times slower</text>
+<path d="M278.9 399.0L278.9 399.0" fill="none" stroke="#dc3c3d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="278.9" cy="399.0" r="5" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<circle cx="278.9" cy="399.0" r="5" fill="#dc3c3d" stroke="#fff" stroke-width="2"/>
+<text x="470.7" y="466.0" font-size="12.5" fill="#666666" text-anchor="start">faster →</text>
+<text x="454.7" y="466.0" font-size="12.5" fill="#666666" text-anchor="end">← slower</text>
+</svg>

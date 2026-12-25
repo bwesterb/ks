@@ -17,6 +17,8 @@ one-parameter sets ([round 2](../notebook/02-left-field.md), thread 19).
 Systems as glued incidence theorems
 -----------------------------------
 
+![A spherical triangle with its altitudes, and the same configuration as the Petersen graph](img/petersen.svg)
+
  * Call a squarefree graph of minimum degree 3 a *theorem* if it embeds
    generically with one more degree of freedom than the count 2n - 3 - m
    predicts.  There is 1 on 10 vertices (the Petersen graph: three rays,
@@ -35,6 +37,8 @@ Systems as glued incidence theorems
    rays over Q(sqrt 2, sqrt 3), 39 over the cubic field of discriminant
    -23, 43 over Q(sqrt 5).  Minimal within their closure only.
 
+![Three rays grow to 6, 15, 43 and 301 under cross products; the last set contains Conway-Kochen](img/closure.svg)
+
 Near the known systems
 ----------------------
 
@@ -50,6 +54,8 @@ holds, and the first with 6 instead of 7.  Computed by SAT with exact
 geometry; it is evidence that 31 is a local minimum and says nothing
 about systems far from C.
 
+![Of 30 rays at most 23 are in common with Conway-Kochen and at least 7 are new](img/near-known.svg)
+
 Details: [round 9](../notebook/09-known-systems-and-gadgets.md), sources
 in `../experiments/local-minimality/`.
 
@@ -63,3 +69,5 @@ the graph uncolourable found no system with 30 rays; the least error is
 0.039, on a set with 26 rays of Conway-Kochen.  It also misses
 Conway-Kochen itself when started blind at 31, so this is weak evidence
 ([round 10](../notebook/10-near-misses.md)).
+
+![The near miss on 30 rays on the sphere, and the least error of every candidate by order](img/near-miss.svg)

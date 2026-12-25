@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How coordinates are assigned</title>
+<rect width="860" height="390" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">From graph to equations: placing rays one by one</text>
+<path d="M110.1 195.0L83.5 138.0L83.5 252.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189.9 195.0L216.5 138.0L216.5 252.0Z" fill="#fafafa" stroke="#e7e7e7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 81.0L83.5 138.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 81.0L216.5 138.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 309.0L83.5 252.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 309.0L216.5 252.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110.1 195.0L189.9 195.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150.0" cy="81.0" r="5" fill="#d0d4d8" stroke="#fff" stroke-width="2"/>
+<circle cx="83.5" cy="138.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="70.5" y="142.0" font-size="12" fill="#191919" text-anchor="end">010</text>
+<circle cx="216.5" cy="138.0" r="5" fill="#d0d4d8" stroke="#fff" stroke-width="2"/>
+<circle cx="110.1" cy="195.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="110.1" y="221.0" font-size="12" fill="#191919" text-anchor="middle">100</text>
+<circle cx="189.9" cy="195.0" r="5" fill="#d0d4d8" stroke="#fff" stroke-width="2"/>
+<circle cx="83.5" cy="252.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="70.5" y="256.0" font-size="12" fill="#191919" text-anchor="end">001</text>
+<circle cx="216.5" cy="252.0" r="5" fill="#d0d4d8" stroke="#fff" stroke-width="2"/>
+<circle cx="150.0" cy="309.0" r="5" fill="#d0d4d8" stroke="#fff" stroke-width="2"/>
+<text x="150.0" y="344.0" font-size="12.5" fill="#666666" text-anchor="middle">1. one base is the axes</text>
+<path d="M390.1 195.0L363.5 138.0L363.5 252.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M469.9 195.0L496.5 138.0L496.5 252.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 81.0L363.5 138.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 81.0L496.5 138.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 309.0L363.5 252.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 309.0L496.5 252.0" fill="none" stroke="#e7e7e7" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390.1 195.0L469.9 195.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="430.0" cy="81.0" r="5" fill="#d0d4d8" stroke="#fff" stroke-width="2"/>
+<circle cx="363.5" cy="138.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="350.5" y="142.0" font-size="12" fill="#191919" text-anchor="end">010</text>
+<circle cx="496.5" cy="138.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="509.5" y="142.0" font-size="12" fill="#191919" text-anchor="start">t</text>
+<circle cx="390.1" cy="195.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="390.1" y="221.0" font-size="12" fill="#191919" text-anchor="middle">100</text>
+<circle cx="469.9" cy="195.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="469.9" y="179.0" font-size="12" fill="#191919" text-anchor="middle">0 1 s</text>
+<circle cx="363.5" cy="252.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="350.5" y="256.0" font-size="12" fill="#191919" text-anchor="end">001</text>
+<circle cx="496.5" cy="252.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="509.5" y="256.0" font-size="12" fill="#191919" text-anchor="start">q₁×q₂</text>
+<circle cx="430.0" cy="309.0" r="5" fill="#d0d4d8" stroke="#fff" stroke-width="2"/>
+<text x="430.0" y="344.0" font-size="12.5" fill="#666666" text-anchor="middle">2. q₁ ⟂ p₁ and q₂ ⟂ q₁: one parameter each</text>
+<path d="M670.1 195.0L643.5 138.0L643.5 252.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M749.9 195.0L776.5 138.0L776.5 252.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 81.0L643.5 138.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 81.0L776.5 138.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 309.0L643.5 252.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 309.0L776.5 252.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670.1 195.0L749.9 195.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="710.0" cy="81.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="724.0" y="85.0" font-size="12" fill="#191919" text-anchor="start">p₂×q₂</text>
+<circle cx="643.5" cy="138.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="630.5" y="142.0" font-size="12" fill="#191919" text-anchor="end">010</text>
+<circle cx="776.5" cy="138.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="789.5" y="142.0" font-size="12" fill="#191919" text-anchor="start">t</text>
+<circle cx="670.1" cy="195.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="670.1" y="221.0" font-size="12" fill="#191919" text-anchor="middle">100</text>
+<circle cx="749.9" cy="195.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="749.9" y="179.0" font-size="12" fill="#191919" text-anchor="middle">0 1 s</text>
+<circle cx="643.5" cy="252.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="630.5" y="256.0" font-size="12" fill="#191919" text-anchor="end">001</text>
+<circle cx="776.5" cy="252.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="789.5" y="256.0" font-size="12" fill="#191919" text-anchor="start">q₁×q₂</text>
+<circle cx="710.0" cy="309.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="724.0" y="313.0" font-size="12" fill="#191919" text-anchor="start">p₃×q₃</text>
+<text x="710.0" y="344.0" font-size="12.5" fill="#666666" text-anchor="middle">3. the rest are cross products</text>
+<circle cx="31.0" cy="370.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="46.0" y="374.0" font-size="12.5" fill="#666666" text-anchor="start">a free parameter</text>
+<circle cx="181.4" cy="370.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="196.4" y="374.0" font-size="12.5" fill="#666666" text-anchor="start">determined</text>
+<text x="300.0" y="374.0" font-size="12.5" fill="#666666" text-anchor="start">An edge that is not used in the construction becomes an equation.  Here there is none.</text>
+</svg>

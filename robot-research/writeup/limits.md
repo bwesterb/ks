@@ -16,6 +16,8 @@ well below that.
 | arithmetic of rational coordinates | 17 mod 4, 22 mod 8, 24 mod 16, 25 or 26 mod 32 | [arithmetic.md](arithmetic.md) |
 | random rotation and a colouring rule | 10 bases, about 16 rays | [bases.md](bases.md) |
 
+![The largest bound each kind of argument can give, against 28 from the search and the known 31](img/ceilings.svg)
+
 So a proof that 31 is the minimum has to use the ordering of the reals.
 
 Graph-only invariants
@@ -36,6 +38,8 @@ Graph-only invariants
    systems need degree 3 to 4 mod 2 and mod 3 and more over Q; the same
    profile occurs at 19 and 20 vertices.
 
+![The 19-vertex graph with the weights of its 13 bases](img/parity-mod-3.svg)
+
 Other fields
 ------------
 
@@ -45,6 +49,8 @@ with the form x^2 + y^2 + z^2:
 | q | 3 | 5 | 7 | 9 | 11 | 13 | 17 | 19 |
 |---|---|---|---|---|----|----|----|----|
 | minimum | none | 20 | 22 | 21 | 20 | 23 | 24 to 31 | 23 |
+
+![Smallest uncolourable sets over the fields with 5 to 19 elements](img/finite-fields.svg)
 
  * The lower bounds rest on the completeness of our lists of squarefree
    non-colourable graphs up to 23 vertices.
@@ -71,6 +77,8 @@ with the form x^2 + y^2 + z^2:
    33 exactly when 2 is a square.  The 31 candidates of order 25 do not
    embed over C.
 
+![The 20-vertex graph B drawn with its fivefold symmetry](img/graph-b.svg)
+
 Rigidity and saturation
 -----------------------
 
@@ -78,6 +86,8 @@ Rigidity and saturation
 map from its vertices to rays that sends edges to orthogonal pairs (not
 necessarily injective).  Then the image of p is a Kochen-Specker system.
 Proof: a colouring of the image composed with p colours G.
+
+![Two vertices of a graph sent to the same ray: a colouring of the image would colour the graph](img/collapse.svg)
 
 **Saturation.**  There is a Kochen-Specker system of minimum size with
 graph G such that every such map of G is injective and has orthogonality

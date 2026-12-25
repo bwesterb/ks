@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" width="860" height="370" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The 8-vertex gadget</title>
+<rect width="860" height="370" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The 8-vertex gadget: two rays that cannot both be 1</text>
+<path d="M108.0 190.0L80.0 130.0L80.0 250.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192.0 190.0L220.0 130.0L220.0 250.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 70.0L80.0 130.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 70.0L220.0 130.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 310.0L80.0 250.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 310.0L220.0 250.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108.0 190.0L192.0 190.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150.0" cy="70.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="80.0" cy="130.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="220.0" cy="130.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="108.0" cy="190.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="192.0" cy="190.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="80.0" cy="250.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="220.0" cy="250.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="150.0" cy="310.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="166.0" y="75.0" font-size="15" fill="#191919" text-anchor="start" font-style="italic">u</text>
+<text x="166.0" y="315.0" font-size="15" fill="#191919" text-anchor="start" font-style="italic">v</text>
+<text x="150.0" y="346.0" font-size="12.5" fill="#666666" text-anchor="middle">1.  eight rays, two bases</text>
+<path d="M275.0 190.0L305.0 190.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M298.7 187.0L305.0 190.0L298.7 193.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388.0 190.0L360.0 130.0L360.0 250.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M472.0 190.0L500.0 130.0L500.0 250.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 70.0L360.0 130.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 70.0L500.0 130.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 310.0L360.0 250.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.0 310.0L500.0 250.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M388.0 190.0L472.0 190.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="430.0" cy="70.0" r="11" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="430.0" y="75.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<circle cx="360.0" cy="130.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="360.0" y="135.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="500.0" cy="130.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="500.0" y="135.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="388.0" cy="190.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="472.0" cy="190.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="360.0" cy="250.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="360.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="500.0" cy="250.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="500.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="430.0" cy="310.0" r="11" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="430.0" y="315.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="446.0" y="75.0" font-size="15" fill="#191919" text-anchor="start" font-style="italic">u</text>
+<text x="446.0" y="315.0" font-size="15" fill="#191919" text-anchor="start" font-style="italic">v</text>
+<text x="430.0" y="346.0" font-size="12.5" fill="#666666" text-anchor="middle">2.  u = v = 1 forces four 0s</text>
+<path d="M555.0 190.0L585.0 190.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M578.7 187.0L585.0 190.0L578.7 193.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M668.0 190.0L640.0 130.0L640.0 250.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M752.0 190.0L780.0 130.0L780.0 250.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 70.0L640.0 130.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 70.0L780.0 130.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 310.0L640.0 250.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M710.0 310.0L780.0 250.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M668.0 190.0L752.0 190.0" fill="none" stroke="#dc3c3d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="710.0" cy="70.0" r="11" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="710.0" y="75.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<circle cx="640.0" cy="130.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="640.0" y="135.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="780.0" cy="130.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="780.0" y="135.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="668.0" cy="190.0" r="11" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="668.0" y="195.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<circle cx="752.0" cy="190.0" r="11" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="752.0" y="195.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<circle cx="640.0" cy="250.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="640.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="780.0" cy="250.0" r="11" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="780.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="710.0" cy="310.0" r="11" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="710.0" y="315.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="726.0" y="75.0" font-size="15" fill="#191919" text-anchor="start" font-style="italic">u</text>
+<text x="726.0" y="315.0" font-size="15" fill="#191919" text-anchor="start" font-style="italic">v</text>
+<text x="710.0" y="346.0" font-size="12.5" fill="#666666" text-anchor="middle">3.  each base needs its 1</text>
+<text x="736.0" y="180.0" font-size="12.5" fill="#dc3c3d" text-anchor="middle">clash</text>
+</svg>

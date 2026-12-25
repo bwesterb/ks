@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The only way the greedy rule fails</title>
+<rect width="860" height="300" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The greedy rule: hand out 1s from the ray nearest to u outwards</text>
+<path d="M250.0 118.0L212.0 190.0L288.0 190.0Z" fill="#f9d5d5" stroke="#dc3c3d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250.0 118.0L250.0 66.0" fill="none" stroke="#00b894" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212.0 190.0L140.0 222.0" fill="none" stroke="#00b894" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M288.0 190.0L360.0 222.0" fill="none" stroke="#00b894" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250.0" cy="118.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<circle cx="212.0" cy="190.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<circle cx="288.0" cy="190.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<circle cx="250.0" cy="66.0" r="12" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="268.0" y="71.0" font-size="14" fill="#191919" text-anchor="start" font-style="italic">w₁</text>
+<circle cx="140.0" cy="222.0" r="12" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="158.0" y="227.0" font-size="14" fill="#191919" text-anchor="start" font-style="italic">w₂</text>
+<circle cx="360.0" cy="222.0" r="12" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="378.0" y="227.0" font-size="14" fill="#191919" text-anchor="start" font-style="italic">w₃</text>
+<text x="264.0" y="123.0" font-size="14" fill="#191919" text-anchor="start" font-style="italic">e₁</text>
+<text x="208.0" y="214.0" font-size="14" fill="#191919" text-anchor="start" font-style="italic">e₂</text>
+<text x="292.0" y="214.0" font-size="14" fill="#191919" text-anchor="start" font-style="italic">e₃</text>
+<text x="450.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="start">A ray gets 1 unless an orthogonal ray already has it.</text>
+<text x="450.0" y="111.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="450.0" y="130.0" font-size="12.5" fill="#191919" text-anchor="start">It fails only for a base without a 1, and then each of its</text>
+<text x="450.0" y="149.0" font-size="12.5" fill="#191919" text-anchor="start">three rays is blocked by a ray outside the base that is</text>
+<text x="450.0" y="168.0" font-size="12.5" fill="#191919" text-anchor="start">nearer to u.  Three coincidences at once are rare: about</text>
+<text x="450.0" y="187.0" font-size="12.5" fill="#191919" text-anchor="start">10% for a base whose rays have three such neighbours each.</text>
+<text x="450.0" y="206.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="450.0" y="225.0" font-size="12.5" fill="#191919" text-anchor="start">For ten disjoint bases these chances add up to at most</text>
+<text x="450.0" y="244.0" font-size="12.5" fill="#191919" text-anchor="start">0.998 when E' ≤ 44, so some direction gives a colouring.</text>
+</svg>

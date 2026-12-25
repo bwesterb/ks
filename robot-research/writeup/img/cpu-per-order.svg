@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>CPU time per order</title>
+<rect width="860" height="420" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">CPU time per order (logarithmic scale)</text>
+<path d="M80.0 350.0L600.0 350.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="354.0" font-size="12" fill="#666666" text-anchor="end">1 s</text>
+<path d="M80.0 299.8L600.0 299.8" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="303.8" font-size="12" fill="#666666" text-anchor="end">1 min</text>
+<path d="M80.0 249.5L600.0 249.5" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="253.5" font-size="12" fill="#666666" text-anchor="end">1 h</text>
+<path d="M80.0 210.5L600.0 210.5" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="214.5" font-size="12" fill="#666666" text-anchor="end">1 day</text>
+<path d="M80.0 138.1L600.0 138.1" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="142.1" font-size="12" fill="#666666" text-anchor="end">1 year</text>
+<path d="M80.0 109.9L600.0 109.9" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="113.9" font-size="12" fill="#666666" text-anchor="end">10 years</text>
+<text x="108.9" y="368.0" font-size="12" fill="#666666" text-anchor="middle">22</text>
+<text x="166.7" y="368.0" font-size="12" fill="#666666" text-anchor="middle">23</text>
+<text x="224.4" y="368.0" font-size="12" fill="#666666" text-anchor="middle">24</text>
+<text x="282.2" y="368.0" font-size="12" fill="#666666" text-anchor="middle">25</text>
+<text x="340.0" y="368.0" font-size="12" fill="#666666" text-anchor="middle">26</text>
+<text x="397.8" y="368.0" font-size="12" fill="#666666" text-anchor="middle">27</text>
+<text x="455.6" y="368.0" font-size="12" fill="#666666" text-anchor="middle">28</text>
+<text x="513.3" y="368.0" font-size="12" fill="#666666" text-anchor="middle">29</text>
+<text x="571.1" y="368.0" font-size="12" fill="#666666" text-anchor="middle">30</text>
+<path d="M80.0 350.0L600.0 350.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340.0" y="388.0" font-size="12.5" fill="#666666" text-anchor="middle">order</text>
+<text x="72.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">one core</text>
+<path d="M108.9 315.2L166.7 292.1L224.4 260.3L282.2 232.5L340.0 189.8L397.8 160.6" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108.9" cy="315.2" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="166.7" cy="292.1" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="224.4" cy="260.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="282.2" cy="232.5" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="340.0" cy="189.8" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="397.8" cy="160.6" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<path d="M166.7 312.1L224.4 276.8L282.2 249.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M108.9 333.0L166.7 312.1" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108.9" cy="333.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="166.7" cy="312.1" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M455.6 156.3L513.3 131.5L571.1 97.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="224.4" cy="276.8" r="5" fill="#fff" stroke="#f47230" stroke-width="2"/>
+<circle cx="282.2" cy="249.5" r="5" fill="#fff" stroke="#f47230" stroke-width="2"/>
+<circle cx="455.6" cy="156.3" r="5" fill="#fff" stroke="#f47230" stroke-width="2"/>
+<circle cx="513.3" cy="131.5" r="5" fill="#fff" stroke="#f47230" stroke-width="2"/>
+<circle cx="571.1" cy="97.0" r="5" fill="#fff" stroke="#f47230" stroke-width="2"/>
+<text x="467.6" y="170.3" font-size="12" fill="#191919" text-anchor="start">order 28: at least 2000 h</text>
+<circle cx="637.0" cy="106.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="652.0" y="110.0" font-size="12" fill="#666666" text-anchor="start">old program, from logs</text>
+<circle cx="637.0" cy="130.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="652.0" y="134.0" font-size="12" fill="#666666" text-anchor="start">new solver, measured</text>
+<circle cx="637.0" cy="154.0" r="5" fill="#fff" stroke="#f47230" stroke-width="1.6"/>
+<text x="652.0" y="158.0" font-size="12" fill="#666666" text-anchor="start">new solver, estimated</text>
+<text x="630.0" y="200.0" font-size="12.5" fill="#191919" text-anchor="start">Every ray costs about 16 times</text>
+<text x="630.0" y="217.0" font-size="12.5" fill="#191919" text-anchor="start">more.  A faster program shifts</text>
+<text x="630.0" y="234.0" font-size="12.5" fill="#191919" text-anchor="start">the line down; nothing tried</text>
+<text x="630.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="start">makes it less steep.</text>
+<text x="630.0" y="268.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="630.0" y="285.0" font-size="12.5" fill="#191919" text-anchor="start">Orders 29 and 30 leave out the</text>
+<text x="630.0" y="302.0" font-size="12.5" fill="#191919" text-anchor="start">sparse structures, so the true</text>
+<text x="630.0" y="319.0" font-size="12.5" fill="#191919" text-anchor="start">values are higher.</text>
+</svg>

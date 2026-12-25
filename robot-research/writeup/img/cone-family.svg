@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" width="860" height="370" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Rays on a cone that cannot be coloured when near is good enough</title>
+<rect width="860" height="370" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Why "almost orthogonal" is too weak: seven rays on a cone</text>
+<circle cx="175.0" cy="205.0" r="130" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M88.1 108.3L86.1 110.2L84.3 112.0L82.6 113.9L81.0 115.8L79.5 117.8L78.1 119.8L76.8 121.8L75.7 123.9L74.7 125.9L73.8 128.0L73.0 130.1L72.3 132.2L71.8 134.3L71.4 136.5L71.1 138.6L71.0 140.8L71.0 142.9L71.1 145.1L71.3 147.2L71.7 149.4L72.2 151.5L72.8 153.6L73.5 155.7L74.4 157.8L75.4 159.9L76.5 161.9L77.7 164.0L79.0 166.0L80.5 167.9L82.1 169.9L83.7 171.8L85.5 173.6L87.5 175.5L89.5 177.3L91.6 179.0L93.8 180.7L96.1 182.4L98.5 184.0L101.0 185.5L103.6 187.0L106.3 188.5L109.1 189.9L111.9 191.2L114.9 192.5L117.9 193.7L120.9 194.8L124.1 195.9L127.3 197.0L130.5 197.9L133.8 198.8L137.2 199.6L140.6 200.4L144.0 201.0L147.5 201.6L151.1 202.2L154.6 202.6L158.2 203.0L161.8 203.3L165.4 203.6L169.0 203.7L172.6 203.8L176.3 203.8L179.9 203.8L183.5 203.6L187.1 203.4L190.7 203.1L194.3 202.8L197.9 202.3L201.4 201.8L204.9 201.2L208.3 200.6L211.8 199.8L215.1 199.1L218.5 198.2L221.7 197.3L224.9 196.3L228.1 195.2L231.2 194.1L234.2 192.9L237.2 191.6L240.0 190.3L242.8 188.9L245.5 187.5L248.2 186.0L250.7 184.5L253.1 182.9L255.5 181.2L257.7 179.5L259.9 177.8L261.9 176.0L263.9 174.2L265.7 172.4L267.4 170.5L269.0 168.5L270.5 166.6L271.9 164.6L273.2 162.6L274.3 160.5L275.3 158.5L276.2 156.4L277.0 154.3L277.7 152.2L278.2 150.0L278.6 147.9L278.9 145.7L279.0 143.6L279.0 141.4L278.9 139.3L278.7 137.2L278.3 135.0L277.8 132.9L277.2 130.8L276.5 128.7L275.6 126.6L274.6 124.5L273.5 122.4L272.3 120.4L271.0 118.4L269.5 116.4L267.9 114.5L266.3 112.6L264.5 110.7L262.5 108.9" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0 205.0L154.6 202.6" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0 205.0L242.0 189.3" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0 205.0L279.0 140.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0 205.0L237.6 93.0" fill="none" stroke="#9dc8f7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0 205.0L149.1 82.5" fill="none" stroke="#9dc8f7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0 205.0L80.1 117.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175.0 205.0L82.5 170.4" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="154.6" cy="202.6" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="242.0" cy="189.3" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="279.0" cy="140.5" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="237.6" cy="93.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="149.1" cy="82.5" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="80.1" cy="117.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="82.5" cy="170.4" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M175.0 205.0L175.0 100.3" fill="none" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="175.0" y="356.0" font-size="12.5" fill="#666666" text-anchor="middle">n = 7 rays, equally spaced on a cone</text>
+<path d="M480.0 85.0L592.1 225.6L367.9 225.6Z" fill="#cce3fd"/>
+<path d="M480.0 85.0L592.1 225.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480.0 85.0L529.9 303.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M569.9 128.3L529.9 303.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480.0 85.0L430.1 303.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M569.9 128.3L430.1 303.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M592.1 225.6L430.1 303.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480.0 85.0L367.9 225.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M569.9 128.3L367.9 225.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M592.1 225.6L367.9 225.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M529.9 303.6L367.9 225.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M569.9 128.3L390.1 128.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M592.1 225.6L390.1 128.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M529.9 303.6L390.1 128.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430.1 303.6L390.1 128.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480.0 85.0L592.1 225.6L367.9 225.6Z" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480.0" cy="85.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="569.9" cy="128.3" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="592.1" cy="225.6" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="529.9" cy="303.6" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="430.1" cy="303.6" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="367.9" cy="225.6" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="390.1" cy="128.3" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="480.0" y="356.0" font-size="12.5" fill="#666666" text-anchor="middle">pairs within 12.5° of a right angle</text>
+<text x="640.0" y="110.0" font-size="12.5" fill="#191919" text-anchor="start">The blue triangle and its</text>
+<text x="640.0" y="127.0" font-size="12.5" fill="#191919" text-anchor="start">turned copies are 7 triangles</text>
+<text x="640.0" y="144.0" font-size="12.5" fill="#191919" text-anchor="start">that contain each ray 3 times.</text>
+<text x="640.0" y="161.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="640.0" y="178.0" font-size="12.5" fill="#191919" text-anchor="start">A colouring would have 7/3</text>
+<text x="640.0" y="195.0" font-size="12.5" fill="#191919" text-anchor="start">rays with colour 1.</text>
+<text x="640.0" y="212.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="640.0" y="229.0" font-size="12.5" fill="#191919" text-anchor="start">With more rays the angles get</text>
+<text x="640.0" y="246.0" font-size="12.5" fill="#191919" text-anchor="start">closer to 90°, so for every</text>
+<text x="640.0" y="263.0" font-size="12.5" fill="#191919" text-anchor="start">tolerance some cone is</text>
+<text x="640.0" y="280.0" font-size="12.5" fill="#191919" text-anchor="start">uncolourable, whether or not</text>
+<text x="640.0" y="297.0" font-size="12.5" fill="#191919" text-anchor="start">real systems are near.</text>
+</svg>

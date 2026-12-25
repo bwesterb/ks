@@ -58,12 +58,16 @@ Preliminaries
 5. So E' <= C(T,2) - sum_v C(k_v, 2): pairs of bases, minus those that
    meet.
 
+![Two bases share a ray, are joined by one orthogonal pair, or are unrelated; two joining pairs are impossible](img/pairs-of-bases.svg)
+
 The rule
 --------
 
 Let u be uniform on the sphere and x_v = <u, v>^2.  In a base the three
 x_v sum to 1.  Colour v with 1 iff x_v > t and x_v is the largest value
 in every base through v.  Ignore ties (probability 0).
+
+![The cap around a random direction u, and the regions of the sphere where a base gets no 1 or two rays exceed the threshold](img/threshold-rule.svg)
 
 No base gets two 1s.  So the colouring is valid unless one of these
 happens:
@@ -74,6 +78,8 @@ happens:
      x_w' > x_w > t.
  (b) Two orthogonal rays in no common base are both 1, so both exceed t.
 
+![The three ways the rule fails, with the term each contributes to the inequality](img/rule-failures.svg)
+
 Probabilities, for orthogonal rays a, b:
 
  * P(x_a > t) = 1 - c (a zone of the sphere).
@@ -81,6 +87,8 @@ Probabilities, for orthogonal rays a, b:
  * P(all three of a base <= t) = 1 - 3(1 - c) + 3q = z(t), by
    inclusion-exclusion; three values above t > 1/3 is impossible.
  * P(x_b > x_a > t) = q/2.
+
+![The three squared cosines of a base as a point in a triangle, divided by the threshold](img/base-simplex.svg)
 
 Union bound: T z for the bases with all values small; E' q for (b);
 and for each ray v with k_v >= 2, which has 2 k_v base-mates, 2 k_v q/2.
@@ -99,6 +107,8 @@ t = 607/1250: q = 0.0020866, z = 0.0968100, and
 
 Fewer bases only make it smaller.  So T >= 10.
 
+![The bound on the total failure probability against t for 8, 9 and 10 bases: for 9 bases it is 0.974 at t = 0.4856](img/nine-bases.svg)
+
 Lower bounds on E' + S2
 -----------------------
 
@@ -109,6 +119,8 @@ Lower bounds on E' + S2
 (Conway-Kochen: 17 bases; Peres: 16.  On both the rule fails in every
 one of 20,000 sampled directions with one of the events present, and the
 left-hand side is at least 1.5.)
+
+![The least value of E' + S2 for 10 to 17 bases, the largest that fits, and the values of the two known systems](img/pairs-needed.svg)
 
 Exactly ten bases
 -----------------
@@ -148,6 +160,8 @@ offered by one base and is not the largest ray of another (at most
 sigma*).  If none occurs the colouring is valid: a base offers only its
 largest ray w, w is then the largest ray of every base through it, and
 each of those offers it.
+
+![The region where a base offers nothing, for the plain rule and for the sharper rule](img/sharper-rule.svg)
 
 At (t1, t3) = (0.483, 0.128):
 
@@ -197,6 +211,8 @@ proof, constants enclosed numerically, not in Lean), on the searches for
 ten bases on at most 29 rays, and on that enumeration; none is certified
 or reviewed.
 
+![Ten bases of which at least 43 of the 45 pairs are joined contain seven pairwise joined ones](img/ten-bases.svg)
+
 The same case has a second route that avoids the sharper inequality.
 Colour greedily: go through the rays by decreasing <u, v>^2 and give a
 ray colour 1 unless an orthogonal ray already has it.  The only failure
@@ -209,6 +225,8 @@ outward margins, a hand-proved splitting of the sphere checked by Monte
 Carlo; `~/ks-results/agents/greedycert`), ten disjoint bases on 30 rays
 give at most 0.9979 for E' <= 44.  E' = 45 means ten pairwise joined
 bases, which the enumeration above excludes.
+
+![The only failure of the greedy rule: each ray of a base is blocked by a neighbour outside it](img/greedy-failure.svg)
 
 For 11, 12, 13, 14 disjoint bases the greedy inequality asks for E' >=
 33, 34, 35, 36 with the uncertified constants.  As a constraint in the
@@ -223,6 +241,8 @@ cover the sphere with T rotated copies of {max x_i <= 1/2}.  Numerically
 Peres), so T >= 13 would follow from a proof, and no more than that.  A
 computer proof by brute force is out of reach: 5 copies are certified
 not to cover, 10 would take an estimated 10^24 nodes.
+
+![The failure regions of 10, 11, 12 and 13 bases on the sphere; only 13 bases leave nothing uncovered](img/covering.svg)
 
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)

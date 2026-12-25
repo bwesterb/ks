@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The most frequent sign patterns</title>
+<rect width="860" height="350" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Small impossible patterns do most of the pruning</text>
+<path d="M171.5 247.5L129.3 230.8L103.8 257.7Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M171.5 247.5L183.2 203.6L220.0 199.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.7 119.2L98.5 102.5L166.2 92.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50.0 150.9L98.5 102.5L86.8 146.4Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129.3 230.8L140.7 119.2" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.8 257.7L50.0 150.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M183.2 203.6L86.8 146.4" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220.0 199.1L166.2 92.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="171.5" cy="247.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="129.3" cy="230.8" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="103.8" cy="257.7" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="183.2" cy="203.6" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="220.0" cy="199.1" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="140.7" cy="119.2" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="50.0" cy="150.9" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="98.5" cy="102.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="166.2" cy="92.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="86.8" cy="146.4" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<text x="135.0" y="318.0" font-size="12.5" fill="#666666" text-anchor="middle">10 rays, 16 pairs</text>
+<path d="M470.0 159.6L448.4 102.5L447.8 135.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.1 243.5L344.1 233.0L364.4 264.2Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300.0 93.9L340.4 85.8L305.4 130.7Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470.0 159.6L400.1 243.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448.4 102.5L340.4 85.8" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M447.8 135.3L364.2 167.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M364.2 167.0L300.0 93.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M364.2 167.0L364.4 264.2" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M305.4 130.7L344.1 233.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="470.0" cy="159.6" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="400.1" cy="243.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="448.4" cy="102.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="447.8" cy="135.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="364.2" cy="167.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="300.0" cy="93.9" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="340.4" cy="85.8" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="305.4" cy="130.7" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="344.1" cy="233.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="364.4" cy="264.2" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<text x="385.0" y="318.0" font-size="12.5" fill="#666666" text-anchor="middle">10 rays, 15 pairs</text>
+<text x="560.0" y="92.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Share of the refutations covered by</text>
+<text x="672.0" y="130.0" font-size="12.5" fill="#191919" text-anchor="end">these two</text>
+<path d="M682.0 116.0h56.0q4 0 4 4v12q0 4 -4 4h-56.0Z" fill="#257de0"/>
+<text x="750.0" y="130.0" font-size="12.5" fill="#191919" text-anchor="start">50%</text>
+<text x="672.0" y="170.0" font-size="12.5" fill="#191919" text-anchor="end">the first ten</text>
+<path d="M682.0 156.0h94.4q4 0 4 4v12q0 4 -4 4h-94.4Z" fill="#257de0"/>
+<text x="788.4" y="170.0" font-size="12.5" fill="#191919" text-anchor="start">82%</text>
+<text x="672.0" y="210.0" font-size="12.5" fill="#191919" text-anchor="end">all 128 patterns</text>
+<path d="M682.0 196.0h116.0q4 0 4 4v12q0 4 -4 4h-116.0Z" fill="#257de0"/>
+<text x="810.0" y="210.0" font-size="12.5" fill="#191919" text-anchor="start">100%</text>
+<text x="560.0" y="262.0" font-size="12.5" fill="#666666" text-anchor="start">Neither can be drawn with right angles, so any</text>
+<text x="560.0" y="279.0" font-size="12.5" fill="#666666" text-anchor="start">partial solution that contains one is dropped.</text>
+</svg>

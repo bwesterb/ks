@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Candidates by number of bases</title>
+<rect width="860" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How many bases do the candidates have?</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">Nearly all have 16 to 18, like the known systems (Peres 16, Conway-Kochen 17).</text>
+<path d="M60.0 268.0L280.0 268.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="272.0" font-size="12" fill="#666666" text-anchor="end">0%</text>
+<path d="M60.0 188.0L280.0 188.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="192.0" font-size="12" fill="#666666" text-anchor="end">50%</text>
+<path d="M60.0 108.0L280.0 108.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="112.0" font-size="12" fill="#666666" text-anchor="end">100%</text>
+<path d="M199.3 268.0V127.5Q199.3 123.5 203.3 123.5H215.3Q219.3 123.5 219.3 127.5V268.0Z" fill="#257de0"/>
+<text x="209.3" y="117.5" font-size="12" fill="#191919" text-anchor="middle">28</text>
+<path d="M225.5 268.0V256.5Q225.5 252.5 229.5 252.5H241.5Q245.5 252.5 245.5 256.5V268.0Z" fill="#257de0"/>
+<text x="235.5" y="246.5" font-size="12" fill="#191919" text-anchor="middle">3</text>
+<text x="78.3" y="286.0" font-size="12" fill="#666666" text-anchor="middle">11</text>
+<text x="104.5" y="286.0" font-size="12" fill="#666666" text-anchor="middle">12</text>
+<text x="130.7" y="286.0" font-size="12" fill="#666666" text-anchor="middle">13</text>
+<text x="156.9" y="286.0" font-size="12" fill="#666666" text-anchor="middle">14</text>
+<text x="183.1" y="286.0" font-size="12" fill="#666666" text-anchor="middle">15</text>
+<text x="209.3" y="286.0" font-size="12" fill="#666666" text-anchor="middle">16</text>
+<text x="235.5" y="286.0" font-size="12" fill="#666666" text-anchor="middle">17</text>
+<text x="261.7" y="286.0" font-size="12" fill="#666666" text-anchor="middle">18</text>
+<path d="M60.0 268.0L280.0 268.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170.0" y="306.0" font-size="12.5" fill="#666666" text-anchor="middle">bases</text>
+<text x="60.0" y="92.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">order 25: 31 candidates</text>
+<path d="M335.0 268.0L555.0 268.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="327.0" y="272.0" font-size="12" fill="#666666" text-anchor="end">0%</text>
+<path d="M335.0 188.0L555.0 188.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="327.0" y="192.0" font-size="12" fill="#666666" text-anchor="end">50%</text>
+<path d="M335.0 108.0L555.0 108.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="327.0" y="112.0" font-size="12" fill="#666666" text-anchor="end">100%</text>
+<path d="M343.3 268.0V268.0Q343.3 267.7 343.6 267.7H363.0Q363.3 267.7 363.3 268.0V268.0Z" fill="#257de0"/>
+<text x="353.3" y="261.7" font-size="12" fill="#191919" text-anchor="middle">2</text>
+<path d="M369.5 268.0V268.0Q369.5 267.9 369.7 267.9H389.4Q389.5 267.9 389.5 268.0V268.0Z" fill="#257de0"/>
+<text x="379.5" y="261.9" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<path d="M395.7 268.0V268.0Q395.7 267.9 395.9 267.9H415.6Q415.7 267.9 415.7 268.0V268.0Z" fill="#257de0"/>
+<text x="405.7" y="261.9" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<path d="M421.9 268.0V268.0Q421.9 267.7 422.2 267.7H441.6Q441.9 267.7 441.9 268.0V268.0Z" fill="#257de0"/>
+<text x="431.9" y="261.7" font-size="12" fill="#191919" text-anchor="middle">2</text>
+<path d="M474.3 268.0V143.6Q474.3 139.6 478.3 139.6H490.3Q494.3 139.6 494.3 143.6V268.0Z" fill="#257de0"/>
+<text x="484.3" y="133.6" font-size="12" fill="#191919" text-anchor="middle">856</text>
+<path d="M500.5 268.0V241.7Q500.5 237.7 504.5 237.7H516.5Q520.5 237.7 520.5 241.7V268.0Z" fill="#257de0"/>
+<text x="510.5" y="231.7" font-size="12" fill="#191919" text-anchor="middle">202</text>
+<path d="M526.7 268.0V268.0Q526.7 267.6 527.1 267.6H546.2Q546.7 267.6 546.7 268.0V268.0Z" fill="#257de0"/>
+<text x="536.7" y="261.6" font-size="12" fill="#191919" text-anchor="middle">3</text>
+<text x="353.3" y="286.0" font-size="12" fill="#666666" text-anchor="middle">11</text>
+<text x="379.5" y="286.0" font-size="12" fill="#666666" text-anchor="middle">12</text>
+<text x="405.7" y="286.0" font-size="12" fill="#666666" text-anchor="middle">13</text>
+<text x="431.9" y="286.0" font-size="12" fill="#666666" text-anchor="middle">14</text>
+<text x="458.1" y="286.0" font-size="12" fill="#666666" text-anchor="middle">15</text>
+<text x="484.3" y="286.0" font-size="12" fill="#666666" text-anchor="middle">16</text>
+<text x="510.5" y="286.0" font-size="12" fill="#666666" text-anchor="middle">17</text>
+<text x="536.7" y="286.0" font-size="12" fill="#666666" text-anchor="middle">18</text>
+<path d="M335.0 268.0L555.0 268.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="445.0" y="306.0" font-size="12.5" fill="#666666" text-anchor="middle">bases</text>
+<text x="335.0" y="92.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">order 26: 1067 candidates</text>
+<path d="M610.0 268.0L830.0 268.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="602.0" y="272.0" font-size="12" fill="#666666" text-anchor="end">0%</text>
+<path d="M610.0 188.0L830.0 188.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="602.0" y="192.0" font-size="12" fill="#666666" text-anchor="end">50%</text>
+<path d="M610.0 108.0L830.0 108.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="602.0" y="112.0" font-size="12" fill="#666666" text-anchor="end">100%</text>
+<path d="M618.3 268.0V266.5Q618.3 262.5 622.3 262.5H634.3Q638.3 262.5 638.3 266.5V268.0Z" fill="#257de0"/>
+<text x="628.3" y="256.5" font-size="12" fill="#191919" text-anchor="middle">18</text>
+<path d="M644.5 268.0V268.0Q644.5 266.8 645.7 266.8H663.3Q664.5 266.8 664.5 268.0V268.0Z" fill="#257de0"/>
+<text x="654.5" y="260.8" font-size="12" fill="#191919" text-anchor="middle">4</text>
+<path d="M670.7 268.0V268.0Q670.7 265.9 672.9 265.9H688.6Q690.7 265.9 690.7 268.0V268.0Z" fill="#257de0"/>
+<text x="680.7" y="259.9" font-size="12" fill="#191919" text-anchor="middle">7</text>
+<path d="M696.9 268.0V268.0Q696.9 267.1 697.8 267.1H716.0Q716.9 267.1 716.9 268.0V268.0Z" fill="#257de0"/>
+<text x="706.9" y="261.1" font-size="12" fill="#191919" text-anchor="middle">3</text>
+<path d="M723.1 268.0V268.0Q723.1 267.7 723.4 267.7H742.8Q743.1 267.7 743.1 268.0V268.0Z" fill="#257de0"/>
+<text x="733.1" y="261.7" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<path d="M749.3 268.0V268.0Q749.3 267.7 749.6 267.7H769.0Q769.3 267.7 769.3 268.0V268.0Z" fill="#257de0"/>
+<text x="759.3" y="261.7" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<path d="M775.5 268.0V136.4Q775.5 132.4 779.5 132.4H791.5Q795.5 132.4 795.5 136.4V268.0Z" fill="#257de0"/>
+<text x="785.5" y="126.4" font-size="12" fill="#191919" text-anchor="middle">444</text>
+<path d="M801.7 268.0V258.0Q801.7 254.0 805.7 254.0H817.7Q821.7 254.0 821.7 258.0V268.0Z" fill="#257de0"/>
+<text x="811.7" y="248.0" font-size="12" fill="#191919" text-anchor="middle">46</text>
+<text x="628.3" y="286.0" font-size="12" fill="#666666" text-anchor="middle">11</text>
+<text x="654.5" y="286.0" font-size="12" fill="#666666" text-anchor="middle">12</text>
+<text x="680.7" y="286.0" font-size="12" fill="#666666" text-anchor="middle">13</text>
+<text x="706.9" y="286.0" font-size="12" fill="#666666" text-anchor="middle">14</text>
+<text x="733.1" y="286.0" font-size="12" fill="#666666" text-anchor="middle">15</text>
+<text x="759.3" y="286.0" font-size="12" fill="#666666" text-anchor="middle">16</text>
+<text x="785.5" y="286.0" font-size="12" fill="#666666" text-anchor="middle">17</text>
+<text x="811.7" y="286.0" font-size="12" fill="#666666" text-anchor="middle">18</text>
+<path d="M610.0 268.0L830.0 268.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="720.0" y="306.0" font-size="12.5" fill="#666666" text-anchor="middle">bases</text>
+<text x="610.0" y="92.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">order 27: 524 candidates</text>
+</svg>

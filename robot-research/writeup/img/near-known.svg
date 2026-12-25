@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How far a smaller system must be from Conway-Kochen</title>
+<rect width="860" height="270" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">A system with 30 rays cannot be a small repair of Conway-Kochen</text>
+<circle cx="53.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="78.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="104.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="129.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="155.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="180.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="206.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="231.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="257.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="282.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="308.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="333.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="359.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="384.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="410.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="435.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="461.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="486.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="512.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="537.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="563.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="588.5" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="614.0" cy="110.0" r="9.5" fill="#191919" stroke="#fff" stroke-width="1.4"/>
+<circle cx="639.5" cy="110.0" r="9.5" fill="#fde0d1" stroke="#191919" stroke-width="1.4"/>
+<circle cx="665.0" cy="110.0" r="9.5" fill="#fde0d1" stroke="#191919" stroke-width="1.4"/>
+<circle cx="690.5" cy="110.0" r="9.5" fill="#fde0d1" stroke="#191919" stroke-width="1.4"/>
+<circle cx="716.0" cy="110.0" r="9.5" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<circle cx="741.5" cy="110.0" r="9.5" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<circle cx="767.0" cy="110.0" r="9.5" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<circle cx="792.5" cy="110.0" r="9.5" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<path d="M40.0 134.0L623.5 134.0" fill="none" stroke="#191919" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M627.5 134.0L802.0 134.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="333.2" y="156.0" font-size="13" fill="#191919" text-anchor="middle">at most 23 rays in common with Conway-Kochen</text>
+<text x="715.8" y="156.0" font-size="13" fill="#191919" text-anchor="middle">at least 7 new</text>
+<text x="40.0" y="196.0" font-size="12.5" fill="#666666" text-anchor="start">Of the new rays at least 4 are orthogonal to at most one ray of Conway-Kochen (dark orange): they do not come from</text>
+<text x="40.0" y="213.0" font-size="12.5" fill="#666666" text-anchor="start">cross products of its rays.  This holds for every rotation of the one system against the other.</text>
+<text x="40.0" y="230.0" font-size="12.5" fill="#666666" text-anchor="start"></text>
+<text x="40.0" y="247.0" font-size="12.5" fill="#666666" text-anchor="start">Computed by SAT with exact geometry; it says nothing about systems that have little in common with Conway-Kochen.</text>
+</svg>

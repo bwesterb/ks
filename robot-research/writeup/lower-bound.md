@@ -7,6 +7,8 @@ Orders 25, 26 and 27
 assisted and uncertified; no SAT proofs were logged).  The published
 bound is 25.  Program and method: [../search/](../search/README.md).
 
+![The four steps of a search with the numbers of order 27: 425,593,323 structures, 524 candidates, 1 left by the sign test, 0 by exact algebra](img/pipeline.svg)
+
 | order | structures | candidates | embeddable | status |
 |-------|-----------|------------|------------|--------|
 | up to 24 | counts equal those of Li and Ganesh for 17 to 24 | 0 | | reproduces the bound 25 |
@@ -14,12 +16,18 @@ bound is 25.  Program and method: [../search/](../search/README.md).
 | 26 | 61,790,826 | 1067 | 0 | complete; 19 structures use the inequality of [bases.md](bases.md), proved in Lean |
 | 27 | 425,593,323 | 524 | 0 | complete; no independent count |
 
+![Number of basis structures for orders 17 to 27, on a logarithmic scale](img/structures-per-order.svg)
+
 Order 25
 --------
 
 No Kochen-Specker system with 25 rays, so at least 26.
 Each candidate is refuted three ways: z3, an exact linear certificate,
 and the sign test (see [embeddability.md](embeddability.md)).
+
+![A basis structure of order 25 and the four pairs that make it uncolourable](img/structure-to-candidate.svg)
+
+![Small drawings of all 31 candidates of order 25](img/gallery-order-25.svg)
 
 Order 26
 --------
@@ -68,6 +76,8 @@ Different from orders 25 and 26:
  * Most candidates have a single exact refutation.
  * Structures with 10 to 17 bases carry the constraint from the
    inequality of [bases.md](bases.md), proved in Lean.
+
+![Candidates of orders 25, 26 and 27 by number of bases: nearly all have 16 to 18](img/candidates-by-bases.svg)
 
 Audit of the search program
 ---------------------------

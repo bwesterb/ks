@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Smallest uncolourable sets over finite fields</title>
+<rect width="860" height="350" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Over finite fields smaller systems exist</text>
+<path d="M60.0 290.0L580.0 290.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="294.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<path d="M60.0 227.1L580.0 227.1" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="231.1" font-size="12" fill="#666666" text-anchor="end">10</text>
+<path d="M60.0 164.1L580.0 164.1" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="168.1" font-size="12" fill="#666666" text-anchor="end">20</text>
+<path d="M60.0 101.2L580.0 101.2" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="105.2" font-size="12" fill="#666666" text-anchor="end">30</text>
+<path d="M91.3 290.0V168.1Q91.3 164.1 95.3 164.1H111.3Q115.3 164.1 115.3 168.1V290.0Z" fill="#257de0"/>
+<text x="103.3" y="158.1" font-size="12" fill="#191919" text-anchor="middle">20</text>
+<path d="M163.6 290.0V155.5Q163.6 151.5 167.6 151.5H183.6Q187.6 151.5 187.6 155.5V290.0Z" fill="#257de0"/>
+<text x="175.6" y="145.5" font-size="12" fill="#191919" text-anchor="middle">22</text>
+<path d="M235.8 290.0V161.8Q235.8 157.8 239.8 157.8H255.8Q259.8 157.8 259.8 161.8V290.0Z" fill="#257de0"/>
+<text x="247.8" y="151.8" font-size="12" fill="#191919" text-anchor="middle">21</text>
+<path d="M308.0 290.0V168.1Q308.0 164.1 312.0 164.1H328.0Q332.0 164.1 332.0 168.1V290.0Z" fill="#257de0"/>
+<text x="320.0" y="158.1" font-size="12" fill="#191919" text-anchor="middle">20</text>
+<path d="M380.2 290.0V149.2Q380.2 145.2 384.2 145.2H400.2Q404.2 145.2 404.2 149.2V290.0Z" fill="#257de0"/>
+<text x="392.2" y="139.2" font-size="12" fill="#191919" text-anchor="middle">23</text>
+<path d="M452.4 290.0V98.9Q452.4 94.9 456.4 94.9H472.4Q476.4 94.9 476.4 98.9V290.0Z" fill="#cce3fd"/>
+<path d="M452.4 290.0V142.9Q452.4 138.9 456.4 138.9H472.4Q476.4 138.9 476.4 142.9V290.0Z" fill="#257de0"/>
+<text x="464.4" y="88.9" font-size="12" fill="#191919" text-anchor="middle">24 to 31</text>
+<path d="M524.7 290.0V149.2Q524.7 145.2 528.7 145.2H544.7Q548.7 145.2 548.7 149.2V290.0Z" fill="#257de0"/>
+<text x="536.7" y="139.2" font-size="12" fill="#191919" text-anchor="middle">23</text>
+<path d="M60.0 113.8L580.0 113.8" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="64.0" y="107.8" font-size="12" fill="#666666" text-anchor="start">bound over the real numbers: 28</text>
+<text x="103.3" y="308.0" font-size="12" fill="#666666" text-anchor="middle">5</text>
+<text x="175.6" y="308.0" font-size="12" fill="#666666" text-anchor="middle">7</text>
+<text x="247.8" y="308.0" font-size="12" fill="#666666" text-anchor="middle">9</text>
+<text x="320.0" y="308.0" font-size="12" fill="#666666" text-anchor="middle">11</text>
+<text x="392.2" y="308.0" font-size="12" fill="#666666" text-anchor="middle">13</text>
+<text x="464.4" y="308.0" font-size="12" fill="#666666" text-anchor="middle">17</text>
+<text x="536.7" y="308.0" font-size="12" fill="#666666" text-anchor="middle">19</text>
+<path d="M60.0 290.0L580.0 290.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320.0" y="328.0" font-size="12.5" fill="#666666" text-anchor="middle">size q of the field</text>
+<text x="52.0" y="62.0" font-size="12.5" fill="#666666" text-anchor="start">rays</text>
+<text x="620.0" y="120.0" font-size="12.5" fill="#191919" text-anchor="start">Smallest uncolourable set in</text>
+<text x="620.0" y="137.0" font-size="12.5" fill="#191919" text-anchor="start">the plane over the field with</text>
+<text x="620.0" y="154.0" font-size="12.5" fill="#191919" text-anchor="start">q elements.</text>
+<text x="620.0" y="171.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="620.0" y="188.0" font-size="12.5" fill="#191919" text-anchor="start">None of these has a real</text>
+<text x="620.0" y="205.0" font-size="12.5" fill="#191919" text-anchor="start">counterpart.  A proof for the</text>
+<text x="620.0" y="222.0" font-size="12.5" fill="#191919" text-anchor="start">real numbers must use</text>
+<text x="620.0" y="239.0" font-size="12.5" fill="#191919" text-anchor="start">something that fails here:</text>
+<text x="620.0" y="256.0" font-size="12.5" fill="#191919" text-anchor="start">the ordering.</text>
+</svg>

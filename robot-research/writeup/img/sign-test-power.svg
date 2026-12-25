@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" width="860" height="370" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>What the sign test refutes</title>
+<rect width="860" height="370" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What the sign test refutes, at about 0.1 s per graph</text>
+<text x="240.0" y="80.0" font-size="12.5" fill="#191919" text-anchor="end">library of Li and Ganesh</text>
+<rect x="252.0" y="66.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 66.0h395.0q4 0 4 4v10q0 4 -4 4h-395.0Z" fill="#257de0"/>
+<text x="684.0" y="80.0" font-size="12.5" fill="#191919" text-anchor="start">986 of 1,038</text>
+<text x="240.0" y="112.0" font-size="12.5" fill="#191919" text-anchor="end">candidates of order 25</text>
+<rect x="252.0" y="98.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 98.0h416.0q4 0 4 4v10q0 4 -4 4h-416.0Z" fill="#257de0"/>
+<text x="684.0" y="112.0" font-size="12.5" fill="#191919" text-anchor="start">31 of 31</text>
+<text x="240.0" y="144.0" font-size="12.5" fill="#191919" text-anchor="end">candidates of order 26</text>
+<rect x="252.0" y="130.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 130.0h416.0q4 0 4 4v10q0 4 -4 4h-416.0Z" fill="#257de0"/>
+<text x="684.0" y="144.0" font-size="12.5" fill="#191919" text-anchor="start">1,067 of 1,067</text>
+<text x="240.0" y="176.0" font-size="12.5" fill="#191919" text-anchor="end">candidates of order 27</text>
+<rect x="252.0" y="162.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 162.0h415.2q4 0 4 4v10q0 4 -4 4h-415.2Z" fill="#257de0"/>
+<text x="684.0" y="176.0" font-size="12.5" fill="#191919" text-anchor="start">523 of 524</text>
+<text x="240.0" y="208.0" font-size="12.5" fill="#191919" text-anchor="end">symmetric, order 29</text>
+<rect x="252.0" y="194.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 194.0h416.0q4 0 4 4v10q0 4 -4 4h-416.0Z" fill="#257de0"/>
+<text x="684.0" y="208.0" font-size="12.5" fill="#191919" text-anchor="start">575 of 575</text>
+<text x="240.0" y="240.0" font-size="12.5" fill="#191919" text-anchor="end">open symmetric, order 28</text>
+<rect x="252.0" y="226.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 226.0h415.3q4 0 4 4v10q0 4 -4 4h-415.3Z" fill="#257de0"/>
+<text x="684.0" y="240.0" font-size="12.5" fill="#191919" text-anchor="start">4,186 of 4,193</text>
+<text x="240.0" y="272.0" font-size="12.5" fill="#191919" text-anchor="end">open symmetric, order 30</text>
+<rect x="252.0" y="258.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 258.0h411.6q4 0 4 4v10q0 4 -4 4h-411.6Z" fill="#257de0"/>
+<text x="684.0" y="272.0" font-size="12.5" fill="#191919" text-anchor="start">2,769 of 2,798</text>
+<text x="240.0" y="304.0" font-size="12.5" fill="#191919" text-anchor="end">decided only by Singular</text>
+<rect x="252.0" y="290.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<path d="M252.0 290.0h409.4q4 0 4 4v10q0 4 -4 4h-409.4Z" fill="#257de0"/>
+<text x="684.0" y="304.0" font-size="12.5" fill="#191919" text-anchor="start">63 of 64</text>
+<text x="240.0" y="336.0" font-size="12.5" fill="#191919" text-anchor="end">embeddable controls</text>
+<rect x="252.0" y="322.0" width="420.0" height="18.0" rx="4" fill="#e7e7e7"/>
+<text x="684.0" y="336.0" font-size="12.5" fill="#191919" text-anchor="start">0 of 1,259, as it should</text>
+</svg>

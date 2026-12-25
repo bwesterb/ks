@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A parity proof modulo 3</title>
+<rect width="860" height="420" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">A proof by counting modulo 3, on a graph that is not real</text>
+<path d="M271.2 139.8L334.9 178.9L168.4 151.5Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M163.6 70.0L72.2 139.0L149.4 200.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.8 255.2L72.2 139.0L168.4 151.5Z" fill="#9dc8f7" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M163.6 70.0L314.4 96.7L215.6 105.3Z" fill="#9dc8f7" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320.8 232.0L314.4 96.7L407.8 192.2Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M79.8 255.2L185.9 315.9L125.1 363.2Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320.8 232.0L185.9 315.9L243.2 241.7Z" fill="#9dc8f7" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M271.2 139.8L221.7 177.0L243.2 241.7Z" fill="#9dc8f7" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176.6 265.9L221.7 177.0L215.6 105.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176.6 265.9L242.4 380.0L125.1 363.2Z" fill="#9dc8f7" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263.1 315.6L242.4 380.0L361.9 304.5Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263.1 315.6L149.4 200.1L243.2 241.7Z" fill="#9dc8f7" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M334.9 178.9L407.8 192.2L361.9 304.5Z" fill="#9dc8f7" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="271.2" cy="139.8" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="163.6" cy="70.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="79.8" cy="255.2" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="320.8" cy="232.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="176.6" cy="265.9" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="263.1" cy="315.6" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="334.9" cy="178.9" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="72.2" cy="139.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="314.4" cy="96.7" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="185.9" cy="315.9" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="221.7" cy="177.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="242.4" cy="380.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="149.4" cy="200.1" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="407.8" cy="192.2" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="215.6" cy="105.3" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="168.4" cy="151.5" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="361.9" cy="304.5" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="125.1" cy="363.2" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="243.2" cy="241.7" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="258.2" y="161.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="128.4" y="141.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="106.8" y="186.9" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="231.2" y="95.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="347.7" y="178.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="130.3" y="316.4" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="249.9" y="268.2" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="245.4" y="191.2" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="204.6" y="187.8" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="181.4" y="341.4" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="289.1" y="338.4" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="218.6" y="257.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="368.2" y="230.2" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<text x="480.0" y="110.0" font-size="13" fill="#191919" text-anchor="start">19 vertices, 13 bases with weights 1 or 2.</text>
+<text x="480.0" y="129.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="480.0" y="148.0" font-size="13" fill="#191919" text-anchor="start">At every vertex the weights of the bases that contain</text>
+<text x="480.0" y="167.0" font-size="13" fill="#191919" text-anchor="start">it add up to a multiple of 3.</text>
+<text x="480.0" y="186.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="480.0" y="205.0" font-size="13" fill="#191919" text-anchor="start">Suppose there is a colouring and add the weights of</text>
+<text x="480.0" y="224.0" font-size="13" fill="#191919" text-anchor="start">all bases, each counted at its ray of colour 1.</text>
+<text x="480.0" y="243.0" font-size="13" fill="#191919" text-anchor="start">Per vertex: a multiple of 3.  In total: 20.</text>
+<text x="480.0" y="262.0" font-size="13" fill="#191919" text-anchor="start">That is a contradiction.</text>
+<text x="480.0" y="281.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="480.0" y="300.0" font-size="13" fill="#191919" text-anchor="start">No known real system has such a proof, and this</text>
+<text x="480.0" y="319.0" font-size="13" fill="#191919" text-anchor="start">graph cannot be drawn on the sphere.</text>
+</svg>

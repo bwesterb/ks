@@ -16,6 +16,8 @@ Fix a triangle as the coordinate axes, give each further vertex a
 parameter or a cross product of two neighbours, and decide the remaining
 orthogonality equations.
 
+![Placing the rays of the 8-vertex gadget: one base as axes, two parameters, and cross products](img/building-coordinates.svg)
+
  * z3 (`../search/embed.py`): about 16 s per candidate at orders 25 to
    30; fails on some graphs with 3 or 4 parameters.
  * Feeding z3 only the violated conditions (`../embeddability/oracle/`)
@@ -30,10 +32,14 @@ over C.  The other 978 have complex solutions and no real ones:
 typically one equation remains whose last factor is positive, such as
 x^2 + 2.
 
+![Of the library graphs 978 have complex but no real solutions and 59 have none at all](img/real-or-complex.svg)
+
 2. A linear program in squared cosines (new here)
 -------------------------------------------------
 
 Unknowns y_uv = <u,v>^2 for unit vectors, for all pairs.
+
+![A ray against a base: its three squared cosines add up to 1](img/squared-cosines.svg)
 
  * y_uv = 0 on edges; 0 <= y_uv <= 1.
  * For a triangle {a,b,c} and any w: y_wa + y_wb + y_wc = 1.
@@ -69,6 +75,8 @@ the other not, the left-hand side has that sign.  Second rule: if d is
 orthogonal to a and b then det(a,b,d) is not 0.  If the constraints are
 unsatisfiable the graph is unembeddable.
 
+![The main sign rule as a picture: a, b at p and c, d at q](img/sign-rule.svg)
+
 In C++ with CaDiCaL (`~/ks-results/agents/signs/`), instantiating the
 rule lazily and fixing the sign of each vector:
 
@@ -81,6 +89,8 @@ rule lazily and fixing the sign of each vector:
 | open symmetric sets of orders 28 and 30 | 4186 of 4193, 2769 of 2798 | 90 to 100 ms |
 | graphs that only Singular decided | 63 of 64 | 104 ms |
 | embeddable controls | 0 of 1259 | |
+
+![Share of each set of graphs refuted by the sign test](img/sign-test-power.svg)
 
  * With two more rules (Jacobi identity; a coplanarity rule) the first
    Python version refuted 998 library graphs.

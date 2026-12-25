@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Which symmetric systems are excluded</title>
+<rect width="860" height="300" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Symmetric systems: what has been excluded</text>
+<text x="261.0" y="76.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">up to 26</text>
+<text x="351.0" y="76.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">27</text>
+<text x="441.0" y="76.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">28</text>
+<text x="531.0" y="76.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">29</text>
+<text x="621.0" y="76.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">30</text>
+<text x="205.0" y="113.0" font-size="13" fill="#191919" text-anchor="end">p ≥ 5</text>
+<rect x="220.0" y="88.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M255.0 110.0L259.7 114.9L269.0 105.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="310.0" y="88.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M345.0 110.0L349.7 114.9L359.0 105.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400.0" y="88.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M435.0 110.0L439.7 114.9L449.0 105.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="490.0" y="88.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M525.0 110.0L529.7 114.9L539.0 105.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="580.0" y="88.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M615.0 110.0L619.7 114.9L629.0 105.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="205.0" y="163.0" font-size="13" fill="#191919" text-anchor="end">p = 3</text>
+<rect x="220.0" y="138.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M255.0 160.0L259.7 164.9L269.0 155.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="310.0" y="138.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M345.0 160.0L349.7 164.9L359.0 155.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400.0" y="138.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M435.0 160.0L439.7 164.9L449.0 155.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="490.0" y="138.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M525.0 160.0L529.7 164.9L539.0 155.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="580.0" y="138.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M615.0 160.0L619.7 164.9L629.0 155.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="205.0" y="213.0" font-size="13" fill="#191919" text-anchor="end">p = 2 (half-turn)</text>
+<rect x="220.0" y="188.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M255.0 210.0L259.7 214.9L269.0 205.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="310.0" y="188.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M345.0 210.0L349.7 214.9L359.0 205.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400.0" y="188.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M435.0 210.0L439.7 214.9L449.0 205.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="490.0" y="188.0" width="84.0" height="44.0" rx="6" fill="#cce3fd"/>
+<path d="M525.0 210.0L529.7 214.9L539.0 205.1" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="580.0" y="188.0" width="84.0" height="44.0" rx="6" fill="#fde0d1"/>
+<text x="622.0" y="215.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">open</text>
+<text x="442.0" y="262.0" font-size="12.5" fill="#666666" text-anchor="middle">number of rays</text>
+<text x="700.0" y="104.0" font-size="12.5" fill="#666666" text-anchor="start">✓ none exists</text>
+<text x="700.0" y="121.0" font-size="12.5" fill="#666666" text-anchor="start"></text>
+<text x="700.0" y="138.0" font-size="12.5" fill="#666666" text-anchor="start">Up to 26: by the</text>
+<text x="700.0" y="155.0" font-size="12.5" fill="#666666" text-anchor="start">full search.</text>
+<text x="700.0" y="172.0" font-size="12.5" fill="#666666" text-anchor="start"></text>
+<text x="700.0" y="189.0" font-size="12.5" fill="#666666" text-anchor="start">The open case is</text>
+<text x="700.0" y="206.0" font-size="12.5" fill="#666666" text-anchor="start">partly run; about</text>
+<text x="700.0" y="223.0" font-size="12.5" fill="#666666" text-anchor="start">400 core-hours left.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How two bases can be related</title>
+<rect width="860" height="300" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Two bases share a ray, or are joined by one pair, or are unrelated</text>
+<path d="M30.0 90.0L30.0 180.0L100.0 135.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100.0 135.0L170.0 90.0L170.0 180.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="30.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="30.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="100.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="100.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="170.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="170.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M235.0 90.0L235.0 180.0L285.0 135.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380.0 90.0L380.0 180.0L330.0 135.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285.0 135.0L330.0 135.0" fill="none" stroke="#00b894" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="235.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="285.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="380.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="380.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="330.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M445.0 90.0L445.0 180.0L495.0 135.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590.0 90.0L590.0 180.0L540.0 135.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="445.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="445.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="495.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="590.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="590.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="540.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M665.0 90.0L665.0 180.0L715.0 135.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M810.0 90.0L810.0 180.0L760.0 135.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665.0 90.0L810.0 90.0" fill="none" stroke="#dc3c3d" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665.0 180.0L810.0 180.0" fill="none" stroke="#dc3c3d" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="665.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="665.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="715.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="810.0" cy="90.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="810.0" cy="180.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="760.0" cy="135.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="100.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">share a ray</text>
+<text x="100.0" y="242.0" font-size="12.5" fill="#666666" text-anchor="middle">at most one ray:</text>
+<text x="100.0" y="259.0" font-size="12.5" fill="#666666" text-anchor="middle">two rays fix the third</text>
+<text x="307.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">joined</text>
+<text x="307.0" y="242.0" font-size="12.5" fill="#666666" text-anchor="middle">disjoint, and one</text>
+<text x="307.0" y="259.0" font-size="12.5" fill="#666666" text-anchor="middle">orthogonal pair between them</text>
+<text x="517.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">unrelated</text>
+<text x="517.0" y="242.0" font-size="12.5" fill="#666666" text-anchor="middle">disjoint, no</text>
+<text x="517.0" y="259.0" font-size="12.5" fill="#666666" text-anchor="middle">orthogonal pair</text>
+<text x="737.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">impossible</text>
+<text x="737.0" y="242.0" font-size="12.5" fill="#666666" text-anchor="middle">two pairs between them</text>
+<text x="737.0" y="259.0" font-size="12.5" fill="#666666" text-anchor="middle">would make two rays equal</text>
+<path d="M728.0 126.0L746.0 144.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M728.0 144.0L746.0 126.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620.0 74.0L620.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="288.0" font-size="12.5" fill="#191919" text-anchor="start">So E' is at most the number of pairs of bases that do not meet.</text>
+</svg>

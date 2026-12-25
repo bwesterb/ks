@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>What each kind of argument can reach</title>
+<rect width="860" height="350" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How far arguments without enumeration can get</text>
+<path d="M250.0 76.0L250.0 286.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250.0" y="304.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<path d="M395.5 76.0L395.5 286.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="395.5" y="304.0" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<path d="M540.9 76.0L540.9 286.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540.9" y="304.0" font-size="12" fill="#666666" text-anchor="middle">20</text>
+<path d="M686.4 76.0L686.4 286.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="686.4" y="304.0" font-size="12" fill="#666666" text-anchor="middle">30</text>
+<text x="238.0" y="104.0" font-size="12.5" fill="#191919" text-anchor="end">random rotation and a rule</text>
+<path d="M250.0 90.0h228.7q4 0 4 4v12q0 4 -4 4h-228.7Z" fill="#257de0"/>
+<text x="490.7" y="104.0" font-size="12.5" fill="#191919" text-anchor="start">about 16 (10 bases)</text>
+<text x="238.0" y="144.0" font-size="12.5" fill="#191919" text-anchor="end">the graph only</text>
+<path d="M250.0 130.0h286.9q4 0 4 4v12q0 4 -4 4h-286.9Z" fill="#cce3fd"/>
+<path d="M250.0 130.0h243.3q4 0 4 4v12q0 4 -4 4h-243.3Z" fill="#257de0"/>
+<text x="548.9" y="144.0" font-size="12.5" fill="#191919" text-anchor="start">17 to 20</text>
+<text x="238.0" y="184.0" font-size="12.5" fill="#191919" text-anchor="end">algebra over every field</text>
+<path d="M250.0 170.0h286.9q4 0 4 4v12q0 4 -4 4h-286.9Z" fill="#257de0"/>
+<text x="548.9" y="184.0" font-size="12.5" fill="#191919" text-anchor="start">20</text>
+<text x="238.0" y="224.0" font-size="12.5" fill="#191919" text-anchor="end">residues mod 32, rational only</text>
+<path d="M250.0 210.0h374.2q4 0 4 4v12q0 4 -4 4h-374.2Z" fill="#cce3fd"/>
+<path d="M250.0 210.0h359.6q4 0 4 4v12q0 4 -4 4h-359.6Z" fill="#257de0"/>
+<text x="636.2" y="224.0" font-size="12.5" fill="#191919" text-anchor="start">25 or 26</text>
+<text x="238.0" y="264.0" font-size="12.5" fill="#191919" text-anchor="end">exhaustive search</text>
+<path d="M250.0 250.0h403.3q4 0 4 4v12q0 4 -4 4h-403.3Z" fill="#f47230"/>
+<text x="649.3" y="264.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">28</text>
+<path d="M700.9 76.0L700.9 286.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="706.9" y="278.0" font-size="12" fill="#666666" text-anchor="start">smallest known: 31</text>
+<text x="250.0" y="330.0" font-size="12.5" fill="#666666" text-anchor="start">rays</text>
+</svg>

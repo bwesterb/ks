@@ -11,6 +11,8 @@ computer-assisted and **uncertified** unless a Lean proof is named, and
 most of the code outside `search/` was written by subagents and is not
 reviewed.  Treat it as a lab notebook, not as a paper.
 
+![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 28](writeup/img/history.svg)
+
 Where to start
 --------------
 
@@ -66,6 +68,7 @@ Layout
 | directory | contents |
 |-----------|----------|
 | [writeup/](writeup/README.md) | results by subject |
+| `writeup/figures/`, `writeup/img/` | the programs that draw the figures, and the figures |
 | `notebook/` | dated notes, indexed in [IDEAS.md](IDEAS.md#the-notebook) |
 | [search/](search/README.md) | the search (`ks.cpp`) and the exact embeddability check with z3 (`embed.py`) |
 | `symmetric/` | `kssym.cpp`: the search restricted to graphs with an automorphism of prime order (`-P p -F fixed`), with hooks for the embeddability oracle (`-X`, `-L`); `kssym-v1.cpp` is the version without them |

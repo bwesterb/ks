@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How an order is searched, with the numbers of order 27</title>
+<rect width="860" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How one order is searched (numbers of order 27)</text>
+<rect x="24.0" y="64.0" width="178.0" height="190.0" rx="8" fill="#f4f4f4"/>
+<text x="38.0" y="90.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">1. basis structures</text>
+<text x="38.0" y="134.0" font-size="21" fill="#257de0" text-anchor="start" font-weight="600">425,593,323</text>
+<text x="38.0" y="164.0" font-size="12" fill="#666666" text-anchor="start">all ways to put triangles</text>
+<text x="38.0" y="181.0" font-size="12" fill="#666666" text-anchor="start">on 27 vertices, up to</text>
+<text x="38.0" y="198.0" font-size="12" fill="#666666" text-anchor="start">isomorphism</text>
+<text x="38.0" y="238.0" font-size="12" fill="#191919" text-anchor="start" font-style="italic">nauty</text>
+<path d="M208.0 159.0L230.0 159.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M223.7 156.0L230.0 159.0L223.7 162.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="236.0" y="64.0" width="178.0" height="190.0" rx="8" fill="#f4f4f4"/>
+<text x="250.0" y="90.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">2. candidates</text>
+<text x="250.0" y="134.0" font-size="27" fill="#257de0" text-anchor="start" font-weight="600">524</text>
+<text x="250.0" y="164.0" font-size="12" fill="#666666" text-anchor="start">completions without any</text>
+<text x="250.0" y="181.0" font-size="12" fill="#666666" text-anchor="start">010-colouring or known</text>
+<text x="250.0" y="198.0" font-size="12" fill="#666666" text-anchor="start">unembeddable part</text>
+<text x="250.0" y="238.0" font-size="12" fill="#191919" text-anchor="start" font-style="italic">SAT (CaDiCaL)</text>
+<path d="M420.0 159.0L442.0 159.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M435.7 156.0L442.0 159.0L435.7 162.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="448.0" y="64.0" width="178.0" height="190.0" rx="8" fill="#f4f4f4"/>
+<text x="462.0" y="90.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">3. sign test</text>
+<text x="462.0" y="134.0" font-size="27" fill="#257de0" text-anchor="start" font-weight="600">1</text>
+<text x="462.0" y="164.0" font-size="12" fill="#666666" text-anchor="start">candidates not refuted by</text>
+<text x="462.0" y="181.0" font-size="12" fill="#666666" text-anchor="start">the signs of inner products</text>
+<text x="462.0" y="198.0" font-size="12" fill="#666666" text-anchor="start">and determinants</text>
+<text x="462.0" y="238.0" font-size="12" fill="#191919" text-anchor="start" font-style="italic">CaDiCaL</text>
+<path d="M632.0 159.0L654.0 159.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M647.7 156.0L654.0 159.0L647.7 162.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="660.0" y="64.0" width="178.0" height="190.0" rx="8" fill="#f4f4f4"/>
+<text x="674.0" y="90.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">4. exact algebra</text>
+<text x="674.0" y="134.0" font-size="27" fill="#191919" text-anchor="start" font-weight="600">0</text>
+<text x="674.0" y="164.0" font-size="12" fill="#666666" text-anchor="start">systems left: z3 and</text>
+<text x="674.0" y="181.0" font-size="12" fill="#666666" text-anchor="start">Singular refute the last</text>
+<text x="674.0" y="198.0" font-size="12" fill="#666666" text-anchor="start">one</text>
+<text x="674.0" y="238.0" font-size="12" fill="#191919" text-anchor="start" font-style="italic">z3, Singular</text>
+<text x="24.0" y="290.0" font-size="13" fill="#191919" text-anchor="start">If a system with 27 rays existed, its graph would survive all four boxes.  None does, so a system has at least 28 rays.</text>
+<text x="24.0" y="311.0" font-size="12.5" fill="#666666" text-anchor="start">The library of unembeddable graphs in step 2 comes from Li and Ganesh, extended by graphs found here.</text>
+</svg>

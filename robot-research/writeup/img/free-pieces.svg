@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How much free pieces and whole bases leave uncovered</title>
+<rect width="860" height="390" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Taking the bases apart: what the best covers found leave open</text>
+<path d="M66.0 326.0L626.0 326.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="330.0" font-size="12" fill="#666666" text-anchor="end">0%</text>
+<path d="M66.0 271.3L626.0 271.3" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="275.3" font-size="12" fill="#666666" text-anchor="end">2%</text>
+<path d="M66.0 216.7L626.0 216.7" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="220.7" font-size="12" fill="#666666" text-anchor="end">4%</text>
+<path d="M66.0 162.0L626.0 162.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="166.0" font-size="12" fill="#666666" text-anchor="end">6%</text>
+<path d="M66.0 107.3L626.0 107.3" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="111.3" font-size="12" fill="#666666" text-anchor="end">8%</text>
+<text x="97.1" y="344.0" font-size="12" fill="#666666" text-anchor="middle">72</text>
+<text x="221.6" y="344.0" font-size="12" fill="#666666" text-anchor="middle">80</text>
+<text x="346.0" y="344.0" font-size="12" fill="#666666" text-anchor="middle">88</text>
+<text x="470.4" y="344.0" font-size="12" fill="#666666" text-anchor="middle">96</text>
+<text x="594.9" y="344.0" font-size="12" fill="#666666" text-anchor="middle">104</text>
+<path d="M66.0 326.0L626.0 326.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="346.0" y="364.0" font-size="12.5" fill="#666666" text-anchor="middle">number of pieces</text>
+<text x="58.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">uncovered part of the sphere</text>
+<path d="M221.6 107.3L346.0 224.9L470.4 249.5L594.9 326.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="221.6" cy="107.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="346.0" cy="224.9" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="470.4" cy="249.5" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="594.9" cy="326.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<path d="M97.1 140.1L128.2 178.4L159.3 211.2L190.4 235.8L221.6 271.3L283.8 312.9L314.9 319.7L346.0 325.2L408.2 326.0" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="97.1" cy="140.1" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="128.2" cy="178.4" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="159.3" cy="211.2" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="190.4" cy="235.8" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="221.6" cy="271.3" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="283.8" cy="312.9" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="314.9" cy="319.7" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="346.0" cy="325.2" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="408.2" cy="326.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="229.6" y="98.3" font-size="12" fill="#191919" text-anchor="start">10 bases</text>
+<text x="354.0" y="215.9" font-size="12" fill="#191919" text-anchor="start">11 bases</text>
+<text x="478.4" y="240.5" font-size="12" fill="#191919" text-anchor="start">12 bases</text>
+<text x="602.9" y="317.0" font-size="12" fill="#191919" text-anchor="start">13 bases</text>
+<text x="107.1" y="143.1" font-size="12" fill="#191919" text-anchor="start">72 pieces</text>
+<path d="M650.0 126.0L665.0 126.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="672.0" y="130.0" font-size="12" fill="#666666" text-anchor="start">whole bases (8 pieces each)</text>
+<path d="M650.0 148.0L665.0 148.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="672.0" y="152.0" font-size="12" fill="#666666" text-anchor="start">free pieces</text>
+<text x="650.0" y="200.0" font-size="12.5" fill="#191919" text-anchor="start">An argument about single</text>
+<text x="650.0" y="217.0" font-size="12.5" fill="#191919" text-anchor="start">pieces cannot see that eight</text>
+<text x="650.0" y="234.0" font-size="12.5" fill="#191919" text-anchor="start">of them move together, so it</text>
+<text x="650.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="start">cannot prove 12 bases:</text>
+<text x="650.0" y="268.0" font-size="12.5" fill="#191919" text-anchor="start">92 free pieces (11.5 bases)</text>
+<text x="650.0" y="285.0" font-size="12.5" fill="#191919" text-anchor="start">already cover the test grid.</text>
+</svg>

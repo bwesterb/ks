@@ -29,6 +29,8 @@ The hours of order 27 are running time times number of processes, on a
 machine shared with other work.  The factor in structures itself rises:
 4.6, 5.0, 5.7, 6.2, 6.9 from order 22 to 27.
 
+![CPU time per order for the old and the new program, on a logarithmic scale](img/cpu-per-order.svg)
+
 The new solver is 4 to 6 times faster on random parts of orders 24 to
 27.  On sparse structures the gain varies: 1.7 times on one, 7 to 18
 times on three of the slowest of order 27, where the old program took 28
@@ -41,6 +43,8 @@ so these are lower bounds.  Order 28 thus takes at least about 2000
 CPU-hours, perhaps one to two weeks on this machine (12 cores, 24
 threads), and was not run.  The figures for orders 29 and 30 leave out
 the sparse structures and are too low.
+
+![The estimated 2000 hours of order 28 by number of bases](img/order-28.svg)
 
 Changes to the enumeration
 --------------------------
@@ -57,6 +61,8 @@ The structures with few bases cost a third of the time, have real
 non-colourable completions from order 27 on, and are a colouring problem
 that embeddability tools do not see.  The inequality of [bases.md](bases.md) is
 the only thing found that acts on them, and only on the sparsest.
+
+![Speed-up or slow-down of ten ideas, from 27 times faster to 100 times slower](img/speed-ups.svg)
 
 Signs on partial graphs
 -----------------------
@@ -77,12 +83,16 @@ The sign test ([embeddability.md](embeddability.md)) was put inside the SAT solv
    at order 22 and on part of order 24.  Only the first ten have a z3
    proof.
 
+![The two most frequent sign patterns, both on 10 rays, and the share of refutations they cover](img/sign-patterns.svg)
+
 Sparse structures
 -----------------
 
 Structures with few bases are few, but each is expensive; they decide
 when an order finishes.  Tried on them
 ([round 6](../notebook/06-number-of-bases.md)):
+
+![Order 23 by number of bases: share of the structures against share of the solving time](img/where-time-goes.svg)
 
  * The greedy inequality of [bases.md](bases.md) as a constraint: fewer
    solutions, no gain in time.

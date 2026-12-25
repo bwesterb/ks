@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>What the threshold does to one base</title>
+<rect width="860" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">One base as a triangle: x₁ + x₂ + x₃ = 1</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">The squared cosines between u and the rays of a base always add up to 1 (Pythagoras).</text>
+<path d="M60.0 340.0L300.0 340.0L180.0 132.2Z" fill="#fff"/>
+<path d="M60.0 340.0L199.2 340.0L129.6 219.5Z" fill="#cce3fd"/>
+<path d="M160.8 340.0L300.0 340.0L230.4 219.5Z" fill="#cce3fd"/>
+<path d="M249.6 252.7L180.0 132.2L110.4 252.7Z" fill="#cce3fd"/>
+<path d="M148.8 252.7L180.0 306.7L211.2 252.7Z" fill="#f9d5d5" stroke="#dc3c3d" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160.8 340.0L199.2 340.0L180.0 306.7Z" fill="#f47230"/>
+<path d="M249.6 252.7L230.4 219.5L211.2 252.7Z" fill="#f47230"/>
+<path d="M129.6 219.5L110.4 252.7L148.8 252.7Z" fill="#f47230"/>
+<path d="M60.0 340.0L300.0 340.0L180.0 132.2Z" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56.0" y="360.0" font-size="12.5" fill="#666666" text-anchor="middle">x₁ = 1</text>
+<text x="304.0" y="360.0" font-size="12.5" fill="#666666" text-anchor="middle">x₂ = 1</text>
+<text x="180.0" y="122.2" font-size="12.5" fill="#666666" text-anchor="middle">x₃ = 1</text>
+<text x="180.0" y="384.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">t = 0.42</text>
+<path d="M360.0 340.0L600.0 340.0L480.0 132.2Z" fill="#fff"/>
+<path d="M360.0 340.0L483.5 340.0L421.7 233.1Z" fill="#cce3fd"/>
+<path d="M476.5 340.0L600.0 340.0L538.3 233.1Z" fill="#cce3fd"/>
+<path d="M541.7 239.1L480.0 132.2L418.3 239.1Z" fill="#cce3fd"/>
+<path d="M425.2 239.1L480.0 334.0L534.8 239.1Z" fill="#f9d5d5" stroke="#dc3c3d" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M476.5 340.0L483.5 340.0L480.0 334.0Z" fill="#f47230"/>
+<path d="M541.7 239.1L538.3 233.1L534.8 239.1Z" fill="#f47230"/>
+<path d="M421.7 233.1L418.3 239.1L425.2 239.1Z" fill="#f47230"/>
+<path d="M360.0 340.0L600.0 340.0L480.0 132.2Z" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="356.0" y="360.0" font-size="12.5" fill="#666666" text-anchor="middle">x₁ = 1</text>
+<text x="604.0" y="360.0" font-size="12.5" fill="#666666" text-anchor="middle">x₂ = 1</text>
+<text x="480.0" y="122.2" font-size="12.5" fill="#666666" text-anchor="middle">x₃ = 1</text>
+<text x="480.0" y="384.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">t = 0.4856</text>
+<rect x="640.0" y="119.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
+<text x="662.0" y="130.0" font-size="12" fill="#666666" text-anchor="start">exactly one xᵢ > t: a 1</text>
+<rect x="640.0" y="147.0" width="14.0" height="14.0" rx="3" fill="#f9d5d5"/>
+<text x="662.0" y="158.0" font-size="12" fill="#666666" text-anchor="start">all xᵢ ≤ t: no 1, prob. z(t)</text>
+<rect x="640.0" y="175.0" width="14.0" height="14.0" rx="3" fill="#f47230"/>
+<text x="662.0" y="186.0" font-size="12" fill="#666666" text-anchor="start">two xᵢ > t, prob. q(t) each</text>
+<text x="640.0" y="226.0" font-size="12" fill="#666666" text-anchor="start">A larger t shrinks the orange</text>
+<text x="640.0" y="243.0" font-size="12" fill="#666666" text-anchor="start">corners and grows the red</text>
+<text x="640.0" y="260.0" font-size="12" fill="#666666" text-anchor="start">middle.  The proof balances</text>
+<text x="640.0" y="277.0" font-size="12" fill="#666666" text-anchor="start">the two.</text>
+<text x="640.0" y="294.0" font-size="12" fill="#666666" text-anchor="start"></text>
+<text x="640.0" y="311.0" font-size="12" fill="#666666" text-anchor="start">Areas here are not</text>
+<text x="640.0" y="328.0" font-size="12" fill="#666666" text-anchor="start">probabilities: u is uniform</text>
+<text x="640.0" y="345.0" font-size="12" fill="#666666" text-anchor="start">on the sphere, not here.</text>
+</svg>

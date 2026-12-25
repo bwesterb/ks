@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The Petersen graph is the theorem on altitudes</title>
+<rect width="860" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">A theorem as a graph: the three altitudes meet</text>
+<circle cx="190.0" cy="215.0" r="140" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M197.7 129.0L195.4 131.6L193.1 134.3L190.8 137.0L188.5 139.8L186.2 142.7L183.9 145.6L181.5 148.6L179.2 151.6L177.0 154.7L174.7 157.9L172.4 161.1L170.2 164.3L167.9 167.6L165.7 170.9L163.5 174.3L161.3 177.7L159.2 181.1L157.1 184.6L155.0 188.1L152.9 191.6L150.9 195.1L148.9 198.7L146.9 202.2L145.0 205.8L143.1 209.4L141.2 212.9L139.4 216.5L137.7 220.1L135.9 223.7L134.3 227.2L132.6 230.8L131.0 234.3L129.5 237.9L128.0 241.4L126.6 244.9L125.2 248.3L123.9 251.8L122.6 255.2L121.4 258.5L120.3 261.9" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120.3 261.9L124.0 262.0L127.8 262.1L131.7 262.2L135.6 262.2L139.6 262.2L143.6 262.1L147.7 262.0L151.8 261.8L156.0 261.6L160.2 261.3L164.4 261.0L168.6 260.7L172.9 260.3L177.1 259.8L181.4 259.4L185.7 258.8L190.0 258.3L194.3 257.7L198.6 257.0L202.9 256.3L207.1 255.6L211.4 254.9L215.6 254.1L219.8 253.2L224.0 252.3L228.2 251.4L232.3 250.5L236.4 249.5L240.4 248.5L244.4 247.4L248.3 246.4L252.2 245.2L256.0 244.1L259.7 242.9L263.4 241.8L267.0 240.5L270.5 239.3L274.0 238.0L277.4 236.7L280.7 235.4" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280.7 235.4L279.4 232.5L278.1 229.6L276.8 226.7L275.4 223.8L273.9 220.9L272.4 217.9L270.8 215.0L269.2 212.1L267.5 209.2L265.8 206.2L264.0 203.3L262.2 200.4L260.4 197.5L258.5 194.6L256.5 191.7L254.5 188.8L252.5 186.0L250.4 183.2L248.3 180.4L246.2 177.6L244.0 174.8L241.8 172.1L239.5 169.4L237.2 166.7L234.9 164.0L232.6 161.4L230.2 158.8L227.8 156.3L225.4 153.8L223.0 151.3L220.5 148.8L218.1 146.5L215.6 144.1L213.0 141.8L210.5 139.5L208.0 137.3L205.4 135.2L202.9 133.1L200.3 131.0L197.7 129.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197.7 129.0L198.8 131.5L199.8 134.1L200.9 136.7L201.9 139.4L202.9 142.1L204.0 144.9L205.0 147.7L206.0 150.5L207.0 153.4L208.0 156.3L208.9 159.2L209.9 162.2L210.9 165.2L211.8 168.2L212.7 171.2L213.7 174.3L214.6 177.4L215.5 180.5L216.3 183.7L217.2 186.8L218.0 190.0L218.9 193.2L219.7 196.4L220.5 199.6L221.3 202.8L222.0 206.0L222.8 209.3L223.5 212.5L224.2 215.7L224.9 218.9L225.6 222.2L226.2 225.4L226.9 228.6L227.5 231.8L228.1 235.0L228.6 238.2L229.2 241.4L229.7 244.6L230.2 247.7L230.7 250.8" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120.3 261.9L122.5 259.5L124.7 257.0L127.0 254.5L129.4 252.0L131.8 249.5L134.2 246.9L136.7 244.3L139.3 241.7L141.9 239.1L144.5 236.4L147.1 233.8L149.8 231.1L152.5 228.4L155.3 225.7L158.1 222.9L160.9 220.2L163.7 217.5L166.6 214.7L169.4 212.0L172.3 209.3L175.2 206.6L178.1 203.8L181.1 201.1L184.0 198.4L186.9 195.7L189.9 193.1L192.8 190.4L195.7 187.8L198.7 185.2L201.6 182.6L204.5 180.0L207.4 177.5L210.3 175.0L213.2 172.5L216.0 170.1L218.9 167.7L221.7 165.3L224.5 163.0L227.2 160.7L229.9 158.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280.7 235.4L278.9 233.2L277.0 230.9L275.1 228.7L273.1 226.4L271.1 224.2L269.1 221.9L267.0 219.6L264.8 217.3L262.6 215.0L260.3 212.7L258.1 210.4L255.7 208.2L253.3 205.9L250.9 203.6L248.5 201.3L246.0 199.1L243.5 196.8L240.9 194.6L238.3 192.4L235.7 190.2L233.1 188.0L230.4 185.8L227.7 183.6L225.0 181.5L222.3 179.4L219.5 177.3L216.8 175.2L214.0 173.2L211.2 171.1L208.3 169.1L205.5 167.2L202.7 165.2L199.8 163.3L197.0 161.4L194.1 159.6L191.3 157.8L188.4 156.0L185.5 154.3L182.7 152.5L179.8 150.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="197.7" cy="129.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="181.7" y="133.0" font-size="15" fill="#191919" text-anchor="start" font-style="italic">a</text>
+<circle cx="120.3" cy="261.9" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="104.3" y="265.9" font-size="15" fill="#191919" text-anchor="start" font-style="italic">b</text>
+<circle cx="280.7" cy="235.4" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="292.7" y="239.4" font-size="15" fill="#191919" text-anchor="start" font-style="italic">c</text>
+<circle cx="213.1" cy="172.6" r="7.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="224.1" y="165.6" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">h</text>
+<text x="190.0" y="384.0" font-size="12.5" fill="#666666" text-anchor="middle">a spherical triangle and its altitudes</text>
+<path d="M520.0 77.0L630.9 141.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.0 77.0L409.1 141.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.0 77.0L520.0 143.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630.9 141.0L630.9 269.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630.9 141.0L466.3 236.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630.9 269.0L520.0 333.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M630.9 269.0L573.7 236.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.0 333.0L409.1 269.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.0 333.0L520.0 143.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M409.1 269.0L409.1 141.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M409.1 269.0L466.3 236.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M409.1 141.0L573.7 236.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.0 143.0L520.0 205.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M573.7 236.0L520.0 205.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M466.3 236.0L520.0 205.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520.0" cy="77.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="630.9" cy="141.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="630.9" cy="269.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="520.0" cy="333.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="409.1" cy="269.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="409.1" cy="141.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="520.0" cy="143.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="573.7" cy="236.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="466.3" cy="236.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="520.0" cy="205.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="520.0" y="63.0" font-size="13.5" fill="#191919" text-anchor="middle" font-style="italic">a</text>
+<text x="644.9" y="274.0" font-size="13.5" fill="#191919" text-anchor="start" font-style="italic">b</text>
+<text x="395.1" y="274.0" font-size="13.5" fill="#191919" text-anchor="end" font-style="italic">c</text>
+<text x="642.9" y="135.0" font-size="13.5" fill="#191919" text-anchor="start" font-style="italic">a × b</text>
+<text x="397.1" y="135.0" font-size="13.5" fill="#191919" text-anchor="end" font-style="italic">c × a</text>
+<text x="520.0" y="359.0" font-size="13.5" fill="#191919" text-anchor="middle" font-style="italic">b × c</text>
+<text x="533.0" y="221.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">h</text>
+<text x="520.0" y="384.0" font-size="12.5" fill="#666666" text-anchor="middle">the same as orthogonalities: Petersen</text>
+<circle cx="697.0" cy="116.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="712.0" y="120.0" font-size="12" fill="#666666" text-anchor="start">three free rays</text>
+<circle cx="697.0" cy="138.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="712.0" y="142.0" font-size="12" fill="#666666" text-anchor="start">cross products</text>
+<circle cx="697.0" cy="160.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="712.0" y="164.0" font-size="12" fill="#666666" text-anchor="start">on all altitudes</text>
+<text x="690.0" y="210.0" font-size="12.5" fill="#191919" text-anchor="start">h is built from two</text>
+<text x="690.0" y="227.0" font-size="12.5" fill="#191919" text-anchor="start">altitudes; the third edge</text>
+<text x="690.0" y="244.0" font-size="12.5" fill="#191919" text-anchor="start">at h comes for free. Gifts</text>
+<text x="690.0" y="261.0" font-size="12.5" fill="#191919" text-anchor="start">like this make a small</text>
+<text x="690.0" y="278.0" font-size="12.5" fill="#191919" text-anchor="start">system possible: 39</text>
+<text x="690.0" y="295.0" font-size="12.5" fill="#191919" text-anchor="start">copies sit in</text>
+<text x="690.0" y="312.0" font-size="12.5" fill="#191919" text-anchor="start">Conway-Kochen.</text>
+</svg>

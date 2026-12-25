@@ -27,6 +27,10 @@ coordinate at i); orthogonal triples are {e_1,e_2,e_3}, {e_i,a_i,a_i} or
 {a_i,a_i,weight 3}; and two orthogonal rays a_i, a_i have different
 products mod 4.
 
+![The classes of rays modulo 2 and the kinds of base they form](img/parity-classes.svg)
+
+![The colouring of the rays with coordinates up to 3, drawn on a cube](img/parity-colouring.svg)
+
 **Consequences** for a Kochen-Specker system over Q, or over a field
 that embeds in Q_2 with the same residues:
 
@@ -61,6 +65,8 @@ one vertex, and so does every orthonormal frame, at another vertex.
 Colour a ray 1 iff its edge lies in a fixed perfect matching.  The
 identification of the edges for the three axes is an exact computation
 (`~/ks-results/agents/p4/tree.py`).
+
+![The 21 rays of square norm of Peres as edges of a tree with a perfect matching, and the 12 rays of norm 3 at three vertices](img/peres-tree.svg)
 
  * An explicit rule colours 10 of the 16 square classes of K.
  * Peres: the 21 rays of square norm are the 21 edges within distance 3
@@ -105,6 +111,8 @@ subgraph and has at least b(m) rays.
 |---|---|----------------|---|----|----|
 | b(m) | 17 | 17 | 22 | 24 | 25 or 26 |
 
+![The bounds 17, 22, 24 and 25 or 26 from residues mod 4, 8, 16 and 32](img/residue-tower.svg)
+
 b(8) = 22: a witness with 13 triangles and 47 edges, and no set of 21
 (CaDiCaL, split by the image in G(4) up to the 48 symmetries; no proof
 log; `../experiments/mod8-notes.txt`).  Odd primes add nothing because
@@ -129,6 +137,8 @@ reviewed): let b(eps) be the smallest set of rays without a
 It is a lower bound for every eps and equals the true minimum for small
 eps.  It is not a practical route:
 
+![Seven rays on a cone and the graph of their nearly orthogonal pairs](img/cone-family.svg)
+
  * n rays equally spaced on a cone, each joined to the two rays nearest
    to 120 degrees away, are uncolourable when 3 does not divide n, at
    tolerance eps(n) = (c1 - c2)/(2 - c1 - c2) with c1, c2 = cos(2 pi k/n),
@@ -140,6 +150,8 @@ eps.  It is not a practical route:
  * So a bound of 27 needs eps < 0.063 and 28 needs eps < 0.042: a net of
    more than 2,400 or 5,400 points where mod 16 had 448 classes.
  * By enumeration the cone family is optimal up to 12 rays (numerical).
+
+![Tolerance needed for an uncolourable set of n rays: the cone family and the best candidates of the search](img/tolerance-staircase.svg)
 
 Details: [round 8](../notebook/08-tolerance.md), scripts in
 `../experiments/tolerance/`.

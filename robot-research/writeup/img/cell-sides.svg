@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" width="860" height="370" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Bases needed against the number of sides of a cell</title>
+<rect width="860" height="370" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What a bound on straight cells would give</text>
+<path d="M60.0 310.0L600.0 310.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="314.0" font-size="12" fill="#666666" text-anchor="end">8</text>
+<path d="M60.0 244.3L600.0 244.3" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="248.3" font-size="12" fill="#666666" text-anchor="end">9</text>
+<path d="M60.0 178.6L600.0 178.6" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="182.6" font-size="12" fill="#666666" text-anchor="end">10</text>
+<path d="M60.0 112.9L600.0 112.9" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="116.9" font-size="12" fill="#666666" text-anchor="end">11</text>
+<text x="87.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">3</text>
+<text x="141.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<text x="195.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">5</text>
+<text x="249.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">6</text>
+<text x="303.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">7</text>
+<text x="357.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">8</text>
+<text x="411.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">9</text>
+<text x="465.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<text x="519.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">11</text>
+<text x="573.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">12</text>
+<path d="M60.0 310.0L600.0 310.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330.0" y="348.0" font-size="12.5" fill="#666666" text-anchor="middle">sides of the cell</text>
+<text x="52.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">bases</text>
+<path d="M60.0 294.2L600.0 294.2" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="64.0" y="288.2" font-size="12" fill="#666666" text-anchor="start">area alone: 8.24</text>
+<path d="M87.0 131.3L141.0 162.1L195.0 196.3L249.0 233.1L303.0 242.3L357.0 251.5L411.0 261.4L465.0 265.3L519.0 269.3L573.0 273.9" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.0" cy="131.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="141.0" cy="162.1" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="195.0" cy="196.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="249.0" cy="233.1" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="303.0" cy="242.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="357.0" cy="251.5" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="411.0" cy="261.4" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="465.0" cy="265.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="519.0" cy="269.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="573.0" cy="273.9" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="249.0" cy="233.1" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="261.0" y="223.1" font-size="12.5" fill="#191919" text-anchor="start">Euler's formula: 6 on average, 9.17</text>
+<text x="99.0" y="129.3" font-size="12.5" fill="#191919" text-anchor="start">triangles: 10.72</text>
+<text x="630.0" y="120.0" font-size="12.5" fill="#191919" text-anchor="start">Rounded up, the average cell</text>
+<text x="630.0" y="137.0" font-size="12.5" fill="#191919" text-anchor="start">gives at least 10 bases,</text>
+<text x="630.0" y="154.0" font-size="12.5" fill="#191919" text-anchor="start">which was known.</text>
+<text x="630.0" y="171.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="630.0" y="188.0" font-size="12.5" fill="#191919" text-anchor="start">For 11 bases the curve at six</text>
+<text x="630.0" y="205.0" font-size="12.5" fill="#191919" text-anchor="start">sides would have to be</text>
+<text x="630.0" y="222.0" font-size="12.5" fill="#191919" text-anchor="start">above 10.</text>
+</svg>

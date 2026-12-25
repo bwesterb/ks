@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The collapse lemma</title>
+<rect width="860" height="300" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The collapse lemma: merging rays keeps a graph uncolourable</text>
+<path d="M70.0 100.0L70.0 200.0L150.0 150.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 150.0L250.0 95.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 150.0L250.0 205.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250.0 95.0L330.0 150.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250.0 205.0L330.0 150.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="100.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="70.0" cy="200.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="150.0" cy="150.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="250.0" cy="95.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="250.0" cy="205.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="330.0" cy="150.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M490.0 100.0L490.0 200.0L570.0 150.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570.0 150.0L650.0 150.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M570.0 150.0L650.0 150.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M650.0 150.0L700.0 150.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M650.0 150.0L700.0 150.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="490.0" cy="100.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="490.0" cy="200.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="570.0" cy="150.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="650.0" cy="150.0" r="10" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="650.0" cy="150.0" r="10" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="700.0" cy="150.0" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M380.0 150.0L450.0 150.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M443.7 147.0L450.0 150.0L443.7 153.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="415.0" y="136.0" font-size="14" fill="#191919" text-anchor="middle" font-style="italic">p</text>
+<text x="200.0" y="244.0" font-size="12.5" fill="#666666" text-anchor="middle">part of a graph G; two vertices land on one ray</text>
+<text x="610.0" y="244.0" font-size="12.5" fill="#666666" text-anchor="middle">the image: fewer rays</text>
+<text x="24.0" y="278.0" font-size="12.5" fill="#191919" text-anchor="start">A colouring of the image would colour G through p.  So if G has none, neither has the image: it is a system with fewer rays.</text>
+</svg>

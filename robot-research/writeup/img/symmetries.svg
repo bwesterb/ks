@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Orbits of a rotation</title>
+<rect width="860" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What a symmetry does to the rays</text>
+<circle cx="170.0" cy="205.0" r="130" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M164.9 186.4L251.6 113.7" fill="none" stroke="#257de0" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M251.6 113.7L111.6 94.3" fill="none" stroke="#257de0" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M111.6 94.3L164.9 186.4" fill="none" stroke="#257de0" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="164.9" cy="186.4" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="251.6" cy="113.7" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="111.6" cy="94.3" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<path d="M58.2 224.2L279.3 240.1" fill="none" stroke="#00b894" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M279.3 240.1L163.4 308.9" fill="none" stroke="#00b894" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M163.4 308.9L58.2 224.2" fill="none" stroke="#00b894" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="58.2" cy="224.2" r="7" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="279.3" cy="240.1" r="7" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="163.4" cy="308.9" r="7" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<path d="M205.0 274.9L78.7 279.6" fill="none" stroke="#f47230" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M78.7 279.6L292.3 248.8" fill="none" stroke="#f47230" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M292.3 248.8L205.0 274.9" fill="none" stroke="#f47230" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="205.0" cy="274.9" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="78.7" cy="279.6" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="292.3" cy="248.8" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="177.8" cy="110.4" r="7.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="170.0" y="362.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">turn by 120°: orbits of three</text>
+<text x="170.0" y="382.0" font-size="12.5" fill="#666666" text-anchor="middle">only the axis can be a fixed ray</text>
+<circle cx="470.0" cy="205.0" r="130" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M340.3 196.8L340.2 199.9L340.3 203.0L340.6 206.1L341.0 209.2L341.6 212.3L342.3 215.4L343.2 218.5L344.3 221.6L345.5 224.6L346.8 227.6L348.3 230.6L350.0 233.6L351.8 236.5L353.7 239.4L355.8 242.3L358.0 245.1L360.3 247.8L362.8 250.5L365.5 253.2L368.2 255.8L371.1 258.3L374.1 260.8L377.2 263.2L380.4 265.5L383.7 267.7L387.2 269.9L390.7 272.0L394.3 274.0L398.1 276.0L401.9 277.8L405.8 279.6L409.7 281.2L413.8 282.8L417.9 284.3L422.1 285.7L426.3 286.9L430.6 288.1L434.9 289.2L439.3 290.2L443.7 291.1L448.2 291.8L452.7 292.5L457.2 293.0L461.7 293.5L466.2 293.8L470.7 294.1L475.3 294.2L479.8 294.2L484.3 294.1L488.8 293.9L493.3 293.6L497.7 293.2L502.1 292.7L506.5 292.0L510.8 291.3L515.1 290.5L519.3 289.5L523.5 288.5L527.6 287.3L531.6 286.1L535.5 284.7L539.4 283.3L543.2 281.7L546.9 280.1L550.5 278.4L554.0 276.5L557.4 274.6L560.7 272.6L563.9 270.6L566.9 268.4L569.9 266.2L572.7 263.9L575.4 261.5L578.0 259.1L580.4 256.6L582.8 254.0L584.9 251.4L587.0 248.7L588.8 245.9L590.6 243.1L592.2 240.3L593.6 237.4L594.9 234.5L596.1 231.5L597.1 228.5L597.9 225.5L598.6 222.5L599.1 219.4L599.5 216.3" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M599.7 213.2L599.8 210.1L599.7 207.0L599.4 203.9L599.0 200.8L598.4 197.7L597.7 194.6L596.8 191.5L595.7 188.4L594.5 185.4L593.2 182.4L591.7 179.4L590.0 176.4L588.2 173.5L586.3 170.6L584.2 167.7L582.0 164.9L579.7 162.2L577.2 159.5L574.5 156.8L571.8 154.2L568.9 151.7L565.9 149.2L562.8 146.8L559.6 144.5L556.3 142.3L552.8 140.1L549.3 138.0L545.7 136.0L541.9 134.0L538.1 132.2L534.2 130.4L530.3 128.8L526.2 127.2L522.1 125.7L517.9 124.3L513.7 123.1L509.4 121.9L505.1 120.8L500.7 119.8L496.3 118.9L491.8 118.2L487.3 117.5L482.8 117.0L478.3 116.5L473.8 116.2L469.3 115.9L464.7 115.8L460.2 115.8L455.7 115.9L451.2 116.1L446.7 116.4L442.3 116.8L437.9 117.3L433.5 118.0L429.2 118.7L424.9 119.5L420.7 120.5L416.5 121.5L412.4 122.7L408.4 123.9L404.5 125.3L400.6 126.7L396.8 128.3L393.1 129.9L389.5 131.6L386.0 133.5L382.6 135.4L379.3 137.4L376.1 139.4L373.1 141.6L370.1 143.8L367.3 146.1L364.6 148.5L362.0 150.9L359.6 153.4L357.2 156.0L355.1 158.6L353.0 161.3L351.2 164.1L349.4 166.9L347.8 169.7L346.4 172.6L345.1 175.5L343.9 178.5L342.9 181.5L342.1 184.5L341.4 187.5L340.9 190.6L340.5 193.7" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M464.9 186.4L487.2 76.5" fill="none" stroke="#257de0" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="464.9" cy="186.4" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="487.2" cy="76.5" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<path d="M358.2 224.2L355.5 257.3" fill="none" stroke="#00b894" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="358.2" cy="224.2" r="7" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="355.5" cy="257.3" r="7" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<path d="M505.0 274.9L502.4 307.3" fill="none" stroke="#f47230" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="505.0" cy="274.9" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="502.4" cy="307.3" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="477.8" cy="110.4" r="7.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="496.5" cy="293.3" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="567.9" cy="267.7" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="386.9" cy="269.8" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="470.0" y="362.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">half-turn: orbits of two</text>
+<text x="470.0" y="382.0" font-size="12.5" fill="#666666" text-anchor="middle">fixed: the axis and the plane orthogonal to it</text>
+<circle cx="652.0" cy="116.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="667.0" y="120.0" font-size="12.5" fill="#666666" text-anchor="start">fixed rays</text>
+<circle cx="652.0" cy="138.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="667.0" y="142.0" font-size="12.5" fill="#666666" text-anchor="start">one orbit per colour</text>
+<text x="645.0" y="190.0" font-size="12.5" fill="#191919" text-anchor="start">The search chooses orbits</text>
+<text x="645.0" y="207.0" font-size="12.5" fill="#191919" text-anchor="start">instead of rays, which makes it</text>
+<text x="645.0" y="224.0" font-size="12.5" fill="#191919" text-anchor="start">much smaller.</text>
+<text x="645.0" y="241.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="645.0" y="258.0" font-size="12.5" fill="#191919" text-anchor="start">By a theorem proved in Lean it</text>
+<text x="645.0" y="275.0" font-size="12.5" fill="#191919" text-anchor="start">is enough to try rotations of</text>
+<text x="645.0" y="292.0" font-size="12.5" fill="#191919" text-anchor="start">prime order: p odd with at most</text>
+<text x="645.0" y="309.0" font-size="12.5" fill="#191919" text-anchor="start">1 fixed ray, p = 2 with at most</text>
+<text x="645.0" y="326.0" font-size="12.5" fill="#191919" text-anchor="start">(n+2)/3.</text>
+</svg>

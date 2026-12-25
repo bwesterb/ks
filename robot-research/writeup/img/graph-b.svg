@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The graph B</title>
+<rect width="860" height="420" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The graph B: 20 rays that exist over the complex numbers</text>
+<path d="M153.8 183.3L189.7 186.5L225.0 295.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262.7 119.0L380.0 235.0L272.9 87.6Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.3 186.5L252.2 151.3L167.9 253.5Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.3 186.5L252.2 318.7L225.0 295.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347.0 235.0L380.0 235.0L272.9 382.4Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M282.1 253.5L189.7 186.5L313.0 235.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M282.1 253.5L153.8 286.7L167.9 253.5Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262.7 351.0L272.9 382.4L99.6 326.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126.3 306.7L99.6 143.9L99.6 326.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126.3 163.3L99.6 143.9L272.9 87.6Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M153.8 183.3L126.3 163.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262.7 119.0L252.2 151.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M262.7 351.0L252.2 318.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126.3 306.7L153.8 286.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M347.0 235.0L313.0 235.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M260.3 186.5L99.6 143.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380.0 235.0L225.0 295.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189.7 186.5L99.6 326.1" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272.9 382.4L167.9 253.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M282.1 253.5L272.9 87.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="153.8" cy="183.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="262.7" cy="119.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="260.3" cy="186.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="347.0" cy="235.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="282.1" cy="253.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="262.7" cy="351.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="126.3" cy="306.7" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="126.3" cy="163.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="252.2" cy="151.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="380.0" cy="235.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="189.7" cy="186.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="252.2" cy="318.7" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="153.8" cy="286.7" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="313.0" cy="235.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="272.9" cy="382.4" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="99.6" cy="143.9" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="225.0" cy="295.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="99.6" cy="326.1" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="167.9" cy="253.5" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="272.9" cy="87.6" r="6.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<text x="460.0" y="110.0" font-size="13" fill="#191919" text-anchor="start">20 vertices, 40 edges, 10 bases, no 010-colouring.</text>
+<text x="460.0" y="129.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="460.0" y="148.0" font-size="13" fill="#191919" text-anchor="start">Drawn with its fivefold symmetry (it has 20 in all).</text>
+<text x="460.0" y="167.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="460.0" y="186.0" font-size="13" fill="#191919" text-anchor="start">It has coordinates in C³ if orthogonal means</text>
+<text x="460.0" y="205.0" font-size="13" fill="#191919" text-anchor="start">x₁y₁ + x₂y₂ + x₃y₃ = 0, without complex conjugation.</text>
+<text x="460.0" y="224.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="460.0" y="243.0" font-size="13" fill="#191919" text-anchor="start">It has none over the real numbers, and none in C³</text>
+<text x="460.0" y="262.0" font-size="13" fill="#191919" text-anchor="start">with the Hermitian product of quantum mechanics.</text>
+<text x="460.0" y="281.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="460.0" y="300.0" font-size="13" fill="#191919" text-anchor="start">So an argument that only does algebra, valid over</text>
+<text x="460.0" y="319.0" font-size="13" fill="#191919" text-anchor="start">every field, cannot show that more than 20 rays</text>
+<text x="460.0" y="338.0" font-size="13" fill="#191919" text-anchor="start">are needed.</text>
+</svg>

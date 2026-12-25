@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" width="860" height="370" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Number of basis structures per order</title>
+<rect width="860" height="370" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Basis structures per order (logarithmic scale)</text>
+<path d="M80.0 310.0L820.0 310.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="314.0" font-size="12" fill="#666666" text-anchor="end">100</text>
+<path d="M80.0 244.3L820.0 244.3" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="248.3" font-size="12" fill="#666666" text-anchor="end">10K</text>
+<path d="M80.0 178.6L820.0 178.6" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="182.6" font-size="12" fill="#666666" text-anchor="end">1M</text>
+<path d="M80.0 112.9L820.0 112.9" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72.0" y="116.9" font-size="12" fill="#666666" text-anchor="end">100M</text>
+<path d="M80.0 310.0L820.0 310.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107.6 310.0V297.9Q107.6 293.9 111.6 293.9H127.6Q131.6 293.9 131.6 297.9V310.0Z" fill="#9dc8f7"/>
+<path d="M173.7 310.0V287.3Q173.7 283.3 177.7 283.3H193.7Q197.7 283.3 197.7 287.3V310.0Z" fill="#9dc8f7"/>
+<path d="M239.8 310.0V271.9Q239.8 267.9 243.8 267.9H259.8Q263.8 267.9 263.8 271.9V310.0Z" fill="#9dc8f7"/>
+<path d="M305.9 310.0V257.0Q305.9 253.0 309.9 253.0H325.9Q329.9 253.0 329.9 257.0V310.0Z" fill="#9dc8f7"/>
+<path d="M371.9 310.0V238.7Q371.9 234.7 375.9 234.7H391.9Q395.9 234.7 395.9 238.7V310.0Z" fill="#9dc8f7"/>
+<path d="M438.0 310.0V219.3Q438.0 215.3 442.0 215.3H458.0Q462.0 215.3 462.0 219.3V310.0Z" fill="#9dc8f7"/>
+<path d="M504.1 310.0V197.7Q504.1 193.7 508.1 193.7H524.1Q528.1 193.7 528.1 197.7V310.0Z" fill="#9dc8f7"/>
+<path d="M570.1 310.0V174.6Q570.1 170.6 574.1 170.6H590.1Q594.1 170.6 594.1 174.6V310.0Z" fill="#9dc8f7"/>
+<path d="M636.2 310.0V149.9Q636.2 145.9 640.2 145.9H656.2Q660.2 145.9 660.2 149.9V310.0Z" fill="#257de0"/>
+<path d="M702.3 310.0V123.7Q702.3 119.7 706.3 119.7H722.3Q726.3 119.7 726.3 123.7V310.0Z" fill="#257de0"/>
+<path d="M768.4 310.0V96.2Q768.4 92.2 772.4 92.2H788.4Q792.4 92.2 792.4 96.2V310.0Z" fill="#257de0"/>
+<text x="119.6" y="328.0" font-size="12" fill="#666666" text-anchor="middle">17</text>
+<text x="185.7" y="328.0" font-size="12" fill="#666666" text-anchor="middle">18</text>
+<text x="251.8" y="328.0" font-size="12" fill="#666666" text-anchor="middle">19</text>
+<text x="317.9" y="328.0" font-size="12" fill="#666666" text-anchor="middle">20</text>
+<text x="383.9" y="328.0" font-size="12" fill="#666666" text-anchor="middle">21</text>
+<text x="450.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">22</text>
+<text x="516.1" y="328.0" font-size="12" fill="#666666" text-anchor="middle">23</text>
+<text x="582.1" y="328.0" font-size="12" fill="#666666" text-anchor="middle">24</text>
+<text x="648.2" y="328.0" font-size="12" fill="#666666" text-anchor="middle">25</text>
+<text x="714.3" y="328.0" font-size="12" fill="#666666" text-anchor="middle">26</text>
+<text x="780.4" y="328.0" font-size="12" fill="#666666" text-anchor="middle">27</text>
+<text x="450.0" y="348.0" font-size="12.5" fill="#666666" text-anchor="middle">order (number of rays)</text>
+<text x="72.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">structures</text>
+<text x="119.6" y="286.9" font-size="11.5" fill="#191919" text-anchor="middle">310</text>
+<text x="582.1" y="163.6" font-size="11.5" fill="#191919" text-anchor="middle">1,748,733</text>
+<text x="648.2" y="138.9" font-size="11.5" fill="#191919" text-anchor="middle">9,897,405</text>
+<text x="714.3" y="112.7" font-size="11.5" fill="#191919" text-anchor="middle">61,790,826</text>
+<text x="780.4" y="85.2" font-size="11.5" fill="#191919" text-anchor="middle">425,593,323</text>
+<rect x="100.0" y="89.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="122.0" y="100.0" font-size="12.5" fill="#666666" text-anchor="start">counted by Li and Ganesh as well</text>
+<rect x="100.0" y="111.0" width="14.0" height="14.0" rx="3" fill="#257de0"/>
+<text x="122.0" y="122.0" font-size="12.5" fill="#666666" text-anchor="start">new here</text>
+</svg>

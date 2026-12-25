@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The linear program in squared cosines</title>
+<rect width="860" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The linear program: squared cosines add up to 1 over a base</text>
+<circle cx="165.0" cy="185.0" r="115" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M165.0 185.0L99.1 223.7" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="99.1" cy="223.7" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="85.1" y="227.7" font-size="15" fill="#191919" text-anchor="start" font-style="italic">a</text>
+<path d="M165.0 185.0L259.2 212.1" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="259.2" cy="212.1" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="271.2" y="216.1" font-size="15" fill="#191919" text-anchor="start" font-style="italic">b</text>
+<path d="M165.0 185.0L165.0 80.2" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165.0" cy="80.2" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="177.0" y="84.2" font-size="15" fill="#191919" text-anchor="start" font-style="italic">c</text>
+<path d="M165.0 185.0L262.4 131.6" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="262.4" cy="131.6" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="272.4" y="123.6" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">w</text>
+<rect x="331.0" y="96.0" width="91.0" height="28.0" rx="4" fill="#257de0"/>
+<text x="340.0" y="115.0" font-size="12.5" fill="#fff" text-anchor="start">⟨w,a⟩² = 0.20</text>
+<rect x="424.0" y="96.0" width="236.0" height="28.0" rx="4" fill="#519ced"/>
+<text x="433.0" y="115.0" font-size="12.5" fill="#fff" text-anchor="start">⟨w,b⟩² = 0.52</text>
+<rect x="662.0" y="96.0" width="127.0" height="28.0" rx="4" fill="#9dc8f7"/>
+<text x="671.0" y="115.0" font-size="12.5" fill="#191919" text-anchor="start">⟨w,c⟩² = 0.28</text>
+<text x="790.0" y="142.0" font-size="12.5" fill="#666666" text-anchor="end">total 1</text>
+<text x="330.0" y="172.0" font-size="12.5" fill="#191919" text-anchor="start">For a base:  y_wa + y_wb + y_wc = 1.     For an orthogonal pair:  y_wa + y_wb ≤ 1.</text>
+<text x="330.0" y="190.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="330.0" y="208.0" font-size="12.5" fill="#191919" text-anchor="start">One such line for every ray w and every base or pair, and only the</text>
+<text x="330.0" y="226.0" font-size="12.5" fill="#191919" text-anchor="start">numbers y as unknowns: a linear program.  If it has no solution, the</text>
+<text x="330.0" y="244.0" font-size="12.5" fill="#191919" text-anchor="start">graph has no drawing, and the dual solution is a short proof.</text>
+<text x="330.0" y="262.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="330.0" y="280.0" font-size="12.5" fill="#191919" text-anchor="start">It refuted all candidates of orders 25 and 26.  It cannot help when the</text>
+<text x="330.0" y="298.0" font-size="12.5" fill="#191919" text-anchor="start">bases are pairwise disjoint: then it always has a solution.</text>
+</svg>

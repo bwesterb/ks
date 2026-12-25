@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Bounds from residues modulo powers of 2</title>
+<rect width="860" height="350" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How many rays a rational system needs, from residues alone</text>
+<path d="M60.0 294.0L560.0 294.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="298.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<path d="M60.0 231.1L560.0 231.1" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="235.1" font-size="12" fill="#666666" text-anchor="end">10</text>
+<path d="M60.0 168.3L560.0 168.3" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="172.3" font-size="12" fill="#666666" text-anchor="end">20</text>
+<path d="M60.0 105.4L560.0 105.4" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="109.4" font-size="12" fill="#666666" text-anchor="end">30</text>
+<path d="M119.4 294.0V191.1Q119.4 187.1 123.4 187.1H139.4Q143.4 187.1 143.4 191.1V294.0Z" fill="#257de0"/>
+<text x="131.4" y="181.1" font-size="12" fill="#191919" text-anchor="middle">17</text>
+<path d="M238.5 294.0V159.7Q238.5 155.7 242.5 155.7H258.5Q262.5 155.7 262.5 159.7V294.0Z" fill="#257de0"/>
+<text x="250.5" y="149.7" font-size="12" fill="#191919" text-anchor="middle">22</text>
+<path d="M357.5 294.0V147.1Q357.5 143.1 361.5 143.1H377.5Q381.5 143.1 381.5 147.1V294.0Z" fill="#257de0"/>
+<text x="369.5" y="137.1" font-size="12" fill="#191919" text-anchor="middle">24</text>
+<path d="M476.6 294.0V140.9Q476.6 136.9 480.6 136.9H496.6Q500.6 136.9 500.6 140.9V294.0Z" fill="#257de0"/>
+<text x="488.6" y="130.9" font-size="12" fill="#191919" text-anchor="middle">25 or 26</text>
+<path d="M60.0 99.1L560.0 99.1" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="64.0" y="93.1" font-size="12" fill="#666666" text-anchor="start">smallest known system: 31</text>
+<text x="131.4" y="312.0" font-size="12" fill="#666666" text-anchor="middle">mod 4</text>
+<text x="250.5" y="312.0" font-size="12" fill="#666666" text-anchor="middle">mod 8</text>
+<text x="369.5" y="312.0" font-size="12" fill="#666666" text-anchor="middle">mod 16</text>
+<text x="488.6" y="312.0" font-size="12" fill="#666666" text-anchor="middle">mod 32</text>
+<path d="M60.0 294.0L560.0 294.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="start">rays</text>
+<text x="600.0" y="120.0" font-size="12.5" fill="#191919" text-anchor="start">Round every ray to its class</text>
+<text x="600.0" y="137.0" font-size="12.5" fill="#191919" text-anchor="start">mod m.  Orthogonal rays go to</text>
+<text x="600.0" y="154.0" font-size="12.5" fill="#191919" text-anchor="start">orthogonal classes, so the</text>
+<text x="600.0" y="171.0" font-size="12.5" fill="#191919" text-anchor="start">classes hit cannot be coloured</text>
+<text x="600.0" y="188.0" font-size="12.5" fill="#191919" text-anchor="start">either.</text>
+<text x="600.0" y="205.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="600.0" y="222.0" font-size="12.5" fill="#191919" text-anchor="start">Each doubling of m gains less,</text>
+<text x="600.0" y="239.0" font-size="12.5" fill="#191919" text-anchor="start">while the work per step grows</text>
+<text x="600.0" y="256.0" font-size="12.5" fill="#191919" text-anchor="start">about 16-fold per ray.</text>
+</svg>

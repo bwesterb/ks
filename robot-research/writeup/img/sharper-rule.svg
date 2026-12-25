@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The sharper rule</title>
+<rect width="860" height="390" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The sharper rule: also accept a winner when the smallest value is tiny</text>
+<path d="M70.0 330.0L310.0 330.0L190.0 122.2Z" fill="#cce3fd"/>
+<path d="M135.2 229.1L190.0 324.0L244.8 229.1Z" fill="#f9d5d5" stroke="#dc3c3d" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M186.5 330.0L193.5 330.0L190.0 324.0Z" fill="#f47230"/>
+<path d="M251.7 229.1L248.3 223.1L244.8 229.1Z" fill="#f47230"/>
+<path d="M131.7 223.1L128.3 229.1L135.2 229.1Z" fill="#f47230"/>
+<path d="M70.0 330.0L310.0 330.0L190.0 122.2Z" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">x₁ = 1</text>
+<text x="314.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">x₂ = 1</text>
+<text x="190.0" y="112.2" font-size="12.5" fill="#666666" text-anchor="middle">x₃ = 1</text>
+<text x="190.0" y="374.0" font-size="12.5" fill="#191919" text-anchor="middle">one threshold: x₁ > 0.4856</text>
+<path d="M380.0 330.0L620.0 330.0L500.0 122.2Z" fill="#cce3fd"/>
+<path d="M457.4 249.2L488.7 303.4L511.3 303.4L542.6 249.2L531.3 229.6L468.7 229.6Z" fill="#f9d5d5" stroke="#dc3c3d" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500.0 260.7L500.0 330.0" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M500.0 260.7L560.0 226.1" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M500.0 260.7L440.0 226.1" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<path d="M380.0 330.0L620.0 330.0L500.0 122.2Z" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="376.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">x₁ = 1</text>
+<text x="624.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">x₂ = 1</text>
+<text x="500.0" y="112.2" font-size="12.5" fill="#666666" text-anchor="middle">x₃ = 1</text>
+<text x="500.0" y="374.0" font-size="12.5" fill="#191919" text-anchor="middle">offer the largest if > 0.483 or smallest &lt; 0.128</text>
+<rect x="652.0" y="119.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
+<text x="674.0" y="130.0" font-size="12" fill="#666666" text-anchor="start">a ray is offered</text>
+<rect x="652.0" y="147.0" width="14.0" height="14.0" rx="3" fill="#f9d5d5"/>
+<text x="674.0" y="158.0" font-size="12" fill="#666666" text-anchor="start">nothing is offered</text>
+<rect x="652.0" y="175.0" width="14.0" height="14.0" rx="3" fill="#f47230"/>
+<text x="674.0" y="186.0" font-size="12" fill="#666666" text-anchor="start">two rays exceed t</text>
+<text x="652.0" y="226.0" font-size="12" fill="#666666" text-anchor="start">The new rule cuts the three</text>
+<text x="652.0" y="243.0" font-size="12" fill="#666666" text-anchor="start">tips off the red region, from</text>
+<text x="652.0" y="260.0" font-size="12" fill="#666666" text-anchor="start">0.097 to 0.078, and a base</text>
+<text x="652.0" y="277.0" font-size="12" fill="#666666" text-anchor="start">never offers two rays.</text>
+<text x="652.0" y="294.0" font-size="12" fill="#666666" text-anchor="start">That is enough to exclude</text>
+<text x="652.0" y="311.0" font-size="12" fill="#666666" text-anchor="start">ten bases, with a search</text>
+<text x="652.0" y="328.0" font-size="12" fill="#666666" text-anchor="start">for the last cases.</text>
+</svg>

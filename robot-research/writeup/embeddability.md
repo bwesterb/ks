@@ -158,7 +158,13 @@ graphs ([literature](literature.md#known-before-us)).
 4. Products of sines
 --------------------
 
-Added 25 December 2026.  For unit vectors with p, q orthogonal, q, r
+This test was published first by ZchengH20, in the archive of 13 December
+2026, under the name logarithmic length contradictions; there it closes
+114 graphs of order 26, also over C.  We came to it on 25 December, from
+Gauss's pentagram, and use it for every graph
+([literature](literature.md#embeddability)).
+
+For unit vectors with p, q orthogonal, q, r
 orthogonal and r, t orthogonal:
 
     cos^2(p,t) = sin^2(p,r) sin^2(q,t)
@@ -185,4 +191,5 @@ logarithms and checked with whole numbers.
    1011.
  * Refutes none of 212 real systems, as it should.
  * The relation also holds for complex rays.
- * Whether others used it before has not been searched for properly.
+ * The relation itself is one of Napier's rules (1614) for right-angled
+   spherical triangles.

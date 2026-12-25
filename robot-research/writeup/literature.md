@@ -164,6 +164,16 @@ Embeddability
    identity as our [sign rule](embeddability.md#3-signs), with
    phases instead of signs.  Over R a phase is a sign.  Our rule also uses
    the case with two terms on the right.
+ * **Products of sines.**  The length certificates of [Zch] are our
+   [fourth test](embeddability.md#4-products-of-sines): the same relation
+   for four rays in a row, in logarithms, combined with whole numbers
+   until only terms of one sign remain.  [Zch] uses it for the 114 graphs
+   of order 26 where phases do not suffice.  We add a linear program that
+   finds the combination, a second kind of relation (needed for 4 of 845
+   library graphs), and use it as the only test.  For five rays in a ring
+   the relation is in Wu, [arXiv:2611.24604](https://arxiv.org/abs/2611.24604),
+   theorem 11(a), who names the pentagramma mirificum.  In itself it is
+   one of Napier's rules.
  * **Squared cosines.**  [BWX] (appendix B.4) uses p_ij = |<i,j>|^2 and
    triple products t_ijk, summed over a base, with exact rational
    certificates.  Our [linear program](embeddability.md#2-a-linear-program-in-squared-cosines)
@@ -263,6 +273,7 @@ Known before us
 | in our notes | published in |
 |--------------|--------------|
 | bounds 26 and 27 | 27 by [Zch] on 13 December, also over C; ours came later.  [Yu] has both independently, with certificates |
+| unembeddable by products of sines | [Zch], as length contradictions, also over C |
 | at least 9 bases, 45 degree rule | [LG] appendix D |
 | a random direction gives a bound on rays | [WC] (10 rays; ours 16) |
 | no flat system, small cases | 20 rays: [LG] theorem 3; part of 24 rays, over C: [BWX] B.2.  Between and above: ours or open |

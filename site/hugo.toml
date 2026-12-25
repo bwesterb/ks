@@ -11,7 +11,7 @@ disablePathToLower = true
 
 # The site defines no taxonomies; disable the default tags/categories so Hugo
 # does not warn about missing taxonomy templates.
-disableKinds = ['taxonomy', 'term']
+disableKinds = ['taxonomy', 'term', 'RSS']
 
 [markup.goldmark.renderer]
   unsafe = true

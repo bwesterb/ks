@@ -2,12 +2,12 @@
 <div class="wrap">
 <h1>{{ .Title }}</h1>
 {{ .Content }}
-<h2 style="margin-top:2.5rem">The graphs up to 20 vertices, one by one</h2>
-<p>Each page shows the graph and the undrawable part in it. The name is the graph6 code.</p>
-{{ $all := .Pages }}{{ range $n := seq 17 20 }}{{ $these := where $all "Params.n_vertices" $n }}
-<details{{ if lt $n 20 }} open{{ end }}><summary>{{ $n }} vertices: {{ len $these }}</summary>
-<ul class="graphs">{{ range $these.ByTitle }}<li class="n"><a href="{{ .RelPermalink }}"><code>{{ .Title }}</code></a></li>
-{{ end }}</ul></details>
+{{ $all := .RegularPages }}
+{{ range $n := seq 17 20 }}{{ $names := slice }}
+{{ range (where $all "Params.n_vertices" $n).ByTitle }}{{ $names = $names | append (print "n" .Title) }}{{ end }}
+<details{{ if lt $n 20 }} open{{ end }} data-graphs="{{ $names | jsonify }}"><summary>{{ $n }} vertices: {{ lang.FormatNumber 0 (len $names) }}</summary></details>
 {{ end }}
+<noscript><p>The pictures and lists need JavaScript. All data is at <a href="https://github.com/bwesterb/ks/tree/master/graphs">GitHub</a>.</p></noscript>
 </div>
+<script src="{{ "js/graph.js" | relURL }}"></script>
 {{ end }}

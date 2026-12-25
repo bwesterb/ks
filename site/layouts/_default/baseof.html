@@ -12,9 +12,10 @@
   <nav class="header">
     <a class="title" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
     <a href="{{ "/#bounds" | relURL }}">the bounds</a>
-    <a href="{{ "candidates/" | relURL }}">what survived</a>
-    <a href="{{ "smallGraphs/" | relURL }}">small graphs</a>
-    <a href="{{ "references.html" | relURL }}">references</a>
+    <a href="{{ "/#small" | relURL }}">small graphs</a>
+    <a href="{{ "/#survived" | relURL }}">what survived</a>
+    <a href="{{ "/#open" | relURL }}">what is open</a>
+    <a href="{{ "/#references" | relURL }}">references</a>
   </nav>
   <main>{{ block "main" . }}<div class="wrap">{{ .Content }}</div>{{ end }}</main>
   <footer class="footer">

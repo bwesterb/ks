@@ -2,33 +2,12 @@
 <div class="wrap">
 <h1>{{ .Title }}</h1>
 {{ .Content }}
-{{ $all := .Pages }}
-<h2>About four in ten cannot be drawn</h2>
-<dl class="bars share">
-{{ range $size := seq 10 14 }}{{ $these := where $all "Params.n_vertices" $size }}
-{{ $t := len $these }}{{ $y := len (where $these "Params.embeddable" true) }}{{ $n := len (where $these "Params.embeddable" false) }}
-<dt>{{ $size }} vertices</dt><dd><span style="flex:1;display:flex" title="{{ $y }} drawable, {{ $n }} not"><i style="border-radius:0;width:{{ div (mul 100.0 $y) $t }}%"></i><i class="b" style="border-radius:0;width:{{ div (mul 100.0 $n) $t }}%"></i></span><span style="width:12.5rem;flex:none;white-space:nowrap">{{ lang.FormatNumber 0 $y }} of {{ lang.FormatNumber 0 $t }} drawable</span></dd>
+{{ $all := .RegularPages }}
+{{ range $n := seq 10 14 }}{{ $names := slice }}
+{{ range (where $all "Params.n_vertices" $n).ByTitle }}{{ $names = $names | append (print (cond (eq .Params.embeddable true) "y" (cond (eq .Params.embeddable false) "n" "?")) .Title) }}{{ end }}
+<details{{ if lt $n 13 }} open{{ end }} data-graphs="{{ $names | jsonify }}"><summary>{{ $n }} vertices: {{ lang.FormatNumber 0 (len $names) }}</summary></details>
 {{ end }}
-</dl>
-<p><span class="dot y"></span>drawable <span class="dot n" style="margin-left:1rem"></span>undrawable. {{ $u := where (where $all "Params.embeddable" "!=" true) "Params.embeddable" "!=" false }}Only for {{ len $u }} of the {{ lang.FormatNumber 0 (len $all) }} it is not known: {{ range $u }}<a href="{{ .RelPermalink }}"><code>{{ .Title }}</code></a>{{ end }}.</p>
-
-<h2 style="margin-top:2.5rem">The smallest: 10 vertices</h2>
-<p>Of the five smallest graphs three can be drawn (green edges) and two cannot (red).</p>
-<div class="gallery">
-{{ range where hugo.Data.gallery "n" 10 }}<a href="{{ printf "/smallGraphs/%s.html" .name | relURL }}">{{ readFile (printf "figures/small-%s.svg" .name) | safeHTML }}</a>
-{{ end }}</div>
-<h2>Minimal obstructions with 11 and 12 vertices</h2>
-<p>Undrawable, but without a smaller undrawable graph from this list inside.</p>
-<div class="gallery">
-{{ range where hugo.Data.gallery "n" ">" 10 }}<a href="{{ printf "/smallGraphs/%s.html" .name | relURL }}">{{ readFile (printf "figures/small-%s.svg" .name) | safeHTML }}</a>
-{{ end }}</div>
-
-<h2 style="margin-top:2.5rem">All {{ lang.FormatNumber 0 (len $all) }} graphs</h2>
-<p>Each page gives coordinates, an undrawable part, or the computation that decides it. The name is the graph6 code.</p>
-{{ range $n := seq 10 14 }}{{ $these := where $all "Params.n_vertices" $n }}
-<details{{ if lt $n 13 }} open{{ end }}><summary>{{ $n }} vertices: {{ lang.FormatNumber 0 (len $these) }}</summary>
-<ul class="graphs">{{ range $these.ByTitle }}<li class="{{ if eq .Params.embeddable true }}y{{ else if eq .Params.embeddable false }}n{{ end }}"><a href="{{ .RelPermalink }}"><code>{{ .Title }}</code></a></li>
-{{ end }}</ul></details>
-{{ end }}
+<noscript><p>The pictures and lists need JavaScript. All data is at <a href="https://github.com/bwesterb/ks/tree/master/graphs">GitHub</a>.</p></noscript>
 </div>
+<script src="{{ "js/graph.js" | relURL }}"></script>
 {{ end }}

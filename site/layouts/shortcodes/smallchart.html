@@ -1,0 +1,8 @@
+{{ $all := (site.GetPage "/smallGraphs").RegularPages }}
+<dl class="bars share">
+{{ range $size := seq 10 14 }}{{ $these := where $all "Params.n_vertices" $size }}
+{{ $t := len $these }}{{ $y := len (where $these "Params.embeddable" true) }}{{ $n := len (where $these "Params.embeddable" false) }}
+<dt>{{ $size }} dots</dt><dd><span style="flex:1;display:flex" title="{{ $y }} embeddable, {{ $n }} not"><i style="border-radius:0;width:{{ div (mul 100.0 $y) $t }}%"></i><i class="b" style="border-radius:0;width:{{ div (mul 100.0 $n) $t }}%"></i></span><span style="width:8.5rem;flex:none;white-space:nowrap">{{ lang.FormatNumber 0 $y }} of {{ lang.FormatNumber 0 $t }}</span></dd>
+{{ end }}
+</dl>
+<p><span class="dot y"></span>embeddable <span class="dot n" style="margin-left:1rem"></span>unembeddable. {{ $u := where (where $all "Params.embeddable" "!=" true) "Params.embeddable" "!=" false }}Only for {{ len $u }} of the {{ lang.FormatNumber 0 (len $all) }} it is not known: {{ range $u }}<a href="{{ .RelPermalink }}"><code>{{ .Title }}</code></a>{{ end }}.</p>

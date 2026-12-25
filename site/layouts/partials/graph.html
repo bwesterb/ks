@@ -1,0 +1,15 @@
+{{- $p := .Params -}}
+{{- $d := dict "section" (path.Base .File.Dir) "name" .Title "can" $p.embeddable -}}
+{{- with $p.script }}{{ $d = merge $d (dict "script" .) }}{{ end -}}
+{{- with $p.embedding }}{{ $d = merge $d (dict "rays" . "approx" (default false $p.approximate)) }}{{ end -}}
+{{- with $p.unembeddablesubgraph }}{{ $d = merge $d (dict "sub" (slice (index . 0) (index . 2))) }}{{ end -}}
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The graph {{ .Title }}</title>
+<link rel="stylesheet" href="../css/main.css">
+<body>
+<noscript>This page needs JavaScript. The data is at <a href="https://github.com/bwesterb/ks/tree/master/graphs">GitHub</a>.</noscript>
+<script type="application/json" id="graph">{{ $d | jsonify | safeJS }}</script>
+<script src="../js/graph.js"></script>

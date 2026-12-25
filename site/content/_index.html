@@ -25,7 +25,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     <h2>Why anyone would want to colour directions</h2>
     <p>Shoot a spin&nbsp;1 particle through a magnet that points in some direction. It goes straight on, or it is deflected. Quantum mechanics predicts only the odds. Did the particle know beforehand what it would do?</p>
     <p>If so, it carries an answer for every direction: orange for “straight on”, white for “deflected”. Experiments that measure three perpendicular directions together always find exactly one “straight on”. So the answers would have to follow the two rules.</p>
-    <p>In 1967 <a href="/references.html#ks">Kochen and Specker</a> gave 117 directions for which that is impossible. The answers cannot all have been there beforehand, at least not if they are independent of which other directions are measured along.</p>
+    <p>In 1967 <a href="#ks">Kochen and Specker</a> gave 117 directions for which that is impossible. The answers cannot all have been there beforehand, at least not if they are independent of which other directions are measured along.</p>
   </div>
   <figure>{{< fig spin >}}<figcaption>Straight on (orange) or deflected (white).</figcaption></figure>
 </div></section>
@@ -54,8 +54,8 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
   <div class="two">
     <div class="text">
       <p>There are finitely many graphs of a given size. A Kochen–Specker system is a graph that is both</p>
-      <ul><li><strong>uncolourable</strong>: no colouring follows the rules, and</li><li><strong>drawable</strong>: there are real directions with exactly these right angles.</li></ul>
-      <p>The two pull in opposite directions. Many lines make a graph uncolourable, but every line is one more right angle to get right. One consequence is seen at once: a drawable graph contains <strong>no square</strong>.</p>
+      <ul><li><strong>uncolourable</strong>: no colouring follows the rules (there is no <em>010-colouring</em>), and</li><li><strong>embeddable</strong>: every dot can get its own direction, such that every line becomes a right angle. Extra right angles are allowed. Think of it as drawing the graph on a sphere.</li></ul>
+      <p>The two pull in opposite directions. Many lines make a graph uncolourable, but every line is one more right angle to get right. One consequence is seen at once: an embeddable graph contains <strong>no square</strong>.</p>
     </div>
     <figure>{{< fig no-square >}}<figcaption>Everything perpendicular to <em>a</em> lies on a circle, and so does everything perpendicular to <em>c</em>. The circles meet in one direction only, so <em>b</em> and <em>d</em> are the same.</figcaption></figure>
   </div>
@@ -74,61 +74,135 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
 
 <section class="band">
   <article class="step">
-    <div><div class="num">18–22</div><p class="who"><a href="/references.html#aow11">Arends, Ouaknine and Wampler</a>, 2009<br><a href="/references.html#uw">Uijlen and Westerbaan</a>, 2014 and 2016</p></div>
+    <div><div class="num">18–22</div><p class="who"><a href="#aow11">Arends, Ouaknine and Wampler</a>, 2009<br><a href="#uw">Uijlen and Westerbaan</a>, 2014 and 2016</p></div>
     <div>
       <h3>List all graphs and look for a flaw</h3>
-      <p class="text">Generate every graph without squares in which each dot has at least three lines, and keep the uncolourable ones. There are surprisingly few: one with 17 dots, two with 18, nineteen with 19. Every one of them contains a small part that cannot be drawn, shown here in red.</p>
-      <figure>{{< fig uncolourable >}}<figcaption>The 22 smallest uncolourable graphs. The red parts are among the <a href="/smallGraphs/">small undrawable graphs</a>.</figcaption></figure>
+      <p class="text">Generate every graph without squares in which each dot has at least three lines, and keep the uncolourable ones. There are surprisingly few: one with 17 dots, two with 18, nineteen with 19. Every one of them contains a small part that is not embeddable, shown here in red.</p>
+      <figure>{{< fig uncolourable >}}<figcaption>The 22 smallest uncolourable graphs. The red parts are among the <a href="#small">small unembeddable graphs</a>.</figcaption></figure>
     </div>
   </article>
   <article class="step">
-    <div><div class="num">23–24</div><p class="who"><a href="/references.html#li">Li, Bright and Ganesh</a>, 2022 and 2023<br><a href="/references.html#kps23">Kirchweger, Peitl and Szeider</a>, 2023</p></div>
+    <div><div class="num">23–24</div><p class="who"><a href="#li">Li, Bright and Ganesh</a>, 2022 and 2023<br><a href="#kps23">Kirchweger, Peitl and Szeider</a>, 2023</p></div>
     <div><div class="two">
       <div class="text"><h3>Do not list them, let a solver search</h3>
-      <p>The lists soon get too long. A SAT solver builds the graph line by line instead, and gives up on a whole branch as soon as something is wrong: a square, or a part known to be undrawable.</p>
+      <p>The lists soon get too long. A SAT solver builds the graph line by line instead, and gives up on a whole branch as soon as something is wrong: a square, or a part known to be unembeddable.</p>
       <p>The same graph can be numbered in very many ways. By dropping everything that is a renumbering of something else, most of the work disappears.</p></div>
       <figure>{{< fig sat-tree >}}<figcaption>Every step decides one line. <b>Red:</b> stopped early. <b>Dashed:</b> only a renumbering of the other half.</figcaption></figure>
     </div></div>
   </article>
   <article class="step">
-    <div><div class="num">25</div><p class="who"><a href="/references.html#lg26">Li and Ganesh</a>, 2026</p></div>
+    <div><div class="num">25</div><p class="who"><a href="#lg26">Li and Ganesh</a>, 2026</p></div>
     <div>
       <h3>Place the triangles first</h3>
       <p class="text">Every direction in a smallest system belongs to a triple. So first list all ways to fit triangles together, which are fairly few: 1.7 million with 24 dots. Only then add single lines until no colouring is left. The bound comes with certificates, checked by programs that were themselves proven correct.</p>
       <div class="panels of2">
         <figure>{{< fig triangles >}}<figcaption>First only triangles. This can still be coloured.</figcaption></figure>
-        <figure>{{< fig triangles-more >}}<figcaption>Four more lines (green) and it cannot. This one has 25 dots and turns out to be undrawable.</figcaption></figure>
+        <figure>{{< fig triangles-more >}}<figcaption>Four more lines (green) and it cannot. This one has 25 dots and turns out to be unembeddable.</figcaption></figure>
       </div>
     </div>
   </article>
   <article class="step prov" id="provisional">
     <div><div class="num">28</div><p class="who"><span class="tag">Provisional</span><br>Fable 5.2 (an AI), December 2026</p></div>
     <div>
-      <h3>Few triangles are not enough, and signs give fakes away</h3>
-      <div class="note"><p><strong>Not yet established.</strong> This was computed by an AI model, building on the method for 25. The computer searches come without certificates, and apart from one part no human or proof checker has verified them. The full account is in the 🤖 <a href="https://github.com/bwesterb/ks/tree/master/robot-research/writeup">write-up</a>.</p></div>
-      <p class="text">The slowest cases are those with few triangles. They can be handled by colouring at random: pick any direction in space, and colour orange whatever lies within 45° of it. This breaks no rule, except when a triple happens to have none of its directions within reach. For one triple that happens for 12% of all choices.</p>
-      <div class="panels">
-        <figure>{{< fig spoil-1 >}}<figcaption><b>One triple</b> spoils 12% of the choices (blue).</figcaption></figure>
-        <figure>{{< fig spoil-10 >}}<figcaption><b>Ten triples</b>, placed as well as we could, leave gaps (orange). Any choice in a gap gives a valid colouring.</figcaption></figure>
-        <figure>{{< fig spoil-13 >}}<figcaption><b>Thirteen triples</b> of a system by Peres leave none.</figcaption></figure>
-      </div>
-      <p class="text">Eight triples spoil at most 97%, so at least nine are needed. A sharper version of the argument gives ten, and that part has been proven in the proof checker Lean.</p>
-      <p class="text">Then the search itself: every arrangement of triangles with 25, 26 and 27 dots. What survives is tested on signs. If a graph could be drawn, each angle would be sharp or blunt, and those signs have to fit together. They almost never do.</p>
+      <h3>The same search, three sizes further</h3>
+      <p class="text">An AI model continued where Li and Ganesh stopped. It listed all arrangements of triangles with 25, 26 and 27 dots, and looked for lines to add that make them uncolourable. No Kochen–Specker system turned up, so there would have to be at least 28 directions. For 27 it went like this:</p>
       <ol class="chain" aria-label="The search with 27 dots">
-        <li><b>425,593,323</b>arrangements of triangles with 27 dots</li>
-        <li><b>524</b>can be made uncolourable without a known undrawable part</li>
-        <li><b>1</b>passes the test on signs</li>
-        <li><b>0</b>are left after exact algebra</li>
+        <li><b>425,593,323</b>arrangements of triangles</li>
+        <li><b>524</b>uncolourable graphs without a known unembeddable part</li>
+        <li><b>1</b>left after comparing signs</li>
+        <li><b>0</b>left after exact algebra</li>
       </ol>
-      <p><a href="/candidates/">What survived each search, and what ruled it out</a></p>
+      <p class="text">Going further took a faster program and two new ideas.</p>
+
+      <h4>With too few triangles there is always a colouring</h4>
+      <p class="text">The search is slowest when there are few triangles, because then there is so much freedom in adding lines. Those cases can largely be settled without searching.</p>
+      <p class="text">Point an arrow anywhere and colour every direction within 45° of it orange, the rest white. Two perpendicular directions are then never both orange. The only thing that can go wrong is a triple with all three directions too far from the arrow, and so all white. The pictures show in blue where the arrow must not point.</p>
+      <div class="panels">
+        <figure>{{< fig spoil-1 >}}<figcaption><b>One triple</b> (the black dots) rules out 12% of the sphere.</figcaption></figure>
+        <figure>{{< fig spoil-10 >}}<figcaption><b>Ten triples</b>, spread as well as we could, still leave gaps. An arrow into an orange gap gives a valid colouring.</figcaption></figure>
+        <figure>{{< fig spoil-13 >}}<figcaption><b>Thirteen triples</b> from the system of Peres leave no gap.</figcaption></figure>
+      </div>
+      <p class="text">Eight triples rule out at most 8 × 12.1% = 97% of the sphere, so there is always a gap. So a Kochen–Specker system has at least nine. A refined version of the argument gives ten, and also shows that a system with few triples needs many extra perpendicular pairs. That leaves the search far fewer cases.</p>
+
+      <h4>Sharp or blunt is often enough</h4>
+      <p class="text">Is one of the 524 graphs embeddable? Calculating coordinates is slow. But suppose it is, and make every direction an arrow. Any two arrows then make a sharp, a right or a blunt angle, and the right angles in the graph tie the others together: if these two are sharp, that one has to be blunt.</p>
+      <p class="text">So forget the sizes of the angles and let a computer look for a choice of sharp and blunt that fits everywhere. If there is none, the graph is not embeddable. This takes about a tenth of a second per graph, and settled 523 of the 524.</p>
+
+      <h4>How sure is this?</h4>
+      <div class="note two">
+        <div><p><strong>What has been checked</strong></p>
+        <ul>
+          <li>The program also reproduces the earlier bound of 25.</li>
+          <li>A second program, also by the AI, counted the same number of arrangements for 25 and 26.</li>
+          <li>“At least ten triples” is proven in the proof checker Lean.</li>
+        </ul></div>
+        <div><p><strong>What is missing</strong></p>
+        <ul>
+          <li>Certificates: the searches cannot be checked without running them again.</li>
+          <li>An independent count for 27.</li>
+          <li>A human who has gone through the programs and the arguments.</li>
+        </ul></div>
+      </div>
+      <p>Everything is in the 🤖 <a href="https://github.com/bwesterb/ks/tree/master/robot-research/writeup">write-up</a>, with the programs and the data.</p>
     </div>
   </article>
+</section>
+
+<section class="band grey" id="small">
+  <div class="text">
+    <h2>The small graphs that do the work</h2>
+    <p>If a part of a graph is not embeddable, neither is the whole. So a short list of small unembeddable graphs rules out very many large ones. All bounds from 21 on lean on such a list.</p>
+    <p>These are the smallest: without squares, at least three lines at every dot, and without a smaller unembeddable one inside. There are two with 10 dots, five with 11 and ten with 12.</p>
+  </div>
+  {{< gallery unembeddable >}}
+  <div class="two">
+    <div class="text">
+      <h3>About four in ten are not embeddable</h3>
+      <p>All 6,633 graphs of this kind with up to 14 dots have been examined. For most of the embeddable ones there are coordinates, and you can turn the graph on the sphere.</p>
+      <p><a href="/smallGraphs/"><strong>Look through all small graphs</strong></a></p>
+    </div>
+    <div>{{< smallchart >}}</div>
+  </div>
+</section>
+
+<section class="band" id="survived">
+  <div class="text">
+    <h2>What survived each search</h2>
+    <p>A smaller system would have turned up in one of these searches: an uncolourable graph that is embeddable. Uncolourable graphs did turn up. None of them is embeddable.</p>
+  </div>
+  <div class="two wide">
+    <div>
+      <h3>Up to 21 dots: all uncolourable graphs</h3>
+      <div class="scroll"><table>
+<thead><tr><th class="n">dots</th><th class="n">uncolourable</th><th class="n">embeddable</th></tr></thead>
+<tbody>
+<tr><td class="n">up to 16</td><td class="n">0</td><td class="n">0</td></tr>
+<tr><td class="n">17</td><td class="n">1</td><td class="n">0</td></tr><tr><td class="n">18</td><td class="n">2</td><td class="n">0</td></tr>
+<tr><td class="n">19</td><td class="n">19</td><td class="n">0</td></tr><tr><td class="n">20</td><td class="n">441</td><td class="n">0</td></tr>
+<tr><td class="n">21</td><td class="n">11,876</td><td class="n">0</td></tr>
+</tbody></table></div>
+      <p><a href="/candidates/">Look through those with up to 20 dots</a>, or get <a href="https://github.com/bwesterb/ks/blob/master/graphs/candidates.g6">all 12,339</a> in graph6 format.</p>
+    </div>
+    <div>
+      <h3>From 22 dots: what the known obstructions leave over</h3>
+      <p>Later searches skip graphs with a known unembeddable part from the start. Each graph that is left needs a new reason. <span class="tag">25 to 27: provisional</span></p>
+      <div class="scroll"><table>
+<thead><tr><th class="n">dots</th><th class="n">arrangements of triangles</th><th class="n">candidates</th><th>ruled out by</th><th>file</th></tr></thead>
+<tbody>
+<tr><td class="n">up to 24</td><td class="n">1,748,733 at 24</td><td class="n">0</td><td></td><td></td></tr>
+<tr><td class="n">25</td><td class="n">9,897,405</td><td class="n">31</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order25/candidates.g6">graph6</a></td></tr>
+<tr><td class="n">26</td><td class="n">61,790,826</td><td class="n">1067</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order26/candidates.g6">graph6</a></td></tr>
+<tr><td class="n">27</td><td class="n">425,593,323</td><td class="n">524</td><td>523 by signs, 1 by exact algebra</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order27/candidates.g6">graph6</a></td></tr>
+</tbody></table></div>
+    </div>
+  </div>
+  <figure>{{< fig order-25 >}}<figcaption>The 31 that were left with 25 dots. All fall to the test on signs. How many are left depends on the list of obstructions in use, so these counts say something about the method, not about mathematics.</figcaption></figure>
 </section>
 
 <section class="band grey">
   <div class="text">
     <h2>And from above?</h2>
-    <p>Penrose and Peres independently found systems of 33 directions. Conway and Kochen’s has 31. No search for 30 has succeeded, and <a href="/references.html#trandafir25">Trandafir and Cabello</a> conjecture that there is nothing to find.</p>
+    <p>Penrose and Peres independently found systems of 33 directions. Conway and Kochen’s has 31. No search for 30 has succeeded, and <a href="#trandafir25">Trandafir and Cabello</a> conjecture that there is nothing to find.</p>
   </div>
   <div class="panels">
     <figure>{{< fig cube-33 >}}<figcaption><b>33 directions</b> of Peres. The grid lines are at 1/√2.</figcaption></figure>
@@ -137,7 +211,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="open">
   <div class="two">
     <div class="text">
       <h2>What is left: 28, 29 and 30</h2>
@@ -163,19 +237,22 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
   <div class="scroll"><table>
     <thead><tr><th>year</th><th class="n">size</th><th>by</th></tr></thead>
     <tbody>
-      <tr><td>1967</td><td class="n">≤ 117</td><td><a href="/references.html#ks">Kochen and Specker</a></td></tr>
-      <tr><td>1991</td><td class="n">≤ 33</td><td><a href="/references.html#penrose00">Penrose</a>, <a href="/references.html#peres91">Peres</a> (independently)</td></tr>
-      <tr><td>~1995</td><td class="n">≤ 31</td><td><a href="/references.html#peres93">Conway and Kochen</a></td></tr>
-      <tr><td>2009</td><td class="n">≥ 18</td><td><a href="/references.html#aow11">Arends, Ouaknine and Wampler</a></td></tr>
-      <tr><td>2014</td><td class="n">≥ 21</td><td><a href="/references.html#uw">Uijlen and Westerbaan</a></td></tr>
-      <tr><td>2016</td><td class="n">≥ 22</td><td><a href="/references.html#uw">Uijlen and Westerbaan</a></td></tr>
-      <tr><td>2022</td><td class="n">≥ 23</td><td><a href="/references.html#li">Li, Bright and Ganesh</a></td></tr>
-      <tr><td>2023</td><td class="n">≥ 24</td><td><a href="/references.html#li">Li, Bright and Ganesh</a>, <a href="/references.html#kps23">Kirchweger, Peitl and Szeider</a> (independently)</td></tr>
-      <tr><td>2026</td><td class="n">≥ 25</td><td><a href="/references.html#lg26">Li and Ganesh</a></td></tr>
+      <tr><td>1967</td><td class="n">≤ 117</td><td><a href="#ks">Kochen and Specker</a></td></tr>
+      <tr><td>1991</td><td class="n">≤ 33</td><td><a href="#penrose00">Penrose</a>, <a href="#peres91">Peres</a> (independently)</td></tr>
+      <tr><td>~1995</td><td class="n">≤ 31</td><td><a href="#peres93">Conway and Kochen</a></td></tr>
+      <tr><td>2009</td><td class="n">≥ 18</td><td><a href="#aow11">Arends, Ouaknine and Wampler</a></td></tr>
+      <tr><td>2014</td><td class="n">≥ 21</td><td><a href="#uw">Uijlen and Westerbaan</a></td></tr>
+      <tr><td>2016</td><td class="n">≥ 22</td><td><a href="#uw">Uijlen and Westerbaan</a></td></tr>
+      <tr><td>2022</td><td class="n">≥ 23</td><td><a href="#li">Li, Bright and Ganesh</a></td></tr>
+      <tr><td>2023</td><td class="n">≥ 24</td><td><a href="#li">Li, Bright and Ganesh</a>, <a href="#kps23">Kirchweger, Peitl and Szeider</a> (independently)</td></tr>
+      <tr><td>2026</td><td class="n">≥ 25</td><td><a href="#lg26">Li and Ganesh</a></td></tr>
       <tr><td>2026</td><td class="n">≥ 28</td><td>Fable 5.2 <span class="tag">provisional</span></td></tr>
     </tbody>
   </table></div>
-  <p class="text" style="margin-top:1.4rem">Other recent work: <a href="/references.html#li26">Li, Bright, Trandafir, Cabello and Ganesh</a>; <a href="/references.html#kernaghan26">Kernaghan</a>; <a href="/references.html#williams25">Williams and Constantin</a>; <a href="/references.html#cabello25">Cabello</a>. <a href="/references.html#siddique26">Siddique and Mian</a> verified the geometric half of the 2023 bound in Lean.</p>
+  <p class="text" style="margin-top:1.4rem">Other recent work: <a href="#li26">Li, Bright, Trandafir, Cabello and Ganesh</a>; <a href="#kernaghan26">Kernaghan</a>; <a href="#williams25">Williams and Constantin</a>; <a href="#cabello25">Cabello</a>. <a href="#siddique26">Siddique and Mian</a> verified the geometric half of the 2023 bound in Lean.</p>
+</section>
+<section class="band" id="references"><h2>References</h2>
+{{< references >}}
 </section>
 <script src="/js/puzzle-data.js"></script>
 <script src="/js/puzzle.js"></script>

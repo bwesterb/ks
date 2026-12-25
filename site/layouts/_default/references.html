@@ -1,15 +1,1 @@
-{{ define "main" }}
-<div class="wrap">
-    <h1>References</h1>
-    <ul class="refs">
-        {{ range $id, $ref := hugo.Data.references }}
-            <li id="{{ $id }}"><em>{{ $ref.title }}</em>
-                by {{ $ref.authors }}
-                {{ range $name, $url := $ref.links }}
-                    [ <a href="{{ $url }}">{{ $name }}</a> ]
-                {{ end }}
-            </li>
-        {{ end }}
-    </ul>
-</div>
-{{ end }}
+{{ define "main" }}<div class="wrap"><h1>References</h1>{{ partial "references.html" . }}</div>{{ end }}

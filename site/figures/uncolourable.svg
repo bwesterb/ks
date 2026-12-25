@@ -1,4 +1,4 @@
-<svg viewBox="0 0 640 392" role="img" aria-label="The 22 smallest uncolourable graphs, each with an undrawable part in red">
+<svg viewBox="0 0 640 392" role="img" aria-label="The 22 smallest uncolourable graphs, each with an unembeddable part in red">
 <path d="M173.2 135.6L188.7 92.6L164.3 53.2Z" fill="var(--blue2)"/>
 <path d="M173.2 135.6L102.6 177.7L149.2 178.0Z" fill="var(--blue2)"/>
 <path d="M136.7 121.9L103.6 146.8L149.2 178.0Z" fill="var(--blue2)"/>

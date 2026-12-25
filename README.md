@@ -43,8 +43,8 @@ Building the website
 --------------------
 
 The site is built with [Hugo](https://gohugo.io).  The pages and pictures
-for the individual graphs are generated from `/graphs`; this needs
-Python 3 and `fdp` from Graphviz.
+for the individual graphs are generated from `/graphs` with Python 3.
+They hold only data; `site/static/js/graph.js` draws them in the browser.
 
     cd code && python3 generateSite.py
     cd ../site && hugo

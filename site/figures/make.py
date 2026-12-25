@@ -106,7 +106,7 @@ def square():
     q = s.xy(m); f.dot(q, 11, ORANGE); f.text(q[0] + 4, q[1] - 16, 'b = d', 24, italic=True); f.save()
 
 def mini(f, g, box, mono=(), r=3, sw=1.4, it=350, seeds=(1, 2, 3)):
-    """a graph with the undrawable part in red; mono maps the part into the graph"""
+    """a graph with the unembeddable part in red; mono maps the part into the graph"""
     n, E = g6(g); T, X = split(n, E); P = nice(n, E, T, X, box, seeds=seeds, it=it)
     red = set()
     if mono: sub, m = mono; red = {tuple(sorted((m[a], m[b]))) for a, b in g6(sub)[1]}; assert red <= set(E)
@@ -121,14 +121,14 @@ def uncolourable():
         if fn.endswith('.json') and ord(g[0]) - 63 <= 19:
             r = json.load(open(os.path.join(d, fn))); m = r['mono']; m = json.loads(m) if isinstance(m, str) else m; L.append((g, (r['subgraph'], m)))
     assert [sum(ord(g[0]) - 63 == n for g, _ in L) for n in (17, 18, 19)] == [1, 2, 19]
-    f = Art('uncolourable', 640, 392, 'The 22 smallest uncolourable graphs, each with an undrawable part in red')
+    f = Art('uncolourable', 640, 392, 'The 22 smallest uncolourable graphs, each with an unembeddable part in red')
     for i, (g, m) in enumerate(L):
         big = i < 3; x, y, w = (20 + 205 * i, 6, 180) if big else (12 + 62 * ((i - 3) % 10), 236 + 92 * ((i - 3) // 10), 52)
         mini(f, g, (x + 8, y + 8, w - 16, w - 16), m, r=4.5 if big else 1.9, sw=2 if big else .9)
     f.save()
 
-def undrawable():
-    """the minimal undrawable graphs on 10 to 12 vertices, one file each, and the drawable ones on 10"""
+def unembeddable():
+    """the minimal unembeddable graphs on 10 to 12 vertices, one file each, and the embeddable ones on 10"""
     d = os.path.join(REPO, 'graphs/class'); out = []
     for fn in sorted(os.listdir(d)):
         if not fn.endswith('.json'): continue
@@ -138,8 +138,8 @@ def undrawable():
         if m or n == 10:
             f = Art('small-' + fn[:-5], 150, 150, 'A graph on %d vertices' % n); k, E = g6(g); T, X = split(k, E)
             P = nice(k, E, T, X, (14, 14, 122, 122), seeds=range(1, 25), it=400); draw_graph(f, P, T, X, r=5, sw=2, extra=RED if m else AQUA)
-            f.save(); out.append({'name': fn[:-5], 'n': n, 'drawable': not m})
-    assert [sum(o['n'] == n and not o['drawable'] for o in out) for n in (10, 11, 12)] == [2, 5, 10]
+            f.save(); out.append({'name': fn[:-5], 'n': n, 'embeddable': not m})
+    assert [sum(o['n'] == n and not o['embeddable'] for o in out) for n in (10, 11, 12)] == [2, 5, 10]
     json.dump(out, open(os.path.join(HERE, '../data/gallery.json'), 'w'), indent=0)
 
 def tree():
@@ -206,5 +206,5 @@ def gallery25():
 
 if __name__ == '__main__':
     os.makedirs(os.path.join(HERE, '../static/js'), exist_ok=True)
-    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, undrawable, tree, triangles_first, cover, above, history, gallery25):
+    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, unembeddable, tree, triangles_first, cover, above, history, gallery25):
         if len(sys.argv) < 2 or g.__name__ in sys.argv[1:]: g(); print(g.__name__)

@@ -1,0 +1,3 @@
+<div class="gallery">
+{{ range where hugo.Data.gallery "embeddable" (eq (.Get 0) "embeddable") }}<a href="{{ printf "/smallGraphs/%s.html" .name | relURL }}" aria-label="graph {{ .name }}">{{ readFile (printf "figures/small-%s.svg" .name) | safeHTML }}</a>
+{{ end }}</div>

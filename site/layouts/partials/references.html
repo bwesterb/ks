@@ -1,0 +1,4 @@
+<ul class="refs">
+{{ range $id, $ref := hugo.Data.references }}<li id="{{ $id }}"><em>{{ $ref.title }}</em> by {{ $ref.authors }}
+{{ range $name, $url := $ref.links }}[ <a href="{{ $url }}">{{ $name }}</a> ] {{ end }}</li>
+{{ end }}</ul>

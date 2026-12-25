@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The classes of symmetric systems</title>
+<rect width="860" height="420" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What the theorem leaves to search: the possible numbers of fixed rays</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">A symmetry of prime order p on n rays: every ray is fixed or lies in an orbit of p rays.</text>
+<text x="148.0" y="86.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">n = 25</text>
+<text x="220.0" y="86.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">n = 26</text>
+<text x="292.0" y="86.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">n = 27</text>
+<text x="364.0" y="86.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">n = 28</text>
+<text x="436.0" y="86.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">n = 29</text>
+<text x="508.0" y="86.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">n = 30</text>
+<text x="580.0" y="86.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">n = 31</text>
+<text x="98.0" y="112.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 2</text>
+<rect x="114.0" y="96.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="148.0" y="112.0" font-size="12" fill="#191919" text-anchor="middle">1, 3 … 9</text>
+<rect x="186.0" y="96.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="220.0" y="112.0" font-size="12" fill="#191919" text-anchor="middle">0, 2 … 8</text>
+<rect x="258.0" y="96.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="292.0" y="112.0" font-size="12" fill="#191919" text-anchor="middle">1, 3 … 9</text>
+<rect x="330.0" y="96.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="364.0" y="112.0" font-size="12" fill="#191919" text-anchor="middle">0, 2 … 10</text>
+<rect x="402.0" y="96.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="436.0" y="112.0" font-size="12" fill="#191919" text-anchor="middle">1, 3 … 9</text>
+<rect x="474.0" y="96.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="508.0" y="112.0" font-size="12" fill="#191919" text-anchor="middle">0, 2 … 10</text>
+<rect x="546.0" y="96.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="580.0" y="112.0" font-size="12" fill="#191919" text-anchor="middle">1, 3 … 11</text>
+<text x="98.0" y="139.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 3</text>
+<rect x="114.0" y="123.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="148.0" y="139.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<rect x="186.0" y="123.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="123.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="292.0" y="139.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<rect x="330.0" y="123.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="364.0" y="139.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<rect x="402.0" y="123.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="123.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="508.0" y="139.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<rect x="546.0" y="123.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="580.0" y="139.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<text x="98.0" y="166.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 5</text>
+<rect x="114.0" y="150.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="148.0" y="166.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<rect x="186.0" y="150.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="220.0" y="166.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<rect x="258.0" y="150.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="150.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="150.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="150.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="508.0" y="166.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<rect x="546.0" y="150.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="580.0" y="166.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<text x="98.0" y="193.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 7</text>
+<rect x="114.0" y="177.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="177.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="177.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="177.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="364.0" y="193.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<rect x="402.0" y="177.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="436.0" y="193.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<rect x="474.0" y="177.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="546.0" y="177.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<text x="98.0" y="220.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 11</text>
+<rect x="114.0" y="204.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="204.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="204.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="204.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="204.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="204.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="546.0" y="204.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<text x="98.0" y="247.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 13</text>
+<rect x="114.0" y="231.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="231.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="220.0" y="247.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<rect x="258.0" y="231.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="292.0" y="247.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<rect x="330.0" y="231.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="231.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="231.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="546.0" y="231.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<text x="98.0" y="274.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 17</text>
+<rect x="114.0" y="258.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="258.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="258.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="258.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="258.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="258.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="546.0" y="258.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<text x="98.0" y="301.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 19</text>
+<rect x="114.0" y="285.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="285.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="285.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="285.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="285.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="285.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="546.0" y="285.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<text x="98.0" y="328.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 23</text>
+<rect x="114.0" y="312.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="312.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="312.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="312.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="312.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="312.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="546.0" y="312.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<text x="98.0" y="355.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 29</text>
+<rect x="114.0" y="339.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="339.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="339.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="339.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="339.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="436.0" y="355.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<rect x="474.0" y="339.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="508.0" y="355.0" font-size="12" fill="#191919" text-anchor="middle">1</text>
+<rect x="546.0" y="339.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<text x="98.0" y="382.0" font-size="12.5" fill="#191919" text-anchor="end" font-weight="600">p = 31</text>
+<rect x="114.0" y="366.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="186.0" y="366.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="258.0" y="366.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="330.0" y="366.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="402.0" y="366.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="474.0" y="366.0" width="68.0" height="23.0" rx="4" fill="#f4f4f4"/>
+<rect x="546.0" y="366.0" width="68.0" height="23.0" rx="4" fill="#cce3fd"/>
+<text x="580.0" y="382.0" font-size="12" fill="#191919" text-anchor="middle">0</text>
+<text x="650.0" y="112.0" font-size="12.5" fill="#191919" text-anchor="start">Blue: a class to search, with</text>
+<text x="650.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start">the number of fixed rays.</text>
+<text x="650.0" y="146.0" font-size="12.5" fill="#191919" text-anchor="start">Grey: impossible.</text>
+<text x="650.0" y="163.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="650.0" y="180.0" font-size="12.5" fill="#191919" text-anchor="start">p odd: at most 1 fixed ray,</text>
+<text x="650.0" y="197.0" font-size="12.5" fill="#191919" text-anchor="start">the axis.</text>
+<text x="650.0" y="214.0" font-size="12.5" fill="#191919" text-anchor="start">p = 2: at most (n + 2)/3, on</text>
+<text x="650.0" y="231.0" font-size="12.5" fill="#191919" text-anchor="start">the axis and in the plane</text>
+<text x="650.0" y="248.0" font-size="12.5" fill="#191919" text-anchor="start">orthogonal to it.</text>
+<text x="650.0" y="265.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="650.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start">A symmetric system contains</text>
+<text x="650.0" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">one in a blue class, perhaps</text>
+<text x="650.0" y="316.0" font-size="12.5" fill="#191919" text-anchor="start">with fewer rays.</text>
+</svg>

@@ -11,6 +11,8 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    and [6](06-number-of-bases.md).
  * The cost of order 28 with the new solver is in [cost.md](../writeup/cost.md).
 
+![Lower bounds on E' + S2 for 10 to 14 bases: 39, 31, 27, 24, 22 with one threshold, 40 and then 33 with a threshold per ray](../writeup/img/pairs-needed-later.svg)
+
  * Lean.  The ten-bases inequality, `10 <= T` and `E' + S2 >= 39` for
    T = 10 are proved (`lean-ten-bases/`); so is the reduction of geometric
    symmetries to the classes (n, p, F) of the symmetric search

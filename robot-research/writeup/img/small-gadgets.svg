@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The smallest gadgets</title>
+<rect width="860" height="350" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The three smallest gadgets: the orange rays are never both 1</text>
+<path d="M169.8 274.0L228.6 239.0L179.8 224.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71.4 109.0L130.2 74.0L120.2 124.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179.8 224.0L120.2 124.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M228.6 239.0L242.3 118.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130.2 74.0L242.3 118.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M169.8 274.0L57.7 229.1" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71.4 109.0L57.7 229.1" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169.8" cy="274.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="228.6" cy="239.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="179.8" cy="224.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="71.4" cy="109.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="130.2" cy="74.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="120.2" cy="124.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="242.3" cy="118.9" r="7" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<circle cx="57.7" cy="229.1" r="7" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<text x="150.0" y="306.0" font-size="12.5" fill="#666666" text-anchor="middle">8 rays, 2 bases, 5 further pairs</text>
+<path d="M480.5 255.5L466.9 224.0L501.6 212.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M492.0 115.0L455.6 110.2L462.7 76.6Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M362.9 199.8L358.4 154.4L396.3 173.5Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480.5 255.5L401.5 274.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M362.9 199.8L401.5 274.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381.6 74.0L358.4 154.4" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M492.0 115.0L501.6 212.1" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381.6 74.0L462.7 76.6" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M466.9 224.0L396.3 173.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M455.6 110.2L396.3 173.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="480.5" cy="255.5" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="492.0" cy="115.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="362.9" cy="199.8" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="381.6" cy="74.0" r="7" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<circle cx="466.9" cy="224.0" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="455.6" cy="110.2" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="401.5" cy="274.0" r="7" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<circle cx="358.4" cy="154.4" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="501.6" cy="212.1" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="462.7" cy="76.6" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="396.3" cy="173.5" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<text x="430.0" y="306.0" font-size="12.5" fill="#666666" text-anchor="middle">11 rays, 3 bases, 7 further pairs</text>
+<path d="M610.0 132.7L642.1 113.6L622.4 167.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M677.6 261.9L707.1 248.7L734.4 271.2Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M758.9 105.9L794.2 106.1L744.7 76.8Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M810.0 205.2L794.2 106.1" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M677.6 261.9L622.4 167.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M610.0 132.7L693.2 162.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M758.9 105.9L693.2 162.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M707.1 248.7L693.2 162.9" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M810.0 205.2L734.4 271.2" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M642.1 113.6L744.7 76.8" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="610.0" cy="132.7" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="677.6" cy="261.9" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="758.9" cy="105.9" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="810.0" cy="205.2" r="7" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<circle cx="642.1" cy="113.6" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="707.1" cy="248.7" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="794.2" cy="106.1" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="622.4" cy="167.9" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="693.2" cy="162.9" r="7" fill="#f47230" stroke="#fff" stroke-width="1.5"/>
+<circle cx="734.4" cy="271.2" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="744.7" cy="76.8" r="7" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<text x="710.0" y="306.0" font-size="12.5" fill="#666666" text-anchor="middle">11 rays, 3 bases, 7 further pairs</text>
+<text x="24.0" y="336.0" font-size="12.5" fill="#666666" text-anchor="start">Complete up to 11 rays.  The first one or the second one occurs in every candidate of the searches.</text>
+</svg>

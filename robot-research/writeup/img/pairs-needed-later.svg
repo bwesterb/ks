@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The bound on relations between bases, sharpened</title>
+<rect width="860" height="380" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Relations that T bases need: what sharper rules add</text>
+<path d="M60.0 277.1L580.0 277.1" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="281.1" font-size="12" fill="#666666" text-anchor="end">20</text>
+<path d="M60.0 211.4L580.0 211.4" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="215.4" font-size="12" fill="#666666" text-anchor="end">30</text>
+<path d="M60.0 145.7L580.0 145.7" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="149.7" font-size="12" fill="#666666" text-anchor="end">40</text>
+<path d="M60.0 80.0L580.0 80.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="84.0" font-size="12" fill="#666666" text-anchor="end">50</text>
+<text x="112.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<text x="216.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">11</text>
+<text x="320.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">12</text>
+<text x="424.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">13</text>
+<text x="528.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">14</text>
+<path d="M60.0 310.0L580.0 310.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320.0" y="348.0" font-size="12.5" fill="#666666" text-anchor="middle">number of bases T</text>
+<text x="52.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">E' + S₂ at least</text>
+<path d="M112.0 152.3L112.0 145.7" fill="none" stroke="#fde0d1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112.0" cy="152.3" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="112.0" cy="145.7" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="124.0" y="161.3" font-size="12.5" fill="#191919" text-anchor="start">39</text>
+<text x="124.0" y="141.7" font-size="12.5" fill="#191919" text-anchor="start">40</text>
+<path d="M216.0 204.9L216.0 191.7" fill="none" stroke="#fde0d1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="216.0" cy="204.9" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="216.0" cy="191.7" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="228.0" y="213.9" font-size="12.5" fill="#191919" text-anchor="start">31</text>
+<text x="228.0" y="187.7" font-size="12.5" fill="#191919" text-anchor="start">33</text>
+<path d="M320.0 231.1L320.0 191.7" fill="none" stroke="#fde0d1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="320.0" cy="231.1" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="320.0" cy="191.7" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="332.0" y="240.1" font-size="12.5" fill="#191919" text-anchor="start">27</text>
+<text x="332.0" y="187.7" font-size="12.5" fill="#191919" text-anchor="start">33</text>
+<path d="M424.0 250.9L424.0 191.7" fill="none" stroke="#fde0d1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="424.0" cy="250.9" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="424.0" cy="191.7" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="436.0" y="259.9" font-size="12.5" fill="#191919" text-anchor="start">24</text>
+<text x="436.0" y="187.7" font-size="12.5" fill="#191919" text-anchor="start">33</text>
+<path d="M528.0 264.0L528.0 191.7" fill="none" stroke="#fde0d1" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="528.0" cy="264.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="528.0" cy="191.7" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="540.0" y="273.0" font-size="12.5" fill="#191919" text-anchor="start">22</text>
+<text x="540.0" y="187.7" font-size="12.5" fill="#191919" text-anchor="start">33</text>
+<circle cx="617.0" cy="100.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="632.0" y="104.0" font-size="12" fill="#666666" text-anchor="start">one threshold (round 3)</text>
+<circle cx="617.0" cy="124.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="632.0" y="128.0" font-size="12" fill="#666666" text-anchor="start">a threshold per ray (numerical)</text>
+<text x="610.0" y="180.0" font-size="12.5" fill="#191919" text-anchor="start">Ten bases have at most 45 pairs</text>
+<text x="610.0" y="197.0" font-size="12.5" fill="#191919" text-anchor="start">to relate, so 40 does not</text>
+<text x="610.0" y="214.0" font-size="12.5" fill="#191919" text-anchor="start">exclude them yet.</text>
+<text x="610.0" y="231.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="610.0" y="248.0" font-size="12.5" fill="#191919" text-anchor="start">The rule that looks at a whole</text>
+<text x="610.0" y="265.0" font-size="12.5" fill="#191919" text-anchor="start">base gets to 43 of 45 for ten</text>
+<text x="610.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start">disjoint bases; the last step</text>
+<text x="610.0" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">came in round 6.</text>
+</svg>

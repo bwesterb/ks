@@ -1,0 +1,210 @@
+"""Figures for the notebook (../../notebook/), one function or two per round"""
+from fig import *
+from cells import R2, rot
+
+def census():                                                      # round 1
+    f = Fig('census', 860, 380, 'Census of the search')
+    f.text(24, 34, 'Where the time goes: few structures, much work', 16, bold=True)
+    f.text(24, 62, 'The most expensive structure of order 24', 13, bold=True)
+    for i in range(8):
+        x, y = 62 + 82 * (i % 4), 120 + 88 * (i // 4); P = [(x, y - 24), (x - 24, y + 18), (x + 24, y + 18)]
+        f.poly(P, close=True, fill=BLUE2, stroke=BLUE, sw=1.8)
+        for p in P: f.dot(p, 5.5, INK)
+    f.text(24, 276, 'Eight disjoint triangles: 1 of 1,748,733 structures', 12.5, SOFT)
+    f.rect(24, 292, 330, 20, BLUE2, 4); f.rect(24, 292, 330 * .12, 20, ORANGE, 4)
+    f.text(24, 332, '12% of the CPU time of the whole order', 12.5)
+    a = Axes(f, 450, 100, 380, 210, (21.4, 24.6), (0, 80)); a.ygrid([0, 20, 40, 60, 80], ['0%', '20%', '40%', '60%', '80%'])
+    a.xticks([22, 23, 24]); a.bottom(); a.titles('order')
+    f.text(450 - 34, 62, 'Structures with a solution the library has to refute', 13, bold=True)
+    for n, s, t in ((22, 7.5, 10), (23, 22, 43), (24, 44, 66)):
+        a.col(n - .17, s, 34, BLUE3, label='%g%%' % s); a.col(n + .17, t, 34, ORANGE, label='%g%%' % t)
+    f.key(466, 112, [('box', BLUE3, 'share of the structures'), ('box', ORANGE, 'share of the time')]); f.save()
+
+def edges():                                                       # round 2
+    from collections import Counter
+    from lowerbound import cands
+    f = Fig('edge-sandwich', 860, 410, 'Edge counts do not separate drawable from uncolourable graphs')
+    f.text(24, 34, 'Counting orthogonal pairs does not settle it', 16, bold=True)
+    f.text(24, 54, 'A system needs enough pairs to be uncolourable and few enough to be drawable.', 12.5, SOFT)
+    a = Axes(f, 60, 90, 530, 250, (9, 34), (10, 80)); a.ygrid([20, 40, 60, 80]); a.xticks([10, 15, 20, 25, 30]); a.bottom(); a.titles('rays n', 'orthogonal pairs')
+    a.plot([(9, 15), (34, 65)], SOFT, 1.5, dash='6 4'); f.text(a.X(29) + 4, a.Y(55) + 20, '2n − 3', 12.5, SOFT)
+    a.plot(list(zip(range(10, 16), (16, 18, 21, 24, 26, 28))), BLUE, 2, 4.5)
+    N = [(17, 35), (19, 39), (20, 40), (21, 43), (22, 44), (23, 45), (24, 48)]; a.plot(N, RED, 2, 4.5)
+    for o in (25, 26, 27):
+        C = Counter(len(E) for n, E in cands(o)); f.line(a.p(o, min(C)), a.p(o, max(C)), stroke=RED, sw=7, op=.45)
+    for s, t, d in (('ck31', 'Conway-Kochen', -14), ('peres33', 'Peres', -14)):
+        V = system(s); p = a.p(len(V), len(graph(V))); f.dot(p, 6.5, ORANGE)
+        if s == 'ck31': f.text(p[0] - 12, p[1] + 4, t, 12, INK, 'end')
+        else: f.text(p[0], p[1] - 12, t, 12, INK, 'middle')
+    f.key(620, 110, [('dot', BLUE, 'most pairs that can be drawn'), ('dot', RED, 'fewest that are uncolourable'), ('box', '#eda1a1', 'candidates, orders 25 to 27'), ('dot', ORANGE, 'the known systems')], gap=24, size=12)
+    f.lines(620, 224, ['Dashed: the number at which', 'an ordinary drawing becomes', 'rigid.', '', 'Real systems lie far above it:', 'their pairs are not', 'independent.  So counting pairs', 'alone does not exclude them.'], size=12.5); f.save()
+
+def separators():                                                  # round 3
+    f = Fig('separators', 860, 340, 'Why a small system cannot be cut at one or two rays')
+    f.text(24, 34, 'Why a minimal system does not fall apart at one or two rays', 16, bold=True)
+    def blob(x, w, col, ts):
+        f.rect(x, 96, w, 120, col, 40)
+        for i, t in enumerate(ts): f.text(x + w / 2, 140 + 20 * i, t, 12.5 if i else 14, INK, 'middle', bold=not i)
+    f.text(24, 66, 'Cut at one ray v', 13.5, bold=True)
+    blob(24, 170, BLUE2, ['15 rays or more', 'force v = 0']); blob(194, 190, ORANGE2, ['23 rays or more', 'force v = 1'])
+    f.dot((194, 156), 12, '#fff', INK, 1.6); f.text(194, 160.5, 'v', 13, INK, 'middle', italic=True)
+    f.text(204, 250, '15 + 23 − 1 = 37 rays', 15, INK, 'middle', bold=True)
+    f.text(460, 66, 'Cut at two rays u, v', 13.5, bold=True)
+    blob(460, 170, BLUE2, ['8 rays or more', 'not both 1']); blob(630, 200, ORANGE2, ['25 rays or more', 'force u = v = 1'])
+    for y, t in ((124, 'u'), (188, 'v')): f.dot((630, y), 12, '#fff', INK, 1.6); f.text(630, y + 4.5, t, 13, INK, 'middle', italic=True)
+    f.text(645, 250, '8 + 25 − 2 = 31 rays', 15, INK, 'middle', bold=True)
+    f.lines(24, 290, ['Each side alone has colourings; only together do they contradict each other.  A system with at most 30 rays is too small for either', 'cut.  Right: the last case to be closed; it needed the bound 25, computed in the fifth round.'], size=12.5, fill=SOFT); f.save()
+
+def rounds4():                                                     # round 4
+    f = Fig('pairs-needed-later', 860, 380, 'The bound on relations between bases, sharpened')
+    f.text(24, 34, 'Relations that T bases need: what sharper rules add', 16, bold=True)
+    a = Axes(f, 60, 80, 520, 230, (9.5, 14.5), (15, 50)); a.ygrid([20, 30, 40, 50]); a.xticks(range(10, 15)); a.bottom(); a.titles('number of bases T', "E' + S₂ at least")
+    A = {10: 39, 11: 31, 12: 27, 13: 24, 14: 22}; B = {10: 40, 11: 33, 12: 33, 13: 33, 14: 33}
+    for T in A:
+        x = a.X(T); f.line((x, a.Y(A[T])), (x, a.Y(B[T])), stroke=ORANGE2, sw=6)
+        f.dot((x, a.Y(A[T])), 6, BLUE); f.dot((x, a.Y(B[T])), 6, ORANGE)
+        f.text(x + 12, a.Y(A[T]) + 9, A[T], 12.5); f.text(x + 12, a.Y(B[T]) - 4, B[T], 12.5)
+    f.key(610, 104, [('dot', BLUE, 'one threshold (round 3)'), ('dot', ORANGE, 'a threshold per ray (numerical)')], gap=24, size=12)
+    f.lines(610, 180, ['Ten bases have at most 45 pairs', 'to relate, so 40 does not', 'exclude them yet.', '', 'The rule that looks at a whole', 'base gets to 43 of 45 for ten', 'disjoint bases; the last step', 'came in round 6.'], size=12.5); f.save()
+
+def patterns():                                                    # round 5
+    f = Fig('pattern-gain', 860, 360, 'Sign patterns: less search, nearly the same time')
+    f.text(24, 34, 'Sign patterns in the search: much less backtracking, a little less time', 16, bold=True)
+    a = Axes(f, 60, 84, 520, 214, (22.4, 26.6), (0, 3.5)); a.ygrid([0, 1, 2, 3], ['0', '1×', '2×', '3×']); a.xticks(range(23, 27)); a.bottom(); a.titles('order', 'factor saved')
+    for n, b, t in zip(range(23, 27), (1.66, 2.25, 2.84, 3.19), (1.1, 1.25, 1.5, 1.5)):
+        a.col(n - .17, b, 38, BLUE3, label='%.2f' % b); a.col(n + .17, t, 38, ORANGE, label=('%.2f' % t).rstrip('0'))
+    f.line((a.x, a.Y(1)), (a.x + a.w, a.Y(1)), stroke=SOFT, sw=1.5, dash='6 4')
+    f.key(610, 110, [('box', BLUE3, 'fewer backtracks'), ('box', ORANGE, 'less solving time')], gap=24)
+    f.lines(610, 180, ['Dashed: no gain.', '', 'The patterns are small graphs', 'whose signs contradict each', 'other.  Checking for them on', 'every partial solution costs', 'most of what they save.', 'Structures with many bases only.'], size=12.5); f.save()
+
+def tendisjoint():                                                 # round 6
+    f = Fig('greedy-ten', 860, 310, 'The greedy inequality for ten disjoint bases')
+    f.text(24, 34, 'Ten disjoint bases: nearly excluded by the greedy rule alone', 16, bold=True)
+    f.text(24, 54, 'The chance that some base fails, at most.  An uncolourable system needs 1 or more.', 12.5, SOFT)
+    L = [('at most 42', .9935), ('43', .9930), ('44', .9979), ('45 (all)', 1.0030)]
+    X = lambda v: 190 + (v - .990) / .015 * 420
+    for v in (.990, .995, 1.0, 1.005): f.line((X(v), 84), (X(v), 236), stroke=GRID); f.text(X(v), 254, '%.3f' % v, 12, SOFT, 'middle')
+    f.rect(X(1), 84, X(1.005) - X(1), 152, ORANGE2, 0); f.line((X(1), 84), (X(1), 236), stroke=INK, sw=1.8)
+    for i, (t, v) in enumerate(L):
+        y = 104 + 38 * i; f.text(178, y + 4, t, 12.5, INK, 'end'); f.line((X(.990), y), (X(v), y), stroke=BLUE3, sw=2)
+        f.dot((X(v), y), 7, ORANGE if v >= 1 else BLUE); f.text(X(v) + (12 if v >= 1 else -12), y - 8, '%.4f' % v, 12, INK, 'start' if v >= 1 else 'end')
+    f.text(24, 84, 'pairs of bases joined', 12.5, SOFT)
+    f.lines(650, 104, ['Only 45 of 45 survives: ten', 'bases that are all joined', 'pairwise.  Those contain', 'seven such bases, which was', 'shown to be impossible.', '', 'So at least 11 bases.'], size=12.5)
+    f.text(24, 288, 'Constants certified with explicit margins, not in Lean.', 12.5, SOFT); f.save()
+
+def degree3():                                                     # round 7
+    f = Fig('degree-three', 860, 330, 'A base with two rays of degree 3')
+    f.text(24, 34, 'Why no base has two rays of degree 3 (up to 26 rays)', 16, bold=True)
+    def draw(cx, faded, cols):
+        P = dict(v=(cx - 45, 170), a=(cx + 45, 170), b=(cx, 104), w=(cx - 45, 245), y=(cx + 45, 245))
+        f.rect(cx - 125, 222, 250, 62, PALE, 28); T = [P[k] for k in 'vab']
+        if faded: f.poly(T, close=True, stroke=AXIS, sw=1.6, dash='5 4')
+        else: f.poly(T, close=True, fill=BLUE2, stroke=BLUE, sw=2)
+        for s, t in ('vw', 'ay'): f.line(P[s], P[t], stroke=AXIS if faded else AQUA, sw=1.6 if faded else 2.5, dash='5 4' if faded else None)
+        for i in (-1, 1): f.line(P['b'], (cx + 62 * i, 84), stroke=AQUA, sw=2)
+        for k, p in P.items():
+            gone = faded and k in 'va'; f.dot(p, 12, '#fff' if not cols.get(k) else ORANGE, AXIS if gone else INK, 1.4)
+            f.text(p[0], p[1] + 4.5, cols.get(k, k), 13, AXIS if gone else INK, 'middle', italic=k not in cols, bold=k in cols)
+            if k in cols: f.text(p[0] + (-24 if k == 'w' else 24), p[1] + 5, k, 13.5, INK, 'middle', italic=True)
+        f.text(cx, 274, 'the other rays', 12, SOFT, 'middle')
+    draw(150, False, {}); draw(440, True, dict(w=1, y=1, b=0)); f.arrow((284, 180), (308, 180))
+    f.text(150, 308, 'v and a have one neighbour outside', 12.5, SOFT, 'middle'); f.text(440, 308, 'without v and a: every colouring is like this', 12.5, SOFT, 'middle')
+    f.lines(600, 100, ['In a smallest system the rest can be', 'coloured once v and a are removed.', '', 'If w or y were 0, or b were 1, the', 'colouring would extend to v and a.', 'So w and y are always 1.', '', 'Forcing two rays to be 1 takes at', 'least 25 rays; with v and a that is 27.'], size=12.5, dy=18); f.save()
+
+GAD = [('GwCyS_', '8 rays'), ('J?`D@bGT@Y?', '11 rays'), ('J?`@eQcT@S?', '11 rays')]
+def gadgets():                                                     # round 9
+    from itertools import combinations
+    from lowerbound import nice
+    f = Fig('small-gadgets', 860, 350, 'The smallest gadgets')
+    f.text(24, 34, 'The three smallest gadgets: the orange rays are never both 1', 16, bold=True)
+    for i, (s, t) in enumerate(GAD):
+        n, E = g6(s); T, X = split(n, E); S = set(E)
+        ok = lambda c: not any(p in S for p in combinations(c, 2)) and all(set(q) & set(c) for q in T)
+        C = [set(c) for k in range(n + 1) for c in combinations(range(n), k) if ok(c)]
+        bad = [p for p in combinations(range(n), 2) if p not in S and not any(set(p) <= c for c in C)]; assert len(bad) == 1 and C
+        P = nice(n, E, T, X, (50 + 280 * i, 74, 200, 200), seeds=range(1, 60), it=350)
+        draw_graph(f, P, T, X, r=7, sw=2, vcol={v: ORANGE for v in bad[0]})
+        f.text(150 + 280 * i, 306, '%s, %d bases, %d further pairs' % (t, len(T), len(X)), 12.5, SOFT, 'middle')
+    f.text(24, 336, 'Complete up to 11 rays.  The first one or the second one occurs in every candidate of the searches.', 12.5, SOFT); f.save()
+
+def wild():                                                        # round 9
+    f = Fig('wild-rays', 860, 330, 'Wild rays')
+    f.text(24, 34, 'What a "wild" ray is', 16, bold=True)
+    look = (1, .4, .55); a, c = unit((1, -.35, .15)), unit((.6, .75, -.1)); m = unit(cross(a, c)); m = m if dot(m, look) > 0 else tuple(-x for x in m); g = rot(m, a, -.75)
+    for i in (0, 1):
+        s = Sphere(f, 150 + 270 * i, 175, 105, look); s.base()
+        for v in (a, c)[:2 - i]:
+            s.circle(v, pi / 2, stroke=BLUE, sw=2); s.circle(v, pi / 2, back=True, stroke=BLUE3, sw=1, dash='4 4')
+        for v, t in ((a, 'a'), (c, 'b')): q = s.xy(v); f.dot(q, 6.5, INK); f.text(q[0] + 10, q[1] + 14, t, 15, italic=True)
+        w = m if not i else g; q = s.xy(w); f.dot(q, 8, ORANGE2 if not i else ORANGE, INK, 1.4); f.text(q[0] + 13, q[1] - 7, 'x', 15, bold=True, italic=True)
+        f.text(150 + 270 * i, 308, ('orthogonal to two old rays: not wild', 'orthogonal to at most one: wild')[i], 12.5, SOFT, 'middle')
+    f.lines(570, 100, ['Black: rays of Conway-Kochen.', 'Blue: the rays orthogonal to one of them.', '', 'A new ray x that is orthogonal to a and b', 'is their cross product, so there are only', 'finitely many to try (116).', '', 'A wild ray can be anywhere on a circle, or', 'anywhere at all.  A system with at most 30', 'rays has at least four of them.'], size=12.5, dy=18); f.save()
+
+def descent():                                                     # round 10
+    f = Fig('descent', 860, 330, 'What the local search reached')
+    f.text(24, 34, 'Following the error downhill: how close the local search came', 16, bold=True)
+    f.text(24, 54, 'Total error of the best sets (root of the sum of squared inner products).  Zero is a Kochen-Specker system.', 12.5, SOFT)
+    X = lambda v: 130 + v / .055 * 500
+    for v in (0, .01, .02, .03, .04, .05): f.line((X(v), 84), (X(v), 236), stroke=GRID if v else INK, sw=1 if v else 1.8); f.text(X(v), 254, '%g' % v, 12, SOFT, 'middle')
+    f.text(112, 126, '31 rays', 13, INK, 'end', bold=True); f.text(112, 204, '30 rays', 13, INK, 'end', bold=True)
+    f.dot((X(0), 122), 8, ORANGE); f.text(X(0) + 14, 118, 'Conway-Kochen: found again after', 12); f.text(X(0) + 14, 134, 'removing 4 or 10 of its rays', 12)
+    f.dot((X(.034), 122), 7, BLUE); f.text(X(.034), 104, 'from unrelated graphs', 12, INK, 'middle')
+    f.rect(X(.044), 192, X(.050) - X(.044), 16, BLUE3, 8); f.dot((X(.0387), 200), 7, BLUE)
+    f.text(X(.0387), 182, '26', 12, INK, 'middle')
+    f.text(X(.047), 182, '13 to 17', 12, INK, 'middle')
+    f.key(24, 290, [('dot', BLUE, 'best set found'), ('box', BLUE3, 'many other sets; the numbers 26 and 13 to 17: rays shared with Conway-Kochen')], horizontal=True)
+    f.lines(660, 104, ['Started from unrelated', 'graphs the search does not', 'find the system that exists', 'at 31.  So not finding one at', '30 says little.'], size=12.5); f.save()
+
+def oldnew():                                                      # round 11
+    f = Fig('last-structures', 860, 330, 'The last five structures of order 27')
+    f.text(24, 34, 'The last five structures of order 27: hours for each program', 16, bold=True)
+    L = [('0.18571', 1.5, 28), ('0.18574', 3.4, 28.5), ('0.18563', 4.6, 30.5), ('0.18582', 1.0, 30), ('0.18580', 5.6, 32)]
+    k = 13.5
+    for h in (0, 10, 20, 30): f.line((110 + k * h, 60), (110 + k * h, 276), stroke=GRID); f.text(110 + k * h, 294, '%d h' % h, 12, SOFT, 'middle')
+    for i, (t, a, b) in enumerate(L):
+        y = 68 + 42 * i; f.text(98, y + 20, t, 12.5, INK, 'end'); hbar(f, 110, y, k * a, 14, ORANGE); hbar(f, 110, y + 16, k * b, 14, BLUE3)
+        f.text(118 + k * a, y + 12, '%g' % a, 12); f.text(118 + k * b, y + 28, '%g' % b, 12)
+    f.key(610, 96, [('box', ORANGE, 'new solver'), ('box', BLUE3, 'old program')], gap=24)
+    f.lines(610, 166, ['Both programs finished all five.', 'Only 0.18563 and 0.18571 gave', 'candidates (at most three each),', 'all refuted.', '', 'The numbers on the left are', 'the names of the structures in', 'the logs.'], size=12.5); f.save()
+
+def timing28():                                                    # round 12
+    f = Fig('order-28-times', 860, 380, 'Times of the sampled structures of order 28')
+    f.text(24, 34, 'Order 28: one dot per structure that was timed', 16, bold=True)
+    f.text(24, 54, 'All 46 structures with 11 bases, and 80 chosen at random with 12 and with 13 bases.  New solver.', 12.5, SOFT)
+    D = DATA['order28']; a = Axes(f, 90, 84, 740, 216, (.05, 6000), (0, 3), xlog=True)
+    a.xgrid([.1, 1, 10, 60, 600, 3600], ['0.1 s', '1 s', '10 s', '1 min', '10 min', '1 h']); f.text(a.x + a.w / 2, 340, 'CPU time (logarithmic scale)', 12.5, SOFT, 'middle')
+    import random; R = random.Random(2)
+    for i, T in enumerate(('11', '12', '13')):
+        y = 120 + 72 * i; f.text(78, y + 4, '%s bases' % T, 13, INK, 'end', bold=True); done = [t for t, r in D[T] if r]; cut = [t for t, r in D[T] if not r]
+        for t in done: f.dot((a.X(max(t, .05)), y + R.uniform(-22, 22)), 3.6, BLUE, '#fff', .8, op=.8)
+        for t in cut: f.dot((a.X(t) + R.uniform(-9, 9), y + R.uniform(-22, 22)), 3.6, RED, '#fff', .8, op=.8)
+        assert (len(done), len(cut)) == {'11': (17, 29), '12': (58, 22), '13': (77, 3)}[T]
+    f.key(90, 366, [('dot', BLUE, 'finished'), ('dot', RED, 'stopped at the limit: 1 hour with 11 bases, half an hour with 12 and 13')], horizontal=True); f.save()
+
+UNITS = [('antipodal pair', ((1, 1, 1), (-1, -1, -1))), ('bow-tie', ((1, 1, 1), (1, 1, -1))),
+         ('ring', ((1, 1, 1), (1, 1, -1), (1, -1, 1), (1, -1, -1))), ('tetra', ((1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)))]
+def units():                                                       # round 13
+    f = Fig('units', 860, 320, 'Four ways to take pieces of a base together')
+    f.text(24, 34, 'The four units: which of the eight pieces of a base stay together', 16, bold=True)
+    for i, (t, S) in enumerate(UNITS):
+        look = (1, .62, .42)
+        s = Sphere(f, 120 + 207 * i, 158, 88, look); s.base()
+        b = Sphere(f, s.cx, s.cy, s.r, look); b.k = tuple(-x for x in s.k)          # the far side, seen through the sphere
+        whole = lambda p: R2 - max(abs(x) for x in p)
+        part = lambda p: min(whole(p), max(min(x * y for x, y in zip(p, o)) for o in S))
+        b.region(part, step=.6, fill='#fdeee6', stroke='#f8b592', sw=1, dash='3 3')
+        s.region(whole, step=.6, fill='#f1f1f1', stroke=AXIS, sw=1); s.region(part, step=.6, fill=ORANGE3, stroke=ORANGE, sw=1.6)
+        f.text(s.cx, 274, t, 13.5, INK, 'middle', bold=True); f.text(s.cx, 293, ('two opposite pieces', 'two pieces that share a cusp', 'four pieces round one cap', 'four pieces, no shared cusp')[i], 12, SOFT, 'middle')
+    f.save()
+ORANGE3 = '#fbbd9b'
+
+def unitscover():                                                  # round 13
+    f = Fig('units-cover', 860, 390, 'What the units leave uncovered')
+    f.text(24, 34, 'Two pieces that share a cusp already cover about as badly as a base', 16, bold=True)
+    a = Axes(f, 66, 80, 540, 246, (78, 106), (0, 9)); a.ygrid([0, 2, 4, 6, 8], ['0%', '2%', '4%', '6%', '8%']); a.xticks([80, 88, 96, 104]); a.bottom(); a.titles('number of pieces', 'uncovered part of the sphere')
+    a.plot([(80, 8.0), (88, 3.7), (96, 2.8), (104, 0)], BLUE, 2.2, 5)
+    a.plot([(80, 7.4), (88, 3.9), (96, 1.0), (100, .07), (104, .02)], ORANGE, 2.2, 5)
+    a.plot([(80, 1.9), (88, .01), (96, 0), (104, 0)], AQUA, 2.2, 5); a.plot([(80, 2.0), (88, .03), (92, 0)], SOFT, 1.8, 4, dash='5 4')
+    f.key(640, 104, [('line', BLUE, 'whole bases'), ('line', ORANGE, 'bow-ties'), ('line', AQUA, 'antipodal pairs'), ('dash', SOFT, 'single pieces')], gap=24)
+    f.lines(640, 222, ['Keeping opposite pieces', 'together costs nothing.', 'Rings and tetras are left out:', 'the optimiser did not do them', 'justice.', '', 'Numerical, best covers found.'], size=12.5); f.save()
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover]

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>All basis structures with at most nine rays</title>
+<rect width="860" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Step 1 on a small scale: all basis structures with at most nine rays</text>
+<rect x="24.0" y="58.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="34.0" y="77.0" font-size="12" fill="#666666" text-anchor="start">3 rays</text>
+<path d="M85.3 155.6L70.2 124.4L104.8 126.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85.3" cy="155.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="70.2" cy="124.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="104.8" cy="126.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="161.0" y="58.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="171.0" y="77.0" font-size="12" fill="#666666" text-anchor="start">5 rays</text>
+<path d="M190.0 173.4L176.5 140.5L224.5 140.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272.5 139.5L259.0 106.6L224.5 140.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190.0" cy="173.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="176.5" cy="140.5" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="272.5" cy="139.5" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="259.0" cy="106.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="224.5" cy="140.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="298.0" y="58.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="308.0" y="77.0" font-size="12" fill="#666666" text-anchor="start">6 rays</text>
+<path d="M359.3 129.6L344.2 98.4L378.8 100.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.3 181.6L344.2 150.4L378.8 152.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="359.3" cy="129.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="344.2" cy="98.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="378.8" cy="100.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="359.3" cy="181.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="344.2" cy="150.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="378.8" cy="152.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="435.0" y="58.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="445.0" y="77.0" font-size="12" fill="#666666" text-anchor="start">7 rays</text>
+<path d="M488.7 188.0L461.2 175.6L494.2 138.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M542.5 149.2L539.5 119.2L494.2 138.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M478.9 92.0L454.5 109.6L494.2 138.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="488.7" cy="188.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="461.2" cy="175.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="542.5" cy="149.2" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="539.5" cy="119.2" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="478.9" cy="92.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="454.5" cy="109.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="494.2" cy="138.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="572.0" y="58.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="582.0" y="77.0" font-size="12" fill="#666666" text-anchor="start">7 rays</text>
+<path d="M598.0 166.7L587.5 149.6L617.5 143.4Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M683.5 132.9L679.4 113.3L653.3 129.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M629.3 121.0L617.5 143.4L653.3 129.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="598.0" cy="166.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="587.5" cy="149.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="683.5" cy="132.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="679.4" cy="113.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="629.3" cy="121.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="617.5" cy="143.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="653.3" cy="129.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="709.0" y="58.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="719.0" y="77.0" font-size="12" fill="#666666" text-anchor="start">8 rays</text>
+<path d="M770.3 129.6L755.2 98.4L789.8 100.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M749.8 188.0L740.9 166.3L772.5 166.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M804.1 165.7L795.2 144.0L772.5 166.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="770.3" cy="129.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="755.2" cy="98.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="789.8" cy="100.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="749.8" cy="188.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="740.9" cy="166.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="804.1" cy="165.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="795.2" cy="144.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="772.5" cy="166.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="24.0" y="216.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="34.0" y="235.0" font-size="12" fill="#666666" text-anchor="start">9 rays</text>
+<path d="M86.1 270.7L76.1 250.0L98.9 251.7Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86.1 305.3L76.1 284.7L98.9 286.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86.1 340.0L76.1 319.3L98.9 321.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="86.1" cy="270.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="76.1" cy="250.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="98.9" cy="251.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="86.1" cy="305.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="76.1" cy="284.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="98.9" cy="286.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="86.1" cy="340.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="76.1" cy="319.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="98.9" cy="321.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="161.0" y="216.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="171.0" y="235.0" font-size="12" fill="#666666" text-anchor="start">9 rays</text>
+<path d="M176.5 292.8L178.8 280.1L197.2 290.2Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M270.2 315.9L272.5 303.2L251.8 305.8Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212.3 285.1L197.2 290.2L224.5 298.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236.7 310.9L251.8 305.8L224.5 298.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="176.5" cy="292.8" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="178.8" cy="280.1" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="270.2" cy="315.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="272.5" cy="303.2" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="212.3" cy="285.1" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="236.7" cy="310.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="197.2" cy="290.2" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="251.8" cy="305.8" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="224.5" cy="298.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="298.0" y="216.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="308.0" y="235.0" font-size="12" fill="#666666" text-anchor="start">9 rays</text>
+<path d="M325.3 343.3L313.5 328.5L342.8 317.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M402.6 331.4L409.5 313.7L378.1 311.7Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M360.5 252.7L341.8 255.6L355.8 283.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M342.8 317.1L378.1 311.7L355.8 283.9Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="325.3" cy="343.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="313.5" cy="328.5" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="402.6" cy="331.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="409.5" cy="313.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="360.5" cy="252.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="341.8" cy="255.6" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="342.8" cy="317.1" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="378.1" cy="311.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="355.8" cy="283.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="435.0" y="216.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="445.0" y="235.0" font-size="12" fill="#666666" text-anchor="start">9 rays</text>
+<path d="M483.1 346.0L467.0 338.8L486.3 316.8Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530.0 273.3L522.9 257.8L500.3 278.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M489.5 250.0L476.4 260.9L500.3 278.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M502.4 303.4L486.3 316.8L500.3 278.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="483.1" cy="346.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="467.0" cy="338.8" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="530.0" cy="273.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="522.9" cy="257.8" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="489.5" cy="250.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="476.4" cy="260.9" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="502.4" cy="303.4" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="486.3" cy="316.8" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="500.3" cy="278.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="572.0" y="216.0" width="127.0" height="148.0" rx="8" fill="#f4f4f4"/>
+<text x="582.0" y="235.0" font-size="12" fill="#666666" text-anchor="start">9 rays</text>
+<path d="M597.3 327.7L587.5 304.2L635.5 298.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M683.5 291.8L673.7 268.3L635.5 298.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M629.3 250.0L605.8 259.8L635.5 298.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665.2 336.2L641.7 346.0L635.5 298.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="597.3" cy="327.7" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="587.5" cy="304.2" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="683.5" cy="291.8" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="673.7" cy="268.3" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="629.3" cy="250.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="605.8" cy="259.8" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="665.2" cy="336.2" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="641.7" cy="346.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="635.5" cy="298.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<text x="713.0" y="236.0" font-size="12.5" fill="#191919" text-anchor="start">No structure</text>
+<text x="713.0" y="253.0" font-size="12.5" fill="#191919" text-anchor="start">has 4 rays.</text>
+<text x="713.0" y="270.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="713.0" y="287.0" font-size="12.5" fill="#191919" text-anchor="start">10 rays: 4</text>
+<text x="713.0" y="304.0" font-size="12.5" fill="#191919" text-anchor="start">11 rays: 9</text>
+<text x="713.0" y="321.0" font-size="12.5" fill="#191919" text-anchor="start">17 rays: 310</text>
+<text x="713.0" y="338.0" font-size="12.5" fill="#191919" text-anchor="start">27 rays:</text>
+<text x="713.0" y="355.0" font-size="12.5" fill="#191919" text-anchor="start">425,593,323</text>
+<text x="24.0" y="388.0" font-size="12.5" fill="#666666" text-anchor="start">Each triangle is a base.  Two bases share at most one ray, and there is no four-cycle.  Step 2 adds single pairs to these.</text>
+</svg>

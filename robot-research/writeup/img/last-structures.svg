@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The last five structures of order 27</title>
+<rect width="860" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The last five structures of order 27: hours for each program</text>
+<path d="M110.0 60.0L110.0 276.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="110.0" y="294.0" font-size="12" fill="#666666" text-anchor="middle">0 h</text>
+<path d="M245.0 60.0L245.0 276.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="245.0" y="294.0" font-size="12" fill="#666666" text-anchor="middle">10 h</text>
+<path d="M380.0 60.0L380.0 276.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="380.0" y="294.0" font-size="12" fill="#666666" text-anchor="middle">20 h</text>
+<path d="M515.0 60.0L515.0 276.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="515.0" y="294.0" font-size="12" fill="#666666" text-anchor="middle">30 h</text>
+<text x="98.0" y="88.0" font-size="12.5" fill="#191919" text-anchor="end">0.18571</text>
+<path d="M110.0 68.0h16.2q4 0 4 4v6q0 4 -4 4h-16.2Z" fill="#f47230"/>
+<path d="M110.0 84.0h374.0q4 0 4 4v6q0 4 -4 4h-374.0Z" fill="#9dc8f7"/>
+<text x="138.2" y="80.0" font-size="12" fill="#191919" text-anchor="start">1.5</text>
+<text x="496.0" y="96.0" font-size="12" fill="#191919" text-anchor="start">28</text>
+<text x="98.0" y="130.0" font-size="12.5" fill="#191919" text-anchor="end">0.18574</text>
+<path d="M110.0 110.0h41.9q4 0 4 4v6q0 4 -4 4h-41.9Z" fill="#f47230"/>
+<path d="M110.0 126.0h380.8q4 0 4 4v6q0 4 -4 4h-380.8Z" fill="#9dc8f7"/>
+<text x="163.9" y="122.0" font-size="12" fill="#191919" text-anchor="start">3.4</text>
+<text x="502.8" y="138.0" font-size="12" fill="#191919" text-anchor="start">28.5</text>
+<text x="98.0" y="172.0" font-size="12.5" fill="#191919" text-anchor="end">0.18563</text>
+<path d="M110.0 152.0h58.1q4 0 4 4v6q0 4 -4 4h-58.1Z" fill="#f47230"/>
+<path d="M110.0 168.0h407.8q4 0 4 4v6q0 4 -4 4h-407.8Z" fill="#9dc8f7"/>
+<text x="180.1" y="164.0" font-size="12" fill="#191919" text-anchor="start">4.6</text>
+<text x="529.8" y="180.0" font-size="12" fill="#191919" text-anchor="start">30.5</text>
+<text x="98.0" y="214.0" font-size="12.5" fill="#191919" text-anchor="end">0.18582</text>
+<path d="M110.0 194.0h9.5q4 0 4 4v6q0 4 -4 4h-9.5Z" fill="#f47230"/>
+<path d="M110.0 210.0h401.0q4 0 4 4v6q0 4 -4 4h-401.0Z" fill="#9dc8f7"/>
+<text x="131.5" y="206.0" font-size="12" fill="#191919" text-anchor="start">1</text>
+<text x="523.0" y="222.0" font-size="12" fill="#191919" text-anchor="start">30</text>
+<text x="98.0" y="256.0" font-size="12.5" fill="#191919" text-anchor="end">0.18580</text>
+<path d="M110.0 236.0h71.6q4 0 4 4v6q0 4 -4 4h-71.6Z" fill="#f47230"/>
+<path d="M110.0 252.0h428.0q4 0 4 4v6q0 4 -4 4h-428.0Z" fill="#9dc8f7"/>
+<text x="193.6" y="248.0" font-size="12" fill="#191919" text-anchor="start">5.6</text>
+<text x="550.0" y="264.0" font-size="12" fill="#191919" text-anchor="start">32</text>
+<rect x="610.0" y="85.0" width="14.0" height="14.0" rx="3" fill="#f47230"/>
+<text x="632.0" y="96.0" font-size="12.5" fill="#666666" text-anchor="start">new solver</text>
+<rect x="610.0" y="109.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="632.0" y="120.0" font-size="12.5" fill="#666666" text-anchor="start">old program</text>
+<text x="610.0" y="166.0" font-size="12.5" fill="#191919" text-anchor="start">Both programs finished all five.</text>
+<text x="610.0" y="183.0" font-size="12.5" fill="#191919" text-anchor="start">Only 0.18563 and 0.18571 gave</text>
+<text x="610.0" y="200.0" font-size="12.5" fill="#191919" text-anchor="start">candidates (at most three each),</text>
+<text x="610.0" y="217.0" font-size="12.5" fill="#191919" text-anchor="start">all refuted.</text>
+<text x="610.0" y="234.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="610.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="start">The numbers on the left are</text>
+<text x="610.0" y="268.0" font-size="12.5" fill="#191919" text-anchor="start">the names of the structures in</text>
+<text x="610.0" y="285.0" font-size="12.5" fill="#191919" text-anchor="start">the logs.</text>
+</svg>

@@ -34,6 +34,8 @@ Sources and logs in ~/ks-results/agents/nearmiss (NOTES.txt).
    Since the blind run misses the known zero at 31, finding none at 30 is
    weak evidence only.
 
+![Least error reached by the local search: 0 is Conway-Kochen at 31 rays, 0.034 from unrelated graphs, 0.0387 at 30 rays](../writeup/img/descent.svg)
+
  * One cell per piece and Euler's formula (agent fejes, 22 December;
    ~/ks-results/agents/fejes, NOTES.txt; `writeup/cells.md`,
    `experiments/free-pieces/`).  Gives at most 10 bases; nothing proved.

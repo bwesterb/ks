@@ -16,6 +16,8 @@ with 12 and 80 with 13, limit 30 min.
 | 12 | 80 | 58 | 22 | 180 (138 to 234) |
 | 13 | 80 | 77 | 3 | 940 (370 to 1590) |
 
+![CPU time of each timed structure of order 28 with 11, 12 and 13 bases, and which ones hit the limit](../writeup/img/order-28-times.svg)
+
  * A structure that hit the limit counts for the limit only, so these are
    lower bounds; the ranges are 95% bootstrap for the sampling alone.
  * With 13 bases the median is under 2 s; the mean comes from a few

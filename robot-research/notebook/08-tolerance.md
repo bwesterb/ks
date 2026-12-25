@@ -47,6 +47,9 @@ true minimum for all eps below some positive threshold.  Scripts in
    0.0620, 0.0563 for n = 13, 16, 19, 22, 25, 28, 31.  It is the frame
    rotating about (1,1,1): a continuous obstruction that has nothing to
    do with Kochen-Specker systems, and it caps b(eps) at about 1.74/eps.
+
+![Seven rays on a cone and the graph of their nearly orthogonal pairs](../writeup/img/cone-family.svg)
+
  * Consequence: b(eps) <= 26 for eps >= 0.0657 (a candidate of order 26)
    and <= 28 for eps >= 0.0620, so a bound of 27 or 28 by tolerance
    needs eps < 0.066, and 29 needs eps < 0.062.  The finite version (map
@@ -79,6 +82,9 @@ true minimum for all eps below some positive threshold.  Scripts in
    stable over 150 starts; graph 57 of `data/symmetric/open_all.g6`,
    refuted by Singular), the next 0.0225, the median 0.135.  So the last
    steps of the staircase lie below 0.01.
+
+![Tolerance needed for an uncolourable set of n rays: the cone family and the best candidates of the search](../writeup/img/tolerance-staircase.svg)
+
  * Twelve rays: all 11,321 edge-critical uncolourable K4-free graphs on
    12 vertices (geng, 256 parts) have eps(G) >= 0.1604 (12 starts each;
    11 reach that value).  So, numerically, b(eps) = 10 for

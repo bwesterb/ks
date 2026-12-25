@@ -32,3 +32,5 @@ Order 27 finished on 23 December at 15:37 (state in writeup/README.md).
 The new solver against the old on the last structures: 0.18571 1.5 h
 against 28 h, 0.18574 3.4 against 28.5, 0.18563 4.6 against 30.5; 0.18582
 1.0 and 0.18580 5.6, the old program unfinished after 24 and 27 hours.
+
+![Hours for the last five structures of order 27: 1 to 5.6 with the new solver, 28 to 32 with the old program](../writeup/img/last-structures.svg)

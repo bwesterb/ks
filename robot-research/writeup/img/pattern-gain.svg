@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Sign patterns: less search, nearly the same time</title>
+<rect width="860" height="360" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Sign patterns in the search: much less backtracking, a little less time</text>
+<path d="M60.0 298.0L580.0 298.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="302.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<path d="M60.0 236.9L580.0 236.9" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="240.9" font-size="12" fill="#666666" text-anchor="end">1×</text>
+<path d="M60.0 175.7L580.0 175.7" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="179.7" font-size="12" fill="#666666" text-anchor="end">2×</text>
+<path d="M60.0 114.6L580.0 114.6" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="118.6" font-size="12" fill="#666666" text-anchor="end">3×</text>
+<text x="134.3" y="316.0" font-size="12" fill="#666666" text-anchor="middle">23</text>
+<text x="258.1" y="316.0" font-size="12" fill="#666666" text-anchor="middle">24</text>
+<text x="381.9" y="316.0" font-size="12" fill="#666666" text-anchor="middle">25</text>
+<text x="505.7" y="316.0" font-size="12" fill="#666666" text-anchor="middle">26</text>
+<path d="M60.0 298.0L580.0 298.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320.0" y="336.0" font-size="12.5" fill="#666666" text-anchor="middle">order</text>
+<text x="52.0" y="70.0" font-size="12.5" fill="#666666" text-anchor="start">factor saved</text>
+<path d="M94.2 298.0V200.5Q94.2 196.5 98.2 196.5H128.2Q132.2 196.5 132.2 200.5V298.0Z" fill="#9dc8f7"/>
+<text x="113.2" y="190.5" font-size="12" fill="#191919" text-anchor="middle">1.66</text>
+<path d="M136.3 298.0V234.7Q136.3 230.7 140.3 230.7H170.3Q174.3 230.7 174.3 234.7V298.0Z" fill="#f47230"/>
+<text x="155.3" y="224.7" font-size="12" fill="#191919" text-anchor="middle">1.1</text>
+<path d="M218.0 298.0V164.4Q218.0 160.4 222.0 160.4H252.0Q256.0 160.4 256.0 164.4V298.0Z" fill="#9dc8f7"/>
+<text x="237.0" y="154.4" font-size="12" fill="#191919" text-anchor="middle">2.25</text>
+<path d="M260.1 298.0V225.6Q260.1 221.6 264.1 221.6H294.1Q298.1 221.6 298.1 225.6V298.0Z" fill="#f47230"/>
+<text x="279.1" y="215.6" font-size="12" fill="#191919" text-anchor="middle">1.25</text>
+<path d="M341.9 298.0V128.4Q341.9 124.4 345.9 124.4H375.9Q379.9 124.4 379.9 128.4V298.0Z" fill="#9dc8f7"/>
+<text x="360.9" y="118.4" font-size="12" fill="#191919" text-anchor="middle">2.84</text>
+<path d="M384.0 298.0V210.3Q384.0 206.3 388.0 206.3H418.0Q422.0 206.3 422.0 210.3V298.0Z" fill="#f47230"/>
+<text x="403.0" y="200.3" font-size="12" fill="#191919" text-anchor="middle">1.5</text>
+<path d="M465.7 298.0V107.0Q465.7 103.0 469.7 103.0H499.7Q503.7 103.0 503.7 107.0V298.0Z" fill="#9dc8f7"/>
+<text x="484.7" y="97.0" font-size="12" fill="#191919" text-anchor="middle">3.19</text>
+<path d="M507.8 298.0V210.3Q507.8 206.3 511.8 206.3H541.8Q545.8 206.3 545.8 210.3V298.0Z" fill="#f47230"/>
+<text x="526.8" y="200.3" font-size="12" fill="#191919" text-anchor="middle">1.5</text>
+<path d="M60.0 236.9L580.0 236.9" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="610.0" y="99.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="632.0" y="110.0" font-size="12.5" fill="#666666" text-anchor="start">fewer backtracks</text>
+<rect x="610.0" y="123.0" width="14.0" height="14.0" rx="3" fill="#f47230"/>
+<text x="632.0" y="134.0" font-size="12.5" fill="#666666" text-anchor="start">less solving time</text>
+<text x="610.0" y="180.0" font-size="12.5" fill="#191919" text-anchor="start">Dashed: no gain.</text>
+<text x="610.0" y="197.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="610.0" y="214.0" font-size="12.5" fill="#191919" text-anchor="start">The patterns are small graphs</text>
+<text x="610.0" y="231.0" font-size="12.5" fill="#191919" text-anchor="start">whose signs contradict each</text>
+<text x="610.0" y="248.0" font-size="12.5" fill="#191919" text-anchor="start">other.  Checking for them on</text>
+<text x="610.0" y="265.0" font-size="12.5" fill="#191919" text-anchor="start">every partial solution costs</text>
+<text x="610.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start">most of what they save.</text>
+<text x="610.0" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">Structures with many bases only.</text>
+</svg>

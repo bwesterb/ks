@@ -7,6 +7,8 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
 
 Two agents, both finished; not reviewed.
 
+![A ray orthogonal to two old rays is their cross product; a wild ray is orthogonal to at most one](../writeup/img/wild-rays.svg)
+
  * Local minimality (agent swap, ~/ks-results/agents/swap, NOTES.txt;
    sources in `experiments/local-minimality/`).  C = Conway-Kochen 31,
    U = C with all cross products of two of its rays (147 rays).  A ray
@@ -47,3 +49,5 @@ Two agents, both finished; not reviewed.
        were not tried.  The case without the gadget takes 4 to 7% of the
        plain time, but nearly all completions contain the gadget, so the
        other case is as hard as before.
+
+![The gadget on 8 rays and the two on 11 rays, with the two rays that cannot both be 1](../writeup/img/small-gadgets.svg)

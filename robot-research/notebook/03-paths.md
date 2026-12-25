@@ -12,6 +12,8 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
  * Path 7: 3-connectivity holds up to 30 vertices, and two non-adjacent
    vertices of fixed colour 1 need at least 25 ([round 5](05-more-left-field.md)).
 
+![Cutting a minimal system at one ray needs 37 rays, cutting it at two rays needs 31](../writeup/img/separators.svg)
+
 Raw work in `~/ks-results/agents/p1` to `p7` and `signs`.
 
  * Path 1, parity labels: dropped.  The fraction of structures with a

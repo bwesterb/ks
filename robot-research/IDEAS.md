@@ -10,6 +10,8 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
+![All 44 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+
 Still open
 ----------
 
@@ -111,6 +113,8 @@ Looking for a smaller system
 The notebook
 ------------
 
+![The thirteen rounds from 18 to 23 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
+
 | round | date (December 2026) | subject |
 |-------|------|---------|
 | [R1][r1] | 18 | first ideas, census of the search, symmetric search, types, embeddability |
@@ -127,7 +131,9 @@ The notebook
 | [R12][r12] | 23 | order 28: timing the sparse structures |
 | [R13][r13] | 22 to 23 | units between a piece and a base |
 
-New work: add a file for the round and a line in the tables above.
+New work: add a file for the round and a line in the tables above, and
+the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
+which draw the two figures on this page.
 
 [r1]: notebook/01-ideas-and-census.md
 [r2]: notebook/02-left-field.md

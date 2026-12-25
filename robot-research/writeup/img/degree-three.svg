@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A base with two rays of degree 3</title>
+<rect width="860" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Why no base has two rays of degree 3 (up to 26 rays)</text>
+<rect x="25.0" y="222.0" width="250.0" height="62.0" rx="28" fill="#f4f4f4"/>
+<path d="M105.0 170.0L195.0 170.0L150.0 104.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105.0 170.0L105.0 245.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M195.0 170.0L195.0 245.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 104.0L88.0 84.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 104.0L212.0 84.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.0" cy="170.0" r="12" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="105.0" y="174.5" font-size="13" fill="#191919" text-anchor="middle" font-style="italic">v</text>
+<circle cx="195.0" cy="170.0" r="12" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="195.0" y="174.5" font-size="13" fill="#191919" text-anchor="middle" font-style="italic">a</text>
+<circle cx="150.0" cy="104.0" r="12" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="150.0" y="108.5" font-size="13" fill="#191919" text-anchor="middle" font-style="italic">b</text>
+<circle cx="105.0" cy="245.0" r="12" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="105.0" y="249.5" font-size="13" fill="#191919" text-anchor="middle" font-style="italic">w</text>
+<circle cx="195.0" cy="245.0" r="12" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="195.0" y="249.5" font-size="13" fill="#191919" text-anchor="middle" font-style="italic">y</text>
+<text x="150.0" y="274.0" font-size="12" fill="#666666" text-anchor="middle">the other rays</text>
+<rect x="315.0" y="222.0" width="250.0" height="62.0" rx="28" fill="#f4f4f4"/>
+<path d="M395.0 170.0L485.0 170.0L440.0 104.0Z" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M395.0 170.0L395.0 245.0" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M485.0 170.0L485.0 245.0" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M440.0 104.0L378.0 84.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440.0 104.0L502.0 84.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="395.0" cy="170.0" r="12" fill="#fff" stroke="#c2c2c2" stroke-width="1.4"/>
+<text x="395.0" y="174.5" font-size="13" fill="#c2c2c2" text-anchor="middle" font-style="italic">v</text>
+<circle cx="485.0" cy="170.0" r="12" fill="#fff" stroke="#c2c2c2" stroke-width="1.4"/>
+<text x="485.0" y="174.5" font-size="13" fill="#c2c2c2" text-anchor="middle" font-style="italic">a</text>
+<circle cx="440.0" cy="104.0" r="12" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="440.0" y="108.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<text x="464.0" y="109.0" font-size="13.5" fill="#191919" text-anchor="middle" font-style="italic">b</text>
+<circle cx="395.0" cy="245.0" r="12" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="395.0" y="249.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="371.0" y="250.0" font-size="13.5" fill="#191919" text-anchor="middle" font-style="italic">w</text>
+<circle cx="485.0" cy="245.0" r="12" fill="#f47230" stroke="#191919" stroke-width="1.4"/>
+<text x="485.0" y="249.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="509.0" y="250.0" font-size="13.5" fill="#191919" text-anchor="middle" font-style="italic">y</text>
+<text x="440.0" y="274.0" font-size="12" fill="#666666" text-anchor="middle">the other rays</text>
+<path d="M284.0 180.0L308.0 180.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M301.7 177.0L308.0 180.0L301.7 183.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150.0" y="308.0" font-size="12.5" fill="#666666" text-anchor="middle">v and a have one neighbour outside</text>
+<text x="440.0" y="308.0" font-size="12.5" fill="#666666" text-anchor="middle">without v and a: every colouring is like this</text>
+<text x="600.0" y="100.0" font-size="12.5" fill="#191919" text-anchor="start">In a smallest system the rest can be</text>
+<text x="600.0" y="118.0" font-size="12.5" fill="#191919" text-anchor="start">coloured once v and a are removed.</text>
+<text x="600.0" y="136.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="600.0" y="154.0" font-size="12.5" fill="#191919" text-anchor="start">If w or y were 0, or b were 1, the</text>
+<text x="600.0" y="172.0" font-size="12.5" fill="#191919" text-anchor="start">colouring would extend to v and a.</text>
+<text x="600.0" y="190.0" font-size="12.5" fill="#191919" text-anchor="start">So w and y are always 1.</text>
+<text x="600.0" y="208.0" font-size="12.5" fill="#191919" text-anchor="start"></text>
+<text x="600.0" y="226.0" font-size="12.5" fill="#191919" text-anchor="start">Forcing two rays to be 1 takes at</text>
+<text x="600.0" y="244.0" font-size="12.5" fill="#191919" text-anchor="start">least 25 rays; with v and a that is 27.</text>
+</svg>

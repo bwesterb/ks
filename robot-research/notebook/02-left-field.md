@@ -26,6 +26,8 @@ Six threads, one subagent each; raw work in `~/ks-results/agents/t1` to
 | 20 | Extremal sandwich (edges) | fails; a linear program for embeddability |
 | 21 | That linear program inside the search | no early pruning; exact certificates for all candidates of orders 25 and 26 |
 
+![Number of orthogonal pairs against number of rays: densest drawable graphs, sparsest uncolourable ones, candidates and the two known systems](../writeup/img/edge-sandwich.svg)
+
  * 15.  Write a primitive integer ray by its number of odd coordinates.
    All integer rays except those with three odd coordinates are coloured
    by: one odd coordinate, colour 1 iff it is the first; two odd

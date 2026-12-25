@@ -6,6 +6,8 @@ are against `../search/ks.cpp`.  Written by subagents unless noted.
 Several scripts expect files that are not in the repository and will not
 run elsewhere as they are.
 
+![The experiments arranged by the step of the search they belong to](../writeup/img/experiments-map.svg)
+
 | what | contents | notes |
 |------|----------|-------|
 | `bulk-solver/` | the new solver, 4 to 6 times faster (`kbH.cpp`, `mini.h`, `trie.h`); needs AVX-512; reviewed by a second agent | [cost](../writeup/cost.md), [round 7](../notebook/07-reassessment.md), [round 11](../notebook/11-solver-review.md) |

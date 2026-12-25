@@ -13,10 +13,14 @@ induced by a power of g, preserving orthogonality, whose non-fixed orbits
 all have size p, with F fixed points where |S'| = F mod p, F <= 1 for odd
 p and 3F <= |S'| + 2 for p = 2.
 
+![Orbits and fixed rays of a rotation by 120 degrees and of a half-turn](../writeup/img/symmetries.svg)
+
 So the classes (n, p, F) of the symmetric search are complete; since S'
 may be smaller than S, excluding symmetric systems with n rays needs all
 orders up to n.  No `sorry`, no added axiom, no `native_decide`
 (`Axioms.lean` prints the axioms).  Not covered: that `kssym.cpp`
 enumerates those classes correctly.
+
+![The possible numbers of fixed rays for each prime p and 25 to 31 rays](../writeup/img/symmetry-classes.svg)
 
 Build: Lean `v4.34.0`, Mathlib `v4.34.0`; `lake exe cache get && lake build`.

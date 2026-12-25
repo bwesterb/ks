@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 603" width="860" height="603" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Every idea by subject and outcome</title>
+<rect width="860" height="603" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">All 44 ideas at a glance</text>
+<text x="154.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">worked: used or a result</text>
+<text x="334.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">some gain, or partial</text>
+<text x="514.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">no use for the bound</text>
+<rect x="154.0" y="88.0" width="119.6" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="213.8" y="103.0" font-size="11.5" fill="#191919" text-anchor="middle">dedicated solver</text>
+<rect x="154.0" y="115.0" width="146.0" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="227.0" y="130.0" font-size="11.5" fill="#191919" text-anchor="middle">ten-bases constraint</text>
+<rect x="334.0" y="88.0" width="172.4" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="420.2" y="103.0" font-size="11.5" fill="#191919" text-anchor="middle">rays in many bases first</text>
+<rect x="334.0" y="115.0" width="119.6" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="393.8" y="130.0" font-size="11.5" fill="#191919" text-anchor="middle">cube-and-conquer</text>
+<rect x="334.0" y="142.0" width="119.6" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="393.8" y="157.0" font-size="11.5" fill="#191919" text-anchor="middle">prune by library</text>
+<rect x="334.0" y="169.0" width="99.8" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="383.9" y="184.0" font-size="11.5" fill="#191919" text-anchor="middle">sign patterns</text>
+<rect x="514.0" y="88.0" width="152.6" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="590.3" y="103.0" font-size="11.5" fill="#191919" text-anchor="middle">small graphs up front</text>
+<rect x="672.6" y="88.0" width="80.0" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="712.6" y="103.0" font-size="11.5" fill="#191919" text-anchor="middle">cores only</text>
+<rect x="514.0" y="115.0" width="113.0" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="570.5" y="130.0" font-size="11.5" fill="#191919" text-anchor="middle">vertex-critical</text>
+<rect x="633.0" y="115.0" width="99.8" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="682.9" y="130.0" font-size="11.5" fill="#191919" text-anchor="middle">pendant edges</text>
+<rect x="738.8" y="115.0" width="86.6" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="782.1" y="130.0" font-size="11.5" fill="#191919" text-anchor="middle">lines first</text>
+<rect x="514.0" y="142.0" width="99.8" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="563.9" y="157.0" font-size="11.5" fill="#191919" text-anchor="middle">parity labels</text>
+<rect x="619.8" y="142.0" width="126.2" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="682.9" y="157.0" font-size="11.5" fill="#191919" text-anchor="middle">greedy constraint</text>
+<rect x="514.0" y="169.0" width="93.2" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="560.6" y="184.0" font-size="11.5" fill="#191919" text-anchor="middle">base by base</text>
+<rect x="613.2" y="169.0" width="99.8" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="663.1" y="184.0" font-size="11.5" fill="#191919" text-anchor="middle">more symmetry</text>
+<rect x="719.0" y="169.0" width="99.8" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="768.9" y="184.0" font-size="11.5" fill="#191919" text-anchor="middle">degree-3 rule</text>
+<rect x="514.0" y="196.0" width="113.0" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="570.5" y="211.0" font-size="11.5" fill="#191919" text-anchor="middle">split on gadget</text>
+<rect x="633.0" y="196.0" width="66.8" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="666.4" y="211.0" font-size="11.5" fill="#191919" text-anchor="middle">counting</text>
+<text x="24.0" y="104.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">Making the</text>
+<text x="24.0" y="121.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">search faster</text>
+<path d="M24.0 230.0L836.0 230.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="154.0" y="238.0" width="139.4" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="223.7" y="253.0" font-size="11.5" fill="#191919" text-anchor="middle">threshold: 10 bases</text>
+<rect x="154.0" y="265.0" width="119.6" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="213.8" y="280.0" font-size="11.5" fill="#191919" text-anchor="middle">greedy: 11 bases</text>
+<rect x="334.0" y="238.0" width="99.8" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="383.9" y="253.0" font-size="11.5" fill="#191919" text-anchor="middle">covering: 13?</text>
+<rect x="334.0" y="265.0" width="66.8" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="367.4" y="280.0" font-size="11.5" fill="#191919" text-anchor="middle">bow-ties</text>
+<rect x="514.0" y="238.0" width="113.0" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="570.5" y="253.0" font-size="11.5" fill="#191919" text-anchor="middle">best pure rules</text>
+<rect x="633.0" y="238.0" width="113.0" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="689.5" y="253.0" font-size="11.5" fill="#191919" text-anchor="middle">cells and Euler</text>
+<text x="24.0" y="254.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">Number of bases</text>
+<path d="M24.0 299.0L836.0 299.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="154.0" y="307.0" width="146.0" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="227.0" y="322.0" font-size="11.5" fill="#191919" text-anchor="middle">z3, Singular, msolve</text>
+<rect x="154.0" y="334.0" width="113.0" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="210.5" y="349.0" font-size="11.5" fill="#191919" text-anchor="middle">squared cosines</text>
+<rect x="273.0" y="334.0" width="47.0" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="296.5" y="349.0" font-size="11.5" fill="#191919" text-anchor="middle">signs</text>
+<text x="24.0" y="323.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">Embeddability</text>
+<path d="M24.0 368.0L836.0 368.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="154.0" y="376.0" width="86.6" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="197.3" y="391.0" font-size="11.5" fill="#191919" text-anchor="middle">no symmetry</text>
+<rect x="154.0" y="403.0" width="113.0" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="210.5" y="418.0" font-size="11.5" fill="#191919" text-anchor="middle">over Q: 25 rays</text>
+<rect x="154.0" y="430.0" width="86.6" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="197.3" y="445.0" font-size="11.5" fill="#191919" text-anchor="middle">3-connected</text>
+<rect x="334.0" y="376.0" width="47.0" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="357.5" y="391.0" font-size="11.5" fill="#191919" text-anchor="middle">Q(√2)</text>
+<rect x="387.0" y="376.0" width="80.0" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="427.0" y="391.0" font-size="11.5" fill="#191919" text-anchor="middle">odd primes</text>
+<rect x="514.0" y="376.0" width="106.4" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="567.2" y="391.0" font-size="11.5" fill="#191919" text-anchor="middle">list of fields</text>
+<text x="24.0" y="392.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">Restricted</text>
+<text x="24.0" y="409.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">theorems</text>
+<path d="M24.0 464.0L836.0 464.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="334.0" y="472.0" width="93.2" height="22.0" rx="5" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="380.6" y="487.0" font-size="11.5" fill="#191919" text-anchor="middle">degeneration</text>
+<rect x="514.0" y="472.0" width="66.8" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="547.4" y="487.0" font-size="11.5" fill="#191919" text-anchor="middle">topology</text>
+<rect x="586.8" y="472.0" width="99.8" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="636.7" y="487.0" font-size="11.5" fill="#191919" text-anchor="middle">finite fields</text>
+<rect x="692.6" y="472.0" width="93.2" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="739.2" y="487.0" font-size="11.5" fill="#191919" text-anchor="middle">short proofs</text>
+<rect x="514.0" y="499.0" width="146.0" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="587.0" y="514.0" font-size="11.5" fill="#191919" text-anchor="middle">fractional colouring</text>
+<rect x="666.0" y="499.0" width="86.6" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="709.3" y="514.0" font-size="11.5" fill="#191919" text-anchor="middle">edge counts</text>
+<rect x="758.6" y="499.0" width="73.4" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="795.3" y="514.0" font-size="11.5" fill="#191919" text-anchor="middle">tolerance</text>
+<text x="24.0" y="488.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">Without</text>
+<text x="24.0" y="505.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">enumeration</text>
+<path d="M24.0 533.0L836.0 533.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="154.0" y="541.0" width="132.8" height="22.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
+<text x="220.4" y="556.0" font-size="11.5" fill="#191919" text-anchor="middle">7 rays outside C-K</text>
+<rect x="514.0" y="541.0" width="93.2" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="560.6" y="556.0" font-size="11.5" fill="#191919" text-anchor="middle">other fields</text>
+<rect x="613.2" y="541.0" width="106.4" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="666.4" y="556.0" font-size="11.5" fill="#191919" text-anchor="middle">cross products</text>
+<rect x="725.6" y="541.0" width="86.6" height="22.0" rx="5" fill="#f0f0f0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="768.9" y="556.0" font-size="11.5" fill="#191919" text-anchor="middle">near misses</text>
+<text x="24.0" y="557.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">Looking for a</text>
+<text x="24.0" y="574.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">smaller system</text>
+<path d="M24.0 599.0L836.0 599.0" fill="none" stroke="#fff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

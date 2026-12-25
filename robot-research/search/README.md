@@ -26,6 +26,10 @@ union of the triangles (*bases*) of G and X are the remaining edges.
     and can reduce an unembeddable graph to a small unembeddable subgraph
     to extend the library.
 
+![All eleven basis structures with at most nine rays](../writeup/img/small-structures.svg)
+
+![A basis structure of order 25 and the four pairs that make it uncolourable](../writeup/img/structure-to-candidate.svg)
+
 Building and running
 --------------------
 

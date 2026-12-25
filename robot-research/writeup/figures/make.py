@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Draw the figures of the write-up: python3 make.py [name ...]  ->  ../img/*.svg"""
+"""Draw the figures of the write-up, the notebook and the README files: python3 make.py [name ...]  ->  ../img/*.svg"""
 import importlib, sys, time
-PAGES = ['setting', 'lowerbound', 'bases', 'cells', 'arithmetic', 'constructive', 'cost', 'embeddability', 'limits', 'symmetric']
+PAGES = ['setting', 'lowerbound', 'bases', 'cells', 'arithmetic', 'constructive', 'cost', 'embeddability', 'limits', 'symmetric', 'notebook', 'indexes']
 want = sys.argv[1:]
 for p in PAGES:
     try: m = importlib.import_module(p)

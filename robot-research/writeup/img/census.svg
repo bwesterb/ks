@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Census of the search</title>
+<rect width="860" height="380" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Where the time goes: few structures, much work</text>
+<text x="24.0" y="62.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">The most expensive structure of order 24</text>
+<path d="M62.0 96.0L38.0 138.0L86.0 138.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62.0" cy="96.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="38.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="86.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M144.0 96.0L120.0 138.0L168.0 138.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="144.0" cy="96.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="120.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="168.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M226.0 96.0L202.0 138.0L250.0 138.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="226.0" cy="96.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="202.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="250.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M308.0 96.0L284.0 138.0L332.0 138.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="308.0" cy="96.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="284.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="332.0" cy="138.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M62.0 184.0L38.0 226.0L86.0 226.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62.0" cy="184.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="38.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="86.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M144.0 184.0L120.0 226.0L168.0 226.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="144.0" cy="184.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="120.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="168.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M226.0 184.0L202.0 226.0L250.0 226.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="226.0" cy="184.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="202.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="250.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M308.0 184.0L284.0 226.0L332.0 226.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="308.0" cy="184.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="284.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="332.0" cy="226.0" r="5.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="24.0" y="276.0" font-size="12.5" fill="#666666" text-anchor="start">Eight disjoint triangles: 1 of 1,748,733 structures</text>
+<rect x="24.0" y="292.0" width="330.0" height="20.0" rx="4" fill="#cce3fd"/>
+<rect x="24.0" y="292.0" width="39.6" height="20.0" rx="4" fill="#f47230"/>
+<text x="24.0" y="332.0" font-size="12.5" fill="#191919" text-anchor="start">12% of the CPU time of the whole order</text>
+<path d="M450.0 310.0L830.0 310.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.0" y="314.0" font-size="12" fill="#666666" text-anchor="end">0%</text>
+<path d="M450.0 257.5L830.0 257.5" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.0" y="261.5" font-size="12" fill="#666666" text-anchor="end">20%</text>
+<path d="M450.0 205.0L830.0 205.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.0" y="209.0" font-size="12" fill="#666666" text-anchor="end">40%</text>
+<path d="M450.0 152.5L830.0 152.5" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.0" y="156.5" font-size="12" fill="#666666" text-anchor="end">60%</text>
+<path d="M450.0 100.0L830.0 100.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442.0" y="104.0" font-size="12" fill="#666666" text-anchor="end">80%</text>
+<text x="521.3" y="328.0" font-size="12" fill="#666666" text-anchor="middle">22</text>
+<text x="640.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle">23</text>
+<text x="758.8" y="328.0" font-size="12" fill="#666666" text-anchor="middle">24</text>
+<path d="M450.0 310.0L830.0 310.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640.0" y="348.0" font-size="12.5" fill="#666666" text-anchor="middle">order</text>
+<text x="416.0" y="62.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Structures with a solution the library has to refute</text>
+<path d="M484.1 310.0V294.3Q484.1 290.3 488.1 290.3H514.1Q518.1 290.3 518.1 294.3V310.0Z" fill="#9dc8f7"/>
+<text x="501.1" y="284.3" font-size="12" fill="#191919" text-anchor="middle">7.5%</text>
+<path d="M524.4 310.0V287.8Q524.4 283.8 528.4 283.8H554.4Q558.4 283.8 558.4 287.8V310.0Z" fill="#f47230"/>
+<text x="541.4" y="277.8" font-size="12" fill="#191919" text-anchor="middle">10%</text>
+<path d="M602.8 310.0V256.2Q602.8 252.2 606.8 252.2H632.8Q636.8 252.2 636.8 256.2V310.0Z" fill="#9dc8f7"/>
+<text x="619.8" y="246.2" font-size="12" fill="#191919" text-anchor="middle">22%</text>
+<path d="M643.2 310.0V201.1Q643.2 197.1 647.2 197.1H673.2Q677.2 197.1 677.2 201.1V310.0Z" fill="#f47230"/>
+<text x="660.2" y="191.1" font-size="12" fill="#191919" text-anchor="middle">43%</text>
+<path d="M721.6 310.0V198.5Q721.6 194.5 725.6 194.5H751.6Q755.6 194.5 755.6 198.5V310.0Z" fill="#9dc8f7"/>
+<text x="738.6" y="188.5" font-size="12" fill="#191919" text-anchor="middle">44%</text>
+<path d="M761.9 310.0V140.8Q761.9 136.8 765.9 136.8H791.9Q795.9 136.8 795.9 140.8V310.0Z" fill="#f47230"/>
+<text x="778.9" y="130.8" font-size="12" fill="#191919" text-anchor="middle">66%</text>
+<rect x="466.0" y="101.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="488.0" y="112.0" font-size="12.5" fill="#666666" text-anchor="start">share of the structures</text>
+<rect x="466.0" y="123.0" width="14.0" height="14.0" rx="3" fill="#f47230"/>
+<text x="488.0" y="134.0" font-size="12.5" fill="#666666" text-anchor="start">share of the time</text>
+</svg>

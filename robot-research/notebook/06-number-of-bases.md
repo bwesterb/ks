@@ -30,6 +30,9 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    Side remark: with t = 1/2 the bases must cover the sphere by copies of
    {max x_i <= 1/2}; 13 of the Peres bases do; covering number between 9
    and 13.
+
+![The failure regions of 10, 11, 12 and 13 bases on the sphere; only 13 bases leave nothing uncovered](../writeup/img/covering.svg)
+
  * Covering, not area (~/ks-results/agents/cover2, NOTES.txt).  Nothing
    proved for T = 10..12.  Numerical: at t = 1/2 there are no join
    events, so T copies of K = {max x_i <= 1/2} must cover the projective
@@ -87,6 +90,9 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    case of "at least 11 bases" now has a second route that does not use
    the sharper threshold inequality.  Partition argument is a hand proof
    checked by Monte Carlo only.
+
+![Left side of the greedy inequality for ten disjoint bases: below 1 unless all 45 pairs are joined](../writeup/img/greedy-ten.svg)
+
  * Computer proof of the covering bound (~/ks-results/agents/cover3,
    NOTES.txt): not feasible.  Slack: T copies of the region enlarged by
    eps cover from eps* = 2.5, 1.7, 1.2 degrees for T = 10, 11, 12

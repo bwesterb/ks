@@ -4,6 +4,8 @@ Data
 Graphs are in graph6 format, one per line, unless noted.  Every candidate
 listed here is refuted, so none is a Kochen-Specker system.
 
+![An 8-vertex graph with its graph6 string and its library line, and the sizes of the 1655 graphs in libE.txt](../writeup/img/graph-files.svg)
+
 | file | contents |
 |------|----------|
 | `order25/candidates.g6` | the 31 candidates of order 25 up to isomorphism (37 as printed) |

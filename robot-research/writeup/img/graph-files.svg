@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How to read the data files</title>
+<rect width="860" height="390" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What is in the files</text>
+<text x="24.0" y="66.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">A graph: one line of text</text>
+<path d="M63.5 167.0L63.5 281.0L90.1 224.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.5 167.0L196.5 281.0L169.9 224.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90.1 224.0L169.9 224.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63.5 281.0L130.0 338.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.5 281.0L130.0 338.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63.5 167.0L130.0 110.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.5 167.0L130.0 110.0" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="63.5" cy="167.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="63.5" cy="281.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="90.1" cy="224.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="196.5" cy="167.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="196.5" cy="281.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="169.9" cy="224.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="130.0" cy="338.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="130.0" cy="110.0" r="11" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<text x="63.5" y="171.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">0</text>
+<text x="63.5" y="285.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">1</text>
+<text x="90.1" y="228.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">2</text>
+<text x="196.5" y="171.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">3</text>
+<text x="196.5" y="285.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">4</text>
+<text x="169.9" y="228.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">5</text>
+<text x="130.0" y="342.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">6</text>
+<text x="130.0" y="114.5" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">7</text>
+<text x="240.0" y="120.0" font-size="12.5" fill="#666666" text-anchor="start">graph6 (.g6)</text>
+<text x="240.0" y="144.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">GwCyS_</text>
+<text x="240.0" y="196.0" font-size="12.5" fill="#666666" text-anchor="start">library (.txt)</text>
+<text x="240.0" y="218.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">8 11</text>
+<text x="240.0" y="238.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">0-1 0-2 1-2 3-4</text>
+<text x="240.0" y="258.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">2-5 3-5 4-5 1-6</text>
+<text x="240.0" y="278.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">4-6 0-7 3-7</text>
+<text x="240.0" y="312.0" font-size="12.5" fill="#666666" text-anchor="start">numbers of rays and pairs, the pairs</text>
+<text x="500.0" y="66.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">library/libE.txt: 1655 unembeddable graphs</text>
+<path d="M500.0 318.0L830.0 318.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="492.0" y="322.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<path d="M500.0 255.7L830.0 255.7" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="492.0" y="259.7" font-size="12" fill="#666666" text-anchor="end">100</text>
+<path d="M500.0 193.4L830.0 193.4" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="492.0" y="197.4" font-size="12" fill="#666666" text-anchor="end">200</text>
+<path d="M500.0 131.1L830.0 131.1" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="492.0" y="135.1" font-size="12" fill="#666666" text-anchor="end">300</text>
+<text x="515.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle">13</text>
+<text x="565.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle">15</text>
+<text x="615.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle">17</text>
+<text x="665.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle">19</text>
+<text x="715.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle">21</text>
+<text x="765.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle">23</text>
+<text x="815.0" y="336.0" font-size="12" fill="#666666" text-anchor="middle">25</text>
+<path d="M500.0 318.0L830.0 318.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="665.0" y="356.0" font-size="12.5" fill="#666666" text-anchor="middle">rays in the graph</text>
+<text x="492.0" y="86.0" font-size="12.5" fill="#666666" text-anchor="start">graphs</text>
+<path d="M556.0 318.0V183.1Q556.0 179.1 560.0 179.1H570.0Q574.0 179.1 574.0 183.1V318.0Z" fill="#257de0"/>
+<path d="M581.0 318.0V124.6Q581.0 120.6 585.0 120.6H595.0Q599.0 120.6 599.0 124.6V318.0Z" fill="#257de0"/>
+<path d="M631.0 318.0V180.0Q631.0 176.0 635.0 176.0H645.0Q649.0 176.0 649.0 180.0V318.0Z" fill="#257de0"/>
+<path d="M656.0 318.0V185.6Q656.0 181.6 660.0 181.6H670.0Q674.0 181.6 674.0 185.6V318.0Z" fill="#257de0"/>
+<path d="M681.0 318.0V216.1Q681.0 212.1 685.0 212.1H695.0Q699.0 212.1 699.0 216.1V318.0Z" fill="#257de0"/>
+<path d="M706.0 318.0V259.1Q706.0 255.1 710.0 255.1H720.0Q724.0 255.1 724.0 259.1V318.0Z" fill="#257de0"/>
+<path d="M731.0 318.0V286.5Q731.0 282.5 735.0 282.5H745.0Q749.0 282.5 749.0 286.5V318.0Z" fill="#257de0"/>
+<path d="M606.0 318.0V137.0Q606.0 133.0 610.0 133.0H620.0Q624.0 133.0 624.0 137.0V318.0Z" fill="#257de0"/>
+<path d="M756.0 318.0V310.8Q756.0 306.8 760.0 306.8H770.0Q774.0 306.8 774.0 310.8V318.0Z" fill="#257de0"/>
+<path d="M531.0 318.0V313.3Q531.0 309.3 535.0 309.3H545.0Q549.0 309.3 549.0 313.3V318.0Z" fill="#257de0"/>
+<path d="M781.0 318.0V316.4Q781.0 312.4 785.0 312.4H795.0Q799.0 312.4 799.0 316.4V318.0Z" fill="#257de0"/>
+<path d="M506.0 318.0V318.0Q506.0 317.4 506.6 317.4H523.4Q524.0 317.4 524.0 318.0V318.0Z" fill="#257de0"/>
+<path d="M806.0 318.0V318.0Q806.0 317.4 806.6 317.4H823.4Q824.0 317.4 824.0 318.0V318.0Z" fill="#257de0"/>
+<text x="24.0" y="378.0" font-size="12.5" fill="#666666" text-anchor="start">Points: rays.  Lines: orthogonal pairs.  Blue triangles: bases.</text>
+</svg>

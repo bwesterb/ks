@@ -72,5 +72,11 @@ y = weights([])
 assert n == 19 and len(tri) == 13 and sorted(y) == [1] * 6 + [2] * 7
 out['mod3'] = {'g6': g, 'triangles': tri, 'weights': y}
 
+# order 28: CPU seconds of the timed structures by number of bases, and whether they finished
+o28 = {'11': [], '12': [], '13': []}
+for l in open(os.path.expanduser('~/ks-results/order28/timing/times.txt')):
+    w = l.split(); o28[w[0][:2]].append([round(float(w[3][4:]), 2), int(w[1] == 'rc=0')])
+out['order28'] = {k: sorted(v) for k, v in o28.items()}
+
 json.dump(out, open(HERE + '/data.json', 'w'), separators=(',', ':'))
 print({k: len(v) for k, v in out['eps'].items()}, out['nearmiss']['eps'], os.path.getsize(HERE + '/data.json'))

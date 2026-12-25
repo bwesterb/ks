@@ -11,6 +11,8 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    3-connectivity, the arithmetic bound (b(16) = 24, b(32) = 25 or 26) and
    ten bases on 30 rays, which [round 6](06-number-of-bases.md) then closed.
 
+![The largest bound each kind of argument can give, against 28 from the search and the known 31](../writeup/img/ceilings.svg)
+
  * Topological and cohomological obstructions (~/ks-results/agents/topo):
    clean negative.  Hom/box complexes carry no obstruction (the target
    folds to a point).  The Cech obstruction of Abramsky et al. reduces to
@@ -111,6 +113,8 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    to 17 extra edges).  The 128 mined patterns alone replace the Li-Ganesh
    library as a final filter at order 22.  Joint chirotope encoding
    assessed (about 10^7 clauses at n = 24), not built.
+
+![Sign patterns save a factor 1.7 to 3.2 in backtracks and 1.1 to 1.5 in time at orders 23 to 26](../writeup/img/pattern-gain.svg)
 
  * Towards 11 bases (~/ks-results/agents/ten2): three of the four open
    10-base structures closed; n = 30 (ten disjoint bases) still running.

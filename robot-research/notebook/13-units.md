@@ -20,6 +20,8 @@ Units, each a fixed set of the eight pieces of one base, placed freely:
  * ring: the four pieces round one cap;
  * tetra: four pieces of which no two share a cusp.
 
+![The four units drawn on the sphere: antipodal pair, bow-tie, ring and tetra](../writeup/img/units.svg)
+
 Same optimiser as before (20,000 grid points, then 100,000 for pieces and
 bow-ties and 50,000 for the others, evaluation on 400,000).  Per cent of
 the sphere left uncovered, at equal numbers of pieces:
@@ -33,6 +35,8 @@ the sphere left uncovered, at equal numbers of pieces:
 | tetras | 12.0 | 8.3 | 5.5 | 2.0 | 2.1 |
 | whole bases, these runs | | | 4.4 | | 0.01 |
 | whole bases, round 6 | 8.0 | 3.7 | 2.8 | | 0 (exact) |
+
+![Uncovered part of the sphere against the number of pieces: bow-ties behave like whole bases, antipodal pairs like single pieces](../writeup/img/units-cover.svg)
 
  * Antipodal pairs cover with 96 pieces with a margin of 0.2 to 0.3
    degrees (two runs) and with 104 with 0.5 degrees; the grid spacing is

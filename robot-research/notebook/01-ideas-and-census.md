@@ -48,6 +48,8 @@ Observations
 Results so far
 --------------
 
+![Eight disjoint triangles are one structure of 1.7 million and take 12% of the time of order 24; structures with solutions go from 10% to 66% of the time at orders 22 to 24](../writeup/img/census.svg)
+
 Census (orders 22 to 24):
 
  * Time is not where the count is.  At order 24, 74% of the structures have

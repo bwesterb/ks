@@ -5,6 +5,8 @@ A Lean 4 / Mathlib formalisation of [../writeup/bases.md](../writeup/bases.md), 
 an AI model.  Read `TenBases/Statement.lean` (definitions and statements
 only); everything else is proof.
 
+![The files of the Lean proof and which uses which](../writeup/img/lean-ten-bases.svg)
+
 Proved, with no `sorry`, no added axiom and no `native_decide`
 (`TenBases.lean` pins the axioms to `propext`, `Classical.choice`,
 `Quot.sound`):

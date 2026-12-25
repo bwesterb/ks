@@ -24,6 +24,9 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    forced-colour search at orders 25 to 28 (estimated 40 to 300,000
    CPU-hours).  Other small configurations tested all have realisations
    with at most 33 rays: nothing further to exclude cheaply.
+
+![A base with two rays v and a of degree 3: without them their outside neighbours must both have colour 1](../writeup/img/degree-three.svg)
+
  * Correction: the "precheck" counter of ks.cpp counts structures in which
    some colouring cannot be blocked by any allowed edge, not structures
    killed by the library (that is "libdead").

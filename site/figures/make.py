@@ -11,11 +11,13 @@ sys.path.insert(0, os.path.join(REPO, 'robot-research/writeup/figures'))
 from fig import *
 from bases import AX, peres13
 from lowerbound import cands, nice
+from arithmetic import colour, rays, cone_eps
+from constructive import copies, CATALOGUE
 
 HERE = os.path.dirname(os.path.abspath(__file__))         # fig has its own
 
 VAR = {INK: 'ink', '#fff': 'paper', '#ffffff': 'paper', '#fafafa': 'ball', BLUE: 'blue', BLUE2: 'blue2', BLUE3: 'blue3', ORANGE: 'one', ORANGE2: 'one2',
-       AQUA: 'pair', RED: 'bad', RED2: 'bad2', AXIS: 'axis', GRID: 'grid', SOFT: 'soft', PALE: 'pale', '#fbfbfb': 'face1', '#f3f6fa': 'face2', '#eef1f5': 'face3', '#dfe3e8': 'grid', '#b9bfc6': 'axis'}
+       AQUA: 'pair', RED: 'bad', RED2: 'bad2', AXIS: 'axis', GRID: 'grid', SOFT: 'soft', PALE: 'pale', '#fbfbfb': 'face1', '#f3f6fa': 'face2', '#eef1f5': 'face3', '#dfe3e8': 'grid', '#b9bfc6': 'axis', '#aab1b8': 'axis'}
 class Art(Fig):
     def save(s):
         body = '\n'.join(s.o)
@@ -48,7 +50,7 @@ def puzzle():
     f = Art('cube', 400, 444, 'Conway and Kochen’s 31 directions, marked on a cube'); c = Cube(f, 200, 222, 212); c.draw()
     P = [c.at(v) for v in CK]; assert len({(round(x), round(y)) for x, y in P}) == 31
     f.save()
-    d = {'name': [' '.join('%d' % x for x in v).replace('-', '−') for v in CK], 'at': [[round(x, 1), round(y, 1)] for x, y in P], 'pairs': E31, 'bases': T31}
+    d = {'name': [' '.join('%d' % x for x in v).replace('-', '−') for v in CK], 'at': [[round(x, 1), round(y, 1)] for x, y in P], 'pairs': E31, 'bases': T31, 'odd': [i for i, v in enumerate(CK) if all(round(x) % 2 for x in v)]}
     open(os.path.join(HERE, '../static/js/puzzle-data.js'), 'w').write('// written by site/figures/make.py\nconst KS31 = %s;\n' % json.dumps(d, ensure_ascii=False, separators=(',', ':')))
 
 def rules():
@@ -204,7 +206,77 @@ def gallery25():
         for p in P: f.dot(p, 2, INK, 'none', 0)
     f.save()
 
+def corners():
+    """the odd-even rule on the directions with coordinates up to 3"""
+    R = rays(3); col = {v: colour(v) for v in R}; f = Art('corners', 400, 444, 'Directions with whole coordinates up to 3, coloured by the odd-even rule; those with three odd coordinates have no colour')
+    for a in R:
+        for b in R:
+            assert dot(a, b) or not col[a] == col[b] == 1
+            c = cross(a, b)
+            if a < b and dot(a, b) == 0 and None not in (col[a], col[b]):
+                g = math.gcd(*c); c = [x // g for x in c]; c = tuple(c if next(x for x in c if x) > 0 else [-x for x in c])
+                if colour(c) is not None: assert col[a] + col[b] + colour(c) == 1
+    odd = [v for v in CK if all(round(x) % 2 for x in v)]; assert len(odd) == 4 and all(sorted(map(abs, v)) == [1, 1, 1] for v in odd)
+    c = Cube(f, 200, 222, 212); c.draw(grid=())
+    for v in R:
+        p = c.at(v)
+        if col[v] is None: f.line((p[0] - 4, p[1] - 4), (p[0] + 4, p[1] + 4), stroke=RED, sw=2); f.line((p[0] - 4, p[1] + 4), (p[0] + 4, p[1] - 4), stroke=RED, sw=2)
+        else: f.dot(p, 5.5, ORANGE if col[v] else '#fff', INK, 1.2)
+    f.save()
+
+def altitudes():
+    """three altitudes of a spherical triangle meet: ten directions, and the last right angle comes for free"""
+    f = Art('altitudes', 400, 400, 'A triangle on a sphere whose three altitudes meet in one point'); s = Sphere(f, 200, 200, 188, (1, .75, .7)); s.base()
+    N = [unit((.3, .3, 1)), unit((1, .12, .1)), unit((.2, 1, .25))]; up = lambda v: v if s.z(v) > 0 else tuple(-x for x in v)
+    pole = [cross(N[(i + 1) % 3], N[(i + 2) % 3]) for i in range(3)]; alt = [cross(N[i], pole[i]) for i in range(3)]
+    h = up(unit(cross(alt[0], alt[1]))); assert abs(dot(h, alt[2])) < 1e-12
+    for i in range(3): s.arc(N[i], N[(i + 1) % 3], stroke=BLUE, sw=3)
+    for i in range(3):
+        foot = up(unit(cross(alt[i], pole[i]))); s.arc(N[i], foot, stroke=AQUA, sw=3)
+    for v in N: f.dot(s.xy(v), 9, INK)
+    f.dot(s.xy(h), 11, ORANGE); f.save()
+
+def glueing():
+    """Conway-Kochen as three theorems"""
+    P = copies(CATALOGUE['A'], 31, E31); Q = copies(CATALOGUE['B'], 31, E31); vs = lambda c: {v for e in c for v in e}
+    from itertools import combinations
+    a, b = next((x, y) for x, y in combinations(Q, 2) if len(vs(P[0]) | vs(x) | vs(y)) == 31); done = set(); new = []
+    for i, c in enumerate((P[0], a, b)):
+        f = Art('theorem-%d' % (i + 1), 400, 444, 'The directions of the first %d theorems on the cube' % (i + 1)); q = Cube(f, 200, 222, 212); q.draw(grid=()); X = [q.at(v) for v in CK]
+        for x, y in sorted(c): f.line(X[x], X[y], stroke=AQUA, sw=2.4)
+        for v in range(31): on = v in vs(c); f.dot(X[v], 9 if on or v in done else 4, ORANGE if on and v not in done else INK if on or v in done else '#aab1b8')
+        new.append(len(vs(c) - done)); done |= vs(c); f.save()
+    assert new == [10, 11, 10]
+
+def colourable(n, E):
+    T, _ = split(n, sorted((min(e), max(e)) for e in E)); N = [set() for _ in range(n)]
+    for a, b in E: N[a].add(b); N[b].add(a)
+    def go(on, off):
+        L = [[v for v in t if v not in off] for t in T if not set(t) & on]
+        if not L: return True
+        for v in min(L, key=len):
+            if go(on | {v}, off | N[v]): return True
+            off = off | {v}
+        return False
+    return go(frozenset(), frozenset())
+
+def tolerance():
+    """data for the slider: the smallest uncolourable sets known if a right angle may be off by a little"""
+    out = []
+    def add(V, E):
+        V = [unit(v) for v in V]; tol = max(math.degrees(math.asin(min(1, abs(dot(V[a], V[b]))))) for a, b in E)
+        assert not colourable(len(V), E); out.append({'n': len(V), 'off': round(tol, 2), 'rays': [[round(x, 4) for x in v] for v in V], 'pairs': [list(e) for e in sorted(tuple(sorted(e)) for e in E)]})
+    for n in range(4, 26, 3):                             # a cone; see cone.py in robot-research/experiments/tolerance
+        e, s2 = cone_eps(n); k = n // 3
+        add([(math.sqrt(s2) * math.cos(2*pi*i/n), math.sqrt(s2) * math.sin(2*pi*i/n), math.sqrt(1 - s2)) for i in range(n)], {tuple(sorted((i, (i + d) % n))) for i in range(n) for d in (k, k + 1)})
+    D = json.load(open(os.path.join(HERE, 'near-systems.json')))
+    for n in ('26', '27'): add(D[n]['rays'], g6(D[n]['graph6'])[1])
+    d = DATA['nearmiss']; add(d['rays'], [tuple(e) for e in d['edges']]); add(CK, E31)
+    assert [o['n'] for o in out] == [4, 7, 10, 13, 16, 19, 22, 25, 26, 27, 30, 31] and all(a['off'] > b['off'] for a, b in zip(out, out[1:])) and out[-1]['off'] == 0
+    open(os.path.join(HERE, '../static/js/tolerance-data.js'), 'w').write('// written by site/figures/make.py\nconst NEAR = %s;\n' % json.dumps(out, separators=(',', ':')))
+    print([(o['n'], o['off']) for o in out])
+
 if __name__ == '__main__':
     os.makedirs(os.path.join(HERE, '../static/js'), exist_ok=True)
-    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, unembeddable, tree, triangles_first, cover, above, history, gallery25):
+    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, unembeddable, tree, triangles_first, cover, above, history, gallery25, corners, altitudes, glueing, tolerance):
         if len(sys.argv) < 2 or g.__name__ in sys.argv[1:]: g(); print(g.__name__)

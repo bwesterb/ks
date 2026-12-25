@@ -18,13 +18,17 @@ function decode(name) {
   let k = 0;
   for (let y = 1; y < n; y++) for (let x = 0; x < y; x++, k++)
     if (c[1 + (k / 6 | 0)] >> (5 - k % 6) & 1) { edges.push([x, y]); adj[x].add(y); adj[y].add(x); }
+  return { n, edges, adj, ...split(edges, adj) };
+}
+/* the triangles, and the edges in no triangle */
+function split(edges, adj) {
   const bases = [], rest = [];
   for (const [x, y] of edges) {
     const third = [...adj[x]].filter(z => adj[y].has(z));
     if (!third.length) rest.push([x, y]);
     for (const z of third) if (z > y) bases.push([x, y, z]);
   }
-  return { n, edges, adj, bases, rest };
+  return { bases, rest };
 }
 
 /* places the vertices so that distances in the picture follow distances in the graph;
@@ -89,7 +93,7 @@ function draw(g, { size = 120, labels = false, colour = 'var(--soft)', mark = nu
 }
 
 /* ---- the drawing on the sphere, which can be turned ---- */
-function sphere(g, rays) {
+function sphere(g, rays, labels = true) {
   const R = 170, C = 200, U = rays.map(v => { const l = Math.hypot(...v); return v.map(c => c / l); });
   const svg = el('svg', { viewBox: '0 0 400 400', tabindex: 0, role: 'img', class: 'sphere', 'aria-label': 'The directions as points on a sphere. Turn it with the arrow keys or by dragging.' });
   let a = .55, b = .5;
@@ -102,7 +106,7 @@ function sphere(g, rays) {
     const at = p => `${(C + R * p[0]).toFixed(1)} ${(C - R * p[1]).toFixed(1)}`;
     const arc = ([v, w]) => {
       const s = [];
-      for (let i = 0; i <= 16; i++) { const t = i * Math.PI / 32, c = Math.cos(t), d = Math.sin(t); s.push(at(Q[v].map((q, j) => c * q + d * Q[w][j]))); }
+      for (let i = 0; i <= 16; i++) { const t = i * Math.PI / 32, c = Math.cos(t), d = Math.sin(t); const p = Q[v].map((q, j) => c * q + d * Q[w][j]), l = Math.hypot(...p); s.push(at(p.map(q => q / l))); }
       return 'M' + s.join('L');
     };
     const inBase = g.bases.flatMap(([x, y, z]) => [[x, y], [y, z], [x, z]]), line = { fill: 'none', 'stroke-width': 2 };
@@ -111,8 +115,8 @@ function sphere(g, rays) {
       el('path', { ...line, d: inBase.map(arc).join('') || 'M0 0', stroke: 'var(--blue)' }));
     Q.forEach((p, v) => {
       const [x, y] = at(p).split(' ');
-      svg.append(el('circle', { cx: x, cy: y, r: 11, fill: 'var(--ink)' }),
-        el('text', { x, y: +y + 4, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 650, fill: 'var(--paper)' }, v));
+      svg.append(el('circle', { cx: x, cy: y, r: labels ? 11 : 7, fill: 'var(--ink)' }));
+      if (labels) svg.append(el('text', { x, y: +y + 4, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 650, fill: 'var(--paper)' }, v));
     });
   }
   const turn = (da, db) => { a += da; b = Math.max(-1.5, Math.min(1.5, b + db)); paint(); };

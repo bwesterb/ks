@@ -1,0 +1,178 @@
+<svg viewBox="0 0 400 444" role="img" aria-label="Directions with whole coordinates up to 3, coloured by the odd-even rule; those with three odd coordinates have no colour">
+<path d="M16.4 328.0L200.0 434.0L200.0 222.0L16.4 116.0Z" fill="var(--face2)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M383.6 328.0L200.0 434.0L200.0 222.0L383.6 116.0Z" fill="var(--face3)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0 10.0L16.4 116.0L200.0 222.0L383.6 116.0Z" fill="var(--face1)" stroke="var(--axis)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="116.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="98.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="154.1" cy="89.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="381.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="275.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="169.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="245.9" cy="142.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="133.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="138.8" cy="80.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="328.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="222.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="261.2" cy="151.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="345.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="310.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="239.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="204.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M318.4 147.3L326.4 155.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318.4 155.3L326.4 147.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="322.4" cy="186.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M318.4 218.0L326.4 226.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318.4 226.0L326.4 218.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="322.4" cy="257.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M318.4 288.7L326.4 296.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318.4 296.7L326.4 288.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="322.4" cy="328.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M73.6 76.7L81.6 84.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73.6 84.7L81.6 76.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="291.8" cy="133.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="337.7" cy="142.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="337.7" cy="195.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="337.7" cy="248.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="337.7" cy="301.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="62.3" cy="89.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="98.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M257.2 112.0L265.2 120.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.2 120.0L265.2 112.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="291.8" cy="116.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M12.4 324.0L20.4 332.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12.4 332.0L20.4 324.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="16.4" cy="222.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M12.4 112.0L20.4 120.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12.4 120.0L20.4 112.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108.2" cy="116.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M134.8 112.0L142.8 120.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.8 120.0L142.8 112.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="230.6" cy="98.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="245.9" cy="89.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="381.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="275.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="169.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="154.1" cy="142.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="133.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M196.0 76.7L204.0 84.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.0 84.7L204.0 76.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="63.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M196.0 430.0L204.0 438.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.0 438.0L204.0 430.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="328.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M196.0 218.0L204.0 226.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.0 226.0L204.0 218.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="169.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M196.0 147.3L204.0 155.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.0 155.3L204.0 147.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169.4" cy="63.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="245.9" cy="407.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="245.9" cy="354.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="245.9" cy="301.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="245.9" cy="248.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="245.9" cy="195.5" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="169.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M257.2 394.7L265.2 402.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.2 402.7L265.2 394.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="261.2" cy="363.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M257.2 324.0L265.2 332.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.2 332.0L265.2 324.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="261.2" cy="292.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M257.2 253.3L265.2 261.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.2 261.3L265.2 253.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="261.2" cy="222.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M257.2 182.7L265.2 190.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M257.2 190.7L265.2 182.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="353.0" cy="133.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="353.0" cy="169.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="353.0" cy="204.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="353.0" cy="239.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="353.0" cy="275.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="353.0" cy="310.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="98.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="322.4" cy="116.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="16.4" cy="275.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="16.4" cy="169.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="77.6" cy="116.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="291.8" cy="98.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="62.3" cy="354.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="62.3" cy="301.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="62.3" cy="248.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="62.3" cy="195.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="62.3" cy="142.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="133.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="261.2" cy="80.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="328.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="222.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="138.8" cy="151.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="63.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="154.1" cy="407.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="154.1" cy="354.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="154.1" cy="301.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="154.1" cy="248.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="154.1" cy="195.5" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="169.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="200.0" cy="45.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="200.0" cy="381.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="200.0" cy="275.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="200.0" cy="186.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="416.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="381.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="345.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="310.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="275.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="239.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="230.6" cy="204.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="16.4" cy="292.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M12.4 253.3L20.4 261.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12.4 261.3L20.4 253.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12.4 182.7L20.4 190.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12.4 190.7L20.4 182.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="16.4" cy="151.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="345.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="310.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="275.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="239.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="204.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="169.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="47.0" cy="133.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M73.6 359.3L81.6 367.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73.6 367.3L81.6 359.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77.6" cy="328.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M73.6 288.7L81.6 296.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73.6 296.7L81.6 288.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77.6" cy="257.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M73.6 218.0L81.6 226.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73.6 226.0L81.6 218.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77.6" cy="186.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M73.6 147.3L81.6 155.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73.6 155.3L81.6 147.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108.2" cy="345.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="310.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="239.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="108.2" cy="204.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M134.8 394.7L142.8 402.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.8 402.7L142.8 394.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="138.8" cy="363.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M134.8 324.0L142.8 332.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.8 332.0L142.8 324.0" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="138.8" cy="292.7" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M134.8 253.3L142.8 261.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.8 261.3L142.8 253.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="138.8" cy="222.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M134.8 182.7L142.8 190.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.8 190.7L142.8 182.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169.4" cy="416.3" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="381.0" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="345.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="310.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="275.0" r="5.5" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="239.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="169.4" cy="204.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<circle cx="200.0" cy="398.7" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+<path d="M196.0 359.3L204.0 367.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.0 367.3L204.0 359.3" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.0 288.7L204.0 296.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M196.0 296.7L204.0 288.7" fill="none" stroke="var(--bad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="257.3" r="5.5" fill="var(--one)" stroke="var(--ink)" stroke-width="1.2"/>
+</svg>

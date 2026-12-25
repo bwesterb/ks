@@ -16,7 +16,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
   <div class="puzzle" id="puzzle">
     {{< fig cube >}}
     <p class="says" aria-live="polite">The 31 directions of Conway and Kochen.</p>
-    <div class="keys" hidden><button type="button" class="undo">Undo</button><button type="button" class="again">Start again</button></div>
+    <div class="keys" hidden><button type="button" class="undo">Undo</button><button type="button" class="again">Start again</button><button type="button" class="without">Leave out the corners</button></div>
   </div>
 </div></section>
 
@@ -40,6 +40,19 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     <figure>{{< fig case-01 >}}</figure><figure>{{< fig case-11 >}}</figure><figure>{{< fig case-21 >}}</figure>
   </div>
   <p class="text">The two circled points are the choices; everything else is forced. The two points at the ends of the red line are perpendicular, and both have become orange. <strong>To show that a set works is easy. To show that no smaller set does is the hard part.</strong></p>
+  <div class="two part">
+    <div class="text">
+      <h2>The corners are to blame</h2>
+      <p>Write a direction as three whole numbers without a common factor, such as (1,&nbsp;0,&nbsp;2). As long as at least one of the three is even, a simple rule colours all directions, infinitely many of them:</p>
+      <ul>
+        <li><strong>One odd number:</strong> orange if it is the first.</li>
+        <li><strong>Two odd numbers:</strong> orange if the first is odd, and the product of the two odd ones is …,&nbsp;−7,&nbsp;−3,&nbsp;1,&nbsp;5,&nbsp;9,&nbsp;…</li>
+      </ul>
+      <p>Trouble only starts when all three are odd. Among the 31 directions those are precisely the four corners of the cube. <a href="#puzzle" class="nocorners"><strong>Leave them out and try the puzzle again.</strong></a></p>
+      <p>The 31 are a tight fit: leave out any single one, corner or not, and the rest can be coloured. But this rule works for all those infinitely many directions at once. So a Kochen–Specker system in whole numbers always has a direction with three odd numbers.</p>
+    </div>
+    <figure>{{< fig corners >}}<figcaption>All directions with whole numbers up to 3, coloured by the rule. The red crosses have three odd numbers.</figcaption></figure>
+  </div>
 </section>
 
 <section class="band">
@@ -204,14 +217,49 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     <h2>And from above?</h2>
     <p>Penrose and Peres independently found systems of 33 directions. Conway and Kochen’s has 31. No search for 30 has succeeded, and <a href="#trandafir25">Trandafir and Cabello</a> conjecture that there is nothing to find.</p>
   </div>
-  <div class="panels">
+  <div class="panels of2">
     <figure>{{< fig cube-33 >}}<figcaption><b>33 directions</b> of Peres. The grid lines are at 1/√2.</figcaption></figure>
     <figure>{{< fig cube-31 >}}<figcaption><b>31 directions</b> of Conway and Kochen. The grid lines are at ½.</figcaption></figure>
-    <figure>{{< fig near-miss >}}<figcaption><b>30 directions, almost.</b> Uncolourable, but the right angles are off by up to 0.42°. Exact algebra shows that it cannot be repaired.</figcaption></figure>
+  </div>
+  <div class="two part">
+    <div class="text">
+      <h2>Built from old theorems</h2>
+      <p>With so few directions, so many right angles cannot be a matter of luck. Many of them come for free, from theorems of geometry.</p>
+      <p>The three altitudes of a triangle meet in one point, on a sphere too. As directions: take three, add seven more by asking for right angles, and you get fifteen right angles while asking for only fourteen.</p>
+      <p>This theorem and two copies of a larger one, found by computer, together contain all 31 directions of Conway and Kochen, and 57 of the 71 right angles.</p>
+    </div>
+    <figure>{{< fig altitudes >}}<figcaption>A triangle (blue) with its altitudes (green). The third passes through the crossing of the other two.</figcaption></figure>
+  </div>
+  <div class="panels">
+    <figure>{{< fig theorem-1 >}}<figcaption><b>The altitudes:</b> 10 directions.</figcaption></figure>
+    <figure>{{< fig theorem-2 >}}<figcaption><b>A larger theorem</b> with 14 directions adds 11 new ones (orange).</figcaption></figure>
+    <figure>{{< fig theorem-3 >}}<figcaption><b>The same theorem again</b> adds the last 10.</figcaption></figure>
   </div>
 </section>
 
-<section class="band" id="open">
+<section class="band" id="almost">
+  <div class="text">
+    <h2>Almost perpendicular is easy</h2>
+    <p>Suppose you could not measure angles precisely, and a right angle could be off by a few degrees. Then far fewer directions are enough. Move the slider towards exact, and see how the number grows.</p>
+  </div>
+  <div class="two part" id="tolerance">
+    <div class="stage">{{< fig near-miss >}}</div>
+    <div>
+      <div class="controls" hidden>
+        <div class="gauge"><svg class="angle" viewBox="0 0 110 100" aria-hidden="true"></svg>
+          <p><span class="big off"></span><br>off is allowed for a right angle</p>
+          <p><span class="big count"></span><br>directions are enough</p></div>
+        <label for="exact">How precise?</label>
+        <input type="range" id="exact" min="0" max="11" step="1" value="1">
+        <div class="ends"><span>sloppy</span><span>exact</span></div>
+        <p class="what" aria-live="polite"></p>
+      </div>
+      <p>With 30 directions every right angle can be right to within half a degree. You would not see the difference in a drawing, but it is not a Kochen–Specker system. That is why a computer that only calculates approximately cannot settle the question.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band grey" id="open">
   <div class="two">
     <div class="text">
       <h2>What is left: 28, 29 and 30</h2>
@@ -232,7 +280,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
   </div>
 </section>
 
-<section class="band grey">
+<section class="band">
   <h2>History</h2>
   <div class="scroll"><table>
     <thead><tr><th>year</th><th class="n">size</th><th>by</th></tr></thead>
@@ -251,8 +299,11 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
   </table></div>
   <p class="text" style="margin-top:1.4rem">Other recent work: <a href="#li26">Li, Bright, Trandafir, Cabello and Ganesh</a>; <a href="#kernaghan26">Kernaghan</a>; <a href="#williams25">Williams and Constantin</a>; <a href="#cabello25">Cabello</a>. <a href="#siddique26">Siddique and Mian</a> verified the geometric half of the 2023 bound in Lean.</p>
 </section>
-<section class="band" id="references"><h2>References</h2>
+<section class="band grey" id="references"><h2>References</h2>
 {{< references >}}
 </section>
 <script src="/js/puzzle-data.js"></script>
 <script src="/js/puzzle.js"></script>
+<script src="/js/graph.js"></script>
+<script src="/js/tolerance-data.js"></script>
+<script src="/js/tolerance.js"></script>

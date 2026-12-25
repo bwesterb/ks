@@ -8,8 +8,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The graph {{ .Title }}</title>
-<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../{{ partialCached "asset.html" "css/main.css" "css/main.css" }}">
 <body>
 <noscript>This page needs JavaScript. The data is at <a href="https://github.com/bwesterb/ks/tree/master/graphs">GitHub</a>.</noscript>
 <script type="application/json" id="graph">{{ $d | jsonify | safeJS }}</script>
-<script src="../js/graph.js"></script>
+<script src="../{{ partialCached "asset.html" "js/graph.js" "js/graph.js" }}"></script>

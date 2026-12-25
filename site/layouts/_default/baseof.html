@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ .Title }}{{ else }}{{ .Title }} – {{ .Site.Title }}{{ end }}</title>
   {{ with .Params.description }}<meta name="description" content="{{ . }}">{{ end }}
-  {{ if .Params.reduce_script }}<link rel="stylesheet" href="{{ "css/syntax.css" | relURL }}">{{ end }}
-  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+  {{ if .Params.reduce_script }}<link rel="stylesheet" href="{{ partialCached "asset.html" "css/syntax.css" "css/syntax.css" | relURL }}">{{ end }}
+  <link rel="stylesheet" href="{{ partialCached "asset.html" "css/main.css" "css/main.css" | relURL }}">
 </head>
 <body>
   <nav class="header">

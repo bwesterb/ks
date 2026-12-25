@@ -9,5 +9,5 @@
 {{ end }}
 <noscript><p>The pictures and lists need JavaScript. All data is at <a href="https://github.com/bwesterb/ks/tree/master/graphs">GitHub</a>.</p></noscript>
 </div>
-<script src="{{ "js/graph.js" | relURL }}"></script>
+<script src="{{ partialCached "asset.html" "js/graph.js" "js/graph.js" | relURL }}"></script>
 {{ end }}

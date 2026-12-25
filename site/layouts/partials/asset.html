@@ -1,0 +1,3 @@
+{{- /* The path of a file under static/, with a hash of its content, so that
+browsers don't combine a new page with an old stylesheet or script. */ -}}
+{{- return printf "%s?v=%s" . (readFile (printf "static/%s" .) | sha256 | printf "%.10s") -}}

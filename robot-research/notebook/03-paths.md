@@ -125,3 +125,10 @@ Raw work in `~/ks-results/agents/p1` to `p7` and `signs`.
    with 9 (excluded), the counts add up to 61,790,826.  The patch with
    the constraint is `experiments/bases-constraint.diff`, the certified
    constants `experiments/ten-bases-cert.py`.
+
+*Added 25 December:* path 6: no bound above 9 found in the
+[literature](../writeup/literature.md#number-of-bases).  Path 2: a public
+archive of 13 December uses the same identity with complex phases, and
+its structure count for order 26 is also 61,790,826
+([literature](../writeup/literature.md#lower-bounds-methods)).  Path 5: Trandafir
+and Cabello (arXiv:2501.11640) prove that Conway-Kochen is rigid.

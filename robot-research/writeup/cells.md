@@ -13,6 +13,10 @@ Raw work: `~/ks-results/agents/fejes` (NOTES.txt); programs in
 1. The suggestion
 -----------------
 
+(That two caps of 45 degrees are the best set without orthogonal pairs is
+claimed in a preprint of October 2026:
+[literature](literature.md#sets-without-orthogonal-pairs).)
+
 Colour 1 the rays within 45 degrees of a direction u (threshold t = 1/2
 in [bases.md](bases.md)).  A base fails for u in the sphere minus
 its six caps of radius 45 degrees: eight congruent cusped triangles

@@ -195,3 +195,8 @@ What is left
  * A proof would remove the slowest structures of order 28 (794 with 13
    bases, 103 with 12) and those of the flat candidates.  By itself it
    does not raise the bound.
+
+*Added 25 December:* Li and Ganesh (arXiv:2611.35799, theorem 3) prove
+the conjecture for 20 rays, computer-assisted, through the graph of
+bases; arXiv:2612.27917, B.2, treats most of the case of 24 rays over C.
+The matching rule was not found ([literature](../writeup/literature.md#known-before-us)).

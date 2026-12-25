@@ -6,6 +6,9 @@ last column says where the measurements are: R1 to R13 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 
+What others have published, which of these ideas were known, and published
+ideas not tried here: [literature.md](writeup/literature.md).
+
 Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.

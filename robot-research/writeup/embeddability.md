@@ -14,7 +14,9 @@ non-parallel conditions may be dropped.
 
 Fix a triangle as the coordinate axes, give each further vertex a
 parameter or a cross product of two neighbours, and decide the remaining
-orthogonality equations.
+orthogonality equations.  Used by all earlier searches, with cross
+products in Kirchweger, Peitl and Szeider
+([literature](literature.md#lower-bounds-methods)).
 
 ![Placing the rays of the 8-vertex gadget: one base as axes, two parameters, and cross products](img/building-coordinates.svg)
 
@@ -34,8 +36,12 @@ x^2 + 2.
 
 ![Of the library graphs 978 have complex but no real solutions and 59 have none at all](img/real-or-complex.svg)
 
-2. A linear program in squared cosines (new here)
--------------------------------------------------
+2. A linear program in squared cosines
+--------------------------------------
+
+Bu, Wu and Xu (17 December 2026) use the same quantities with triple
+products; independent of this
+([literature](literature.md#embeddability)).
 
 Unknowns y_uv = <u,v>^2 for unit vectors, for all pairs.
 
@@ -60,8 +66,12 @@ certificate of about 1 kB, checked by a 90-line program
  * It refutes almost no library graph, and it is always feasible when
    the triangles are pairwise disjoint.
 
-3. Signs (new here)
--------------------
+3. Signs
+--------
+
+A public archive of 13 December 2026 has the same identity with complex
+phases, a few days before this; found by us only on 25 December
+([literature](literature.md#embeddability)).
 
 Unknowns: the sign of <u,v> for every pair (0 on edges) and the sign of
 det(u,v,w), for some choice of representative vectors.
@@ -142,4 +152,5 @@ step, not the encoding.
 
 A remark on `graphs/min-unemb-fd3.g6`: 4 of 150 sampled graphs remain
 unembeddable after deleting an edge (z3 and Singular agree), so the list
-is not edge-minimal.
+is not edge-minimal.  Kirchweger, Peitl and Szeider noted this for two
+graphs ([literature](literature.md#known-before-us)).

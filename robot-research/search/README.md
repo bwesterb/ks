@@ -3,7 +3,8 @@ Structure-first search
 
 An independent implementation of the *structure-first* search of Li and
 Ganesh ([arXiv:2611.35799](https://arxiv.org/abs/2611.35799)), who used it to
-show that a Kochen-Specker system has at least 25 vectors.
+show that a Kochen-Specker system has at least 25 vectors.  Other searches:
+[literature](../writeup/literature.md#lower-bounds-methods).
 
 The graph G of a minimal Kochen-Specker system is squarefree, has minimal
 vertex degree three, every vertex is in a triangle, it is not

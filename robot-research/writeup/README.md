@@ -7,8 +7,9 @@ most code outside `../search/` was written by subagents.  Hand proofs are
 marked as such and have not been read by anyone else.
 
 **A Kochen-Specker system has at least 28 rays** (provisional).  The
-published bound is 25; our searches exclude 25, 26 and 27.  The smallest
-known system has 31.
+certified bound is 25; our searches exclude 25, 26 and 27.  Others
+claimed 26 and 27 in December 2026, unreviewed
+([literature.md](literature.md)).  The smallest known system has 31.
 
 ![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 28](img/history.svg)
 
@@ -17,11 +18,12 @@ known system has 31.
 | [lower-bound.md](lower-bound.md) | the searches of orders 25, 26 and 27, their candidates, the audits |
 | [bases.md](bases.md) | at least 10 bases (orthogonal triples), with a Lean proof; at least 11, computer-assisted |
 | [symmetric.md](symmetric.md) | no system with at most 29 rays has a symmetry |
-| [embeddability.md](embeddability.md) | three tests for unembeddability, two of them new here |
+| [embeddability.md](embeddability.md) | three tests for unembeddability; two found here, others had close relatives of them days before or after |
 | [arithmetic.md](arithmetic.md) | colourings over Q and Q(sqrt 2); a rational system has at least 25 rays by arithmetic alone |
 | [limits.md](limits.md) | what arguments that do not enumerate cannot prove |
 | [constructive.md](constructive.md) | searches for a system below 31: none found |
 | [cost.md](cost.md) | CPU time per order, projections for 28 to 30, and what does not make the search faster |
+| [literature.md](literature.md) | what is published, what of ours was known, where we disagree |
 | [cells.md](cells.md) | an attempt at the number of bases by another session; nothing proved |
 
 The figures use the same colours everywhere: blue for bases, aqua for
@@ -43,7 +45,8 @@ exactly one 1 in every orthogonal triple (a *base*).  Its orthogonality
 graph is squarefree, and for a minimal system has minimum degree 3 and
 every vertex in a triangle.  The smallest known system has 31 rays
 (Conway and Kochen).  The published lower bound is 25 (Li and Ganesh,
-arXiv:2611.35799, certified in Lean).
+arXiv:2611.35799, certified in Lean).  Most of these properties are from
+Arends's thesis: [literature](literature.md#lower-bounds-methods).
 
 ![The two rules: a base has exactly one ray of colour 1, and two orthogonal rays are never both 1](img/rules.svg)
 
@@ -85,7 +88,9 @@ Not covered by a page of their own.
 ![The 8-vertex gadget: if its two end vertices are both 1, two orthogonal rays are forced to be 1](img/gadget.svg)
 
  * **Rigidity**: the system of Conway and Kochen has one embedding up to
-   rotation, that of Peres two (conjugate).  The 31 candidates of order
+   rotation (Trandafir and Cabello prove it, also over C:
+   [literature](literature.md#rigidity-and-families)), that of Peres two
+   (conjugate).  The 31 candidates of order
    25 stay unembeddable after deleting any one edge.
  * **Connectivity**: the paper shows with *types* that no two edges
    disconnect a minimal Kochen-Specker graph.  In the same way, one on
@@ -96,6 +101,9 @@ Not covered by a page of their own.
    Relies on `../types/kst.cpp`, unreviewed.  For a smallest system
    there is a proof without computation that no single ray and no two
    edges disconnect it: [round 16](../notebook/16-minimal-systems.md).
+
+   The gadget is that of Kochen and Specker:
+   [literature](literature.md#gadgets).
 
 ![Cutting a system at one ray needs 15 + 23 - 1 = 37 rays, at two rays 8 + 25 - 2 = 31](img/separators.svg)
 

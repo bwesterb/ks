@@ -43,6 +43,9 @@ Graph-only invariants
 Other fields
 ------------
 
+That F_3 has a colouring and F_5 has none is due to Ben-Zvi, Ma and Reyes
+([literature](literature.md#colourings-from-arithmetic)).
+
 Minimum size of a non-colourable set of non-isotropic points of PG(2,q)
 with the form x^2 + y^2 + z^2:
 
@@ -72,7 +75,9 @@ with the form x^2 + y^2 + z^2:
    (`../experiments/graph-B-hermitian.py`).  Bilinearly t and s are
    squares of complex numbers and may be negative.
  * None of the 12,339 squarefree non-colourable graphs on 17 to 21
-   vertices embeds in C^3 with the Hermitian form (Singular).
+   vertices embeds in C^3 with the Hermitian form (Singular).  Li, Bright
+   and Ganesh have this up to 23.  The list misses four graphs on 20
+   vertices: [literature](literature.md#where-the-literature-and-our-notes-disagree).
  * Conway-Kochen 31 embeds in F_p^3 for every prime from 7 to 47; Peres
    33 exactly when 2 is a square.  The 31 candidates of order 25 do not
    embed over C.
@@ -94,7 +99,9 @@ graph G such that every such map of G is injective and has orthogonality
 graph exactly G.  It has real algebraic coordinates.
 
 Rigidity (finitely many such maps up to rotation) does not follow: a
-compact family without degenerations is not excluded.  The three known
+compact family without degenerations is not excluded.  Trandafir and
+Cabello have to assume rigidity as well
+([literature](literature.md#rigidity-and-families)).  The three known
 systems tested are infinitesimally rigid (rank 2n - 3).  As a filter
 rigidity is empty: of 100,530 sampled library-free completions at order
 23, 35 are not generically rigid; none at orders 19 to 22 or among the

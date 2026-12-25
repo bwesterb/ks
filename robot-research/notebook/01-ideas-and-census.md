@@ -161,3 +161,7 @@ Census (orders 22 to 24):
  * Idea 3 measured end to end: 58% of the structures pruned at order 24
    saves 7% of CPU (ratios 1.08, 0.80, 0.93 at orders 22 to 24).
  * The structures with at most 11 bases are a third of all CPU at order 24.
+
+*Added 25 December:* min degree 3 and "every vertex in a triangle" are in
+Arends's thesis, types in the paper; the gadget `GwCyS_` is that of Kochen
+and Specker ([literature](../writeup/literature.md#gadgets)).

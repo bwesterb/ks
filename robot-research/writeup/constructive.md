@@ -13,6 +13,8 @@ Inside fixed sets of rays
 and 33 inside a 289-ray set over Q(sqrt 2).  Nothing up to 30 in several
 small sets over Q(sqrt 3), Q(sqrt 11) and Q(sqrt 13) and in 184
 one-parameter sets ([round 2](../notebook/02-left-field.md), thread 19).
+Kernaghan has the first two for smaller sets, and whole families of
+coordinates ([literature](literature.md#rigidity-and-families)).
 
 Systems as glued incidence theorems
 -----------------------------------

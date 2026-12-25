@@ -52,6 +52,7 @@ figcaption b { color: var(--ink); }
 .step .who { color: var(--soft); font-size: .95rem; margin: .5rem 0 0; }
 .step.prov .num { color: var(--prov); }
 @media (min-width: 800px) { .step { grid-template-columns: 13rem minmax(0, 1fr); } }
+td.n { white-space: nowrap; }
 .tag { display: inline-block; background: var(--prov2); color: var(--prov); font-size: .9rem; font-weight: 650; padding: .15rem .6rem; border-radius: 4px; }
 .note { background: var(--prov2); border-radius: 8px; padding: 1rem 1.2rem; margin: 1.2rem 0; }
 .note p:last-child, .note ul { margin-bottom: 0; }

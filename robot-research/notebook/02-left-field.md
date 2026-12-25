@@ -158,3 +158,10 @@ Consolidation:
 
 Suggested order: 1 and 5 together, 2 as the long shot, 9 to 11 in any
 case.
+
+*Added 25 December:* credits, all in [literature](../writeup/literature.md#known-before-us).
+Thread 15: weight 1 in Godsil and Zaks (1988) and Meyer (1999).  Thread
+17: the bound 2 + sqrt 2 is claimed as a theorem, arXiv:2610.27523.
+Thread 18: a random rotation also in Williams and Constantin
+(arXiv:2403.05230; at least 10 rays).  Thread 19: coordinates up to 2 in
+Arends (2009), up to 3 in Kernaghan (arXiv:2603.16988).

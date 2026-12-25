@@ -134,3 +134,7 @@ Smaller things
    be left out, all but four have a base with two rays that each lie in at
    least three bases.  The smallest exception has 37 rays.
  * Nothing found forces a ray into three bases.  The bound stays at 28.
+
+*Added 25 December:* a wider search did not find the proof by rotation
+either; what was searched is in
+[literature](../writeup/literature.md#what-was-searched).

@@ -4,8 +4,9 @@ Orders 25, 26 and 27
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
 
 **A Kochen-Specker system has at least 28 rays** (provisional: computer-
-assisted and uncertified; no SAT proofs were logged).  The published
-bound is 25.  Program and method: [../search/](../search/README.md).
+assisted and uncertified; no SAT proofs were logged).  The certified
+bound is 25; for claims of 26 and 27 by others see
+[literature.md](literature.md#timeline).  Program and method: [../search/](../search/README.md).
 
 ![The four steps of a search with the numbers of order 27: 425,593,323 structures, 524 candidates, 1 left by the sign test, 0 by exact algebra](img/pipeline.svg)
 
@@ -15,6 +16,10 @@ bound is 25.  Program and method: [../search/](../search/README.md).
 | 25 | 9,897,405 | 37 (31 up to isomorphism) | 0 | complete |
 | 26 | 61,790,826 | 1067 | 0 | complete; 19 structures use the inequality of [bases.md](bases.md), proved in Lean |
 | 27 | 425,593,323 | 524 | 0 | complete; no independent count |
+
+The numbers of structures at orders 25 and 26 agree with those of an
+independent search over C, published on 13 December
+([Zch](literature.md#lower-bounds-methods)).
 
 ![Number of basis structures for orders 17 to 27, on a logarithmic scale](img/structures-per-order.svg)
 

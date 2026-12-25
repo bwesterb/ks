@@ -157,3 +157,6 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    structures, 398 s -> 312 s (0.78).  Bounded cubes with a budget of
    100,000 to 400,000 conflicts: 0.54 to 0.60 on s.159, s.326, s.308,
    largest piece 1.5 to 9 s.  Not combined with the lex-leader order.
+
+*Added 25 December:* searched for a published bound on the number of
+bases; found 9 ([literature](../writeup/literature.md#number-of-bases)).

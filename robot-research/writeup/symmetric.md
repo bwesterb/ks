@@ -5,7 +5,8 @@ Symmetric systems
 
 **A Kochen-Specker system with at most 29 rays has no non-trivial
 symmetry** (computer-assisted, uncertified).  Order 30 is open for
-half-turns only.
+half-turns only.  Nothing like it was found in the
+[literature](literature.md#what-was-searched).
 
 Searching only for graphs with an automorphism of prime order p and F
 fixed vertices is much cheaper (`../symmetric/`).  That this suffices is

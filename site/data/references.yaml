@@ -48,6 +48,21 @@ lg26:
     links:
         arxiv: https://arxiv.org/abs/2611.35799
         github: https://github.com/BrianLi009/KS24
+zcheng26:
+    title: Kochen-Specker-Complex-3D-Lower-Bound-27 (archive with programs and certificates, 13 December 2026)
+    authors: ZchengH20
+    links:
+        github: https://github.com/ZchengH20/Kochen-Specker-Complex-3D-Lower-Bound-27
+yu26:
+    title: A computer-assisted proof that Kochen-Specker sets in R^3 have at least 26 vectors
+    authors: Yi Yu
+    links:
+        zenodo: https://doi.org/10.5281/zenodo.25514052
+bwx26:
+    title: Complete Proof of the Peres Conjecture for Contextuality
+    authors: De-Ze Bu, Fu-Lin Wu and Zhen-Peng Xu
+    links:
+        arxiv: https://arxiv.org/abs/2612.27917
 kernaghan26:
     title: The Algebraic Landscape of Kochen-Specker Sets in Dimension Three
     authors: Michael Kernaghan

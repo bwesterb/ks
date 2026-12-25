@@ -51,3 +51,8 @@ Two agents, both finished; not reviewed.
        other case is as hard as before.
 
 ![The gadget on 8 rays and the two on 11 rays, with the two rays that cannot both be 1](../writeup/img/small-gadgets.svg)
+
+*Added 25 December:* "some gadget is forced" is theorem 1 of
+Ramanathan and others (arXiv:1807.00113).  That 8 rays is the least is in
+Arends (2009) and in arXiv:1805.00796.  The two gadgets on 11 rays were
+not found ([literature](../writeup/literature.md#gadgets)).

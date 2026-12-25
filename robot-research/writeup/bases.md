@@ -20,9 +20,10 @@ the Lean proof gives one less than the table below.
 
 Found by a subagent on 18 December 2026; the argument below was checked
 by Claude, the constants recomputed in floating point and by Monte Carlo.
-Not reviewed otherwise.  The literature was not searched for a bound
-above 9 (9 is the covering lemma of Li and Ganesh, arXiv:2611.35799,
-appendix D).  Certified constants: `../experiments/ten-bases-cert.py`.
+Not reviewed otherwise.  A bound of 9 is the covering lemma of Li and
+Ganesh (arXiv:2611.35799, appendix D).  A search of the literature on 25
+December found none above 9, and a complex system with 14 bases
+([literature](literature.md#number-of-bases)).  Certified constants: `../experiments/ten-bases-cert.py`.
 
 Statement
 ---------

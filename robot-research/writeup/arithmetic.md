@@ -5,8 +5,9 @@ Colourings from arithmetic
 
 Hand proofs by subagents, checked by computation as stated; not reviewed.
 Closest earlier work found: Ben-Zvi, Ma and Reyes (arXiv:1509.03618);
-Cortez, Morales and Reyes (arXiv:2211.13216).  No proper literature
-search was done.
+Cortez, Morales and Reyes (arXiv:2211.13216).  The colouring of weight 1
+is older: Godsil and Zaks (1988), Meyer (1999).  See
+[literature](literature.md#colourings-from-arithmetic).
 
 Over Q
 ------
@@ -42,7 +43,8 @@ that embeds in Q_2 with the same residues:
 
 The system of Conway and Kochen is the 37 rays of the cube with
 coordinates in {0, ±1, ±2} minus 6; exactly six 31-subsets of those 37
-are non-colourable and no 30-subset.
+are non-colourable and no 30-subset (also in Trandafir and Cabello, and
+Kernaghan: [literature](literature.md#rigidity-and-families)).
 
 ![The 37 rays on a cube; Conway-Kochen leaves out three rays in a line on each of two adjacent faces, and the six ways to do so are the only ones](img/conway-kochen-37.svg)
 
@@ -59,7 +61,8 @@ sqrt 2: no colouring by residues exists.  Instead SO(3) over K acts on
 a 3-regular tree.
 
 **Theorem.**  All rays of K^3 whose norm is a square, in particular all
-unit rays of Q(sqrt 2)^3, are 010-colourable.
+unit rays of Q(sqrt 2)^3, are 010-colourable.  (They are not
+3-colourable: Godsil and Zaks, [literature](literature.md#colourings-from-arithmetic).)
 
 Sketch: the half-turn about a unit ray fixes a set of vertices of the
 tree whose centre is an edge.  The three axes give the three edges at

@@ -99,3 +99,6 @@ true minimum for all eps below some positive threshold.  Scripts in
    no 0/1 colouring, no count of vectors); Mermin, quant-ph/9912081, and
    Appleby and Cabello in the finite-precision debate after Meyer, Kent
    and Clifton argue by continuity without any finite set.
+
+*Added 25 December:* a wider search found no b(eps) and no cone family
+either ([literature](../writeup/literature.md#finite-precision)).

@@ -1,8 +1,8 @@
 Ideas: what was tried, and what came of it
 ==========================================
 
-Every idea by subject, with its outcome as of 23 December 2026.  The
-last column says where the measurements are: R1 to R13 are the rounds of
+Every idea by subject, with its outcome as of 25 December 2026.  The
+last column says where the measurements are: R1 to R17 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 
@@ -13,7 +13,7 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
-![All 49 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+![All 52 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
 
 Still open
 ----------
@@ -33,7 +33,9 @@ Still open
 | Proof logs and checked certificates for the searches | everything is uncertified | |
 | "Catalogue theorem minus one edge" as a pruning rule | occurs in 141 of 1610 candidates; untested | [R7][r7] |
 | Five sparse graphs on 18 and 19 rays that pass library and sign test but do not embed numerically | a gap in the three embeddability tests | [R7][r7] |
-| Must a system over Q(sqrt 2) contain a ray of square norm? | | [arithmetic.md](writeup/arithmetic.md) |
+| Search for at most 30 rays that contain the 13 rays of Yu and Oh | all 60 known real sets up to 35 rays contain them, no candidate does (Cabello conjectures it for a simplest system); gives a smaller system or a restricted theorem, no bound; being built | [R17][r17] |
+| Prove the rule of 23: pairs - bases - rays >= 23 | sharp for Conway-Kochen, Peres and Schütte; no idea for a proof | [R17][r17] |
+| Can a smallest system move without gaining a pair? | if not, some smallest system is rigid | [R17][r17] |
 | Is b(32) 25 or 26? | rational systems only; 100 to 150 core-hours | [arithmetic.md](writeup/arithmetic.md) |
 
 Making the search faster
@@ -105,6 +107,8 @@ Arguments without enumeration
 | Short proofs of non-colourability | short but not local | [R2][r2] |
 | Fractional chromatic number | no separation from candidates | [R2][r2] |
 | Extremal edge counts | ranges overlap from order 19 | [R2][r2] |
+| Rule of 23: pairs - bases - rays >= 23 for real systems | holds on all 21,153 sets, all 1781 candidates violate it; conjecture | [R17][r17] |
+| Theorems on real lines (Melchior, Shnurnikov) | refute no candidate | [R17][r17] |
 | Approximate orthogonality | not practical: rays on a cone are uncolourable at small tolerance | [R8][r8], [arithmetic.md](writeup/arithmetic.md) |
 
 Looking for a smaller system
@@ -118,13 +122,14 @@ Looking for a smaller system
 | Lowering the error of near misses | nothing; weak evidence | [R10][r10], [constructive.md](writeup/constructive.md) |
 | Surplus of orthogonal pairs as a guide | leads away from the known systems | [R14][r14] |
 | Lowering the number of colourings | finds Conway-Kochen by itself, not Peres; nothing on 28 to 30 rays | [R14][r14] |
-| Moving a flexible system until rays coincide | finds Conway-Kochen; nothing below 31 | [R16][r16] |
+| Moving a flexible system until rays coincide | finds Conway-Kochen; nothing below 31; not every motion ends in a coincidence | [R16][r16], [R17][r17] |
+| Folding: identify two rays and close up | nothing below 31 from 650 real sets; not finished | [R17][r17] |
 | Only structures with a hub base | nothing up to 28 rays, in 5 CPU-hours; no bound, unreviewed | [R14][r14] |
 
 The notebook
 ------------
 
-![The sixteen rounds from 18 to 25 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
+![The seventeen rounds from 18 to 25 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -144,6 +149,7 @@ The notebook
 | [R14][r14] | 25 | hub bases; surplus; sparse structures of order 28 again; better bow-tie covers |
 | [R15][r15] | 25 | must a ray lie in three bases? greedy and matching rules on flat sets |
 | [R16][r16] | 25 | properties of a smallest system; what was known; proofs by rotation |
+| [R17][r17] | 25 | motions; the rule of 23; the 13 rays of Yu and Oh; ten left-field agents |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -165,3 +171,4 @@ which draw the two figures on this page.
 [r14]: notebook/14-hubs-and-covers.md
 [r15]: notebook/15-flat-systems.md
 [r16]: notebook/16-minimal-systems.md
+[r17]: notebook/17-motions-and-left-field.md

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 522" width="860" height="522" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
 <title>The rounds of the notebook</title>
 <rect width="860" height="522" rx="10" fill="#ffffff"/>
-<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The notebook: sixteen rounds in eight days</text>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The notebook: seventeen rounds in eight days</text>
 <path d="M40.0 66.0L40.0 464.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M137.5 66.0L137.5 464.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M235.0 66.0L235.0 464.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -22,51 +22,54 @@
 <rect x="43.0" y="74.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
 <text x="50.0" y="88.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R1</text>
 <text x="141.5" y="88.0" font-size="12" fill="#191919" text-anchor="start">first ideas</text>
-<rect x="43.0" y="98.5" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="50.0" y="112.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R2</text>
-<text x="80.0" y="112.5" font-size="12" fill="#191919" text-anchor="start">left field</text>
-<rect x="140.5" y="123.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="147.5" y="137.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R3</text>
-<text x="239.0" y="137.0" font-size="12" fill="#191919" text-anchor="start">ten bases, signs</text>
-<rect x="140.5" y="147.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="147.5" y="161.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R4</text>
-<text x="239.0" y="161.5" font-size="12" fill="#191919" text-anchor="start">Lean, sharper inequality</text>
-<rect x="140.5" y="172.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="147.5" y="186.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R5</text>
-<text x="177.5" y="186.0" font-size="12" fill="#191919" text-anchor="start">more left field</text>
-<rect x="238.0" y="196.5" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="245.0" y="210.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R6</text>
-<text x="275.0" y="210.5" font-size="12" fill="#191919" text-anchor="start">number of bases</text>
-<rect x="335.5" y="221.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="342.5" y="235.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R7</text>
-<text x="434.0" y="235.0" font-size="12" fill="#191919" text-anchor="start">reassessment, new solver</text>
-<rect x="433.0" y="245.5" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="440.0" y="259.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R8</text>
-<text x="470.0" y="259.5" font-size="12" fill="#191919" text-anchor="start">tolerance</text>
-<rect x="433.0" y="270.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="440.0" y="284.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R9</text>
-<text x="531.5" y="284.0" font-size="12" fill="#191919" text-anchor="start">known systems</text>
-<rect x="433.0" y="294.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="440.0" y="308.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R10</text>
-<text x="531.5" y="308.5" font-size="12" fill="#191919" text-anchor="start">near misses, cells</text>
-<rect x="433.0" y="319.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="440.0" y="333.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R11</text>
-<text x="470.0" y="333.0" font-size="12" fill="#191919" text-anchor="start">review, end of order 27</text>
-<rect x="530.5" y="343.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="537.5" y="357.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R12</text>
-<text x="523.5" y="357.5" font-size="12" fill="#191919" text-anchor="end">timing order 28</text>
-<rect x="433.0" y="368.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="440.0" y="382.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R13</text>
-<text x="470.0" y="382.0" font-size="12" fill="#191919" text-anchor="start">units</text>
-<rect x="725.5" y="392.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="732.5" y="406.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R14</text>
-<text x="718.5" y="406.5" font-size="12" fill="#191919" text-anchor="end">hubs, sparse, bow-ties</text>
-<rect x="725.5" y="417.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="732.5" y="431.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R15</text>
-<text x="718.5" y="431.0" font-size="12" fill="#191919" text-anchor="end">flat systems</text>
-<rect x="725.5" y="441.5" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
-<text x="732.5" y="455.5" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R16</text>
-<text x="718.5" y="455.5" font-size="12" fill="#191919" text-anchor="end">smallest systems</text>
+<rect x="43.0" y="97.2" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="50.0" y="111.2" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R2</text>
+<text x="80.0" y="111.2" font-size="12" fill="#191919" text-anchor="start">left field</text>
+<rect x="140.5" y="120.4" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="147.5" y="134.4" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R3</text>
+<text x="239.0" y="134.4" font-size="12" fill="#191919" text-anchor="start">ten bases, signs</text>
+<rect x="140.5" y="143.6" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="147.5" y="157.6" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R4</text>
+<text x="239.0" y="157.6" font-size="12" fill="#191919" text-anchor="start">Lean, sharper inequality</text>
+<rect x="140.5" y="166.8" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="147.5" y="180.8" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R5</text>
+<text x="177.5" y="180.8" font-size="12" fill="#191919" text-anchor="start">more left field</text>
+<rect x="238.0" y="190.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="245.0" y="204.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R6</text>
+<text x="275.0" y="204.0" font-size="12" fill="#191919" text-anchor="start">number of bases</text>
+<rect x="335.5" y="213.2" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="342.5" y="227.2" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R7</text>
+<text x="434.0" y="227.2" font-size="12" fill="#191919" text-anchor="start">reassessment, new solver</text>
+<rect x="433.0" y="236.4" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="250.4" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R8</text>
+<text x="470.0" y="250.4" font-size="12" fill="#191919" text-anchor="start">tolerance</text>
+<rect x="433.0" y="259.6" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="273.6" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R9</text>
+<text x="531.5" y="273.6" font-size="12" fill="#191919" text-anchor="start">known systems</text>
+<rect x="433.0" y="282.8" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="296.8" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R10</text>
+<text x="531.5" y="296.8" font-size="12" fill="#191919" text-anchor="start">near misses, cells</text>
+<rect x="433.0" y="306.0" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="320.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R11</text>
+<text x="470.0" y="320.0" font-size="12" fill="#191919" text-anchor="start">review, end of order 27</text>
+<rect x="530.5" y="329.2" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="537.5" y="343.2" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R12</text>
+<text x="523.5" y="343.2" font-size="12" fill="#191919" text-anchor="end">timing order 28</text>
+<rect x="433.0" y="352.4" width="189.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="440.0" y="366.4" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R13</text>
+<text x="470.0" y="366.4" font-size="12" fill="#191919" text-anchor="start">units</text>
+<rect x="725.5" y="375.6" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="732.5" y="389.6" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R14</text>
+<text x="718.5" y="389.6" font-size="12" fill="#191919" text-anchor="end">hubs, sparse, bow-ties</text>
+<rect x="725.5" y="398.8" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="732.5" y="412.8" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R15</text>
+<text x="718.5" y="412.8" font-size="12" fill="#191919" text-anchor="end">flat systems</text>
+<rect x="725.5" y="422.0" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="732.5" y="436.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R16</text>
+<text x="718.5" y="436.0" font-size="12" fill="#191919" text-anchor="end">smallest systems</text>
+<rect x="725.5" y="445.2" width="91.5" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="732.5" y="459.2" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R17</text>
+<text x="718.5" y="459.2" font-size="12" fill="#191919" text-anchor="end">motions, rule of 23</text>
 <text x="24.0" y="494.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Bound:</text>
 <rect x="80.0" y="478.0" width="52.6" height="24.0" rx="0" fill="#cce3fd"/>
 <text x="106.3" y="495.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">25</text>

@@ -1,7 +1,7 @@
 Sixteenth round (25 December): what a smallest system looks like
 ================================================================
 
-[index](../IDEAS.md) | [previous](15-flat-systems.md)
+[index](../IDEAS.md) | [previous](15-flat-systems.md) | [next](17-motions-and-left-field.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

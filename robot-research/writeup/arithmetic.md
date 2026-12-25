@@ -79,8 +79,9 @@ identification of the edges for the three axes is an exact computation
    they are what defeats the matching.
  * The analogue of "weight 3 is necessary" fails: there are
    non-colourable sets over Q(sqrt 2) without the class of norm 3.
- * Open: must a Kochen-Specker system over Q(sqrt 2) contain a ray of
-   square norm?
+ * A Kochen-Specker system over Q(sqrt 2) need not contain a ray of
+   square norm: there is one of 231 rays without
+   ([round 17](../notebook/17-motions-and-left-field.md)).
 
 Odd primes
 ----------

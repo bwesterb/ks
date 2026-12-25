@@ -271,5 +271,19 @@ def rotate():                                                      # round 16
         else: f.dot((X, Y), 7, BLUE); f.text(X, Y + 24, 'a', 14, INK, 'middle', italic=True); X, Y = S.xy(B); f.dot((X, Y), 7, ORANGE); f.text(X, Y + 24, 'b', 14, INK, 'middle', italic=True)
     f.arrow((372, 210), (468, 210)); f.text(420, 198, 'turn B about x', 12.5, SOFT, 'middle')
     f.text(24, 380, 'What remains is still uncolourable but has one ray fewer.  So a smallest system has no such cut.', 12.5); f.save()
+def rule23():                                                      # round 17
+    f = Fig('rule23', 860, 440, 'Pairs minus bases minus rays, for real systems and for candidates')
+    f.text(24, 34, 'Orthogonal pairs - bases - rays: at least 23 in every real system we have', 16, bold=True)
+    a = Axes(f, 70, 74, 500, 280, (24, 47), (6, 56)); a.ygrid([10, 20, 30, 40, 50]); a.xticks([25, 28, 31, 35, 40, 45]); a.bottom(); a.titles('rays')
+    f.line((a.X(24), a.Y(23)), (a.X(47), a.Y(23)), stroke=INK, sw=1.4, dash='5 4'); f.text(a.X(24.3), a.Y(23) - 7, '23', 12.5, bold=True)
+    D = DATA['rule23']; assert min(v for n, v, c in D['real']) == 23 and max(v for n, v, c in D['cand']) == 22
+    for k, col in (('real', BLUE), ('cand', ORANGE)):
+        for n, v, c in D[k]: f.dot(a.p(n, v), 2 + .75 * math.log10(c + 1), col, sw=0)
+    f.text(600, 100, 'Exactly 23:', 13, bold=True)
+    f.lines(600, 122, ['Conway-Kochen  71 - 17 - 31', 'Peres  72 - 16 - 33', 'Sch\u00fctte  76 - 20 - 33'], size=12.5, dy=20)
+    f.text(600, 206, 'Adding the third ray of a pair', 13, bold=True)
+    f.lines(600, 228, ['adds 1 ray, 2 pairs and 1 base,', 'so the number stays the same.', 'With all third rays it is', '2 bases - rays.'], size=12.5, dy=20)
+    f.key(70, 432, [('dot', BLUE, '21,153 real critical sets'), ('dot', ORANGE, '1781 candidates, none embeddable')], horizontal=True); f.save()
+
 ROOT14 = os.path.join(HERE, '../../experiments/free-pieces')
-ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate]
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23]

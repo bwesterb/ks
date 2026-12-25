@@ -16,7 +16,7 @@ run elsewhere as they are.
 | `eleven-bases/` | the sharper inequality: constants, enclosures, validation | [bases](../writeup/bases.md) |
 | `free-pieces/` | programs for the cells page, by another session; `area.c` and the bow-tie covers `bow44.txt`, `bow48.txt` are from round 14 | [cells](../writeup/cells.md), [round 14](../notebook/14-hubs-and-covers.md) |
 | `flat-greedy/` | the greedy and the matching rule on sets with at most two bases per ray: search for bad sets (`walk.cpp`, `tuned.py`, `tuned-matching.py`), bounds per base and per pair (`base-bound.py`, `pair-bound.py`), check | [round 15](../notebook/15-flat-systems.md) |
-| `minimal/` | properties of smallest systems: moving a system until rays coincide (`flex3.py`), checks of the rotation proof and of the pairs that are needed, the 22 rays that force a 0 (`f0-22.txt`) | [round 16](../notebook/16-minimal-systems.md) |
+| `minimal/` | properties of smallest systems: moving a system until rays coincide (`flex3.py`), checks of the rotation proof and of the pairs that are needed, the 22 rays that force a 0 (`f0-22.txt`); motions without coincidence (`loop.py`, `walk.py`), the 13 rays (`contains13.py`), the rule of 23 (`rule23.py`) | [round 16](../notebook/16-minimal-systems.md), [round 17](../notebook/17-motions-and-left-field.md) |
 | `hub-base/kbhc.diff` | patch on `bulk-solver/kbH.cpp`: only structures with a hub base; unreviewed | [round 14](../notebook/14-hubs-and-covers.md) |
 | `colourings-walk/gs2.cpp` | random walk that lowers the number of colourings | [round 14](../notebook/14-hubs-and-covers.md) |
 | `local-minimality/` | search around the systems of Conway-Kochen and Peres | [constructive](../writeup/constructive.md) |

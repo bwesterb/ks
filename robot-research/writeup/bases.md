@@ -58,6 +58,8 @@ Preliminaries
 5. So E' <= C(T,2) - sum_v C(k_v, 2): pairs of bases, minus those that
    meet.
 
+![Left: if two bases share w, a pair a ⟂ c between them makes {a, c, w} a base.  Right: c1 moves on the great circle orthogonal to a1, c2 on that of a2, and they are orthogonal only if one of them is a ray of A](img/joined-bases.svg)
+
 ![Two bases share a ray, are joined by one orthogonal pair, or are unrelated; two joining pairs are impossible](img/pairs-of-bases.svg)
 
 The rule
@@ -139,6 +141,8 @@ to 23).
 | 29 | 1 | sharper inequality: 16 completions, all with a library graph (21 s) |
 | 30 | 1 | ten disjoint bases.  E' = 45 and E' = 44: no candidate.  E' = 43: excluded without the search, see "Eleven bases" |
 
+![The twelve structures of ten bases on 27 to 30 rays, with the number of further orthogonal pairs each needs and the largest number it can have](img/ten-base-structures.svg)
+
 Under K = 39 alone the last four structures ran 6 hours each without
 finishing.
 
@@ -170,6 +174,8 @@ At (t1, t3) = (0.483, 0.128):
 | Z | 0.077621112 | interval arithmetic |
 | Q* | 0.005263520 | closed form plus a supremum over two angles, enclosed on 1440 x 1440 boxes in padded floating point |
 | sigma* | 0.005240779 | supremum over one angle, 5760 intervals, padded floating point |
+
+![Two bases sharing v, turned by 30 degrees: the small regions where one offers v and the other has a larger ray, and their probability against the angle, almost constant from 25 to 65 degrees](img/sharper-angle.svg)
 
 For T = 10 this gives E' >= 43 when n = 30 (N = 0), E' >= 41 when n = 29
 (N = 2) and E' >= 39 for the two open structures with n = 28 (N = 4),
@@ -227,6 +233,8 @@ give at most 0.9979 for E' <= 44.  E' = 45 means ten pairwise joined
 bases, which the enumeration above excludes.
 
 ![The only failure of the greedy rule: each ray of a base is blocked by a neighbour outside it](img/greedy-failure.svg)
+
+![The directions in which the greedy rule can fail at one base, for two, four and all possible neighbours per ray: polygons with 3 and 6 sides, then the cusped triangles](img/greedy-regions.svg)
 
 For 11, 12, 13, 14 disjoint bases the greedy inequality asks for E' >=
 33, 34, 35, 36 with the uncertified constants.  As a constraint in the

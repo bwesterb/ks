@@ -225,4 +225,162 @@ def greedy():
     f.lines(450, 92, ['A ray gets 1 unless an orthogonal ray already has it.', '', 'It fails only for a base without a 1, and then each of its',
                       'three rays is blocked by a ray outside the base that is', 'nearer to u.  Three coincidences at once are rare: about', '10% for a base whose rays have three such neighbours each.', '',
                       'For ten disjoint bases these chances add up to at most', "0.998 when E' ≤ 44, so some direction gives a colouring."], size=12.5, dy=19); f.save()
-ALL = [zones, simplex, failures, pairs, nine, demand, sharper, clique, greedy, covers]
+
+def handproof():
+    """the two short geometric facts in the preliminaries: when two bases are joined"""
+    f = Fig('joined-bases', 860, 380, 'Which orthogonal pairs two bases can have')
+    f.text(24, 34, 'Why a pair outside the bases joins two disjoint bases, and why only one does', 16, bold=True)
+    w, a, c, b, d = (170, 120), (90, 235), (250, 235), (60, 120), (280, 120)
+    f.poly([w, a, c], close=True, fill=RED2)
+    for T in ((w, a, b), (w, c, d)): f.poly(T, close=True, fill=BLUE2, stroke=BLUE, sw=2)
+    f.line(a, c, stroke=AQUA, sw=3)
+    for p in (b, d): f.dot(p, 6, INK)
+    for p, t, dx, dy in ((w, 'w', 0, -14), (a, 'a', -14, 14), (c, 'c', 14, 14)): f.dot(p, 7, INK); f.text(p[0] + dx, p[1] + dy, t, 15, INK, 'middle', italic=True)
+    f.text(170, 292, 'If the bases share w', 13, INK, 'middle', bold=True)
+    f.lines(170, 312, ['then a ⟂ c makes {a, c, w} a base:', 'the pair a, c is not outside the bases.'], size=12.5, fill=SOFT, anchor='middle')
+    s = Sphere(f, 470, 178, 112, (1, .8, .55)); s.base()
+    p1, p2 = 38, 58                                  # the two free angles
+    c1 = (0, math.cos(math.radians(p1)), math.sin(math.radians(p1))); c2 = (math.cos(math.radians(p2)), 0, math.sin(math.radians(p2)))
+    assert abs(dot(c1, AX[0])) < 1e-12 and abs(dot(c2, AX[1])) < 1e-12
+    assert abs(dot(c1, c2) - math.sin(math.radians(p1)) * math.sin(math.radians(p2))) < 1e-12 and dot(c1, c2) > .3
+    for v in AX[:2]: s.circle(v, pi / 2, stroke=AQUA, sw=2.2); s.circle(v, pi / 2, back=True, stroke=AQUA, sw=1, dash='3 4')
+    s.arc(c1, c2, stroke=RED, sw=2.4)
+    for v, t, dx, dy in zip(AX, ('a₁', 'a₂', 'a₃'), (-16, 15, 0), (16, 14, -13)): p = s.xy(v); f.dot(p, 7, BLUE); f.text(p[0] + dx, p[1] + dy, t, 14, INK, 'middle', italic=True)
+    for v, t, dx in ((c1, 'c₁', 17), (c2, 'c₂', -17)): p = s.xy(v); f.dot(p, 7, ORANGE); f.text(p[0] + dx, p[1], t, 14, INK, 'middle', italic=True)
+    f.text(470, 320, 'c₁ ⟂ a₁ and c₂ ⟂ a₂', 13, INK, 'middle', bold=True)
+    f.lines(640, 110, ['Base A is the axes.  c₁ can', 'slide on one great circle, c₂', 'on the other (aqua).', '', 'Their inner product is the', 'product of their heights', 'along a₃.  It is 0 only when', 'one of them lies on the', 'equator, so c₁ = a₂ or', 'c₂ = a₁: the bases would', 'share a ray.'], size=12.5, dy=18); f.save()
+
+def cacti(m):
+    """connected structures of m bases without a cycle, as lists of vertex triples, up to isomorphism"""
+    def key(B):
+        n = {}
+        for i, t in enumerate(B):
+            for v in t: n.setdefault(('v', v), []).append(('b', i)); n.setdefault(('b', i), []).append(('v', v))
+        def h(x, p): return '(' + x[0] + ''.join(sorted(h(y, x) for y in n[x] if y != p)) + ')'
+        return min(h(x, None) for x in n)
+    L = {key([(0, 1, 2)]): [(0, 1, 2)]}
+    for i in range(1, m):
+        L = {key(B + [(v, 2 * i + 1, 2 * i + 2)]): B + [(v, 2 * i + 1, 2 * i + 2)] for B in L.values() for v in range(2 * i + 1)}
+    return list(L.values())
+def ten_structures(x):
+    """structures of ten bases on 30 - x rays (x <= 4), without the bases that share no ray.  A cycle of three bases
+    would contain a further base, a cycle of four is a square, and a cycle of five needs x = 5."""
+    def parts(x, top):
+        if not x: yield []
+        for a in range(min(x, top), 0, -1):
+            for p in parts(x - a, a): yield [a] + p
+    from itertools import combinations_with_replacement as cwr, product
+    out = []
+    for p in parts(x, x):
+        ch = [list(cwr(cacti(a + 1), p.count(a))) for a in sorted(set(p), reverse=True)]
+        out += [[c for g in q for c in g] for q in product(*ch)]
+    return out
+def shapes():
+    f = Fig('ten-base-structures', 860, 484, 'The structures of ten bases on 27 to 30 rays')
+    f.text(24, 34, 'Ten bases on 27 to 30 rays: all twelve structures', 16, bold=True)
+    f.text(24, 54, 'Drawn: the bases that share a ray (orange).  All other bases are disjoint from everything.', 12.5, SOFT)
+    S = {30 - x: ten_structures(x) for x in range(5)}; assert [len(S[n]) for n in (30, 29, 28, 27, 26)] == [1, 1, 3, 7, 18]
+    def cell(x, y, w, n, C):
+        m = sum(len(c) for c in C); r = 10 - m; V = [v for c in C for v in {v for t in c for v in t}]
+        k = [sum(v in t for t in c) for c in C for v in {v for t in c for v in t}]
+        assert len(V) + 3 * r == n
+        s2 = sum(j for j in k if j > 1); top = 45 - sum(j * (j - 1) // 2 for j in k)
+        assert 39 - s2 >= .75 * top
+        f.rect(x, y, w - 10, 172, '#fafafa', 8)
+        L = []                                       # one size for all: scaled by the mean side of a triangle
+        for c in C:
+            nv = 2 * len(c) + 1; E = sorted({tuple(sorted(e)) for t in c for e in ((t[0], t[1]), (t[0], t[2]), (t[1], t[2]))})
+            P = layout(nv, E, c, seed=3); e = sum(math.dist(P[a], P[b]) for a, b in E) / len(E); P = [(p[0] / e * 20, p[1] / e * 20) for p in P]
+            t = .5 * math.atan2(2 * sum((p[0] - sum(q[0] for q in P) / nv) * (p[1] - sum(q[1] for q in P) / nv) for p in P),
+                                sum((p[0] - sum(q[0] for q in P) / nv) ** 2 - (p[1] - sum(q[1] for q in P) / nv) ** 2 for p in P))
+            u = pi / 2 - t if len(C) > 1 else -t      # several components: upright, side by side; one: lying
+            P = [(math.cos(u) * p[0] - math.sin(u) * p[1], math.sin(u) * p[0] + math.cos(u) * p[1]) for p in P]
+            L.append((c, [(p[0] - min(q[0] for q in P), p[1] - (min(q[1] for q in P) + max(q[1] for q in P)) / 2) for p in P]))
+        gap = 9; tot = sum(max(p[0] for p in P) for _, P in L) + gap * (len(L) - 1); x0 = x + (w - 10) / 2 - tot / 2
+        for c, P in L:
+            P = [(x0 + p[0], y + 58 + p[1]) for p in P]; x0 = max(p[0] for p in P) + gap
+            for t in c: f.poly([P[v] for v in t], close=True, fill=BLUE2, stroke=BLUE, sw=1.5)
+            for v, p in enumerate(P):
+                j = sum(v in t for t in c); f.dot(p, 4.6 if j > 1 else 3, ORANGE if j > 1 else INK, '#fff', 1)
+        if not C: f.text(x + (w - 10) / 2, y + 62, 'no ray shared', 12, SOFT, 'middle')
+        f.text(x + (w - 10) / 2, y + 128, '+ %d single' % r if C else '10 single', 12, SOFT, 'middle')
+        f.text(x + (w - 10) / 2, y + 152, "%d to %d" % (39 - s2, top), 13, INK, 'middle', bold=True)
+    x = 24
+    for n in (30, 29, 28):
+        f.text(x, 84, '%d rays' % n, 13, bold=True)
+        for C in S[n]: cell(x, 92, 116, n, C); x += 116
+        x += 12
+    f.lines(640, 116, ['Below each: how many further', "pairs E' there must be (39 − S₂)", 'and how many there can be', '(pairs of bases that do not', 'meet).', '', 'At least three quarters of the', 'possible pairs are needed.'], size=12.5)
+    f.text(24, 288, '27 rays', 13, bold=True)
+    for i, C in enumerate(S[27]): cell(24 + 116 * i, 296, 116, 27, C)
+    f.save()
+
+T1, T3 = .483, .128
+def sigma_event(u, g):
+    """v = e1 is offered by the base (e1, e2, e3) and is not the largest ray of the base turned by g about e1"""
+    x = [a * a for a in u]; c, s = math.cos(g), math.sin(g); y = (c * u[1] + s * u[2]) ** 2, (c * u[2] - s * u[1]) ** 2
+    return min(x[0] - max(x[1:]), max(x[0] - T1, T3 - min(x[1:])), max(y) - x[0])
+def sigma(g, N=300, M=720):
+    lo, hi = math.sqrt(1 / 3), math.sqrt(.5); tot = 0
+    for i in range(N):
+        h = lo + (hi - lo) * (i + .5) / N; r = math.sqrt(1 - h * h)
+        tot += sum(sigma_event((h, r * math.cos(p), r * math.sin(p)), g) > 0 for p in (pi * (j + .5) / M for j in range(M)))
+    return tot / M / N * (hi - lo)                   # |u1| is uniform on [0, 1]
+def angle():
+    f = Fig('sharper-angle', 860, 390, 'A shared ray in the sharper rule, and the worst angle')
+    f.text(24, 34, 'A ray in two bases: offered by one, beaten in the other', 16, bold=True)
+    g = math.radians(30); s = Sphere(f, 170, 205, 130, (1, .28, .22)); s.base()
+    s.region(lambda u: sigma_event(u, g), step=1, fill=ORANGE)
+    for G, col in ((0, BLUE), (g, BLUE3)):
+        e = [(1, 0, 0), (0, math.cos(G), math.sin(G)), (0, -math.sin(G), math.cos(G))]
+        for i in (1, 2): v = e[i]; s.arc(e[0], v, stroke=col, sw=2); s.arc(e[0], tuple(-x for x in v), stroke=col, sw=2)
+        for v in e[1:]:
+            for q in (v, tuple(-x for x in v)):
+                if s.z(q) > .02: f.dot(s.xy(q), 6, col)
+    p = s.xy((1, 0, 0)); f.dot(p, 7, INK); f.text(p[0] + 12, p[1] - 9, 'v', 15, bold=True, italic=True)
+    f.text(170, 362, 'orange: the directions u for which it happens', 12.5, SOFT, 'middle')
+    a = Axes(f, 380, 100, 250, 215, (0, 90), (0, .006)); a.ygrid([0, .002, .004, .006], ['0', '0.002', '0.004', '0.006']); a.xticks([0, 30, 60, 90], ['0°', '30°', '60°', '90°']); a.bottom()
+    a.titles('angle between the two bases about v', 'probability')
+    P = [(d, sigma(math.radians(d))) for d in (0, 1, 2, 3, 5, 7, 10, 13, 16, 20, 25, 30, 35, 40, 45)]; P += [(90 - d, y) for d, y in reversed(P[:-1])]
+    m = max(y for _, y in P); assert P[0][1] == 0 and .00520 < m < .005240779 * 1.002, m
+    a.ref(.005240779, ''); f.text(a.X(45), a.Y(.005240779) - 7, 'σ* = 0.00524', 12.5, INK, 'middle'); a.plot(P, ORANGE, 2.2); f.dot(a.p(30, P[11][1]), 5, ORANGE)
+    f.key(660, 112, [('line', BLUE, 'a base that offers v'), ('line', BLUE3, 'the same base turned')], size=12)
+    f.lines(660, 172, ['Drawn at 30°.', '', 'The proof uses the worst', 'angle for every shared ray.', 'Bases that are nearly equal', 'would cost less, but from', 'about 25° on the cost is', 'almost constant: little is', 'lost here.'], size=12.5); assert min(y for d, y in P if 25 <= d <= 65) > .97 * m; f.save()
+
+def greedy_region(L):
+    """g(u) > 0 where every ray e_i has a neighbour at one of the angles L (degrees, in the plane of the other two) nearer to u"""
+    W = [[(math.cos(math.radians(a)), math.sin(math.radians(a))) for a in L] for _ in range(3)]
+    return lambda u: min(max(abs(c * u[(i+1) % 3] + s * u[(i+2) % 3]) for c, s in W[i]) - abs(u[i]) for i in range(3))
+def sphere_share(g, N=40000):
+    n = 0
+    for i in range(N):
+        zz = (i + .5) / N; r = math.sqrt(1 - zz * zz); a = i * pi * (3 - math.sqrt(5)); n += g((r * math.cos(a), r * math.sin(a), zz)) > 0
+    return n / N
+def greedy_regions():
+    f = Fig('greedy-regions', 860, 400, 'Where the greedy rule fails')
+    f.text(24, 34, 'Where the greedy rule fails for one base: regions with straight sides', 16, bold=True)
+    R = [('two neighbours per ray', greedy_region([45, 135])), ('four neighbours per ray', greedy_region([30, 60, 120, 150])), ('all possible neighbours', lambda u: .5 - max(x * x for x in u))]
+    A = [sphere_share(g) for _, g in R]
+    from cells import polygon, PH
+    def area(Q):                                     # signed angles, so that reflex corners count
+        c = unit((1, 1, 1)); t = 0
+        for a, b in zip(Q, Q[1:] + Q[:1]):
+            t += 2 * math.atan2(dot(c, cross(a, b)), 1 + dot(a, b) + dot(b, c) + dot(c, a))
+        return abs(t)
+    ex = [8 * area(polygon(PH[k])) / 4 / pi for k in (3, 6)] + [3 / math.sqrt(2) - 2]
+    assert abs(ex[0] - .0933143) < 1e-6 and all(abs(a - e) < 2e-3 for a, e in zip(A, ex)), (A, ex)
+    for i, ((t, g), e) in enumerate(zip(R, ex)):
+        s = Sphere(f, 130 + 215 * i, 190, 95, LOOK); s.base()
+        if i == 2: g = lambda u: .5012 - max(x * x for x in u)      # a hair larger, or the cusps are lost in the drawing
+        s.region(g, step=.8, fill=RED2, stroke=RED, sw=1.6)
+        for v in AX: f.dot(s.xy(v), 5.5, INK)
+        L = ([45, 135], [30, 60, 120, 150], [])[i]
+        for j in range(3):
+            for d in L:
+                v = [0, 0, 0]; v[(j+1) % 3] = math.cos(math.radians(d)); v[(j+2) % 3] = math.sin(math.radians(d))
+                for q in (tuple(v), tuple(-x for x in v)):
+                    if s.z(q) > .02: f.dot(s.xy(q), 4, ORANGE, '#fff', 1)
+        f.text(s.cx, 312, t, 12.5, INK, 'middle', bold=True); f.text(s.cx, 330, 'at most %.1f%% of the directions' % (100 * e) if i < 1 else '%.1f%% of the directions' % (100 * e), 12.5, SOFT, 'middle')
+    f.key(24, 372, [('dot', INK, 'the base'), ('dot', ORANGE, 'neighbours outside it'), ('box', RED2, 'every ray of the base is blocked')], horizontal=True)
+    f.lines(674, 110, ['"w is nearer to u than e"', 'is bounded by two great', 'circles, so the regions are', 'spherical polygons.', '', 'With more neighbours they', 'approach the cusped', 'triangles of the rule', '"1 above 1/2".', '', 'Neighbours placed evenly.'], size=12.5); f.save()
+ALL = [zones, simplex, failures, pairs, nine, demand, sharper, clique, greedy, covers, handproof, shapes, angle, greedy_regions]

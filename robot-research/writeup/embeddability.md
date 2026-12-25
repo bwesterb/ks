@@ -49,6 +49,8 @@ Unknowns y_uv = <u,v>^2 for unit vectors, for all pairs.
    (the matrix (3y - 1)/2, with 1 on the diagonal, is positive
    semidefinite).
 
+![The largest value of y_wa + y_wb as a function of y_ab is a concave curve; the first cut is its tangent at y_ab = s^2](img/cosine-cut.svg)
+
 Infeasible means unembeddable, and the dual solution is a rational
 certificate of about 1 kB, checked by a 90-line program
 (`~/ks-results/agents/lp/q34/check.py`).
@@ -76,6 +78,37 @@ orthogonal to a and b then det(a,b,d) is not 0.  If the constraints are
 unsatisfiable the graph is unembeddable.
 
 ![The main sign rule as a picture: a, b at p and c, d at q](img/sign-rule.svg)
+
+The two refutations that occur most often inside the search (half of the
+1180 collected, see [cost.md](cost.md)) also have short proofs by hand.  Found on
+25 December while drawing them; not read by anyone else, the identities
+checked numerically (`figures/embeddability.py`), the literature not
+searched.
+
+*Two bases {v, a, a'}, {v, b, b'} through v and two through w cannot all
+be joined by four pairs that avoid v and w.*  The rays joined to a, a',
+b, b' are their cross products with w; say those of a and b lie in one
+base at w, those of a' and b' in the other.  With w a unit vector and
+<w x a, w x b> = <a,b> - <w,a><w,b> this gives <a,b> = <w,a><w,b> and
+<a',b'> = <w,a'><w,b'>.  In the plane orthogonal to v let A be the angle
+from a to b'; with suitable signs <a',b'> = sin A = -<a,b>.  Subtracting,
+2 sin A = r^2 sin A, where r is the length of the projection of w on
+that plane.  As a and b' are different rays, sin A is not 0 and r^2 = 2,
+but r <= 1.
+
+![Two bases at v and two at w with four joining pairs: seen along v, the unit vector w would have to lie at distance root 2](img/joined-bow-ties.svg)
+
+*If three disjoint bases are pairwise joined, by pairs that use two rays
+of each, the three remaining rays a, b, c are not orthogonal to a common
+further ray n.*  Otherwise each base is given by its ray on the great
+circle orthogonal to n and one turning angle, and the three joins are the
+equations in the figure.  (The tangents are finite and not 0, since n is
+in none of the bases.)  Their combination is
+cos(a,b) cos(b,c) cos(a,c) = 1, so a, b and c are the same ray.
+
+![Three pairwise joined bases whose remaining rays are orthogonal to n: the three equations for the turning angles force the rays to coincide](img/three-joined-bases.svg)
+
+Both use that a square is at most 1.
 
 In C++ with CaDiCaL (`~/ks-results/agents/signs/`), instantiating the
 rule lazily and fixing the sign of each vector:

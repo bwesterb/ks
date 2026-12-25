@@ -26,7 +26,8 @@ Systems as glued incidence theorems
    and 9 on 15.  Numerical.
  * These 12 cover every ray and edge of the 18 systems tested other than
    Peres 33, which contains only three Petersen graphs.  Conway-Kochen
-   31 contains 39 copies; 3 cover its rays, 6 its edges.
+   31 contains 39 copies of 6 of them (only one is a Petersen graph); 3
+   cover its rays, 6 its edges.
  * Of the 1104 candidates of orders 25 and 26, 1097 contain none.
  * As a generator: from 247,664 seeds (triangles with cosines from 100
    algebraic values, field grids, specialised theorems), closure under
@@ -36,6 +37,8 @@ Systems as glued incidence theorems
  * By-products, checked in exact arithmetic: Kochen-Specker sets with 37
    rays over Q(sqrt 2, sqrt 3), 39 over the cubic field of discriminant
    -23, 43 over Q(sqrt 5).  Minimal within their closure only.
+
+![Three copies, the Petersen graph and two of a theorem on 14 rays, that together contain all 31 rays of Conway-Kochen](img/glued-theorems.svg)
 
 ![Three rays grow to 6, 15, 43 and 301 under cross products; the last set contains Conway-Kochen](img/closure.svg)
 

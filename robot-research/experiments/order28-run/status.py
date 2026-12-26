@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """status.py [-w] [RUNDIR] : progress of a run on one screen.  Only reads.
 -w: refresh every 30 seconds until Ctrl-C.  Colours on a terminal, or with --color; NO_COLOR switches them off."""
-import os, re, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 A = [a for a in sys.argv[1:] if not a.startswith('-')]
 R = A[0] if A else os.path.expanduser('~/ks-results/order28/run')
 COL = '--color' in sys.argv or (sys.stdout.isatty() and 'NO_COLOR' not in os.environ)
@@ -12,16 +12,32 @@ def read(f):
     try: return open(R + '/' + f).read()
     except OSError: return ''
 seen = {}                                                   # part -> (time, structures, candidates, cpu); records never change
+base = {}                                                   # number of bases -> structures, seconds in the solver
+KNOWN = {10: 3, 11: 46, 12: 1007, 13: 27473, 14: 644561}      # order 28, from separate lists
+cand = {}                                                   # number of bases (triangles) -> candidates
+def triangles(g):
+    n = ord(g[0]) - 63; b = [(ord(x) - 63) >> k & 1 for x in g[1:] for k in range(5, -1, -1)]; A = [0] * n; i = 0
+    for v in range(1, n):
+        for u in range(v):
+            if b[i]: A[u] |= 1 << v; A[v] |= 1 << u
+            i += 1
+    return sum(bin(A[u] & A[v]).count('1') for v in range(n) for u in range(v) if A[u] >> v & 1) // 3
 def bar(d, n, w):
     k = w * d // n if n else 0
     return c(GREEN, '█' * k) + c(DIM, '░' * (w - k))
 def show():
     L = [l.split()[:2] for l in read('layers.txt').splitlines() if l.strip()]; F = os.listdir(R + '/res'); now = time.time()
-    for f in F:
+    E = R + '/../remote/res'; X = [f for f in (os.listdir(E) if os.path.isdir(E) else []) if f not in seen]      # done by other machines
+    for f, d in [(f, 'res/') for f in F] + [(f, '../remote/res/') for f in X]:
         if not f.endswith('.rec') or f in seen: continue
-        t = read('res/' + f); g = lambda k: int((re.search(r'^%s=(\d+)' % k, t, re.M) or [0, 0])[1])
+        t = read(d + f); g = lambda k: int((re.search(r'^%s=(\d+)' % k, t, re.M) or [0, 0])[1])
         cpu = re.search(r'^cpu=(.*)$', t, re.M)
-        seen[f] = (os.path.getmtime(R + '/res/' + f), g('structures'), g('candidates'), sum(60 * int(x) + float(y) for x, y in re.findall(r'(\d+)m([\d.]+)s', cpu[1] if cpu else '')))
+        for x in re.finditer(r'^T(\d+) n=(\d+) calls=\d+ time=([\d.]+)', read(d + f[:-4] + '.err'), re.M):
+            q = base.setdefault(int(x[1]), [0, 0.]); q[0] += int(x[2]); q[1] += float(x[3])
+        if g('candidates'):
+            for x in read(d + f[:-4] + '.out').splitlines():
+                if x.startswith('CAND '): k = triangles(x.split()[1]); cand[k] = cand.get(k, 0) + 1
+        seen[f] = (os.path.getmtime(R + '/' + d + f), g('structures'), g('candidates'), sum(60 * int(x) + float(y) for x, y in re.findall(r'(\d+)m([\d.]+)s', cpu[1] if cpu else '')))
     N = sum(int(p) for _, p in L); D = len(seen); o = ['']
     pg = read('run.pgid').strip(); alive = bool(pg) and subprocess.run(['pgrep', '-g', pg], capture_output=True).returncode == 0
     o.append('  %s   %s' % (c(BOLD, 'Kochen-Specker search, order ' + (re.search(r'^N=(\d+)', read('conf.sh'), re.M) or ['', '?'])[1]), c('1;32', '● running') if alive else c(RED, '● not running') if D < N else c('1;32', '✔ all parts done')))
@@ -29,6 +45,12 @@ def show():
     for n, p in L:
         S = [v for f, v in seen.items() if f.rsplit('.', 2)[0] == n]; k = sum(v[2] for v in S)
         o.append('  bases %-4s %s %6d/%-6s %14s structures  %s  %7.1f CPU-h' % (n, bar(len(S), int(p), 20), len(S), p, format(sum(v[1] for v in S), ','), c(MAG if k else DIM, '%4d candidates' % k), sum(v[3] for v in S) / 3600))
+    if base:
+        o.append('\n  %s %s' % (c(BOLD, 'finished structures by number of bases'), c(DIM, '(share of the total where that is known; a 12+ part mixes them)')))
+        a = sum(v[0] for v in base.values()); tt = sum(v[1] for v in base.values()) or 1; top = max(v[1] for v in base.values()) or 1; o28 = re.search(r'^N=28$', read('conf.sh'), re.M)
+        for b in sorted(set(base) | set(cand)):
+            n, t = base.get(b, (0, 0.)); k = KNOWN.get(b) if o28 else None
+            o.append('    %2d bases %14s  %s   %s %4.1f%% of the time  %s' % (b, format(n, ','), c(CYAN, '%5.1f%%' % (100 * n / k)) if k else '      ', c(YELLOW, '█' * round(20 * t / top)) + ' ' * (20 - round(20 * t / top)), 100 * t / tt, c(MAG if cand.get(b) else DIM, '%6s candidates' % format(cand.get(b, 0), ','))))
     T = [l for f in F if f.endswith('.tries') for l in read('res/' + f).splitlines()]
     a, b = sum('result=timeout' in l for l in T), sum('result=fail' in l for l in T)
     o.append('\n  over the time limit: %s   failed: %s' % (c(YELLOW if a else GREEN, str(a)), c(RED if b else GREEN, str(b))))
@@ -46,9 +68,20 @@ def show():
             i, p = x[x.index('-p') + 1].split('/')
             if p in P: W.append((int(x[0]), P[p], i, int(x[1]) / 1024))
     if W:
-        W.sort(reverse=True); o.append('\n  %s %s' % (c(BOLD, '%d workers' % len(W)), c(DIM, '(time on the present part; yellow from 10 minutes, red from 1 hour)')))
+        W.sort(reverse=True); o.append('\n  %s %s' % (c(BOLD, '%d workers on this machine' % len(W)), c(DIM, '(time on the present part; yellow from 10 minutes, red from 1 hour)')))
         q = ['bases %-4s part %6s %s %4.0f MB' % (n, i, c(RED if s >= 3600 else YELLOW if s >= 600 else GREEN, '%8s' % hms(s)), mb) for s, n, i, mb in W]; k = (len(q) + 1) // 2
         o += ['    ' + q[i] + ('     ' + q[i + k] if i + k < len(q) else '') for i in range(k)]
+    try: M = json.loads(read('../remote/workers.json') or '{}')
+    except ValueError: M = {}
+    M = {w: v for w, v in M.items() if v['done'] or v['checked'] or v['busy'] or v['blocked']}
+    if M:
+        o.append('\n  %s' % c(BOLD, 'other machines'))
+        for w, v in sorted(M.items()):
+            ago = now - v['seen']; st = c(RED, 'blocked: ' + v['blocked']) if v['blocked'] else c(GREEN, '%d busy' % len(v['busy'])) if v['busy'] and ago < 180 else c(YELLOW, 'silent for ' + hms(ago)) if ago > 180 else c(YELLOW, 'waiting')
+            sp = '   one worker %.2f times as fast as one here' % (v['here'] / v['cpu']) if v.get('cpu') else ''
+            o.append('    %-20s %s   %d parts, %s structures, %d candidates%s' % (w, st, v['done'], format(v['structures'], ','), v['candidates'], sp))
+            q = ['part %6s %s%s' % (i, c(RED if s >= 3600 else YELLOW if s >= 600 else GREEN, hms(s)), ' check' if k else '') for i, s, k in v['busy']]
+            o += ['      ' + '    '.join(q[i:i + 4]) for i in range(0, len(q), 4)]
     return '\n'.join(o) + '\n'
 try:
     while True:

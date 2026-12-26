@@ -14,6 +14,7 @@ so there is no result yet**.  The run writes no certificates.
 | `runner/` | `mkrun.sh` makes a run directory, `run.sh` starts or resumes it, `final.py` decides whether it is complete |
 | `conf.sh`, `layers.txt` | settings and division: 3 parts with 10 bases, 81 with 11, 30,000 with 12 or more |
 | `status.py` | progress of a run on one screen (`-w` keeps it up to date); only reads |
+| `mac/` | lets Macs on the home network help: server, worker and [instructions](mac/README.md) |
 | `sample.txt` | the 240 random parts behind the [estimate of the cost](../../writeup/cost.md) |
 
 `final.py` says COMPLETE only if every part has exactly one record, with

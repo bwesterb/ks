@@ -6,13 +6,13 @@ ROOT = os.path.join(HERE, '../../')
 # short names of the rows of the tables in IDEAS.md: used or proved / some gain or partial / nothing
 IDEAS = [
  ('Making the search faster', ['dedicated solver', 'ten-bases constraint'],
-  ['rays in many bases first', 'cube-and-conquer', 'prune by library', 'sign patterns', 'shortest clause'],
-  ['small graphs up front', 'cores only', 'vertex-critical', 'pendant edges', 'lines first', 'parity labels', 'greedy constraint', 'base by base', 'more symmetry', 'degree-3 rule', 'split on gadget', 'counting', 'more per failure']),
+  ['rays in many bases first', 'cube-and-conquer', 'prune by library', 'sign patterns', 'shortest clause', 'two-vertex rule'],
+  ['small graphs up front', 'cores only', 'vertex-critical', 'pendant edges', 'lines first', 'parity labels', 'greedy constraint', 'base by base', 'more symmetry', 'degree-3 rule', 'split on gadget', 'counting', 'more per failure', 'refute structures']),
  ('Number of bases', ['threshold: 10 bases', 'greedy: 11 bases'], ['covering: 13?', 'flat systems', 'few bases'], ['best pure rules', 'cells and Euler', 'bow-ties', 'few rays cover']),
- ('Embeddability', ['z3, Singular, msolve', 'squared cosines', 'signs', 'products of sines'], [], []),
+ ('Embeddability', ['z3, Singular, msolve', 'squared cosines', 'signs', 'products of sines', 'ring test'], [], []),
  ('Restricted theorems', ['no symmetry', 'over Q: 25 rays', '3-connected'], ['Q(√2)', 'odd primes'], ['list of fields']),
- ('Arguments without enumeration', [], ['degeneration', 'rule of 23'], ['theorems on lines', 'topology', 'finite fields', 'short proofs', 'fractional colouring', 'edge counts', 'tolerance', 'types: replacing', 'two apart']),
- ('Looking for a smaller system', ['7 rays outside C-K', 'with the 13: none to 29'], ['colourings left', 'hub bases', 'moving rays', 'folding'], ['counting alone', 'rebuild to the 13', 'other fields', 'cross products', 'near misses', 'surplus of pairs'])]
+ ('Arguments without enumeration', [], ['degeneration', 'rule of 23', 'triangle rules', 'colouring rules'], ['theorems on lines', 'topology', 'finite fields', 'short proofs', 'fractional colouring', 'edge counts', 'tolerance', 'types: replacing', 'two apart']),
+ ('Looking for a smaller system', ['7 rays outside C-K', 'with the 13: none to 29'], ['colourings left', 'hub bases', 'moving rays', 'folding', 'wedges that work'], ['counting alone', 'rebuild to the 13', 'other fields', 'cross products', 'near misses', 'surplus of pairs'])]
 def ideas():
     rows = {}
     for sec, body in re.findall(r'\n([^\n]+)\n-{5,}\n(.*?)(?=\n[^\n]+\n-{5,}\n|\Z)', open(ROOT + 'IDEAS.md').read(), re.S):
@@ -38,22 +38,22 @@ def ideas():
     f.h = int(y + 4); f.save()
 
 ROUNDS = [(1, 18, 18, 'first ideas'), (2, 18, 19, 'left field'), (3, 19, 19, 'ten bases, signs'), (4, 19, 19, 'Lean, sharper inequality'), (5, 19, 20, 'more left field'), (6, 20, 21, 'number of bases'), (7, 21, 21, 'reassessment, new solver'),
-          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23'), (18, 25, 25, '35 proposals'), (19, 25, 25, 'ten worked out'), (20, 25, 26, 'Lean, other seeds'), (21, 26, 26, 'covers, types')]
+          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23'), (18, 25, 25, '35 proposals'), (19, 25, 25, 'ten worked out'), (20, 25, 26, 'Lean, other seeds'), (21, 26, 26, 'covers, types'), (22, 26, 26, 'colouring and triangle rules')]
 def rounds():
     T = re.findall(r'^\| \[R(\d+)\]\[r\d+\] \| (\d+)(?: to (\d+))? \|', open(ROOT + 'IDEAS.md').read(), re.M)
     assert [(int(a), int(b), int(c or b)) for a, b, c in T] == [r[:3] for r in ROUNDS]
     f = Fig('rounds', 860, 520, 'The rounds of the notebook')
-    f.h = 588
-    f.text(24, 34, 'The notebook: twenty-one rounds in nine days', 16, bold=True); X = lambda d: 40 + 87 * (d - 18)
-    for d in range(18, 28): f.line((X(d), 66), (X(d), 530), stroke=GRID)
+    f.h = 610
+    f.text(24, 34, 'The notebook: twenty-two rounds in nine days', 16, bold=True); X = lambda d: 40 + 87 * (d - 18)
+    for d in range(18, 28): f.line((X(d), 66), (X(d), 552), stroke=GRID)
     for d in range(18, 27): f.text(X(d) + 43.5, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
     for i, (r, a, b, t) in enumerate(ROUNDS):
         y = 74 + 21.8 * i; f.rect(X(a) + 3, y, X(b + 1) - X(a) - 6, 19, BLUE2, 5); f.text(X(a) + 10, y + 14, 'R%d' % r, 12, bold=True)
         out = b == a; f.text(X(b + 1) + 4 if out else X(a) + 40, y + 14, t, 12, INK) if not (out and a >= 23) else f.text(X(a) - 4, y + 14, t, 12, INK, 'end')
-    f.text(24, 560, 'Bound:', 13, bold=True)
+    f.text(24, 582, 'Bound:', 13, bold=True)
     for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 27, '28', ORANGE)):
-        f.rect(X(a) + (40 if a == 18 else 0), 544, X(b) - X(a) - (40 if a == 18 else 0), 24, c, 0)
-        if t: f.text((X(a) + X(b)) / 2 + (20 if a == 18 else 0), 561, t, 13, INK, 'middle', bold=True)
+        f.rect(X(a) + (40 if a == 18 else 0), 566, X(b) - X(a) - (40 if a == 18 else 0), 24, c, 0)
+        if t: f.text((X(a) + X(b)) / 2 + (20 if a == 18 else 0), 583, t, 13, INK, 'middle', bold=True)
     f.save()
 
 def files():                                                       # data/README.md

@@ -1,7 +1,7 @@
 Twenty-first round (26 December): the covering conjecture, and why it is false
 ===============================================================================
 
-[index](../IDEAS.md) | [previous](20-checked-searches.md)
+[index](../IDEAS.md) | [previous](20-checked-searches.md) | [next](22-colouring-rules.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

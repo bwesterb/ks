@@ -292,8 +292,11 @@ Known before us
 | no system with at most 21 rays over C | [LBG] has 23 |
 | some graphs of `graphs/min-unemb-fd3.g6` are not minimal in edges | [KPS] found two |
 | cross products of few free vectors | [KPS], [LBG], [UW] |
+| no orthogonal pair in a closed octant without its axes, used in [round 22](../notebook/22-colouring-rules.md) | [Sim], who credits J. Davis; for systems [Are], [AOW] |
+| a set of rays is balanced iff no form of trace 0 is positive on it | [KOPT] theorem 3.2 |
 
-Not found in print: the rotation proof of
+Not found in print: the triangle rules and the ring test of
+[round 22](../notebook/22-colouring-rules.md), the rotation proof of
 [round 16](../notebook/16-minimal-systems.md), the matching rule of
 [round 15](../notebook/15-flat-systems.md), and at least 10 or 11 bases
 ([bases.md](bases.md)).  Nearest to the matching rule: [BWX], section 6,
@@ -416,6 +419,7 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | HL | Holmsen, Lee, *Orthogonal colorings of the sphere*, 2015, [1505.02514](https://arxiv.org/abs/1505.02514) | full; proofs not checked |
 | IGP | Ibiapina, Gomes, Pio, Belo, Ferreira, *An orthogonality inequality in RP^(n-1) and the double-cap conjecture*, October 2026, [2610.27523](https://arxiv.org/abs/2610.27523) | introduction, corollaries; proof not checked |
 | Ker | Kernaghan, *The algebraic landscape of Kochen-Specker sets in dimension three*, 2026, [2603.16988](https://arxiv.org/abs/2603.16988) | part |
+| KOPT | Kutyniok, Okoudjou, Philipp, Tuley, *Scalable frames*, 2013, [1204.1880](https://arxiv.org/abs/1204.1880) | part (section 3) |
 | KPS | Kirchweger, Peitl, Szeider, *Co-certificate learning with SAT modulo symmetries*, 2023, [2306.10427](https://arxiv.org/abs/2306.10427) | part (sections 4 to 6) |
 | KS | Kochen, Specker, *The problem of hidden variables in quantum mechanics*, J. Math. Mech. 17 (1967) 59 | cited |
 | LBG | Li, Bright, Ganesh, *A SAT solver and computer algebra attack on the minimum Kochen-Specker problem*, [2306.13319](https://arxiv.org/abs/2306.13319) | nearly full |
@@ -433,6 +437,7 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | Per | Peres, *Two simple proofs of the Kochen-Specker theorem*, J. Phys. A 24 (1991) L175 | cited |
 | PMMM | Pavičić, Merlet, McKay, Megill, *Kochen-Specker vectors*, 2005, [quant-ph/0409014](https://arxiv.org/abs/quant-ph/0409014) | part (dimension 3) |
 | RRHP | Ramanathan and others, *Gadget structures in proofs of the Kochen-Specker theorem*, 2020, [1807.00113](https://arxiv.org/abs/1807.00113) | part (sections 1 to 4) |
+| Sim | Simmons, *The chromatic number of the sphere*, J. Austral. Math. Soc. 21 (1976) 473-480, [doi](https://doi.org/10.1017/S1446788700019315) | most |
 | SM | Siddique, Mian, *Machine-checked certificates for the geometric half of the minimum Kochen-Specker bound*, July 2026, [2607.26413](https://arxiv.org/abs/2607.26413) | part |
 | TC | Trandafir, Cabello, *Two fundamental solutions to the rigid Kochen-Specker set problem and the solution to the minimal Kochen-Specker set problem under one assumption*, [2501.11640](https://arxiv.org/abs/2501.11640) | full |
 | UW | Uijlen, Westerbaan, *A Kochen-Specker system has at least 22 vectors*, New Gener. Comput. 34 (2016) 3, [1412.8544](https://arxiv.org/abs/1412.8544) | full, from `../../paper` |

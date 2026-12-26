@@ -377,4 +377,124 @@ def coverfrontier():
     f.key(724, 100, [('box', ORANGE2, 'cover'), ('box', BLUE3, 'below 0.1'), ('box', BLUE2, 'below 0.8'), ('box', PALE, 'more')])
     f.lines(24, 324, ['Framed: the partial statement says that no cover exists there.  White: not tried.  Every number is the best of random searches,', 'so the true distance may be smaller; all known covers with 13 to 15 bases have 33 rays or more.'], size=12.5, fill=SOFT, dy=19); f.save()
 
-ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23, proposals, ladder, seedsearch, threeholes, coverfrontier]
+# ---------------------------------------------------------------- round 22
+def wedgerule():
+    u = lambda *v: unit(v)
+    f=Fig('wedge-rule',900,400,'Colouring with a cap and with a wedge'); f.text(24,34,'From one arrow to two',16,bold=True)
+    s=Sphere(f,140,185,112,(0,0,1),up=(0,1,0)); s.base('#fafafa'); s.region(lambda p:p[2]**2-.5,fill=ORANGE2,stroke=ORANGE,sw=1.4)
+    f.dot((140,185),4,INK); f.text(150,182,'a',14,INK,bold=True); f.dot((140,185),112,'none',AXIS,1.2)
+    f.text(140,324,'one arrow',13.5,INK,'middle',bold=True); f.lines(140,344,['everything in the cap','is orange'],size=12.5,fill=SOFT,dy=17,anchor='middle')
+    s=Sphere(f,430,185,112,(0,0,1),up=(0,1,0)); s.base('#fafafa')
+    s.region(lambda p:min(p[2]-abs(p[0]),p[1]),fill=AQUA2,stroke=AQUA,sw=1.4); s.region(lambda p:min(p[2]-abs(p[0]),-p[1]),fill=BLUE2,stroke=BLUE,sw=1.4)
+    f.dot((430,185),112,'none',AXIS,1.2); f.dot((430,185),4,INK); f.text(439,181,'a',14,INK,bold=True); f.dot((542,185),4,INK); f.text(550,190,'b',14,INK,bold=True)
+    v=u(.25,.62,.62); w0=(0,1,0)
+    c=lambda a,b:(a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0])
+    w=u(*c(v,u(.9,-.25,.1))); w=w if w[2]>0 else tuple(-x for x in w); t=c(v,w); t=t if t[2]>0 else tuple(-x for x in t)
+    I=[abs(x[2])>abs(x[0]) for x in (v,w,t)]; assert I==[True,True,False] and v[1]*w[1]<0
+    P=[s.xy(x) for x in (v,w,t)]
+    for i in range(3): f.line(P[i],P[(i+1)%3],stroke=SOFT,sw=1.2)
+    f.dot(P[0],7,AQUA); f.dot(P[1],7,BLUE); f.dot(P[2],7,'#fff',INK,1.5)
+    f.text(430,324,'two arrows',13.5,INK,'middle',bold=True); f.lines(430,344,['orange only within the wedge, nearer to a than to b:','of each base one or two directions lie in it'],size=12.5,fill=SOFT,dy=17,anchor='middle')
+    x0,y0,d=640,120,54
+    f.text(740,76,'following the consequences',13.5,INK,'middle',bold=True)
+    def chain(y,cols,labs,bad):
+        X=[(x0+44*i,y+(0 if i%2==0 else d)) for i in range(len(cols))]
+        for i in range(len(X)-1): f.line(X[i],X[i+1],stroke=INK if i%2==0 else BLUE3,sw=1.3 if i%2==0 else 5)
+        for i,p in enumerate(X):
+            f.dot(p,9,ORANGE if cols[i]==1 else '#fff',RED if bad and i==len(X)-1 else INK,2.6 if bad and i==len(X)-1 else 1.4)
+            if i in labs: f.text(p[0],p[1]+(-15 if i%2==0 else 24),labs[i],12,RED if bad and i==len(X)-1 else SOFT,'middle')
+        return X
+    chain(y0,[1,0,1,0,1],{0:'must',4:'must'},False); f.text(836,y0+30,'fine',13,AQUA,bold=True)
+    chain(y0+112,[1,0,1,0],{0:'must',3:'must'},True); f.text(836,y0+142,'clash',13,RED,bold=True)
+    f.lines(740,344,['black: a right angle, at most one is orange','blue: a base, exactly one is orange'],size=12.5,fill=SOFT,dy=17,anchor='middle')
+    f.save()
+
+def balancerule():
+    V=[(0,1,-1),(0,2,1),(1,0,-1),(2,0,1)]; w=[1/3,1/6,1/3,1/6]
+    assert all(abs(sum(a*v[i]*v[j] for a,v in zip(w,V))-(i==j))<1e-9 for i in range(3) for j in range(3))
+    f=Fig('balance-rule',900,372,'Regions given by a score, and a balanced set of directions'); f.text(24,34,'A score that adds up to zero on every base',16,bold=True)
+    EYE = [(1,0,0),(0,1,0),(0,0,1)]
+    for i,(s,t,l) in enumerate((((1,-1,0),'the wedge','scores 1, 0, −1 on three axes'),((1,-.5,-.5),'a cap of 55°','scores 1, −½, −½'),((1,-.7,-.3),'something in between','scores 1, −0.3, −0.7'))):
+        cx=118+212*i; k=Sphere(f,cx,180,92,(1,0,0),up=(0,0,1)); k.base('#fafafa')
+        k.region(lambda p:sum(x*y*y for x,y in zip(s,p)),fill=ORANGE2,stroke=ORANGE,sw=1.4); f.dot((cx,180),92,'none',AXIS,1.2)
+        f.text(cx,300,t,13.5,INK,'middle',bold=True); f.text(cx,319,l,12.5,SOFT,'middle')
+    cx=118+212*3; k=Sphere(f,cx,180,92,(1,.8,.75),up=(0,0,1)); k.base('#fafafa'); f.dot((cx,180),92,'none',AXIS,1.2)
+    for e in EYE: f.line(k.xy(tuple(-x for x in e)),k.xy(e),stroke=GRID,sw=1.2)
+    for q,v in zip(w,V):
+        u=unit(v); W=q*sum(x*x for x in v); f.line(k.xy(tuple(-x for x in u)),k.xy(u),stroke=ORANGE,sw=7*W)
+    f.text(cx,300,'balanced',13.5,INK,'middle',bold=True); f.text(cx,319,'fits in no region at all',12.5,SOFT,'middle')
+    f.text(24,354,'Orange region: positive score. Right: four orange directions of the set of 33, thickness = weight.',12.5,SOFT); f.save()
+
+def planelemma():                                                  # F: the arcs where the window catches nothing, at the tight plane of Conway-Kochen
+    F=[[[156.43, 182.99], [272.99, 291.43], [381.43, 426.43]], [[92.99, 111.43], [201.43, 246.43], [336.43, 362.99]], [[66.43, 92.99], [182.99, 201.43], [291.43, 336.43]], [[111.43, 156.43], [246.43, 272.99], [362.99, 381.43]]]
+    assert abs(sum(b-a for g in F for a,b in g)-360)<.1
+    f=Fig('plane-lemma',900,400,'Every plane misses at least four bases'); f.text(24,34,'Why every plane misses at least four bases',16,bold=True)
+    pol=lambda cx,cy,r,a:(cx+r*math.cos(math.radians(a)),cy-r*math.sin(math.radians(a)))
+    def sector(cx,cy,r0,r1,a,b,**k):
+        N=max(2,int((b-a)/2)+1); P=[pol(cx,cy,r1,a+(b-a)*i/N) for i in range(N+1)]+[pol(cx,cy,r0,b-(b-a)*i/N) for i in range(N+1)]; f.poly(P,True,**k)
+    AR=[(70,.8),(195,.86),(310,.8)]
+    for cx,m,t,l,good in ((150,85,'the window catches one arrow','that direction becomes orange',True),(410,10,'the window catches none','this base goes wrong',False)):
+        cy=185; f.dot((cx,cy),112,'#fafafa',AXIS,1.2); sector(cx,cy,0,112,m-45,m+45,fill=ORANGE2 if good else '#eee',stroke=ORANGE if good else SOFT)
+        for a,r in AR: 
+            inn=abs((a-m+180)%360-180)<45; f.arrow((cx,cy),pol(cx,cy,112*r,a)); f.dot(pol(cx,cy,112*r+3,a),6,ORANGE if inn else BLUE)
+        f.text(cx,324,t,13.5,INK,'middle',bold=True); f.text(cx,343,l,12.5,SOFT,'middle')
+    cx,cy=720,185; C4=[BLUE,AQUA,RED,ORANGE]
+    for i,g in enumerate(F):
+        r=112-20*i; f.dot((cx,cy),r,'none',GRID,1)
+        for a,b in g: sector(cx,cy,r-17,r,a,b,fill=C4[i])
+    f.text(cx,324,'Conway-Kochen: four bases',13.5,INK,'middle',bold=True); f.lines(cx,343,['where the window catches nothing, one ring per base;','each a quarter, together exactly the whole circle'],size=12.5,fill=SOFT,dy=17,anchor='middle')
+    f.text(24,390,'Seen from above the plane. Each base sends up three arrows, more than 90 degrees apart; the window is 90 degrees wide.',12.5,SOFT); f.save()
+
+def ringtest():
+    f=Fig('ring-test',900,392,'The ring test'); f.text(24,34,'The ring test: what you see when you look along one direction',16,bold=True)
+    P=lambda cx,cy,r,a:(cx+r*math.cos(math.radians(a)),cy-r*math.sin(math.radians(a)))
+    def disc(cx,cy,r=108): f.dot((cx,cy),r,'#fafafa',AXIS,1.2)
+    # 1: a neighbour a of r is a line in the plane; whatever is perpendicular to a points straight across it
+    cx,cy=150,188; disc(cx,cy)
+    f.line(P(cx,cy,108,20),P(cx,cy,108,200),stroke=BLUE,sw=3); f.text(*P(cx,cy,122,16),'a',14,BLUE,'middle',bold=True)
+    f.arrow((cx,cy),P(cx,cy,84,110)); f.dot(P(cx,cy,88,110),6,ORANGE); f.text(*P(cx,cy,99,98),'v',14,ORANGE,'middle',bold=True)
+    f.text(cx,322,'v perpendicular to a',13.5,INK,'middle',bold=True); f.lines(cx,341,['a is a neighbour of r:','v points straight across it'],size=12.5,fill=SOFT,dy=17,anchor='middle')
+    # 2
+    cx=430; disc(cx,cy)
+    for a,t in ((75,'v'),(205,'w')):
+        f.arrow((cx,cy),P(cx,cy,80,a)); f.dot(P(cx,cy,84,a),6,ORANGE); x,y=P(cx,cy,100,a); f.text(x,y+5,t,14,ORANGE,'middle',bold=True)
+    q=[P(cx,cy,34,75+130*i/30) for i in range(31)]; f.poly(q,False,fill='none',stroke=SOFT,sw=1.6); x,y=P(cx,cy,56,140); f.text(x,y+4,'> 90°',12.5,SOFT,'middle')
+    f.text(cx,322,'v perpendicular to w',13.5,INK,'middle',bold=True); f.lines(cx,341,['neither is a neighbour of r:','more than 90° apart'],size=12.5,fill=SOFT,dy=17,anchor='middle')
+    K=[unit(v) for v in system('ck31')]; n=len(K); A=[[j for j in range(n) if abs(dot(K[i],K[j]))<1e-7] for i in range(n)]
+    r=max(range(n),key=lambda v:len(A[v])); c=K[r]; a0=K[A[r][0]]; e=cross(c,a0); cx=725; disc(cx,cy); S={}
+    for v in range(n):
+        if v==r: continue
+        z=dot(K[v],c); g=1 if z>0 else -1; x,y=dot(K[v],a0),dot(K[v],e)
+        if abs(z)<1e-7: t=math.degrees(math.atan2(y,x)); f.line(P(cx,cy,108,t),P(cx,cy,108,t+180),stroke=BLUE,sw=1.6)
+        else: S[v]=(math.degrees(math.atan2(g*y,g*x)),math.hypot(x,y))
+    assert all(abs((S[v][0]-S[w][0]+180)%360-180)>90 for v in S for w in S if w in A[v])
+    for t,h in S.values(): f.dot(P(cx,cy,104*h,t),5,ORANGE)
+    f.text(cx,322,'Conway-Kochen, a real ring',13.5,INK,'middle',bold=True); f.lines(cx,341,['%d neighbours as lines, %d others as dots:'%(len(A[r]),len(S)),'everything fits'],size=12.5,fill=SOFT,dy=17,anchor='middle'); f.save()
+
+def covergraph():                                                  # layout computed once, crossings minimised
+    f=Fig('cover-graph',860,480,'The graph of the cover on 28 rays beside that of Conway-Kochen'); f.text(24,34,'A cover is much looser than a system',16,bold=True)
+    for i,(G,t,l) in enumerate(zip(DATA['covergraph'],('the cover with 28 rays','Conway-Kochen, 31 rays'),('57 right angles, 17 bases; three colours suffice','71 right angles, 17 bases; three colours are not enough'))):
+        P=G['P']; lo=[min(p[k] for p in P) for k in (0,1)]; hi=[max(p[k] for p in P) for k in (0,1)]
+        s=min(370/(hi[0]-lo[0]),320/(hi[1]-lo[1])); P=[((p[0]-(lo[0]+hi[0])/2)*s+222+415*i,(p[1]-(lo[1]+hi[1])/2)*s+232) for p in P]
+        inb={frozenset(x) for b in G['B'] for x in ((b[0],b[1]),(b[0],b[2]),(b[1],b[2]))}; assert len(G['E'])==(57,71)[i]
+        if i==0: assert all(G['c'][u]!=G['c'][v] for u,v in G['E'])
+        for b in G['B']: f.path('M'+'L'.join('%.1f %.1f'%P[v] for v in b)+'Z',fill=BLUE2,stroke=BLUE3)
+        for u,v in G['E']:
+            if frozenset((u,v)) not in inb: f.line(P[u],P[v],stroke=INK,sw=1.1)
+        for v,p in enumerate(P): f.dot(p,6,[ORANGE,BLUE,AQUA][G['c'][v]] if i==0 else INK,'#fff',1.2)
+        f.text(222+415*i,424,t,13.5,INK,'middle',bold=True); f.text(222+415*i,443,l,12.5,SOFT,'middle')
+    f.text(24,468,'Triangles are bases, black lines the other right angles.',12.5,SOFT); f.save()
+
+def ruleimplications():
+    f=Fig('rule-implications',860,430,'Implications between five conjectures about small sets'); f.text(24,34,'If the upper one is true, so is the lower one',16,bold=True)
+    N={'45':(300,92,'45 degrees','false: a cover on 28 rays'),'soft':(190,192,'soft cap','open'),'wedge':(430,192,'wedge','open'),'clump':(670,192,'clump','open'),'bal':(430,292,'balance','open, asks for the least'),'31':(430,382,'31 is the minimum','')}
+    box=lambda k:(N[k][0]-95,N[k][1]-24,190,48)
+    for a,b in (('45','soft'),('45','wedge'),('soft','bal'),('wedge','bal'),('clump','bal'),('bal','31')):
+        (x,y),(X,Y)=N[a][:2],N[b][:2]; g=max(-70,min(70,(X-x)*.4)); f.arrow((x+g,y+25),(X-max(-70,min(70,(X-x)*.3)),Y-(27 if b!='31' else 20)),stroke=INK,sw=1.6)
+    for k,(x,y,t,l) in N.items():
+        bx=box(k)
+        if k=='31': f.rect(bx[0],y-18,190,34,ORANGE2,8,ORANGE); f.text(x,y+4,t,13.5,INK,'middle',bold=True); continue
+        f.rect(*bx,'#fff' if k=='45' else BLUE2,8,RED if k=='45' else BLUE); f.text(x,y-3,t,13.5,INK,'middle',bold=True); f.text(x,y+15,l,12,RED if k=='45' else SOFT,'middle')
+    f.lines(610,284,['On single sets, balance can hold','alone (37 rays), and wedge without','soft cap and clump (35 rays).','All four fail on a set of 33.'],size=12.5,fill=SOFT,dy=18); f.save()
+
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23, proposals, ladder, seedsearch, threeholes, coverfrontier, wedgerule, balancerule, planelemma, ringtest, covergraph, ruleimplications]

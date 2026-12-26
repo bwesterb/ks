@@ -2,7 +2,7 @@ Ideas: what was tried, and what came of it
 ==========================================
 
 Every idea by subject, with its outcome as of 26 December 2026.  The
-last column says where the measurements are: R1 to R21 are the rounds of
+last column says where the measurements are: R1 to R22 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 
@@ -13,7 +13,7 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
-![All 62 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+![All 68 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
 
 Still open
 ----------
@@ -22,7 +22,8 @@ More proposals, ten of them worked out in round 19: [round 18](notebook/18-propo
 
 | what | why it matters | notes |
 |------|----------------|-------|
-| Order 28 by compute | bound 29; at least 2400 CPU-hours, two weeks or more on this machine; not pursued for now | [cost.md](writeup/cost.md) |
+| Order 28 by compute | bound 29; 1200 to 1500 CPU-hours with the solver of round 22, if its review holds (2400 without) | [cost.md](writeup/cost.md), [R22][r22] |
+| Every set on at most 30 rays has a colouring that is not balanced | would give 31; the weakest of five such conjectures; no proof in sight | [R22][r22] |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
 | Prove that 44 bow-ties (two pieces sharing a cusp) do not cover the sphere | at least 12 bases from a problem about one unit with three parameters; at most 0.9% to spare | [R14][r14] |
@@ -66,6 +67,8 @@ Making the search faster
 | Counting argument against sparse structures | kills nothing | [R1][r1] |
 | Choose the next pair from the shortest open colouring clause | 1.3 to 1.9x on sparse structures; not in use | [R19][r19] |
 | Learn more from each failed graph | hardly any gain | [R19][r19] |
+| Triangle rule for two vertices, ring test in the solver | about 2x on order 28; under review | [R22][r22] |
+| Refuting structures before the search | removes a fifth, but the quick ones | [R22][r22] |
 
 Number of bases
 ---------------
@@ -79,7 +82,7 @@ Number of bases
 | Cells and Euler's formula | nothing proved | [R10][r10], [cells.md](writeup/cells.md) |
 | Must a small system have a ray in 3 bases? | probably, up to 30 rays: a matching rule colours every flat set found; no proof | [R15][r15] |
 | Few rays cannot cover (45-degree rule) | **false**: 17 bases on 28 rays cover, certified | [R21][r21], [bases.md](writeup/bases.md) |
-| At most 13 bases on at most 29 rays cannot cover | probably true; ten routes to a proof closed; would save 63% of order 28 | [R21][r21] |
+| At most 13 bases on at most 29 rays cannot cover | probably true; ten routes to a proof closed; would save 63% of order 28 | [R21][r21], [R22][r22] |
 | Which part of a base makes it cover badly | not two pieces sharing a cusp (a bow-tie), as first thought: 48 of them nearly cover; numerical | [R13][r13], [R14][r14], [cells.md](writeup/cells.md) |
 
 Embeddability
@@ -91,6 +94,7 @@ Embeddability
 | Linear program in squared cosines | **works**: certificates of 1 kB for all candidates of orders 25 and 26; no early pruning | [R2][r2], [embeddability.md](writeup/embeddability.md) |
 | Signs of inner products and determinants | **works**: refutes all candidates of orders 25 to 27 but one | [R3][r3], [embeddability.md](writeup/embeddability.md) |
 | Products of sines (first published by ZchengH20) | **works**: 1777 of 1781 candidates; with four more by squared cosines all 1622 up to order 27 in Lean | [R19][r19], [R20][r20], [embeddability.md](writeup/embeddability.md) |
+| Ring test: the order of the rays round one ray | **works**: 1621 of 1622 candidates in 0.05 ms each, all 1622 with two linked rings | [R22][r22] |
 
 Restricted theorems
 -------------------
@@ -116,6 +120,8 @@ Arguments without enumeration
 | Fractional chromatic number | no separation from candidates | [R2][r2] |
 | Extremal edge counts | ranges overlap from order 19 | [R2][r2] |
 | Rule of 23: pairs - bases - rays >= 23 for real systems | conjecture; proved: at least 8, and 21 if no two bases share a ray (computer-assisted); false over C | [R17][r17], [R19][r19] |
+| Colouring rules: wedge, soft cap, clump, balance | none broken on at most 30 rays, none proved; all fail on a colourable set of 33 | [R22][r22] |
+| Triangle rules | **theorems**: at least four triangles miss the neighbours of a vertex, or of two joined vertices; refute 12,289 of 12,339 small candidates; no bound | [R22][r22] |
 | Theorems on real lines (Melchior, Shnurnikov) | refute no candidate | [R17][r17] |
 | Replacing parts by smaller ones of the same type | needs the same position of the free rays; no pruning; a ray that is never 1 needs 20 rays | [R21][r21] |
 | Graph of rays two apart | the home of the products of sines; no gain in a search | [R21][r21] |
@@ -132,6 +138,7 @@ Looking for a smaller system
 | Lowering the error of near misses | nothing; weak evidence | [R10][r10], [constructive.md](writeup/constructive.md) |
 | Surplus of orthogonal pairs as a guide | leads away from the known systems | [R14][r14] |
 | Lowering the number of colourings | finds Conway-Kochen by itself, not Peres; nothing on 28 to 30 rays | [R14][r14] |
+| Lowering the share of arrows or wedges that work | finds Conway-Kochen by itself in minutes, not Peres; nothing on 28 to 30 rays | [R22][r22] |
 | Moving a flexible system until rays coincide | finds Conway-Kochen; nothing below 31; not every motion ends in a coincidence | [R16][r16], [R17][r17] |
 | Systems that contain the 13 rays of Yu and Oh | **none up to 29 rays** without a superfluous ray; no bound | [R19][r19], [R20][r20] |
 | Uncolourable by counting alone | exist with 136 rays; far too large | [R19][r19] |
@@ -167,6 +174,7 @@ The notebook
 | [R19][r19] | 25 | ten of them worked out; systems with the 13 rays up to 28 |
 | [R20][r20] | 25 to 26 | last step in Lean, checked searches, other seeds, complex rays |
 | [R21][r21] | 26 | the covering conjecture and its counterexample; few bases; types; ten proposals |
+| [R22][r22] | 26 | colouring rules after the cover; triangle rules; ring test; faster solver |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -193,3 +201,4 @@ which draw the two figures on this page.
 [r19]: notebook/19-ten-ideas-worked-out.md
 [r20]: notebook/20-checked-searches.md
 [r21]: notebook/21-the-covering-conjecture.md
+[r22]: notebook/22-colouring-rules.md

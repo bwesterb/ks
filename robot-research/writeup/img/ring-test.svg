@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The ring test</title>
+<rect width="900" height="392" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The ring test: what you see when you look along one direction</text>
+<circle cx="150.0" cy="188.0" r="108" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M251.5 151.1L48.5 224.9" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="267.3" y="154.4" font-size="14" fill="#257de0" text-anchor="middle" font-weight="600">a</text>
+<path d="M150.0 188.0L121.3 109.1" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120.6 116.0L121.3 109.1L126.3 113.9" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="119.9" cy="105.3" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="136.2" y="90.0" font-size="14" fill="#f47230" text-anchor="middle" font-weight="600">v</text>
+<text x="150.0" y="322.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">v perpendicular to a</text>
+<text x="150.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">a is a neighbour of r:</text>
+<text x="150.0" y="358.0" font-size="12.5" fill="#666666" text-anchor="middle">v points straight across it</text>
+<circle cx="430.0" cy="188.0" r="108" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M430.0 188.0L450.7 110.7" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M446.1 116.0L450.7 110.7L452.0 117.6" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="451.7" cy="106.9" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="455.9" y="96.4" font-size="14" fill="#f47230" text-anchor="middle" font-weight="600">v</text>
+<path d="M430.0 188.0L357.5 221.8" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M364.5 221.9L357.5 221.8L361.9 216.4" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="353.9" cy="223.5" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="339.4" y="235.3" font-size="14" fill="#f47230" text-anchor="middle" font-weight="600">w</text>
+<path d="M438.8 155.2L436.3 154.6L433.8 154.2L431.2 154.0L428.6 154.0L426.1 154.2L423.5 154.6L421.0 155.2L418.6 156.0L416.2 156.9L413.9 158.1L411.6 159.4L409.5 160.8L407.5 162.5L405.7 164.2L404.0 166.1L402.4 168.2L401.0 170.3L399.7 172.6L398.6 174.9L397.7 177.3L397.0 179.8L396.5 182.3L396.1 184.8L396.0 187.4L396.1 190.0L396.3 192.5L396.7 195.1L397.4 197.6L398.2 200.0L399.2 202.4" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="387.1" y="156.0" font-size="12.5" fill="#666666" text-anchor="middle">> 90°</text>
+<text x="430.0" y="322.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">v perpendicular to w</text>
+<text x="430.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">neither is a neighbour of r:</text>
+<text x="430.0" y="358.0" font-size="12.5" fill="#666666" text-anchor="middle">more than 90° apart</text>
+<circle cx="725.0" cy="188.0" r="108" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M833.0 188.0L617.0 188.0" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M628.4 139.7L821.6 236.3" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M648.6 111.6L801.4 264.4" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725.0 80.0L725.0 296.0" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M801.4 111.6L648.6 264.4" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M821.6 139.7L628.4 236.3" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676.7 91.4L773.3 284.6" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M773.3 91.4L676.7 284.6" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="632.0" cy="188.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="651.5" cy="188.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="798.5" cy="188.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="818.0" cy="188.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="678.5" cy="188.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="771.5" cy="188.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="809.9" cy="230.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="785.0" cy="248.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="725.0" cy="261.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="665.0" cy="248.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="640.1" cy="230.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="640.1" cy="145.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="665.0" cy="128.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="725.0" cy="114.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="785.0" cy="128.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="809.9" cy="145.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="682.5" cy="145.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="725.0" cy="141.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="767.5" cy="145.5" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="767.5" cy="272.9" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="725.0" cy="281.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="682.5" cy="272.9" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="725.0" y="322.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">Conway-Kochen, a real ring</text>
+<text x="725.0" y="341.0" font-size="12.5" fill="#666666" text-anchor="middle">8 neighbours as lines, 22 others as dots:</text>
+<text x="725.0" y="358.0" font-size="12.5" fill="#666666" text-anchor="middle">everything fits</text>
+</svg>

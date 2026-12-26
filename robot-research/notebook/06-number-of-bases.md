@@ -37,7 +37,8 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
    proved for T = 10..12.  Numerical: at t = 1/2 there are no join
    events, so T copies of K = {max x_i <= 1/2} must cover the projective
    plane.  Best found: 10, 11, 12 copies leave 8.0%, 3.7%, 2.8%
-   uncovered; 13 cover exactly (13 of the Peres bases).  So cov(K) = 13
+   uncovered (later: a better optimiser leaves 1.8% with 12);
+   13 cover exactly (13 of the Peres bases).  So cov(K) = 13
    numerically: T >= 13 would follow from a proof, with no search, and
    13 is this method's ceiling.  With joins, ten bases at t = 0.47..0.495
    need more lens area than 45 joins provide.

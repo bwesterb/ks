@@ -115,8 +115,9 @@ the enlargement, in degrees, that the worst point still needs.
 ![Uncovered part of the sphere against the number of pieces, for free pieces and for whole bases](img/free-pieces.svg)
 
 For 80 pieces two independent starts gave 2.06% and 1.95%.  Whole bases
-do much worse: 10, 11 and 12 bases leave 8.0%, 3.7% and 2.8% and need
-2.5, 1.75 and 1.24 degrees.
+do much worse: 10, 11 and 12 bases leave 8.0%, 3.7% and 1.8% and need
+about 2.5, 1.75 and 1.24 degrees (the 1.8% is from round 21; the degrees
+are older).
 
 ![The cover by 92 free pieces, front and back](img/free-cover.svg)
 
@@ -151,7 +152,7 @@ equal numbers of pieces:
 | single pieces | 2.0 | 0.03 | | |
 | a piece and its opposite | 1.9 | 0.01 | 0 | 0 |
 | bow-ties: two pieces sharing a cusp | 3.3 | 0.9 | 0.006 | |
-| whole bases | 8.0 | 3.7 | 2.8 | 0 |
+| whole bases | 8.0 | 3.7 | 1.8 | 0 |
 
 ![The four units drawn on the sphere: antipodal pair, bow-tie, ring and tetra](img/units.svg)
 

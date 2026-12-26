@@ -246,14 +246,22 @@ Twelve and more
 
 At threshold 1/2 orthogonal rays never both exceed it, so T bases must
 cover the sphere with T rotated copies of {max x_i <= 1/2}.  Numerically
-12 copies do not cover (2.8% is left) and 13 do (13 of the bases of
+12 copies do not cover (at best 1.8% is left) and 13 do (13 of the bases of
 Peres), so T >= 13 would follow from a proof, and no more than that.  A
 computer proof by brute force is out of reach: 5 copies are certified
 not to cover, 10 would take an estimated 10^24 nodes.
 
 ![The failure regions of 10, 11, 12 and 13 bases on the sphere; only 13 bases leave nothing uncovered](img/covering.svg)
 
+**Few rays do not prevent a cover.**  The conjecture that bases on at most
+30 rays never cover is false: 17 bases on 28 rays do, certified by
+computer ([round 21](../notebook/21-the-covering-conjecture.md)).  They
+can still be coloured, so they are no system, and the bound is not
+touched.  What may be true is that 13 bases need 33 rays.
+
+![Sixteen bases on 25 rays leave three holes; one more base fails on triangles that contain all three](img/three-holes.svg)
+
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
-(path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md)
-and [6](../notebook/06-number-of-bases.md).
+(path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),
+[6](../notebook/06-number-of-bases.md) and [21](../notebook/21-the-covering-conjecture.md).

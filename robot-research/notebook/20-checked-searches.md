@@ -1,7 +1,7 @@
 Twentieth round (25 and 26 December): checked searches and a proof in Lean
 ==========================================================================
 
-[index](../IDEAS.md) | [previous](19-ten-ideas-worked-out.md)
+[index](../IDEAS.md) | [previous](19-ten-ideas-worked-out.md) | [next](21-the-covering-conjecture.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

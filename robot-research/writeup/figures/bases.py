@@ -202,7 +202,7 @@ def covers():
     s = Sphere(f, 110, 180, 78, LOOK); s.base(); s.region(lambda p: .5 - max(x * x for x in p), step=1.2, fill=BLUE3, stroke=BLUE, sw=1.2)
     for a in AX: f.dot(s.xy(a), 4.5, INK)
     f.text(110, 286, 'one base fails here', 12.5, INK, 'middle', bold=True); f.text(110, 304, '12% of all directions', 12.5, SOFT, 'middle')
-    C = [(T, DATA['covers'][str(T)], l) for T, l in ((10, '8.0% left'), (11, '3.7% left'), (12, '2.8% left'))] + [(13, peres13(), 'nothing left')]
+    C = [(T, DATA['covers'][str(T)], l) for T, l in ((10, '8.0% left'), (11, '3.7% left'), (12, '1.8% left'))] + [(13, peres13(), 'nothing left')]
     for i, (T, B, l) in enumerate(C):
         s = Sphere(f, 290 + 155 * i, 180, 70, (.3, .25, 1), up=(0, 1, 0)); s.base()
         for b in B: s.region(lambda p: .5 - max(dot(p, v) ** 2 for v in b), step=1.4, fill=BLUE3, op=.55)

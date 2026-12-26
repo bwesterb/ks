@@ -202,7 +202,7 @@ def unitscover():                                                  # round 13
     f = Fig('units-cover', 860, 390, 'What the units leave uncovered')
     f.text(24, 34, 'Bow-ties cover much better than whole bases', 16, bold=True)
     a = Axes(f, 66, 80, 540, 246, (78, 106), (0, 9)); a.ygrid([0, 2, 4, 6, 8], ['0%', '2%', '4%', '6%', '8%']); a.xticks([80, 88, 96, 104]); a.bottom(); a.titles('number of pieces', 'uncovered part of the sphere')
-    a.plot([(80, 8.0), (88, 3.7), (96, 2.8), (104, 0)], BLUE, 2.2, 5)
+    a.plot([(80, 8.0), (88, 3.7), (96, 1.8), (104, 0)], BLUE, 2.2, 5)
     a.plot([(80, 7.4), (88, 3.9), (96, 1.0), (100, .07), (104, .02)], ORANGE3, 2.2, 5)
     a.plot([(80, 3.34), (88, .88), (92, .43), (94, .06), (96, .006)], ORANGE, 2.2, 5)
     a.plot([(80, 1.9), (88, .01), (96, 0), (104, 0)], AQUA, 2.2, 5); a.plot([(80, 2.0), (88, .03), (92, 0)], SOFT, 1.8, 4, dash='5 4')
@@ -338,4 +338,43 @@ def proposals():                                                   # round 18: r
     f.key(24, 618, [('dot', ORANGE, 'Fable'), ('dot', BLUE, 'Opus')], horizontal=True); f.save()
 
 ROOT14 = os.path.join(HERE, '../../experiments/free-pieces')
-ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23, proposals, ladder, seedsearch]
+def threeholes():
+    D = DATA['cover28']; R = D['rays']; core = [[R[k] for k in b] for b in D['bases']]; free = [R[k] for k in D['free']]
+    f = Fig('three-holes', 860, 400, 'A cover by 17 bases on 28 rays: three holes and the base that closes them')
+    f.text(24, 34, '28 rays that defeat every arrow', 16, bold=True)
+    best = None
+    for i in range(4000):                      # the view that shows the three holes best; opposite points count as one
+        zz = (i + .5) / 4000; r = math.sqrt(1 - zz * zz); a = i * pi * (3 - math.sqrt(5)); u = (r * math.cos(a), r * math.sin(a), zz)
+        m = min(abs(dot(u, h)) for h in D['holes'])
+        if best is None or m > best[0]: best = m, u
+    look = best[1]; ok = lambda B: lambda p: min(max(dot(p, v) ** 2 for v in b) for b in B) - .5
+    T = [('16 bases on 25 rays', 'leave three holes: 2.9% of the sphere'), ('one more base', 'fails on the blue triangles'), ('all 17 bases', 'at every arrow some base fails')]
+    for i, (t, l) in enumerate(T):
+        s = Sphere(f, 150 + 280 * i, 185, 118, look, up=(0, 1, 0)); s.base('#fafafa' if i == 1 else BLUE2)
+        if i == 1: s.region(lambda p: .5 - max(dot(p, v) ** 2 for v in free), step=1.2, fill=BLUE3, stroke=BLUE, sw=1.4)
+        if i == 2: s.region(lambda p: .5 - max(dot(p, v) ** 2 for v in free), step=1.2, fill=BLUE3)
+        s.region(ok(core), step=.8, fill=ORANGE if i == 0 else 'none', stroke=ORANGE, sw=1.6)
+        f.dot((s.cx, s.cy), 118, 'none', AXIS, 1.2)
+        f.text(s.cx, 328, t, 13, INK, 'middle', bold=True); f.text(s.cx, 346, l, 12.5, SOFT, 'middle')
+    f.text(24, 382, 'An arrow in a hole would colour the first 16 bases correctly.  Opposite directions behave the same, so half a sphere shows all.', 12.5, SOFT); f.save()
+
+def coverfrontier():
+    N = list(range(28, 34)); T = list(range(11, 19))
+    G = {28: (2.38, 2.15, 1.67, 1.38, None, .70, 0, 0), 29: (2.24, 1.87, .74, .74, .74, .35, 0, 0), 30: (2.16, 1.71, .68, .68, None, .007, 0, 0),
+         31: (None, None, .59, .59, None, 0, 0, 0), 32: (None, None, .56, .29, .19, 0, 0, 0), 33: (None, None, 0, 0, 0, 0, 0, 0)}
+    f = Fig('cover-frontier', 860, 372, 'How close sets of few bases and few rays come to a cover')
+    f.text(24, 34, 'How far the best set found is from covering the sphere, in degrees', 16, bold=True)
+    x0, y0, w, h = 110, 84, 74, 36
+    for j, t in enumerate(T): f.text(x0 + w * j + w / 2, y0 - 10, t, 13, INK, 'middle')
+    f.text(24, y0 - 10, 'bases:', 12.5, SOFT)
+    for i, n in enumerate(N):
+        y = y0 + h * i; f.text(x0 - 12, y + 23, '%d rays' % n, 13, INK, 'end')
+        for j, t in enumerate(T):
+            g = G[n][j]; x = x0 + w * j
+            f.rect(x + 1, y + 1, w - 2, h - 2, ORANGE2 if g == 0 else '#fff' if g is None else BLUE3 if g < .1 else BLUE2 if g < .8 else PALE, 4, GRID if g is None else 'none')
+            f.text(x + w / 2, y + 23, 'cover' if g == 0 else '' if g is None else '%.3f' % g if g < .1 else '%.2f' % g, 12.5, INK if g is not None else SOFT, 'middle', bold=g == 0)
+    f.path('M%g %gh%gv%gh%gz' % (x0, y0, 3 * w, 2 * h, -3 * w), stroke=INK, sw=2.2)
+    f.key(724, 100, [('box', ORANGE2, 'cover'), ('box', BLUE3, 'below 0.1'), ('box', BLUE2, 'below 0.8'), ('box', PALE, 'more')])
+    f.lines(24, 324, ['Framed: the partial statement says that no cover exists there.  White: not tried.  Every number is the best of random searches,', 'so the true distance may be smaller; all known covers with 13 to 15 bases have 33 rays or more.'], size=12.5, fill=SOFT, dy=19); f.save()
+
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23, proposals, ladder, seedsearch, threeholes, coverfrontier]

@@ -75,7 +75,7 @@ def freechart():
     f = Fig('free-pieces', 860, 390, 'How much free pieces and whole bases leave uncovered')
     f.text(24, 34, 'Taking the bases apart: what the best covers found leave open', 16, bold=True)
     a = Axes(f, 66, 80, 560, 246, (70, 106), (0, 9)); a.ygrid([0, 2, 4, 6, 8], ['0%', '2%', '4%', '6%', '8%']); a.xticks([72, 80, 88, 96, 104]); a.bottom(); a.titles('number of pieces', 'uncovered part of the sphere')
-    F = [(72, 6.8), (74, 5.4), (76, 4.2), (78, 3.3), (80, 2.0), (84, .48), (86, .23), (88, .03), (92, 0)]; W = [(80, 8.0), (88, 3.7), (96, 2.8), (104, 0)]
+    F = [(72, 6.8), (74, 5.4), (76, 4.2), (78, 3.3), (80, 2.0), (84, .48), (86, .23), (88, .03), (92, 0)]; W = [(80, 8.0), (88, 3.7), (96, 1.8), (104, 0)]
     a.plot(W, BLUE, 2.2, 5); a.plot(F, ORANGE, 2.2, 5)
     for (x, y), t in zip(W, ('10 bases', '11 bases', '12 bases', '13 bases')): f.text(a.X(x) + 8, a.Y(y) - 9, t, 12)
     f.text(a.X(72) + 10, a.Y(6.8) + 3, '72 pieces', 12)

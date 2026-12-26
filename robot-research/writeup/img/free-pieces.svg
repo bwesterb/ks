@@ -20,10 +20,10 @@
 <path d="M66.0 326.0L626.0 326.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="346.0" y="364.0" font-size="12.5" fill="#666666" text-anchor="middle">number of pieces</text>
 <text x="58.0" y="66.0" font-size="12.5" fill="#666666" text-anchor="start">uncovered part of the sphere</text>
-<path d="M221.6 107.3L346.0 224.9L470.4 249.5L594.9 326.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221.6 107.3L346.0 224.9L470.4 276.8L594.9 326.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="221.6" cy="107.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
 <circle cx="346.0" cy="224.9" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<circle cx="470.4" cy="249.5" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="470.4" cy="276.8" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
 <circle cx="594.9" cy="326.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
 <path d="M97.1 140.1L128.2 178.4L159.3 211.2L190.4 235.8L221.6 271.3L283.8 312.9L314.9 319.7L346.0 325.2L408.2 326.0" fill="none" stroke="#f47230" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="97.1" cy="140.1" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
@@ -37,7 +37,7 @@
 <circle cx="408.2" cy="326.0" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
 <text x="229.6" y="98.3" font-size="12" fill="#191919" text-anchor="start">10 bases</text>
 <text x="354.0" y="215.9" font-size="12" fill="#191919" text-anchor="start">11 bases</text>
-<text x="478.4" y="240.5" font-size="12" fill="#191919" text-anchor="start">12 bases</text>
+<text x="478.4" y="267.8" font-size="12" fill="#191919" text-anchor="start">12 bases</text>
 <text x="602.9" y="317.0" font-size="12" fill="#191919" text-anchor="start">13 bases</text>
 <text x="107.1" y="143.1" font-size="12" fill="#191919" text-anchor="start">72 pieces</text>
 <path d="M650.0 126.0L665.0 126.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>

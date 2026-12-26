@@ -2,7 +2,7 @@ Ideas: what was tried, and what came of it
 ==========================================
 
 Every idea by subject, with its outcome as of 26 December 2026.  The
-last column says where the measurements are: R1 to R20 are the rounds of
+last column says where the measurements are: R1 to R21 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 
@@ -13,7 +13,7 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
-![All 58 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+![All 62 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
 
 Still open
 ----------
@@ -78,6 +78,8 @@ Number of bases
 | Best possible colouring rules | no pure rule excludes 14 or more bases | [R4][r4] |
 | Cells and Euler's formula | nothing proved | [R10][r10], [cells.md](writeup/cells.md) |
 | Must a small system have a ray in 3 bases? | probably, up to 30 rays: a matching rule colours every flat set found; no proof | [R15][r15] |
+| Few rays cannot cover (45-degree rule) | **false**: 17 bases on 28 rays cover, certified | [R21][r21], [bases.md](writeup/bases.md) |
+| At most 13 bases on at most 29 rays cannot cover | probably true; ten routes to a proof closed; would save 63% of order 28 | [R21][r21] |
 | Which part of a base makes it cover badly | not two pieces sharing a cusp (a bow-tie), as first thought: 48 of them nearly cover; numerical | [R13][r13], [R14][r14], [cells.md](writeup/cells.md) |
 
 Embeddability
@@ -115,6 +117,8 @@ Arguments without enumeration
 | Extremal edge counts | ranges overlap from order 19 | [R2][r2] |
 | Rule of 23: pairs - bases - rays >= 23 for real systems | conjecture; proved: at least 8, and 21 if no two bases share a ray (computer-assisted); false over C | [R17][r17], [R19][r19] |
 | Theorems on real lines (Melchior, Shnurnikov) | refute no candidate | [R17][r17] |
+| Replacing parts by smaller ones of the same type | needs the same position of the free rays; no pruning; a ray that is never 1 needs 20 rays | [R21][r21] |
+| Graph of rays two apart | the home of the products of sines; no gain in a search | [R21][r21] |
 | Approximate orthogonality | not practical: rays on a cone are uncolourable at small tolerance | [R8][r8], [arithmetic.md](writeup/arithmetic.md) |
 
 Looking for a smaller system
@@ -162,6 +166,7 @@ The notebook
 | [R18][r18] | 25 | a list of 35 proposals; ten started |
 | [R19][r19] | 25 | ten of them worked out; systems with the 13 rays up to 28 |
 | [R20][r20] | 25 to 26 | last step in Lean, checked searches, other seeds, complex rays |
+| [R21][r21] | 26 | the covering conjecture and its counterexample; few bases; types; ten proposals |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -187,3 +192,4 @@ which draw the two figures on this page.
 [r18]: notebook/18-proposals.md
 [r19]: notebook/19-ten-ideas-worked-out.md
 [r20]: notebook/20-checked-searches.md
+[r21]: notebook/21-the-covering-conjecture.md

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 444" width="860" height="444" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 467" width="860" height="467" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
 <title>Which experiment belongs to which step</title>
-<rect width="860" height="444" rx="10" fill="#ffffff"/>
+<rect width="860" height="467" rx="10" fill="#ffffff"/>
 <text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Where the experiments attach to the search</text>
 <rect x="24.0" y="58.0" width="250.0" height="52.0" rx="8" fill="#cce3fd" stroke="#257de0" stroke-width="1"/>
 <text x="38.0" y="80.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">1. structures</text>
@@ -48,6 +48,8 @@
 <text x="46.0" y="406.0" font-size="12" fill="#191919" text-anchor="start">free-pieces/</text>
 <rect x="38.0" y="415.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
 <text x="46.0" y="429.0" font-size="12" fill="#191919" text-anchor="start">flat-greedy/</text>
+<rect x="38.0" y="438.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
+<text x="46.0" y="452.0" font-size="12" fill="#191919" text-anchor="start">covering/</text>
 <text x="316.0" y="338.0" font-size="12.5" fill="#666666" text-anchor="start">smaller systems</text>
 <rect x="316.0" y="346.0" width="222.0" height="19.0" rx="4" fill="#f4f4f4"/>
 <text x="324.0" y="360.0" font-size="12" fill="#191919" text-anchor="start">local-minimality/</text>

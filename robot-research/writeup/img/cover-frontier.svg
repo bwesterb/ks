@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" width="860" height="372" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How close sets of few bases and few rays come to a cover</title>
+<rect width="860" height="372" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How far the best set found is from covering the sphere, in degrees</text>
+<text x="147.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">11</text>
+<text x="221.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">12</text>
+<text x="295.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">13</text>
+<text x="369.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">14</text>
+<text x="443.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">15</text>
+<text x="517.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">16</text>
+<text x="591.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">17</text>
+<text x="665.0" y="74.0" font-size="13" fill="#191919" text-anchor="middle">18</text>
+<text x="24.0" y="74.0" font-size="12.5" fill="#666666" text-anchor="start">bases:</text>
+<text x="98.0" y="107.0" font-size="13" fill="#191919" text-anchor="end">28 rays</text>
+<rect x="111.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="147.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle">2.38</text>
+<rect x="185.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="221.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle">2.15</text>
+<rect x="259.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="295.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle">1.67</text>
+<rect x="333.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="369.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle">1.38</text>
+<rect x="407.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="443.0" y="107.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="481.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="517.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle">0.70</text>
+<rect x="555.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="591.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="629.0" y="85.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="665.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<text x="98.0" y="143.0" font-size="13" fill="#191919" text-anchor="end">29 rays</text>
+<rect x="111.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="147.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle">2.24</text>
+<rect x="185.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="221.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle">1.87</text>
+<rect x="259.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="295.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle">0.74</text>
+<rect x="333.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="369.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle">0.74</text>
+<rect x="407.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="443.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle">0.74</text>
+<rect x="481.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="517.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle">0.35</text>
+<rect x="555.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="591.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="629.0" y="121.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="665.0" y="143.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<text x="98.0" y="179.0" font-size="13" fill="#191919" text-anchor="end">30 rays</text>
+<rect x="111.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="147.0" y="179.0" font-size="12.5" fill="#191919" text-anchor="middle">2.16</text>
+<rect x="185.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#f4f4f4"/>
+<text x="221.0" y="179.0" font-size="12.5" fill="#191919" text-anchor="middle">1.71</text>
+<rect x="259.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="295.0" y="179.0" font-size="12.5" fill="#191919" text-anchor="middle">0.68</text>
+<rect x="333.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="369.0" y="179.0" font-size="12.5" fill="#191919" text-anchor="middle">0.68</text>
+<rect x="407.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="443.0" y="179.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="481.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#9dc8f7"/>
+<text x="517.0" y="179.0" font-size="12.5" fill="#191919" text-anchor="middle">0.007</text>
+<rect x="555.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="591.0" y="179.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="629.0" y="157.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="665.0" y="179.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<text x="98.0" y="215.0" font-size="13" fill="#191919" text-anchor="end">31 rays</text>
+<rect x="111.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="147.0" y="215.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="185.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="221.0" y="215.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="259.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="295.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="middle">0.59</text>
+<rect x="333.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="369.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="middle">0.59</text>
+<rect x="407.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="443.0" y="215.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="481.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="517.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="555.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="591.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="629.0" y="193.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="665.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<text x="98.0" y="251.0" font-size="13" fill="#191919" text-anchor="end">32 rays</text>
+<rect x="111.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="147.0" y="251.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="185.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="221.0" y="251.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="259.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="295.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="middle">0.56</text>
+<rect x="333.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="369.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="middle">0.29</text>
+<rect x="407.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#cce3fd"/>
+<text x="443.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="middle">0.19</text>
+<rect x="481.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="517.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="555.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="591.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="629.0" y="229.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="665.0" y="251.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<text x="98.0" y="287.0" font-size="13" fill="#191919" text-anchor="end">33 rays</text>
+<rect x="111.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="147.0" y="287.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="185.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fff" stroke="#e7e7e7" stroke-width="1"/>
+<text x="221.0" y="287.0" font-size="12.5" fill="#666666" text-anchor="middle"></text>
+<rect x="259.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="295.0" y="287.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="333.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="369.0" y="287.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="407.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="443.0" y="287.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="481.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="517.0" y="287.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="555.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="591.0" y="287.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<rect x="629.0" y="265.0" width="72.0" height="34.0" rx="4" fill="#fde0d1"/>
+<text x="665.0" y="287.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">cover</text>
+<path d="M110 84h222v72h-222z" fill="none" stroke="#191919" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="724.0" y="89.0" width="14.0" height="14.0" rx="3" fill="#fde0d1"/>
+<text x="746.0" y="100.0" font-size="12.5" fill="#666666" text-anchor="start">cover</text>
+<rect x="724.0" y="111.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="746.0" y="122.0" font-size="12.5" fill="#666666" text-anchor="start">below 0.1</text>
+<rect x="724.0" y="133.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
+<text x="746.0" y="144.0" font-size="12.5" fill="#666666" text-anchor="start">below 0.8</text>
+<rect x="724.0" y="155.0" width="14.0" height="14.0" rx="3" fill="#f4f4f4"/>
+<text x="746.0" y="166.0" font-size="12.5" fill="#666666" text-anchor="start">more</text>
+<text x="24.0" y="324.0" font-size="12.5" fill="#666666" text-anchor="start">Framed: the partial statement says that no cover exists there.  White: not tried.  Every number is the best of random searches,</text>
+<text x="24.0" y="343.0" font-size="12.5" fill="#666666" text-anchor="start">so the true distance may be smaller; all known covers with 13 to 15 bases have 33 rays or more.</text>
+</svg>

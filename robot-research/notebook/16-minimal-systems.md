@@ -125,6 +125,9 @@ Smaller things
  * A ray that can never be 1 needs at most 22 rays (`f0-22.txt`, whole
    coordinates up to 2, 11 bases).  Checked with separate code.  The lower
    bound is 19, unreviewed.
+   Later: 20 rays are enough (38 pairs, 11 bases, coordinates in the field
+   of sqrt(sqrt 2 - 1)); all 21 colourings give that ray 0, checked with
+   separate code.  That 19 are not enough rests partly on numerics.
  * Reported by the agent, **not checked**: up to 33 rays, three pairs
    disconnect a smallest system only by cutting off one ray of degree 3,
    or one base whose rays all have degree 3 (and then n >= 28).  The proof

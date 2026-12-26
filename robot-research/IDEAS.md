@@ -22,7 +22,7 @@ More proposals, ten of them worked out in round 19: [round 18](notebook/18-propo
 
 | what | why it matters | notes |
 |------|----------------|-------|
-| Order 28 by compute | bound 29; cost being measured with the solver of round 23 (2400 without) | [cost.md](writeup/cost.md), [R23][r23] |
+| Order 28 by compute | bound 29; running since 26 December 2026, 350 to 600 CPU-hours with the solver of round 23 (2400 without) | [cost.md](writeup/cost.md), [R23][r23] |
 | Every set on at most 30 rays has a colouring that is not balanced | would give 31; the weakest of five such conjectures; no proof in sight | [R22][r22] |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |

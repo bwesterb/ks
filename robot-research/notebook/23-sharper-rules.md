@@ -78,8 +78,9 @@ Read and rebuilt from clean copies; only the three standard axioms.
 | the sign test, with a checker | proved |
 
 Not in Lean: that the program does what these statements say.
-The Lean files of this round and the new solver are not in this
-repository yet.
+The Lean files are in [`../lean-rules/`](../lean-rules/README.md) and the
+new solver in [`../experiments/order28-run/`](../experiments/order28-run/README.md);
+the sign test in Lean follows when its certificates are complete.
 
 **The old last step said less than it seemed.**  `SearchComplete` in
 `lean-unembeddable/` ("every system on at most 27 rays contains a
@@ -178,7 +179,28 @@ structures none of the learnt clauses can be used for another structure.
 6. Cost of order 28
 -------------------
 
-*Being measured on 240 random pieces; to be filled in.*
+Measured with the final solver on 240 random parts out of 125,616, all
+finished, no candidate (`../experiments/order28-run/sample.txt`):
+
+| | CPU-hours |
+|---|---|
+| estimate from the sample | 390 |
+| what we count on | 350 to 600 |
+
+The spread comes from a few slow parts: 27 of the 240 took three quarters
+of the time.  Structures with few bases are slow and rare, so a sample
+like this easily misses them; hence the higher upper end.  Before this
+round the estimate was 2400 hours.  On this machine (12 cores, 24
+threads) it comes to one to one and a half days.
+
+The full run was started on 26 December 2026, without certificates.  Its
+result will be as provisional as the bound of 28.  The first trial parts
+gave 16 candidates, all with 18 bases; the sign test refutes all of them.
+
+Three more attempts to speed up the ring test failed: asking it at other
+moments, reusing the previous answer (at best 2%, within the noise), and
+letting it look one right angle ahead (27% fewer conflicts, 70% more
+time).
 
 7. What next
 ------------

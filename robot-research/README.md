@@ -80,7 +80,7 @@ Layout
 | `embeddability/oracle/` | the lazy z3 oracle (`lazy.py`, `oracle.py`) and tools around it |
 | `embeddability/algebra/` | the Singular and msolve pipeline (`ksalg.py`, `decide.py`); `packages.txt` lists the Ubuntu packages used |
 | `types/` | search for graphs with boundary vertices realising a type (`kst.cpp`, `drive.py`), tables (`tables.txt`) and witnesses (`res-*.json`); lower bounds above order 14 in the tables rest partly on a numerical test |
-| [lean-ten-bases/](lean-ten-bases/README.md), [lean-symmetry/](lean-symmetry/README.md), [lean-unembeddable/](lean-unembeddable/README.md) | Lean 4 proofs (Mathlib v4.34.0) |
+| [lean-ten-bases/](lean-ten-bases/README.md), [lean-symmetry/](lean-symmetry/README.md), [lean-unembeddable/](lean-unembeddable/README.md), [lean-rules/](lean-rules/README.md) | Lean 4 proofs (Mathlib v4.34.0) |
 | [experiments/](experiments/README.md) | the new solver, the audit, and smaller experiments |
 | [data/](data/README.md) | candidates and unembeddable graphs |
 

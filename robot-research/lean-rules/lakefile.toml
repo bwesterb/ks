@@ -1,0 +1,39 @@
+name = "rules"
+version = "0.1.0"
+defaultTargets = ["Rules", "Examples"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0"
+
+[[lean_lib]]
+name = "Rules"
+
+[[lean_lib]]
+name = "Examples"
+
+[[lean_lib]]
+name = "Ring"
+
+[[lean_lib]]
+name = "Tight"
+
+[[lean_lib]]
+name = "TriangleRules"
+
+[[lean_lib]]
+name = "RuleB"
+
+[[lean_lib]]
+name = "RingReq"
+
+[[lean_lib]]
+name = "Smallest"
+
+[[lean_lib]]
+name = "Bridge"

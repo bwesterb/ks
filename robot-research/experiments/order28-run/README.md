@@ -1,0 +1,32 @@
+The run of order 28
+===================
+
+The solver of [round 23](../../notebook/23-sharper-rules.md) and the
+scripts that divide the work.  Started on 26 December 2026; **not finished,
+so there is no result yet**.  The run writes no certificates.
+
+![What the bound of 28 rests on](../../writeup/img/bound-28-rests-on.svg)
+
+| file | what |
+|------|------|
+| `solver/` | the solver (`kbH.cpp` and headers); needs AVX-512 for full speed, nauty and CaDiCaL |
+| `gate/` | 150 checks that must pass on a machine before its first job (`gate.sh`); `build.sh` compiles |
+| `runner/` | `mkrun.sh` makes a run directory, `run.sh` starts or resumes it, `final.py` decides whether it is complete |
+| `conf.sh`, `layers.txt` | settings and division: 3 parts with 10 bases, 81 with 11, 30,000 with 12 or more |
+| `status.py` | progress of a run on one screen (`-w` keeps it up to date); only reads |
+| `sample.txt` | the 240 random parts behind the [estimate of the cost](../../writeup/cost.md) |
+
+`final.py` says COMPLETE only if every part has exactly one record, with
+the right program, library, options and exit code.  It cannot see a
+structure that the solver itself misses.  For 10 to 14 bases the number
+of structures can be compared with separate lists: 3, 46, 1007, 27,473
+and 644,561.
+
+**Not included:** the library of 7257 graphs that are not embeddable,
+because part of it is the library of Li and Ganesh, which is not copied
+here (SHA-256 of the file used: `80a0e17a20a55557992b11432f988cdf16eeaffe699cf915c74f18cfe5fb7c73`), and the inputs
+of `gate/`.  So the scripts do not run elsewhere as they are.
+
+The rules the solver uses are proved in [Lean](../../lean-rules/README.md).
+That the program applies them correctly was checked by separate
+readers and tests, not proved.

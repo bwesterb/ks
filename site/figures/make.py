@@ -17,7 +17,7 @@ from constructive import copies, CATALOGUE
 HERE = os.path.dirname(os.path.abspath(__file__))         # fig has its own
 
 VAR = {INK: 'ink', '#fff': 'paper', '#ffffff': 'paper', '#fafafa': 'ball', BLUE: 'blue', BLUE2: 'blue2', BLUE3: 'blue3', ORANGE: 'one', ORANGE2: 'one2',
-       AQUA: 'pair', RED: 'bad', RED2: 'bad2', AXIS: 'axis', GRID: 'grid', SOFT: 'soft', PALE: 'pale', '#fbfbfb': 'face1', '#f3f6fa': 'face2', '#eef1f5': 'face3', '#dfe3e8': 'grid', '#b9bfc6': 'axis', '#aab1b8': 'axis'}
+       AQUA: 'pair', RED: 'bad', RED2: 'bad2', AXIS: 'axis', GRID: 'grid', SOFT: 'soft', PALE: 'pale', '#fbfbfb': 'face1', '#f3f6fa': 'face2', '#eef1f5': 'face3', '#dfe3e8': 'grid', '#b9bfc6': 'axis', '#aab1b8': 'axis', '#7a3fc4': 'prov'}
 class Art(Fig):
     def save(s):
         body = '\n'.join(s.o)
@@ -173,6 +173,20 @@ def cover():
         for b in B: s.region(whole(b), step=1.4, fill=BLUE3, op=.55)
         s.region(lambda p: min(max(dot(p, v) ** 2 for v in b) for b in B) - .5, step=1, fill=ORANGE); f.dot((130, 130), 118, 'none', AXIS, 1.5); f.save()
 
+def sines():
+    """the graph on 10 dots that is refuted by one multiplication; dots 1 to 10"""
+    T = [(0, 3, 6), (4, 1, 8), (2, 5, 9)]; X = [(7, 0), (7, 4), (7, 2), (6, 1), (8, 5), (9, 3)]; n = [set() for _ in range(10)]
+    for a, b in [p for t in T for p in ((t[0], t[1]), (t[0], t[2]), (t[1], t[2]))] + X: n[a].add(b); n[b].add(a)
+    f = Art('sines', 400, 390, 'Ten dots, three triangles and six more lines; three pairs that are not joined are dotted'); c = (200, 205); P = [c] * 10
+    at = lambda t, r: (c[0] + r * math.sin(math.radians(t)), c[1] - r * math.cos(math.radians(t)))
+    for k, (l, m, o) in enumerate(T): P[l] = at(120 * k, 82); P[m] = at(120 * k - 27, 182); P[o] = at(120 * k + 27, 182)
+    draw_graph(f, P, T, X, r=8, sw=2.6)
+    for (l, u, w), col in zip(((0, 1, 3), (4, 5, 1), (2, 3, 5)), (ORANGE, '#7a3fc4', RED)):
+        m, = n[u] & n[w]; assert m in n[l] and 7 in n[l] and w in n[l] and u not in n[l]      # rows u-m-l-7 and w-m-l-7, and w is joined to l
+        f.line(P[l], P[u], stroke=col, sw=3.6, dash='3 6')
+    for v, p in enumerate(P): f.dot(p, 14, INK); f.text(p[0], p[1] + 5.5, v + 1, 15, '#fff', 'middle', bold=True)
+    f.save()
+
 def above():
     f = Art('cube-33', 400, 444, 'The system of Peres on a cube'); k = Cube(f, 200, 222, 212); k.draw(grid=(-.7071, 0, .7071)); V = system('peres33'); assert len(V) == 33
     for v in V: f.dot(k.at(v), 9, INK)
@@ -281,5 +295,5 @@ def tolerance():
 
 if __name__ == '__main__':
     os.makedirs(os.path.join(HERE, '../static/js'), exist_ok=True)
-    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, unembeddable, tree, triangles_first, cover, above, history, gallery25, corners, altitudes, glueing, tolerance):
+    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, unembeddable, tree, triangles_first, cover, sines, above, history, gallery25, corners, altitudes, glueing, tolerance):
         if len(sys.argv) < 2 or g.__name__ in sys.argv[1:]: g(); print(g.__name__)

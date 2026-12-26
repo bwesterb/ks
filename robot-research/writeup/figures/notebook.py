@@ -285,6 +285,32 @@ def rule23():                                                      # round 17
     f.lines(600, 228, ['adds 1 ray, 2 pairs and 1 base,', 'so the number stays the same.', 'With all third rays it is', '2 bases - rays.'], size=12.5, dy=20)
     f.key(70, 432, [('dot', BLUE, '21,153 real critical sets'), ('dot', ORANGE, '1781 candidates, none embeddable')], horizontal=True); f.save()
 
+def ladder():                                                      # round 19
+    f = Fig('rule23-ladder', 860, 400, 'Least values of pairs minus bases minus rays')
+    f.text(24, 34, 'How small can pairs - bases - rays be?', 16, bold=True); f.text(24, 54, 'Dark: proved or computed that it cannot be lower.  Ring: the lowest example known.', 12.5, SOFT)
+    X = lambda q: 330 + 17.5 * q; L = [('uncolourable graphs', 7, 7), ('real systems, connected', 8, 23), ('critical, bases share no ray', 21, None), ('complex systems', 7, 18), ('graphs that pass the sign test', 7, 13), ('graphs that pass products of sines', 7, 10)]
+    L = [l for l in L if l[1] is not None]
+    for q in range(0, 26, 5): f.line((X(q), 74), (X(q), 330), stroke=GRID); f.text(X(q), 350, q, 12.5, SOFT, 'middle')
+    f.line((X(23), 74), (X(23), 330), stroke=INK, sw=1.4, dash='5 4'); f.text(X(23) + 6, 86, '23', 12.5, bold=True)
+    for i, (t, lo, ex) in enumerate(L):
+        y = 96 + 40 * i; f.text(310, y + 15, t, 13, INK, 'end'); f.rect(X(0), y, X(lo) - X(0), 20, BLUE, 3); f.text(X(lo) - 8, y + 15, lo, 12.5, '#fff', 'end', bold=True)
+        if ex: f.dot((X(ex), y + 10), 7, '#fff', ORANGE, 3)
+        else: f.text(X(lo) + 8, y + 15, '?', 13, SOFT)
+    f.text(24, 384, 'Last two rows: the lowest among the graphs we have.  Conjecture: no real system is below 23.', 12, SOFT); f.save()
+
+def seedsearch():                                                  # round 20
+    f = Fig('seed-searches', 860, 330, 'Searches from a fixed seed'); f.text(24, 34, 'Searching from a seed: done, and the cost of the rest in CPU-hours', 16, bold=True)
+    R = [('the 13 of Yu and Oh', 29, {30: '400-900'}), ('the one on 15 rays', 24, {28: '14', 29: '77', 30: '480'}), ('24 on 16 rays', 24, {28: '160', 29: '850', 30: '5200'}), ('127 on 17 rays', 0, {}), ('18 rays and more', 0, {})]
+    X = lambda n: 230 + 66 * (n - 22)
+    for n in range(22, 31): f.text(X(n) + 31, 72, '%d' % n, 13, INK, 'middle', bold=True)
+    f.text(210, 72, 'rays in the system', 12.5, SOFT, 'end')
+    for i, (t, done, c) in enumerate(R):
+        y = 84 + 40 * i; f.text(210, y + 22, t, 13, INK, 'end')
+        for n in range(22, 31):
+            on = n <= done; f.rect(X(n), y, 62, 34, BLUE if on else BLUE2 if c.get(n) == 'running' else PALE, 4)
+            f.text(X(n) + 31, y + 22, 'none' if on else c.get(n, '' if done else '?'), 12.5, '#fff' if on else INK if n in c else SOFT, 'middle')
+    f.text(24, 312, 'Critical systems only.  Question mark: no list of seeds, or no estimate.  With every step checked the cost doubles.', 12.5, SOFT); f.save()
+
 def proposals():                                                   # round 18: read from the tables of the page
     import re
     S = ['14 counting identity', 'plant graphs', 'public spot check', 'signs alone', "others' program at 27", 'hide known systems', 'geometry or size', 'odd at equality', 'loops, any size', 'cost per type',
@@ -312,4 +338,4 @@ def proposals():                                                   # round 18: r
     f.key(24, 618, [('dot', ORANGE, 'Fable'), ('dot', BLUE, 'Opus')], horizontal=True); f.save()
 
 ROOT14 = os.path.join(HERE, '../../experiments/free-pieces')
-ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23, proposals]
+ALL = [census, edges, separators, rounds4, patterns, tendisjoint, degree3, gadgets, wild, descent, oldnew, timing28, units, unitscover, hubs, bowcover, flat, tworules, rotate, rule23, proposals, ladder, seedsearch]

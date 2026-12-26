@@ -273,6 +273,7 @@ Known before us
 | in our notes | published in |
 |--------------|--------------|
 | bounds 26 and 27 | 27 by [Zch] on 13 December, also over C; ours came later.  [Yu] has both independently, with certificates |
+| a gadget for proofs by counting alone, and its mirror step | [VN]; see [round 19](../notebook/19-ten-ideas-worked-out.md) |
 | unembeddable by products of sines | [Zch], as length contradictions, also over C |
 | at least 9 bases, 45 degree rule | [LG] appendix D |
 | a random direction gives a bound on rays | [WC] (10 rays; ours 16) |
@@ -435,8 +436,10 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | SM | Siddique, Mian, *Machine-checked certificates for the geometric half of the minimum Kochen-Specker bound*, July 2026, [2607.26413](https://arxiv.org/abs/2607.26413) | part |
 | TC | Trandafir, Cabello, *Two fundamental solutions to the rigid Kochen-Specker set problem and the solution to the minimal Kochen-Specker set problem under one assumption*, [2501.11640](https://arxiv.org/abs/2501.11640) | full |
 | UW | Uijlen, Westerbaan, *A Kochen-Specker system has at least 22 vectors*, New Gener. Comput. 34 (2016) 3, [1412.8544](https://arxiv.org/abs/1412.8544) | full, from `../../paper` |
+| VN | Voráček, Navara, *Generalised Kochen-Specker theorem in three dimensions*, 2021, [doi](https://doi.org/10.1007/s10701-021-00476-3) | abstract; their system from a drawing in 2202.08197 |
 | WC | Williams, Constantin, *Maximal non-Kochen-Specker sets and a lower bound on the size of Kochen-Specker sets*, [2403.05230](https://arxiv.org/abs/2403.05230) | full |
 | Win | Winter, *What does an experimental test of quantum contextuality prove or disprove?*, 2014, [1408.0945](https://arxiv.org/abs/1408.0945) | searched |
+| Wu | Wu, 2026, [2611.24604](https://arxiv.org/abs/2611.24604) | part |
 | YO | Yu, Oh, *State-independent proof of Kochen-Specker theorem with 13 rays*, 2011, [1109.4396](https://arxiv.org/abs/1109.4396) | full |
 | Yu | Yi Yu, *A computer-assisted proof that Kochen-Specker sets in R^3 have at least 26 vectors*, version 11, 23 December 2026, [doi](https://doi.org/10.5281/zenodo.25514052) | draft of 22 December: introduction, order 26, hypotheses and limitations; not the proofs; its files are restricted |
 | Zch | user ZchengH20, *Kochen-Specker-Complex-3D-Lower-Bound-27*, 13 December 2026, [repository](https://github.com/ZchengH20/Kochen-Specker-Complex-3D-Lower-Bound-27) | report and README; nothing run |

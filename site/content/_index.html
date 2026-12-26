@@ -142,17 +142,36 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <p class="text">Is one of the 524 graphs embeddable? Calculating coordinates is slow. But suppose it is, and make every direction an arrow. Any two arrows then make a sharp, a right or a blunt angle, and the right angles in the graph tie the others together: if these two are sharp, that one has to be blunt.</p>
       <p class="text">So forget the sizes of the angles and let a computer look for a choice of sharp and blunt that fits everywhere. If there is none, the graph is not embeddable. This takes about a tenth of a second per graph, and settled 523 of the 524.</p>
 
+      <h4>Less than 1 is never 1</h4>
+      <p class="text">For these leftover graphs there is also a proof you can check with pen and paper. <a href="#zcheng26">ZchengH20</a> published the method first. Take four dots in a row, <i>p</i>, <i>q</i>, <i>r</i> and <i>t</i>, each joined to the next. If they are directions in space, then the angles between them satisfy</p>
+      <p class="eq">cos²(<i>p</i>,<i>t</i>) = sin²(<i>p</i>,<i>r</i>) × sin²(<i>q</i>,<i>t</i>)</p>
+      <p class="text">Every row of four in the graph gives such an equation. In the graph below, combining them two by two gives three lines. Multiply those: the cosines on the left and the right cancel, and three sines are left.</p>
+      <div class="two proof">
+        <figure>{{< fig sines >}}<figcaption>Dotted: the three angles that are left. A blue triangle is a triple, a green line another right angle.</figcaption></figure>
+        <div>
+        <ul class="eqs">
+          <li>cos²(2,8) = <b class="one">sin²(1,2)</b> × cos²(4,8)</li>
+          <li>cos²(6,8) = <b class="prov">sin²(5,6)</b> × cos²(2,8)</li>
+          <li>cos²(4,8) = <b class="bad">sin²(3,4)</b> × cos²(6,8)</li>
+          <li class="sum"><b class="one">sin²(1,2)</b> × <b class="prov">sin²(5,6)</b> × <b class="bad">sin²(3,4)</b> = 1</li>
+        </ul>
+        <p>None of these three angles can be a right angle: two dots would then get the same direction. So each of the three numbers is less than 1, and their product cannot be 1. The graph is not embeddable.</p>
+        </div>
+      </div>
+      <p class="text">In the same way, a computer found a multiplication for 1,618 of the 1,622 graphs left over with 25, 26 and 27 dots. For the other four, adding squares of cosines is enough. The proof checker Lean has confirmed all 1,622.</p>
+
       <h4>How sure is this?</h4>
       <div class="note two">
         <div><p><strong>What has been checked</strong></p>
         <ul>
           <li>The program also reproduces the earlier bound of 25.</li>
           <li>A second program, also by the AI, counted the same number of arrangements for 25 and 26. So did <a href="#zcheng26">ZchengH20</a>, independently.</li>
-          <li>“At least ten triples” is proven in the proof checker Lean.</li>
+          <li>We compared the graphs left over with 26 dots with those of ZchengH20. Each of theirs is on our list too, or contains a graph we already knew to be unembeddable.</li>
+          <li>“At least ten triples” is proven in the proof checker Lean. So is the last step: none of the 1,622 leftover graphs is embeddable.</li>
         </ul></div>
         <div><p><strong>What is missing</strong></p>
         <ul>
-          <li>Certificates: the searches cannot be checked without running them again.</li>
+          <li>Certificates for the searches: whether they missed a graph cannot be checked without running them again.</li>
           <li>An independent count for 27.</li>
           <li>A human who has gone through the programs and the arguments.</li>
         </ul></div>

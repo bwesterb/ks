@@ -151,3 +151,13 @@ pre.script { font: .82rem/1.45 ui-monospace, Menlo, Consolas, monospace; backgro
 .highlight pre { margin: 0; font-size: .85rem; }
 .refs li { margin-bottom: .7rem; }
 li:target { background: var(--one2); }
+
+/* equations */
+.eq, .eqs { font-variant-numeric: tabular-nums; }
+.eq { font-size: 1.2rem; font-weight: 600; margin: 1.1rem 0; }
+.eqs { list-style: none; padding: 0; margin: 0 0 1.1rem; line-height: 1.9; }
+.eqs li { white-space: nowrap; }
+.eqs .sum { border-top: 2px solid var(--axis); margin-top: .4rem; padding-top: .4rem; font-size: 1.1rem; font-weight: 600; }
+.eqs .one { color: var(--one); } .eqs .prov { color: var(--prov); } .eqs .bad { color: var(--bad); }
+@media (max-width: 560px) { .eqs .sum { font-size: 1rem; } }
+.proof { margin-block: 1.2rem 1.8rem; }

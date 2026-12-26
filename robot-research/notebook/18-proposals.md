@@ -1,7 +1,7 @@
 Eighteenth round (25 December): thirty-five ideas
 =================================================
 
-[index](../IDEAS.md) | [previous](17-motions-and-left-field.md)
+[index](../IDEAS.md) | [previous](17-motions-and-left-field.md) | [next](19-ten-ideas-worked-out.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

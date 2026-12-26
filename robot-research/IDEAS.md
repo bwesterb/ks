@@ -1,8 +1,8 @@
 Ideas: what was tried, and what came of it
 ==========================================
 
-Every idea by subject, with its outcome as of 25 December 2026.  The
-last column says where the measurements are: R1 to R17 are the rounds of
+Every idea by subject, with its outcome as of 26 December 2026.  The
+last column says where the measurements are: R1 to R20 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 
@@ -13,12 +13,12 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
-![All 52 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+![All 58 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
 
 Still open
 ----------
 
-More proposals, not tried yet: [round 18](notebook/18-proposals.md).
+More proposals, ten of them worked out in round 19: [round 18](notebook/18-proposals.md).
 
 | what | why it matters | notes |
 |------|----------------|-------|
@@ -32,11 +32,12 @@ More proposals, not tried yet: [round 18](notebook/18-proposals.md).
 | Use that nearly all pairs of bases are related in that covering problem | fewer parameters; suggested, not tried | [R6][r6] |
 | Symmetric systems on 30 rays, half-turns | no symmetric system below 31; about 400 core-hours | [symmetric.md](writeup/symmetric.md) |
 | Put the bound "at least 11 bases" in Lean | now rests on hand proofs and searches | [bases.md](writeup/bases.md) |
-| Proof logs and checked certificates for the searches | everything is uncertified | |
+| Proof logs and checked certificates for the searches | everything up to order 28 is uncertified; a checker for every step now exists, at twice the time | [R20][r20] |
 | "Catalogue theorem minus one edge" as a pruning rule | occurs in 141 of 1610 candidates; untested | [R7][r7] |
 | Five sparse graphs on 18 and 19 rays that pass library and sign test but do not embed numerically | a gap in the three embeddability tests | [R7][r7] |
-| Search for at most 30 rays that contain the 13 rays of Yu and Oh | all 60 known real sets up to 35 rays contain them, no candidate does (Cabello conjectures it for a simplest system); gives a smaller system or a restricted theorem, no bound; being built | [R17][r17] |
-| Prove the rule of 23: pairs - bases - rays >= 23 | sharp for Conway-Kochen, Peres and Schütte; no idea for a proof | [R17][r17] |
+| Search for at most 30 rays that contain the 13 rays of Yu and Oh | none up to 29 rays; 30 takes 400 to 900 CPU-hours, twice that with checks; no bound.  Cabello conjectures that a simplest system contains them | [R19][r19], [R20][r20] |
+| Prove the rule of 23: pairs - bases - rays >= 23 | sharp for Conway-Kochen, Peres and Schütte; a proof must use real numbers and dimension 3 | [R17][r17], [R19][r19], [R20][r20] |
+| Complex systems: at least 28 rays | 350 to 800 CPU-hours; first an argument against nine bases that share no ray | [R20][r20] |
 | Can a smallest system move without gaining a pair? | if not, some smallest system is rigid | [R17][r17] |
 | Is b(32) 25 or 26? | rational systems only; 100 to 150 core-hours | [arithmetic.md](writeup/arithmetic.md) |
 
@@ -63,6 +64,8 @@ Making the search faster
 | No base with two rays of degree 3 (up to 26 rays) | true, no time saved | [R7][r7] |
 | Case split on the 8-vertex gadget | slower | [R9][r9] |
 | Counting argument against sparse structures | kills nothing | [R1][r1] |
+| Choose the next pair from the shortest open colouring clause | 1.3 to 1.9x on sparse structures; not in use | [R19][r19] |
+| Learn more from each failed graph | hardly any gain | [R19][r19] |
 
 Number of bases
 ---------------
@@ -85,6 +88,7 @@ Embeddability
 | Lazy z3, Singular, msolve | **works**: together they decide every candidate of the searches | [R1][r1], [embeddability.md](writeup/embeddability.md) |
 | Linear program in squared cosines | **works**: certificates of 1 kB for all candidates of orders 25 and 26; no early pruning | [R2][r2], [embeddability.md](writeup/embeddability.md) |
 | Signs of inner products and determinants | **works**: refutes all candidates of orders 25 to 27 but one | [R3][r3], [embeddability.md](writeup/embeddability.md) |
+| Products of sines (first published by ZchengH20) | **works**: 1777 of 1781 candidates; with four more by squared cosines all 1622 up to order 27 in Lean | [R19][r19], [R20][r20], [embeddability.md](writeup/embeddability.md) |
 
 Restricted theorems
 -------------------
@@ -109,7 +113,7 @@ Arguments without enumeration
 | Short proofs of non-colourability | short but not local | [R2][r2] |
 | Fractional chromatic number | no separation from candidates | [R2][r2] |
 | Extremal edge counts | ranges overlap from order 19 | [R2][r2] |
-| Rule of 23: pairs - bases - rays >= 23 for real systems | holds on all 21,153 sets, all 1781 candidates violate it; conjecture | [R17][r17] |
+| Rule of 23: pairs - bases - rays >= 23 for real systems | conjecture; proved: at least 8, and 21 if no two bases share a ray (computer-assisted); false over C | [R17][r17], [R19][r19] |
 | Theorems on real lines (Melchior, Shnurnikov) | refute no candidate | [R17][r17] |
 | Approximate orthogonality | not practical: rays on a cone are uncolourable at small tolerance | [R8][r8], [arithmetic.md](writeup/arithmetic.md) |
 
@@ -125,13 +129,16 @@ Looking for a smaller system
 | Surplus of orthogonal pairs as a guide | leads away from the known systems | [R14][r14] |
 | Lowering the number of colourings | finds Conway-Kochen by itself, not Peres; nothing on 28 to 30 rays | [R14][r14] |
 | Moving a flexible system until rays coincide | finds Conway-Kochen; nothing below 31; not every motion ends in a coincidence | [R16][r16], [R17][r17] |
+| Systems that contain the 13 rays of Yu and Oh | **none up to 29 rays** without a superfluous ray; no bound | [R19][r19], [R20][r20] |
+| Uncolourable by counting alone | exist with 136 rays; far too large | [R19][r19] |
+| Turning a system into one with the 13 rays | does not work by moving, dropping pairs or identifying rays | [R20][r20] |
 | Folding: identify two rays and close up | nothing below 31 from 650 real sets; not finished | [R17][r17] |
 | Only structures with a hub base | nothing up to 28 rays, in 5 CPU-hours; no bound, unreviewed | [R14][r14] |
 
 The notebook
 ------------
 
-![The eighteen rounds from 18 to 25 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
+![The twenty rounds from 18 to 26 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -153,6 +160,8 @@ The notebook
 | [R16][r16] | 25 | properties of a smallest system; what was known; proofs by rotation |
 | [R17][r17] | 25 | motions; the rule of 23; the 13 rays of Yu and Oh; ten left-field agents |
 | [R18][r18] | 25 | a list of 35 proposals; ten started |
+| [R19][r19] | 25 | ten of them worked out; systems with the 13 rays up to 28 |
+| [R20][r20] | 25 to 26 | last step in Lean, checked searches, other seeds, complex rays |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -176,3 +185,5 @@ which draw the two figures on this page.
 [r16]: notebook/16-minimal-systems.md
 [r17]: notebook/17-motions-and-left-field.md
 [r18]: notebook/18-proposals.md
+[r19]: notebook/19-ten-ideas-worked-out.md
+[r20]: notebook/20-checked-searches.md

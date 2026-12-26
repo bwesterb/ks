@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Least values of pairs minus bases minus rays</title>
+<rect width="860" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">How small can pairs - bases - rays be?</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">Dark: proved or computed that it cannot be lower.  Ring: the lowest example known.</text>
+<path d="M330.0 74.0L330.0 330.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<path d="M417.5 74.0L417.5 330.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="417.5" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">5</text>
+<path d="M505.0 74.0L505.0 330.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="505.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">10</text>
+<path d="M592.5 74.0L592.5 330.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="592.5" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">15</text>
+<path d="M680.0 74.0L680.0 330.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="680.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">20</text>
+<path d="M767.5 74.0L767.5 330.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="767.5" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">25</text>
+<path d="M732.5 74.0L732.5 330.0" fill="none" stroke="#191919" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="738.5" y="86.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="600">23</text>
+<text x="310.0" y="111.0" font-size="13" fill="#191919" text-anchor="end">uncolourable graphs</text>
+<rect x="330.0" y="96.0" width="122.5" height="20.0" rx="3" fill="#257de0"/>
+<text x="444.5" y="111.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">7</text>
+<circle cx="452.5" cy="106.0" r="7" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<text x="310.0" y="151.0" font-size="13" fill="#191919" text-anchor="end">real systems, connected</text>
+<rect x="330.0" y="136.0" width="140.0" height="20.0" rx="3" fill="#257de0"/>
+<text x="462.0" y="151.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">8</text>
+<circle cx="732.5" cy="146.0" r="7" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<text x="310.0" y="191.0" font-size="13" fill="#191919" text-anchor="end">critical, bases share no ray</text>
+<rect x="330.0" y="176.0" width="367.5" height="20.0" rx="3" fill="#257de0"/>
+<text x="689.5" y="191.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">21</text>
+<text x="705.5" y="191.0" font-size="13" fill="#666666" text-anchor="start">?</text>
+<text x="310.0" y="231.0" font-size="13" fill="#191919" text-anchor="end">complex systems</text>
+<rect x="330.0" y="216.0" width="122.5" height="20.0" rx="3" fill="#257de0"/>
+<text x="444.5" y="231.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">7</text>
+<circle cx="645.0" cy="226.0" r="7" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<text x="310.0" y="271.0" font-size="13" fill="#191919" text-anchor="end">graphs that pass the sign test</text>
+<rect x="330.0" y="256.0" width="122.5" height="20.0" rx="3" fill="#257de0"/>
+<text x="444.5" y="271.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">7</text>
+<circle cx="557.5" cy="266.0" r="7" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<text x="310.0" y="311.0" font-size="13" fill="#191919" text-anchor="end">graphs that pass products of sines</text>
+<rect x="330.0" y="296.0" width="122.5" height="20.0" rx="3" fill="#257de0"/>
+<text x="444.5" y="311.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">7</text>
+<circle cx="505.0" cy="306.0" r="7" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<text x="24.0" y="384.0" font-size="12" fill="#666666" text-anchor="start">Last two rows: the lowest among the graphs we have.  Conjecture: no real system is below 23.</text>
+</svg>

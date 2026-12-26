@@ -129,8 +129,9 @@ What rests on what
    certificates (linear program) for all candidates of orders 25 and 26;
    independently the sign test.
  * Proved in Lean: the inequality of [bases.md](bases.md) with its two uses
-   (`../lean-ten-bases/`) and the reduction of symmetries
-   (`../lean-symmetry/`).
+   (`../lean-ten-bases/`), the reduction of symmetries
+   (`../lean-symmetry/`), and that none of the 1622 candidates of orders
+   25 to 27 is embeddable (`../lean-unembeddable/`).
  * Hand arguments not checked by a second reader: the sharper
    inequality in [bases.md](bases.md) and its numerically enclosed constants,
    the parity colouring, the tree colouring over Q(sqrt 2), everything

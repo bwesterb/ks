@@ -187,6 +187,9 @@ logarithms and checked with whole numbers.
  * Refutes 1777 of the 1781 candidates of orders 25 to 28 (order 28 is a
    sample of 159), also the one of order 27 that the sign test leaves.
    The other four are of order 26.  Recomputed with a second program.
+ * That none of the 1622 candidates of orders 25 to 27 is embeddable is
+   proved in [Lean](../lean-unembeddable/README.md); for those four by
+   adding squared cosines.
  * Refutes 845 of the 1038 library graphs; the sign test 986; together
    1011.
  * Refutes none of 212 real systems, as it should.

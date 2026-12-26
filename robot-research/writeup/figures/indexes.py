@@ -6,13 +6,13 @@ ROOT = os.path.join(HERE, '../../')
 # short names of the rows of the tables in IDEAS.md: used or proved / some gain or partial / nothing
 IDEAS = [
  ('Making the search faster', ['dedicated solver', 'ten-bases constraint'],
-  ['rays in many bases first', 'cube-and-conquer', 'prune by library', 'sign patterns'],
-  ['small graphs up front', 'cores only', 'vertex-critical', 'pendant edges', 'lines first', 'parity labels', 'greedy constraint', 'base by base', 'more symmetry', 'degree-3 rule', 'split on gadget', 'counting']),
+  ['rays in many bases first', 'cube-and-conquer', 'prune by library', 'sign patterns', 'shortest clause'],
+  ['small graphs up front', 'cores only', 'vertex-critical', 'pendant edges', 'lines first', 'parity labels', 'greedy constraint', 'base by base', 'more symmetry', 'degree-3 rule', 'split on gadget', 'counting', 'more per failure']),
  ('Number of bases', ['threshold: 10 bases', 'greedy: 11 bases'], ['covering: 13?', 'flat systems'], ['best pure rules', 'cells and Euler', 'bow-ties']),
- ('Embeddability', ['z3, Singular, msolve', 'squared cosines', 'signs'], [], []),
+ ('Embeddability', ['z3, Singular, msolve', 'squared cosines', 'signs', 'products of sines'], [], []),
  ('Restricted theorems', ['no symmetry', 'over Q: 25 rays', '3-connected'], ['Q(√2)', 'odd primes'], ['list of fields']),
  ('Arguments without enumeration', [], ['degeneration', 'rule of 23'], ['theorems on lines', 'topology', 'finite fields', 'short proofs', 'fractional colouring', 'edge counts', 'tolerance']),
- ('Looking for a smaller system', ['7 rays outside C-K'], ['colourings left', 'hub bases', 'moving rays', 'folding'], ['other fields', 'cross products', 'near misses', 'surplus of pairs'])]
+ ('Looking for a smaller system', ['7 rays outside C-K', 'with the 13: none to 29'], ['colourings left', 'hub bases', 'moving rays', 'folding'], ['counting alone', 'rebuild to the 13', 'other fields', 'cross products', 'near misses', 'surplus of pairs'])]
 def ideas():
     rows = {}
     for sec, body in re.findall(r'\n([^\n]+)\n-{5,}\n(.*?)(?=\n[^\n]+\n-{5,}\n|\Z)', open(ROOT + 'IDEAS.md').read(), re.S):
@@ -38,22 +38,22 @@ def ideas():
     f.h = int(y + 4); f.save()
 
 ROUNDS = [(1, 18, 18, 'first ideas'), (2, 18, 19, 'left field'), (3, 19, 19, 'ten bases, signs'), (4, 19, 19, 'Lean, sharper inequality'), (5, 19, 20, 'more left field'), (6, 20, 21, 'number of bases'), (7, 21, 21, 'reassessment, new solver'),
-          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23'), (18, 25, 25, '35 proposals')]
+          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23'), (18, 25, 25, '35 proposals'), (19, 25, 25, 'ten worked out'), (20, 25, 26, 'Lean, other seeds')]
 def rounds():
     T = re.findall(r'^\| \[R(\d+)\]\[r\d+\] \| (\d+)(?: to (\d+))? \|', open(ROOT + 'IDEAS.md').read(), re.M)
     assert [(int(a), int(b), int(c or b)) for a, b, c in T] == [r[:3] for r in ROUNDS]
     f = Fig('rounds', 860, 498, 'The rounds of the notebook')
-    f.h = 522
-    f.text(24, 34, 'The notebook: eighteen rounds in eight days', 16, bold=True); X = lambda d: 40 + 97.5 * (d - 18)
-    for d in range(18, 27): f.line((X(d), 66), (X(d), 464), stroke=GRID)
-    for d in range(18, 26): f.text(X(d) + 48.75, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
+    f.h = 566
+    f.text(24, 34, 'The notebook: twenty rounds in nine days', 16, bold=True); X = lambda d: 40 + 87 * (d - 18)
+    for d in range(18, 28): f.line((X(d), 66), (X(d), 508), stroke=GRID)
+    for d in range(18, 27): f.text(X(d) + 43.5, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
     for i, (r, a, b, t) in enumerate(ROUNDS):
         y = 74 + 21.8 * i; f.rect(X(a) + 3, y, X(b + 1) - X(a) - 6, 19, BLUE2, 5); f.text(X(a) + 10, y + 14, 'R%d' % r, 12, bold=True)
         out = b == a; f.text(X(b + 1) + 4 if out else X(a) + 40, y + 14, t, 12, INK) if not (out and a >= 23) else f.text(X(a) - 4, y + 14, t, 12, INK, 'end')
-    f.text(24, 494, 'Bound:', 13, bold=True)
-    for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 26, '28', ORANGE)):
-        f.rect(X(a) + (40 if a == 18 else 0), 478, X(b) - X(a) - (40 if a == 18 else 0), 24, c, 0)
-        if t: f.text((X(a) + X(b)) / 2 + (20 if a == 18 else 0), 495, t, 13, INK, 'middle', bold=True)
+    f.text(24, 538, 'Bound:', 13, bold=True)
+    for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 27, '28', ORANGE)):
+        f.rect(X(a) + (40 if a == 18 else 0), 522, X(b) - X(a) - (40 if a == 18 else 0), 24, c, 0)
+        if t: f.text((X(a) + X(b)) / 2 + (20 if a == 18 else 0), 539, t, 13, INK, 'middle', bold=True)
     f.save()
 
 def files():                                                       # data/README.md
@@ -112,6 +112,15 @@ def classes():                                                     # lean-symmet
             if F: f.text(148 + 72 * j, y + 16, '%d' % F[0] if len(F) == 1 else '%d, %d … %d' % (F[0], F[1], F[-1]), 12, INK, 'middle')
     f.lines(650, 112, ['Blue: a class to search, with', 'the number of fixed rays.', 'Grey: impossible.', '', 'p odd: at most 1 fixed ray,', 'the axis.', 'p = 2: at most (n + 2)/3, on', 'the axis and in the plane', 'orthogonal to it.', '', 'A symmetric system contains', 'one in a blue class, perhaps', 'with fewer rays.'], size=12.5); f.save()
 
+def laststep():                                                    # lean-unembeddable/README.md
+    f = Fig('lean-last-step', 860, 250, 'What the Lean proof covers')
+    f.text(24, 34, 'From every system to the bound: which part is in Lean', 16, bold=True)
+    B = [(24, 'Kochen-Specker systems', 'with at most 27 rays', '#f0f0f0', AXIS), (330, '1622 graphs', '31 + 1067 + 524', '#f0f0f0', AXIS), (636, 'none is embeddable', 'so no such system', BLUE2, BLUE)]
+    for x, a, b, c, d in B: f.rect(x, 84, 200, 70, c, 8, d); f.text(x + 100, 114, a, 13.5, INK, 'middle', bold=True); f.text(x + 100, 136, b, 12.5, SOFT, 'middle')
+    f.arrow((226, 119), (326, 119), stroke=ORANGE, sw=2.5); f.arrow((532, 119), (632, 119), stroke=BLUE, sw=2.5)
+    f.text(277, 184, 'the search', 13.5, INK, 'middle', bold=True); f.lines(277, 204, ['our programs;', 'not proved in Lean'], size=12.5, fill=SOFT, anchor='middle')
+    f.text(582, 184, 'certificates', 13.5, INK, 'middle', bold=True); f.lines(582, 204, ['proved in Lean', 'for each graph'], size=12.5, fill=SOFT, anchor='middle'); f.save()
+
 def proofmap():                                                    # lean-ten-bases/README.md
     f = Fig('lean-ten-bases', 860, 420, 'How the Lean proof of ten bases is built')
     f.text(24, 34, 'The files of the proof and what each one shows', 16, bold=True)
@@ -158,4 +167,4 @@ def small():                                                       # search/READ
     x = 24 + 137 * 5 
     f.lines(x + 4, 236, ['No structure', 'has 4 rays.', '', '10 rays: 4', '11 rays: 9', '17 rays: 310', '27 rays:', '425,593,323'], size=12.5)
     f.text(24, 388, 'Each triangle is a base.  Two bases share at most one ray, and there is no four-cycle.  Step 2 adds single pairs to these.', 12.5, SOFT); f.save()
-ALL = [ideas, rounds, files, codemap, classes, proofmap, small]
+ALL = [ideas, rounds, files, codemap, classes, laststep, proofmap, small]

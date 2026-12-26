@@ -43,6 +43,7 @@ uncertified; *evidence* = not exhaustive.
 | At least 11 | computed, with hand proofs | [bases](writeup/bases.md) | `experiments/eleven-bases/` |
 | **Special systems** | | | |
 | A symmetric system contains one with a symmetry of prime order and few fixed rays | Lean | [symmetric](writeup/symmetric.md) | `lean-symmetry/` |
+| None of the 1622 graphs left over at 25 to 27 rays is embeddable | Lean | [embeddability](writeup/embeddability.md) | `lean-unembeddable/` |
 | No symmetric system with at most 29 rays; on 30 only half-turns are open | computed | [symmetric](writeup/symmetric.md) | `symmetric/`, `data/symmetric/` |
 | A system over Q has at least 25 rays, by residues mod 32 alone | computed | [arithmetic](writeup/arithmetic.md) | |
 | **Structure** | | | |
@@ -79,7 +80,7 @@ Layout
 | `embeddability/oracle/` | the lazy z3 oracle (`lazy.py`, `oracle.py`) and tools around it |
 | `embeddability/algebra/` | the Singular and msolve pipeline (`ksalg.py`, `decide.py`); `packages.txt` lists the Ubuntu packages used |
 | `types/` | search for graphs with boundary vertices realising a type (`kst.cpp`, `drive.py`), tables (`tables.txt`) and witnesses (`res-*.json`); lower bounds above order 14 in the tables rest partly on a numerical test |
-| [lean-ten-bases/](lean-ten-bases/README.md), [lean-symmetry/](lean-symmetry/README.md) | Lean 4 proofs (Mathlib v4.34.0) |
+| [lean-ten-bases/](lean-ten-bases/README.md), [lean-symmetry/](lean-symmetry/README.md), [lean-unembeddable/](lean-unembeddable/README.md) | Lean 4 proofs (Mathlib v4.34.0) |
 | [experiments/](experiments/README.md) | the new solver, the audit, and smaller experiments |
 | [data/](data/README.md) | candidates and unembeddable graphs |
 

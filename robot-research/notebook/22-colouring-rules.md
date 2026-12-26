@@ -1,7 +1,7 @@
 Twenty-second round (26 December): colouring rules and triangle rules
 =====================================================================
 
-[index](../IDEAS.md) | [previous](21-the-covering-conjecture.md)
+[index](../IDEAS.md) | [previous](21-the-covering-conjecture.md) | [next](23-sharper-rules.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
@@ -120,8 +120,9 @@ none of the 15 colourings is acute.
 > **Rule 2.**  For two joined vertices in no common triangle, remove the
 > neighbours of both.  At least four triangles are left.
 
-They hold for every size, need no computer and are sharp: Conway-Kochen
-and Peres have a vertex with exactly four.
+They hold for every size and need no computer.  Rule 1 is sharp:
+Conway-Kochen and Peres have a vertex with exactly four.  For rule 2 the
+least number in these two is five and eight.
 
 **Proof of 1 and 2.**  Take three orthogonal axes that are not a base of
 the set.  They cut space into four pairs of opposite octants.  Two rays
@@ -134,8 +135,8 @@ exactly one of the four.  There is no colouring, so for each of the four
 octants some base misses it, and these are four different bases, all off
 the planes.  For rule 2 let the axes be the two rays and their normal.
 For rule 1 let one axis be the ray and turn the others to a general
-position.  The rays in the plane orthogonal to an axis are its
-neighbours.
+position, so that the axes are no base.  All neighbours of a ray lie in
+the plane orthogonal to it.
 
 ![Seen from above a plane, four bases of Conway-Kochen each spoil a quarter of the circle](../writeup/img/plane-lemma.svg)
 
@@ -196,8 +197,8 @@ Time of the new solver over the old one, order 28, with rule 2, and from
 Two of them repeated: 29 s to 10 s, and about 175 s to 66 s.  Rule 1
 alone gives nothing.  For all of order 28 this suggests 1200 to 1500
 CPU-hours instead of 2400.  The slowest structures have never finished,
-so that is an extrapolation.  **The new solver and the proofs it uses are
-being reviewed; until then nothing rests on them.**
+so that is an extrapolation.  The review of this solver and its rules found
+no errors; see [round 23](23-sharper-rules.md).
 
  * Refuting structures before the search does not help: rule 1' removes
    4109 of 27,473 with 13 bases, rules and rings together 6080, but those

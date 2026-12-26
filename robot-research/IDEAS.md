@@ -2,7 +2,7 @@ Ideas: what was tried, and what came of it
 ==========================================
 
 Every idea by subject, with its outcome as of 26 December 2026.  The
-last column says where the measurements are: R1 to R22 are the rounds of
+last column says where the measurements are: R1 to R23 are the rounds of
 the [notebook](#the-notebook), which keeps the notes as written at the
 time.  Where the notebook and this page differ, this page is newer.
 
@@ -13,7 +13,7 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
-![All 68 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+![All 71 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
 
 Still open
 ----------
@@ -22,7 +22,7 @@ More proposals, ten of them worked out in round 19: [round 18](notebook/18-propo
 
 | what | why it matters | notes |
 |------|----------------|-------|
-| Order 28 by compute | bound 29; 1200 to 1500 CPU-hours with the solver of round 22, if its review holds (2400 without) | [cost.md](writeup/cost.md), [R22][r22] |
+| Order 28 by compute | bound 29; cost being measured with the solver of round 23 (2400 without) | [cost.md](writeup/cost.md), [R23][r23] |
 | Every set on at most 30 rays has a colouring that is not balanced | would give 31; the weakest of five such conjectures; no proof in sight | [R22][r22] |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
@@ -67,7 +67,9 @@ Making the search faster
 | Counting argument against sparse structures | kills nothing | [R1][r1] |
 | Choose the next pair from the shortest open colouring clause | 1.3 to 1.9x on sparse structures; not in use | [R19][r19] |
 | Learn more from each failed graph | hardly any gain | [R19][r19] |
-| Triangle rule for two vertices, ring test in the solver | about 2x on order 28; under review | [R22][r22] |
+| Triangle rule for two vertices, ring test in the solver | about 2x on order 28; reviewed | [R22][r22] |
+| Rules V and B, ring test with colouring requirements | **theorems in Lean**; 3x at 12 and 13 bases, 1.5x at 14 | [R23][r23] |
+| Learnt clauses shared between structures | none usable on slow structures | [R23][r23] |
 | Refuting structures before the search | removes a fifth, but the quick ones | [R22][r22] |
 
 Number of bases
@@ -121,7 +123,8 @@ Arguments without enumeration
 | Extremal edge counts | ranges overlap from order 19 | [R2][r2] |
 | Rule of 23: pairs - bases - rays >= 23 for real systems | conjecture; proved: at least 8, and 21 if no two bases share a ray (computer-assisted); false over C | [R17][r17], [R19][r19] |
 | Colouring rules: wedge, soft cap, clump, balance | none broken on at most 30 rays, none proved; all fail on a colourable set of 33 | [R22][r22] |
-| Triangle rules | **theorems**: at least four triangles miss the neighbours of a vertex, or of two joined vertices; refute 12,289 of 12,339 small candidates; no bound | [R22][r22] |
+| Triangle rules | **theorems**: at least four triangles miss the neighbours of a vertex, or of two joined vertices; refute 12,289 of 12,339 small candidates; no bound; all from one frame lemma, in Lean | [R22][r22], [R23][r23] |
+| At least five, seven or eight triangles left | the forms for graphs with missing pairs are false; else open | [R23][r23] |
 | Theorems on real lines (Melchior, Shnurnikov) | refute no candidate | [R17][r17] |
 | Replacing parts by smaller ones of the same type | needs the same position of the free rays; no pruning; a ray that is never 1 needs 20 rays | [R21][r21] |
 | Graph of rays two apart | the home of the products of sines; no gain in a search | [R21][r21] |
@@ -175,6 +178,7 @@ The notebook
 | [R20][r20] | 25 to 26 | last step in Lean, checked searches, other seeds, complex rays |
 | [R21][r21] | 26 | the covering conjecture and its counterexample; few bases; types; ten proposals |
 | [R22][r22] | 26 | colouring rules after the cover; triangle rules; ring test; faster solver |
+| [R23][r23] | 26 | frame lemma, rules V and B; rules in Lean; the solver made faster and reviewed |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -202,3 +206,4 @@ which draw the two figures on this page.
 [r20]: notebook/20-checked-searches.md
 [r21]: notebook/21-the-covering-conjecture.md
 [r22]: notebook/22-colouring-rules.md
+[r23]: notebook/23-sharper-rules.md

@@ -294,9 +294,12 @@ Known before us
 | cross products of few free vectors | [KPS], [LBG], [UW] |
 | no orthogonal pair in a closed octant without its axes, used in [round 22](../notebook/22-colouring-rules.md) | [Sim], who credits J. Davis; for systems [Are], [AOW] |
 | a set of rays is balanced iff no form of trace 0 is positive on it | [KOPT] theorem 3.2 |
+| the class {x > 0, y >= 0, z >= 0} and its opposite, used in rule B of [round 23](../notebook/23-sharper-rules.md) | Holmsen and Lee, [1505.02514](https://arxiv.org/abs/1505.02514), introduction |
+| rays seen from one ray, as a colouring by points of a circle | Noel, [2609.22680](https://arxiv.org/abs/2609.22680), who cites Ghebleh (thesis, 2007) and DeVos and others (2009) |
 
 Not found in print: the triangle rules and the ring test of
-[round 22](../notebook/22-colouring-rules.md), the rotation proof of
+[round 22](../notebook/22-colouring-rules.md), the frame lemma of
+[round 23](../notebook/23-sharper-rules.md), the rotation proof of
 [round 16](../notebook/16-minimal-systems.md), the matching rule of
 [round 15](../notebook/15-flat-systems.md), and at least 10 or 11 bases
 ([bases.md](bases.md)).  Nearest to the matching rule: [BWX], section 6,

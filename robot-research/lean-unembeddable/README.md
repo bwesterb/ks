@@ -15,7 +15,9 @@ orthogonal.  Further orthogonal pairs are allowed.
 
 **What it does not prove: the bound 28.**  That also needs that the search
 missed no graph.  `bound_of_searchComplete` derives the bound from that
-assumption, which is called `SearchComplete` and is not proved.
+assumption, which is called `SearchComplete` and is not proved.  It is
+equivalent to the bound itself; [round 23](../notebook/23-sharper-rules.md)
+lists what it hides.
 
 How it works
 ------------

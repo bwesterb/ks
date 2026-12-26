@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 612" width="760" height="612" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>What the claim "at least 28 directions" rests on</title>
+<rect width="760" height="612" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">What the claim "at least 28" rests on now</text>
+<rect x="24.0" y="50.0" width="14.0" height="14.0" rx="3" fill="#c9f0e7"/>
+<rect x="24.0" y="50.0" width="4.0" height="14.0" rx="1" fill="#00b894"/>
+<text x="45.0" y="62.0" font-size="12.5" fill="#666666" text-anchor="start">proved in Lean</text>
+<rect x="166.4" y="50.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
+<rect x="166.4" y="50.0" width="4.0" height="14.0" rx="1" fill="#257de0"/>
+<text x="187.4" y="62.0" font-size="12.5" fill="#666666" text-anchor="start">checked by a separate program</text>
+<rect x="415.3" y="50.0" width="14.0" height="14.0" rx="3" fill="#fde0d1"/>
+<rect x="415.3" y="50.0" width="4.0" height="14.0" rx="1" fill="#f47230"/>
+<text x="436.3" y="62.0" font-size="12.5" fill="#666666" text-anchor="start">argued by hand</text>
+<rect x="557.7" y="50.0" width="14.0" height="14.0" rx="3" fill="#f9d5d5"/>
+<rect x="557.7" y="50.0" width="4.0" height="14.0" rx="1" fill="#dc3c3d"/>
+<text x="578.7" y="62.0" font-size="12.5" fill="#666666" text-anchor="start">on trust</text>
+<rect x="24.0" y="80.0" width="712.0" height="44.0" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6"/>
+<text x="380.0" y="108.0" font-size="15.5" fill="#191919" text-anchor="middle" font-weight="600">A Kochen-Specker system in space has at least 28 directions</text>
+<path d="M380.0 152.0L380.0 128.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M377.0 134.3L380.0 128.0L383.0 134.3" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="150.0" y="154.0" width="460.0" height="29.0" rx="5" fill="#c9f0e7"/>
+<rect x="150.0" y="154.0" width="5.0" height="29.0" rx="2" fill="#00b894"/>
+<text x="164.0" y="172.0" font-size="13" fill="#191919" text-anchor="start">Lean: the bound follows from the four statements below</text>
+<path d="M24.0 202.0L736.0 202.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="221.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">1  Not fewer than 25</text>
+<text x="24.0" y="240.0" font-size="12" fill="#666666" text-anchor="start">Li and Ganesh, 2026</text>
+<rect x="292.0" y="208.0" width="444.0" height="46.0" rx="5" fill="#cce3fd"/>
+<rect x="292.0" y="208.0" width="5.0" height="46.0" rx="2" fill="#257de0"/>
+<text x="306.0" y="226.0" font-size="12.5" fill="#191919" text-anchor="start">their certificates pass checkers proved correct in Lean;</text>
+<text x="306.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start">their runs themselves are trusted</text>
+<path d="M24.0 262.0L736.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="281.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">2  The searches missed nothing</text>
+<text x="24.0" y="300.0" font-size="12" fill="#666666" text-anchor="start">orders 25, 26, 27: every smallest</text>
+<text x="24.0" y="316.0" font-size="12" fill="#666666" text-anchor="start">system would contain a candidate</text>
+<text x="24.0" y="332.0" font-size="12" fill="#666666" text-anchor="start">or a forbidden graph;</text>
+<text x="24.0" y="348.0" font-size="12" fill="#666666" text-anchor="start">10, 62 and 426 million structures</text>
+<rect x="292.0" y="268.0" width="444.0" height="29.0" rx="5" fill="#f9d5d5"/>
+<rect x="292.0" y="268.0" width="5.0" height="29.0" rx="2" fill="#dc3c3d"/>
+<text x="306.0" y="286.0" font-size="12.5" fill="#191919" text-anchor="start">the runs of the program: no proof logs were kept</text>
+<rect x="292.0" y="303.0" width="444.0" height="29.0" rx="5" fill="#cce3fd"/>
+<rect x="292.0" y="303.0" width="5.0" height="29.0" rx="2" fill="#257de0"/>
+<text x="306.0" y="321.0" font-size="12.5" fill="#191919" text-anchor="start">number of structures recounted for orders 25 and 26, not for 27</text>
+<rect x="292.0" y="338.0" width="444.0" height="29.0" rx="5" fill="#fde0d1"/>
+<rect x="292.0" y="338.0" width="5.0" height="29.0" rx="2" fill="#f47230"/>
+<text x="306.0" y="356.0" font-size="12.5" fill="#191919" text-anchor="start">why the program looks at every possible smallest system</text>
+<rect x="292.0" y="373.0" width="444.0" height="29.0" rx="5" fill="#c9f0e7"/>
+<rect x="292.0" y="373.0" width="5.0" height="29.0" rx="2" fill="#00b894"/>
+<text x="306.0" y="391.0" font-size="12.5" fill="#191919" text-anchor="start">the inequality on the number of bases that the search uses</text>
+<path d="M24.0 410.0L736.0 410.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="429.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">3  Candidates: not embeddable</text>
+<text x="24.0" y="448.0" font-size="12" fill="#666666" text-anchor="start">31 + 1067 + 524 = 1622 graphs</text>
+<text x="24.0" y="464.0" font-size="12" fill="#666666" text-anchor="start">the searches could not exclude</text>
+<rect x="292.0" y="416.0" width="444.0" height="44.0" rx="5" fill="#c9f0e7"/>
+<rect x="292.0" y="416.0" width="5.0" height="44.0" rx="2" fill="#00b894"/>
+<text x="306.0" y="434.0" font-size="12.5" fill="#191919" text-anchor="start">1618 by products of sines, 4 by squared cosines</text>
+<path d="M24.0 468.0L736.0 468.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="487.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">4  Nor is any forbidden graph</text>
+<text x="24.0" y="506.0" font-size="12" fill="#666666" text-anchor="start">7257 graphs the search may not</text>
+<text x="24.0" y="522.0" font-size="12" fill="#666666" text-anchor="start">contain; embeddable = can be drawn</text>
+<text x="24.0" y="538.0" font-size="12" fill="#666666" text-anchor="start">with directions in space</text>
+<rect x="292.0" y="474.0" width="128.0" height="26.0" rx="4" fill="#00b894"/>
+<rect x="422.0" y="474.0" width="279.4" height="26.0" rx="4" fill="#257de0"/>
+<rect x="703.5" y="474.0" width="32.5" height="26.0" rx="4" fill="#9dc8f7"/>
+<text x="356.0" y="492.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">2125</text>
+<text x="562.7" y="492.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600">4600</text>
+<text x="719.7" y="492.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="600">532</text>
+<text x="292.0" y="518.0" font-size="12" fill="#666666" text-anchor="start">Lean</text>
+<text x="422.0" y="518.0" font-size="12" fill="#666666" text-anchor="start">other programs</text>
+<text x="736.0" y="518.0" font-size="12" fill="#666666" text-anchor="end">sign test only</text>
+<path d="M24.0 546.0L736.0 546.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="564.0" font-size="12" fill="#666666" text-anchor="start">The frame lemma, the triangle rules and the ring tests are proved in Lean as well.  They are for the search</text>
+<text x="24.0" y="580.0" font-size="12" fill="#666666" text-anchor="start">of order 28 and are not used above.  Row 4: 5132 graphs have no proof in Lean; for 532 of them the only</text>
+<text x="24.0" y="596.0" font-size="12" fill="#666666" text-anchor="start">check besides the program that found them is the sign test.</text>
+</svg>

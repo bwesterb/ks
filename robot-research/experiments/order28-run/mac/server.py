@@ -8,7 +8,7 @@ How it goes together with run.sh, which knows nothing of this server:
  * results go to remote/res, never into run/res.
 A machine first gets a number of parts that are done here already and must find the same structures, split and candidates; later one part in EVERY is such
 a check too.  One mismatch and the machine gets no more work (delete it from remote/blocked.json to try again)."""
-import fcntl, glob, hashlib, hmac, html, json, os, random, re, resource, secrets, subprocess, sys, threading, time
+import fcntl, glob, hashlib, hmac, json, os, random, re, resource, secrets, subprocess, sys, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 H = os.environ.get('KS_RUN_HOME') or os.path.expanduser('~/ks-results/order28'); RUN = H + '/run'; REM = H + '/remote'; RES = REM + '/res'; FILES = REM + '/files'
 ADDR = sys.argv[1]; PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 8028
@@ -139,18 +139,13 @@ def tidy():
             for k in [k for k, j in jobs.items() if time.time() - j['beat'] > EXPIRE]: drop(k, True)
             now = time.time()
             save('workers.json', {w: dict(v, busy=sorted(([j['part'], int(now - j['t']), j['check']] for j in jobs.values() if j['w'] == w), key=lambda x: -x[1]), blocked=BLOCK.get(w, '')) for w, v in W.items()})
-page = ['', 0]; plock = threading.Lock()
+import importlib.util                                         # the numbers of ../status.py, which keeps what it has read
+argv, sys.argv = sys.argv, ['status.py', RUN]; spec = importlib.util.spec_from_file_location('status', H + '/status.py'); ST = importlib.util.module_from_spec(spec); spec.loader.exec_module(ST); sys.argv = argv
+page = [b'{}', 0]; plock = threading.Lock(); HTML = open(os.path.dirname(os.path.abspath(__file__)) + '/status.html', 'rb').read()
 def status():
     with plock:
-        if time.time() - page[1] > 10:
-            t = html.escape(subprocess.run(['python3', H + '/status.py', '--color'], capture_output=True, text=True, timeout=60).stdout)
-            css = {'32': 'g', '1;32': 'g b', '33': 'y', '1;31': 'r b', '36': 'c', '2': 'd', '1': 'b', '1;35': 'm b'}
-            t = re.sub('\033\\[([0-9;]+)m(.*?)\033\\[0m', lambda m: '<span class="%s">%s</span>' % (css.get(m[1], ''), m[2]), t, flags=re.S)
-            page[0] = '''<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta http-equiv="refresh" content="30"><title>Kochen-Specker search</title>
-<style>:root{color-scheme:light dark;--g:#1a7f37;--y:#9a6700;--r:#cf222e;--c:#0969da;--m:#8250df;--d:#8c959f}@media(prefers-color-scheme:dark){:root{--g:#3fb950;--y:#d29922;--r:#f85149;--c:#58a6ff;--m:#bc8cff;--d:#6e7681}}
-body{margin:0;padding:1rem;background:Canvas;color:CanvasText}pre{font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}.g{color:var(--g)}.y{color:var(--y)}.r{color:var(--r)}.c{color:var(--c)}.m{color:var(--m)}.d{color:var(--d)}.b{font-weight:700}</style><pre>%s</pre></html>''' % t
-            page[1] = time.time()
-        return page[0].encode()
+        if time.time() - page[1] > 8: page[0] = json.dumps(ST.data()).encode(); page[1] = time.time()
+        return page[0]
 class S(BaseHTTPRequestHandler):
     server_version = 'ks'; sys_version = ''; timeout = 60
     def log_message(self, *a): pass
@@ -158,7 +153,8 @@ class S(BaseHTTPRequestHandler):
         self.send_response(code); self.send_header('Content-Type', ctype); self.send_header('Content-Length', str(len(body))); self.send_header('X-Content-Type-Options', 'nosniff'); self.end_headers(); self.wfile.write(body)
     def ok(self): return hmac.compare_digest(self.headers.get('X-Token', '').encode(), TOKEN.encode())
     def do_GET(self):
-        if self.path == '/': return self.send(200, status(), 'text/html; charset=utf-8')
+        if self.path == '/': return self.send(200, HTML, 'text/html; charset=utf-8')
+        if self.path == '/status.json': return self.send(200, status())
         n = self.path[7:] if self.path.startswith('/files/') else ''
         if not self.ok() or n not in os.listdir(FILES): return self.send(404, b'{}')
         self.send(200, open(FILES + '/' + n, 'rb').read(), 'application/octet-stream')

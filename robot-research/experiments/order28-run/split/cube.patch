@@ -1,0 +1,15 @@
+--- a/kbH.cpp
++++ b/kbH.cpp
+@@ -429,6 +429,12 @@
+         }
+     }
+     TM[3][curT]+=__rdtsc()-q1; q1=__rdtsc();
++    // CUBE="+u-v,-u-v,...": only solutions with (+) or without (-) these X-edges.  The formula is fixed at this point (lex-leader clauses
++    // included), so cubes that cover all cases find together what one run finds.
++    if (const char* q = getenv("CUBE")) { int k = 0; while (*q) { char sg = *q; int u, v, l; if ((sg != '+' && sg != '-') || sscanf(q + 1, "%d-%d%n", &u, &v, &l) != 2 || u < 0 || v < 0 || u >= n || v >= n || u == v) die("bad CUBE");
++        int x = var[u][v]; k++; q += 1 + l; if (*q == ',') q++; else if (*q) die("bad CUBE");
++        if (x) sol.clause(sg == '+' ? x : -x); else if (sg == '+') { fprintf(stderr, "CUBE literals=%d impossible\n", k); nPre++; return; } }
++        fprintf(stderr, "CUBE literals=%d\n", k); }
+     int extraVars = 0; for (int x : sol.a) extraVars = std::max(extraVars, std::abs(x));
+     nSolved++;
+     mask ga[MAXV];

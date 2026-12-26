@@ -1,0 +1,1 @@
+28 -T -Q 20 -G -ri 50 -lo 1 -lt 1000 -M 1000000000000 -4 6 -ring 30,12 -pick 3 -mc 3,12 -QT -req 3,5,99 -reqf 1,1,300,0,7,16 -l LIBRARY -s 12

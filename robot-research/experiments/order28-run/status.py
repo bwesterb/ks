@@ -53,6 +53,8 @@ def show():
             o.append('    %2d bases %14s  %s   %s %4.1f%% of the time  %s' % (b, format(n, ','), c(CYAN, '%5.1f%%' % (100 * n / k)) if k else '      ', c(YELLOW, '█' * round(20 * t / top)) + ' ' * (20 - round(20 * t / top)), 100 * t / tt, c(MAG if cand.get(b) else DIM, '%6s candidates' % format(cand.get(b, 0), ','))))
     T = [l for f in F if f.endswith('.tries') for l in read('res/' + f).splitlines()]
     a, b = sum('result=timeout' in l for l in T), sum('result=fail' in l for l in T)
+    sp = splits()
+    for x in sp: o.append('  split: part %-7s %d of %d structures decided, %d cases, %.1f CPU-h%s' % (x[0], x[2], x[1], x[3], x[4] / 3600, '  ' + c(GREEN, 'done') if x[6] else ''))
     o.append('\n  over the time limit: %s   failed: %s' % (c(YELLOW if a else GREEN, str(a)), c(RED if b else GREEN, str(b))))
     if D: o.append('  last part finished %s ago' % hms(now - max(v[0] for v in seen.values())))
     m = re.findall(r'^(\S+) start', read('run.log'), re.M)
@@ -105,6 +107,27 @@ def timeleft(L, W, M):
         mean = (sum(v[5] for v in S) + e) / len(S) if S else max(4 * 3600, 2 * e)                                 # nothing finished yet: a guess of 4 hours
         work += max(0, mean * (int(p) - len(S)) - e)
     a, b = left * 1200 / r, work / len(run); return [min(a, b), 1.1 * max(a, b)]
+def splits():
+    """parts over the time limit, taken apart by ../split/hard.py: [part, structures, decided, cases done, CPU seconds, share of the slowest open structure, all done]"""
+    D = R + '/../split/'; o = []
+    for f in sorted(os.listdir(R + '/res')):
+        if not f.endswith('.tries') or f[:-6] + '.rec' in seen or 'result=timeout' not in read('res/' + f): continue
+        p = f[:-6]; n = len(read('../split/' + p + '.parts').splitlines()); ok = cases = 0; cpu = 0.; share = None
+        for k in range(n):
+            q = '../split/%s_%d' % (p, k); fin = ' COMPLETE:' in read(q + '.res'); ok += fin; S = {}; C = []
+            for l in read(q + '.log').splitlines():
+                x = l.split(); c = () if len(x) < 2 or x[1] == '*' else tuple(x[1].split(','))
+                if x and x[-1] == '.': S.__setitem__(c, len(x[3].split(',')) + 1) if x[0] == 'SPLIT' else C.append((c, float(x[2])))
+            cases += len(C); cpu += sum(t for _, t in C)
+            if not fin and (C or S):                           # every split shares its weight equally among its cases
+                w = 0.
+                for c, _ in C:
+                    y = 1.
+                    for j in range(len(c)): y /= S.get(c[:j], 1)
+                    w += y
+                share = w if share is None else min(share, w)
+        o.append([p.replace('12+.', ''), n, ok, cases, cpu, share, os.path.exists(D + p + '.done')])
+    return o
 def data():
     """the same as numbers, for the page of mac/server.py"""
     show(); now = time.time(); L = [l.split()[:2] for l in read('layers.txt').splitlines() if l.strip()]; N = sum(int(p) for _, p in L)
@@ -122,6 +145,7 @@ def data():
             if p in P: W.append([int(i), int(x[0]), False, P[p], round(int(x[1]) / 1024)])
     try: M = json.loads(read('../remote/workers.json') or '{}')
     except ValueError: M = {}
+    sp = splits()
     macs = [dict(name=w, busy=v['busy'], blocked=v['blocked'], done=v['done'], checked=v['checked'], structures=v['structures'], candidates=v['candidates'], silent=now - v['seen'], speed=v['here'] / v['cpu'] if v.get('cpu') else None,
         perhour=3 * sum(x[4] == w and x[0] > now - 1200 for x in V)) for w, v in sorted(M.items()) if v['done'] or v['checked'] or v['busy'] or v['blocked']]
     O = order(); pos = {p: k for k, p in enumerate(O)}; who = {m['name']: str(k + 1) for k, m in enumerate(macs)}; Z = ['.'] * len(O)
@@ -129,6 +153,7 @@ def data():
     for m in macs:
         for b in m['busy']:
             if not b[2]: Z[pos['12+.%d' % b[0]]] = 'w'
+    for x in sp: Z[pos[x[0] if '.' in x[0] else '12+.' + x[0]]] = 's'
     for f, v in seen.items(): Z[pos[f[:-4]]] = 'c' if v[2] else who.get(v[4], '0' if not v[4] else '9')
     ev = [[v[0], 'part %s: %s candidates' % (f[:-4].replace('12+.', ''), format(v[2], ',')), v[4]] for f, v in seen.items() if v[2]] + [[v[0], 'part %s finished after %s' % (f[:-4].replace('12+.', ''), hms(v[5])), v[4]] for f, v in seen.items() if v[5] >= 1800 and not v[2]]
     for x in re.finditer(r'^(\S+ \S+)\n((?:(?!\d{4}-).*\n)*?)ruled out now (\d+), open (\d+)', read('../cand/auto.log'), re.M):
@@ -147,7 +172,7 @@ def data():
         'bases': [[b, base.get(b, (0, 0))[0], base.get(b, (0, 0.))[1] / tt, KNOWN.get(b) if o28 else None, cand.get(b, 0)] for b in sorted(set(base) | set(cand))],
         'history': {'step': step, 'bars': [H.get(k, [0, 0]) for k in range(max(H, default=-1) + 1)] if min(H, default=0) >= 0 else []},
         'timeouts': sum('result=timeout' in l for l in T), 'failed': sum('result=fail' in l for l in T), 'cand': [tot, out, op], 'here': sorted(W, key=lambda x: -x[1]),
-        'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
+        'split': sp, 'splitters': sum(' ./kb.cube ' in ' ' + ' '.join(l.split()[2:]) and l.split()[2] == './kb.cube' for l in subprocess.run(['ps', '-eo', 'etimes=,rss=,args='], capture_output=True, text=True).stdout.splitlines() if len(l.split()) > 2), 'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
 try:
     while __name__ == '__main__':
         s = show()

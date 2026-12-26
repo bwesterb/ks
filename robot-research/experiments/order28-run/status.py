@@ -11,7 +11,7 @@ def hms(s): s = int(s); return '%d:%02d:%02d' % (s // 3600, s // 60 % 60, s % 60
 def read(f):
     try: return open(R + '/' + f).read()
     except OSError: return ''
-seen = {}                                                   # part -> (time, structures, candidates, cpu); records never change
+seen = {}                                                   # part -> (time, structures, candidates, cpu, machine ('' = this one), wall time); records never change
 base = {}                                                   # number of bases -> structures, seconds in the solver
 KNOWN = {10: 3, 11: 46, 12: 1007, 13: 27473, 14: 644561}      # order 28, from separate lists
 cand = {}                                                   # number of bases (triangles) -> candidates
@@ -37,7 +37,7 @@ def show():
         if g('candidates'):
             for x in read(d + f[:-4] + '.out').splitlines():
                 if x.startswith('CAND '): k = triangles(x.split()[1]); cand[k] = cand.get(k, 0) + 1
-        seen[f] = (os.path.getmtime(R + '/' + d + f), g('structures'), g('candidates'), sum(60 * int(x) + float(y) for x, y in re.findall(r'(\d+)m([\d.]+)s', cpu[1] if cpu else '')))
+        seen[f] = (os.path.getmtime(R + '/' + d + f), g('structures'), g('candidates'), sum(60 * int(x) + float(y) for x, y in re.findall(r'(\d+)m([\d.]+)s', cpu[1] if cpu else '')), (re.search(r'^host=(.*)$', t, re.M) or ['', ''])[1] if d != 'res/' else '', g('wall'))
     N = sum(int(p) for _, p in L); D = len(seen); o = ['']
     pg = read('run.pgid').strip(); alive = bool(pg) and subprocess.run(['pgrep', '-g', pg], capture_output=True).returncode == 0
     o.append('  %s   %s' % (c(BOLD, 'Kochen-Specker search, order ' + (re.search(r'^N=(\d+)', read('conf.sh'), re.M) or ['', '?'])[1]), c('1;32', '● running') if alive else c(RED, '● not running') if D < N else c('1;32', '✔ all parts done')))
@@ -86,6 +86,25 @@ def show():
             q = ['part %6s %s%s' % (i, c(RED if s >= 3600 else YELLOW if s >= 600 else GREEN, hms(s)), ' check' if k else '') for i, s, k in v['busy']]
             o += ['      ' + '    '.join(q[i:i + 4]) for i in range(0, len(q), 4)]
     return '\n'.join(o) + '\n'
+ORDER = []
+def order():
+    """run.sh's order of the parts; it starts at the front, the other machines at the back"""
+    if not ORDER:
+        a = ''.join('%s %d\n' % (n, i) for n, p in (l.split()[:2] for l in read('layers.txt').splitlines() if l.strip()) for i in range(int(p)))
+        ORDER.extend(x.replace(' ', '.') for x in subprocess.run(['bash', '-c', 'shuf --random-source=<(yes 28)'], input=a, capture_output=True, text=True, check=True).stdout.split('\n') if x)
+    return ORDER
+def timeleft(L, W, M):
+    """[low, high] in seconds, or None.  One end: parts left / parts per hour.  The other: worker-hours left / workers, where a part costs
+    (time of finished parts + time spent on those in progress) / finished parts, so that slow parts in progress count.  10% on top of the high end."""
+    now = time.time(); run = [(p[3], p[1]) for p in W] + [('12+', b[1]) for m in M for b in m['busy'] if not b[2] and m['silent'] < 180]; left = sum(int(p) for _, p in L) - len(seen)
+    r = sum(v[0] > now - 1200 for v in seen.values())
+    if left <= 0 or not run or r < 20: return None
+    work = 0
+    for n, p in L:
+        S = [v for f, v in seen.items() if f.rsplit('.', 2)[0] == n]; e = sum(s for k, s in run if k == n)
+        mean = (sum(v[5] for v in S) + e) / len(S) if S else max(4 * 3600, 2 * e)                                 # nothing finished yet: a guess of 4 hours
+        work += max(0, mean * (int(p) - len(S)) - e)
+    a, b = left * 1200 / r, work / len(run); return [min(a, b), 1.1 * max(a, b)]
 def data():
     """the same as numbers, for the page of mac/server.py"""
     show(); now = time.time(); L = [l.split()[:2] for l in read('layers.txt').splitlines() if l.strip()]; N = sum(int(p) for _, p in L)
@@ -103,14 +122,32 @@ def data():
             if p in P: W.append([int(i), int(x[0]), False, P[p], round(int(x[1]) / 1024)])
     try: M = json.loads(read('../remote/workers.json') or '{}')
     except ValueError: M = {}
+    macs = [dict(name=w, busy=v['busy'], blocked=v['blocked'], done=v['done'], checked=v['checked'], structures=v['structures'], candidates=v['candidates'], silent=now - v['seen'], speed=v['here'] / v['cpu'] if v.get('cpu') else None,
+        perhour=3 * sum(x[4] == w and x[0] > now - 1200 for x in V)) for w, v in sorted(M.items()) if v['done'] or v['checked'] or v['busy'] or v['blocked']]
+    O = order(); pos = {p: k for k, p in enumerate(O)}; who = {m['name']: str(k + 1) for k, m in enumerate(macs)}; Z = ['.'] * len(O)
+    for w in W: Z[pos['%s.%d' % (w[3], w[0])]] = 'w'
+    for m in macs:
+        for b in m['busy']:
+            if not b[2]: Z[pos['12+.%d' % b[0]]] = 'w'
+    for f, v in seen.items(): Z[pos[f[:-4]]] = 'c' if v[2] else who.get(v[4], '0' if not v[4] else '9')
+    ev = [[v[0], 'part %s: %s candidates' % (f[:-4].replace('12+.', ''), format(v[2], ',')), v[4]] for f, v in seen.items() if v[2]] + [[v[0], 'part %s finished after %s' % (f[:-4].replace('12+.', ''), hms(v[5])), v[4]] for f, v in seen.items() if v[5] >= 1800 and not v[2]]
+    for x in re.finditer(r'^(\S+ \S+)\n((?:(?!\d{4}-).*\n)*?)ruled out now (\d+), open (\d+)', read('../cand/auto.log'), re.M):
+        if int(x[3]) + int(x[4]): ev.append([time.mktime(time.strptime(x[1], '%Y-%m-%d %H:%M:%S')), '%s candidates ruled out%s' % (format(int(x[3]), ','), ', %s OPEN' % x[4] if x[4] != '0' else ''), 'test'])
+    fail = sum('result=fail' in l for l in T); alive = bool(pg) and subprocess.run(['pgrep', '-g', pg], capture_output=True).returncode == 0; al = []
+    if op: al.append('%d candidate%s that neither test rules out' % (op, 's' if op > 1 else ''))
+    if fail: al.append('%d failed tries' % fail)
+    al += ['%s is blocked: %s' % (m['name'], m['blocked']) for m in macs if m['blocked']]
+    if not alive and len(V) < N: al.append('the run on the main machine has stopped')
+    if subprocess.run(['pgrep', '-f', 'cand/auto.sh'], capture_output=True).returncode and tot > out: al.append('the test of the candidates is not running')
+    if re.search('NOT TESTED|Traceback', read('../cand/auto.now') + read('../cand/auto.err')): al.append('trouble in the test of the candidates')
     tt = sum(v[1] for v in base.values()) or 1; o28 = re.search(r'^N=28$', read('conf.sh'), re.M)
-    return {'order': int((re.search(r'^N=(\d+)', read('conf.sh'), re.M) or [0, 0])[1]), 'alive': bool(pg) and subprocess.run(['pgrep', '-g', pg], capture_output=True).returncode == 0,
+    return {'order': int((re.search(r'^N=(\d+)', read('conf.sh'), re.M) or [0, 0])[1]), 'alive': alive,
         'done': len(V), 'parts': N, 'start': t0, 'now': now, 'last': max([v[0] for v in V], default=0), 'structures': sum(v[1] for v in V), 'cpu': sum(v[3] for v in V) / 3600,
         'layers': [[n, sum(f.rsplit('.', 2)[0] == n for f in seen), int(p)] for n, p in L], 'perhour': len(r) * 3600 / h, 'sperhour': sum(v[1] for v in r) * 3600 / h,
         'bases': [[b, base.get(b, (0, 0))[0], base.get(b, (0, 0.))[1] / tt, KNOWN.get(b) if o28 else None, cand.get(b, 0)] for b in sorted(set(base) | set(cand))],
         'history': {'step': step, 'bars': [H.get(k, [0, 0]) for k in range(max(H, default=-1) + 1)] if min(H, default=0) >= 0 else []},
         'timeouts': sum('result=timeout' in l for l in T), 'failed': sum('result=fail' in l for l in T), 'cand': [tot, out, op], 'here': sorted(W, key=lambda x: -x[1]),
-        'macs': [dict(name=w, busy=v['busy'], blocked=v['blocked'], done=v['done'], checked=v['checked'], structures=v['structures'], candidates=v['candidates'], silent=now - v['seen'], speed=v['here'] / v['cpu'] if v.get('cpu') else None) for w, v in sorted(M.items()) if v['done'] or v['checked'] or v['busy'] or v['blocked']]}
+        'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
 try:
     while __name__ == '__main__':
         s = show()

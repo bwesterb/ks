@@ -137,14 +137,21 @@ def tidy():
         time.sleep(TICK)
         with LOCK:
             for k in [k for k, j in jobs.items() if time.time() - j['beat'] > EXPIRE]: drop(k, True)
+        try: status()                                        # also when nobody looks: the chart needs the numbers
+        except Exception as e: print('status:', repr(e), flush=True)
+        with LOCK:
             now = time.time()
             save('workers.json', {w: dict(v, busy=sorted(([j['part'], int(now - j['t']), j['check']] for j in jobs.values() if j['w'] == w), key=lambda x: -x[1]), blocked=BLOCK.get(w, '')) for w, v in W.items()})
 import importlib.util                                         # the numbers of ../status.py, which keeps what it has read
 argv, sys.argv = sys.argv, ['status.py', RUN]; spec = importlib.util.spec_from_file_location('status', H + '/status.py'); ST = importlib.util.module_from_spec(spec); spec.loader.exec_module(ST); sys.argv = argv
+TEST = load('tested.json', [])                               # [time, candidates ruled out], for the chart
 page = [b'{}', 0]; plock = threading.Lock(); HTML = open(os.path.dirname(os.path.abspath(__file__)) + '/status.html', 'rb').read()
 def status():
     with plock:
-        if time.time() - page[1] > 8: page[0] = json.dumps(ST.data()).encode(); page[1] = time.time()
+        if time.time() - page[1] > 8:
+            d = ST.data(); d['tested'] = TEST
+            if not TEST or time.time() - TEST[-1][0] > 300 and d['cand'][1] != TEST[-1][1]: TEST.append([time.time(), d['cand'][1]]); save('tested.json', TEST)
+            page[0] = json.dumps(d).encode(); page[1] = time.time()
         return page[0]
 class S(BaseHTTPRequestHandler):
     server_version = 'ks'; sys_version = ''; timeout = 60
@@ -154,6 +161,7 @@ class S(BaseHTTPRequestHandler):
     def ok(self): return hmac.compare_digest(self.headers.get('X-Token', '').encode(), TOKEN.encode())
     def do_GET(self):
         if self.path == '/': return self.send(200, HTML, 'text/html; charset=utf-8')
+        if self.path == '/order.json': return self.send(200, json.dumps(ST.order()).encode())
         if self.path == '/status.json': return self.send(200, status())
         n = self.path[7:] if self.path.startswith('/files/') else ''
         if not self.ok() or n not in os.listdir(FILES): return self.send(404, b'{}')

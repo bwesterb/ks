@@ -23,7 +23,7 @@ def triangles(g):
             i += 1
     return sum(bin(A[u] & A[v]).count('1') for v in range(n) for u in range(v) if A[u] >> v & 1) // 3
 def bar(d, n, w):
-    k = w * d // n if n else 0
+    k = int(w * d // n) if n else 0
     return c(GREEN, '█' * k) + c(DIM, '░' * (w - k))
 def show():
     L = [l.split()[:2] for l in read('layers.txt').splitlines() if l.strip()]; F = os.listdir(R + '/res'); now = time.time()
@@ -41,7 +41,9 @@ def show():
     N = sum(int(p) for _, p in L); D = len(seen); o = ['']
     pg = read('run.pgid').strip(); alive = bool(pg) and subprocess.run(['pgrep', '-g', pg], capture_output=True).returncode == 0
     o.append('  %s   %s' % (c(BOLD, 'Kochen-Specker search, order ' + (re.search(r'^N=(\d+)', read('conf.sh'), re.M) or ['', '?'])[1]), c('1;32', '● running') if alive else c(RED, '● not running') if D < N else c('1;32', '✔ all parts done')))
-    o.append('\n  %s %s  %s of %s parts\n' % (bar(D, N, 60), c(BOLD, '%.1f%%' % (100 * D / N)), format(D, ','), format(N, ',')))
+    sp = splits(); fin = sum(x[6] for x in sp); o.append('\n  %s %s  %s of %s parts' % (bar(D + fin, N, 60), c(BOLD, '%.1f%%' % (100 * (D + fin) / N)), format(D + fin, ','), format(N, ',')))
+    if sp: o.append('  %s %s  slow parts: %d of %d finished; the percentage is rough and counts those being solved' % (bar(sum(1 if x[6] else x[5] or 0 for x in sp), len(sp), 60), c(BOLD, '%4.0f%%' % (100 * sum(1 if x[6] else x[5] or 0 for x in sp) / len(sp))), fin, len(sp)))
+    o.append('')
     for n, p in L:
         S = [v for f, v in seen.items() if f.rsplit('.', 2)[0] == n]; k = sum(v[2] for v in S)
         o.append('  bases %-4s %s %6d/%-6s %14s structures  %s  %7.1f CPU-h' % (n, bar(len(S), int(p), 20), len(S), p, format(sum(v[1] for v in S), ','), c(MAG if k else DIM, '%4d candidates' % k), sum(v[3] for v in S) / 3600))
@@ -53,7 +55,6 @@ def show():
             o.append('    %2d bases %14s  %s   %s %4.1f%% of the time  %s' % (b, format(n, ','), c(CYAN, '%5.1f%%' % (100 * n / k)) if k else '      ', c(YELLOW, '█' * round(20 * t / top)) + ' ' * (20 - round(20 * t / top)), 100 * t / tt, c(MAG if cand.get(b) else DIM, '%6s candidates' % format(cand.get(b, 0), ','))))
     T = [l for f in F if f.endswith('.tries') for l in read('res/' + f).splitlines()]
     a, b = sum('result=timeout' in l for l in T), sum('result=fail' in l for l in T)
-    sp = splits()
     if sp:
         Q = [x[0] for x in sp if not x[1] and not x[6]]; F = [x[0] for x in sp if x[6]]; o.append('\n  %s' % c(BOLD, 'slow parts, taken apart'))
         for x in sp:
@@ -101,17 +102,18 @@ def order():
         a = ''.join('%s %d\n' % (n, i) for n, p in (l.split()[:2] for l in read('layers.txt').splitlines() if l.strip()) for i in range(int(p)))
         ORDER.extend(x.replace(' ', '.') for x in subprocess.run(['bash', '-c', 'shuf --random-source=<(yes 28)'], input=a, capture_output=True, text=True, check=True).stdout.split('\n') if x)
     return ORDER
-def timeleft(L, W, M):
+def timeleft(L, W, M, slow=()):
     """[low, high] in seconds, or None.  One end: parts left / parts per hour.  The other: worker-hours left / workers, where a part costs
-    (time of finished parts + time spent on those in progress) / finished parts, so that slow parts in progress count.  10% on top of the high end."""
-    now = time.time(); run = [(p[3], p[1]) for p in W] + [('12+', b[1]) for m in M for b in m['busy'] if not b[2] and m['silent'] < 180]; left = sum(int(p) for _, p in L) - len(seen)
+    (time of finished parts + time spent on those in progress) / finished parts, so that slow parts in progress count.  10% on top of the high end.
+    Parts that are taken apart (slow) are left out."""
+    now = time.time(); run = [(p[3], p[1]) for p in W] + [('12+', b[1]) for m in M for b in m['busy'] if not b[2] and m['silent'] < 180]; left = sum(int(p) for _, p in L) - len(seen) - len(slow)
     r = sum(v[0] > now - 1200 for v in seen.values())
     if left <= 0 or not run or r < 20: return None
     work = 0
     for n, p in L:
         S = [v for f, v in seen.items() if f.rsplit('.', 2)[0] == n]; e = sum(s for k, s in run if k == n)
         mean = (sum(v[5] for v in S) + e) / len(S) if S else max(4 * 3600, 2 * e)                                 # nothing finished yet: a guess of 4 hours
-        work += max(0, mean * (int(p) - len(S)) - e)
+        work += max(0, mean * (int(p) - len(S) - sum(('.' in x and x.split('.')[0] or '12+') == n for x in slow)) - e)
     a, b = left * 1200 / r, work / len(run); return [min(a, b), 1.1 * max(a, b)]
 splitdone = {}                                             # finished ones, read once
 def splits():
@@ -173,17 +175,20 @@ def data():
     if op: al.append('%d candidate%s that neither test rules out' % (op, 's' if op > 1 else ''))
     if fail: al.append('%d failed tries' % fail)
     al += ['%s is blocked: %s' % (m['name'], m['blocked']) for m in macs if m['blocked']]
-    if not alive and len(V) < N: al.append('the run on the main machine has stopped')
+    away = sum(not b[2] for m in macs for b in m['busy']); rest = N - len(V) - len(sp); slow = [x[0] for x in sp if not x[6]]; splitter = subprocess.run(['pgrep', '-f', '^python3 hard2.py'], capture_output=True).returncode == 0
+    if not alive and rest > away: al.append('the run on the main machine has stopped')
+    if slow and not splitter: al.append('nothing works on the slow parts: hard2.py has stopped')
+    alive = alive or bool(slow) and splitter
     if subprocess.run(['pgrep', '-f', 'cand/auto.sh'], capture_output=True).returncode and tot > out: al.append('the test of the candidates is not running')
     if re.search('NOT TESTED|Traceback', read('../cand/auto.now') + read('../cand/auto.err')): al.append('trouble in the test of the candidates')
     tt = sum(v[1] for v in base.values()) or 1; o28 = re.search(r'^N=28$', read('conf.sh'), re.M)
     return {'order': int((re.search(r'^N=(\d+)', read('conf.sh'), re.M) or [0, 0])[1]), 'alive': alive,
-        'done': len(V), 'parts': N, 'start': t0, 'now': now, 'last': max([v[0] for v in V], default=0), 'structures': sum(v[1] for v in V), 'cpu': sum(v[3] for v in V) / 3600,
+        'done': len(V) + sum(x[6] for x in sp), 'parts': N, 'start': t0, 'now': now, 'last': max([v[0] for v in V], default=0), 'structures': sum(v[1] for v in V), 'cpu': sum(v[3] for v in V) / 3600,
         'layers': [[n, sum(f.rsplit('.', 2)[0] == n for f in seen), int(p)] for n, p in L], 'perhour': len(r) * 3600 / h, 'sperhour': sum(v[1] for v in r) * 3600 / h,
         'bases': [[b, base.get(b, (0, 0))[0], base.get(b, (0, 0.))[1] / tt, KNOWN.get(b) if o28 else None, cand.get(b, 0)] for b in sorted(set(base) | set(cand))],
         'history': {'step': step, 'bars': [H.get(k, [0, 0]) for k in range(max(H, default=-1) + 1)] if min(H, default=0) >= 0 else []},
         'timeouts': sum('result=timeout' in l for l in T), 'failed': sum('result=fail' in l for l in T), 'cand': [tot, out, op], 'here': sorted(W, key=lambda x: -x[1]),
-        'split': sp, 'splitters': sum(' ./kb.cube ' in ' ' + ' '.join(l.split()[2:]) and l.split()[2] == './kb.cube' for l in subprocess.run(['ps', '-eo', 'etimes=,rss=,args='], capture_output=True, text=True).stdout.splitlines() if len(l.split()) > 2), 'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
+        'split': sp, 'splitters': sum(' ./kb.cube ' in ' ' + ' '.join(l.split()[2:]) and l.split()[2] == './kb.cube' for l in subprocess.run(['ps', '-eo', 'etimes=,rss=,args='], capture_output=True, text=True).stdout.splitlines() if len(l.split()) > 2), 'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs, [x[0] for x in sp]), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
 try:
     while __name__ == '__main__':
         s = show()

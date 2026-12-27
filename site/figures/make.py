@@ -173,6 +173,50 @@ def cover():
         for b in B: s.region(whole(b), step=1.4, fill=BLUE3, op=.55)
         s.region(lambda p: min(max(dot(p, v) ** 2 for v in b) for b in B) - .5, step=1, fill=ORANGE); f.dot((130, 130), 118, 'none', AXIS, 1.5); f.save()
 
+def corners8():
+    """three planes at right angles; the directions in two opposite corners are orange.  The system is that of rules.frame_lemma"""
+    from rules import R0, RV, RW, info
+    V, n, E, S, T, N = info(R0); a = V[RV]; b = unit(cross(V[RV], V[RW])); ax = (a, b, cross(a, b))
+    C = [tuple(0 if abs(dot(v, x)) < 1e-9 else dot(v, x) for x in ax) for v in V]
+    inside = lambda p: all(x > 0 for x in p) or all(x < 0 for x in p)
+    # closed corner without the axes, as in the proof
+    orange = lambda p: sum(abs(x) > 1e-9 for x in p) > 1 and (all(x >= 0 for x in p) or all(x <= 0 for x in p))
+    assert not any(orange(C[u]) and orange(C[v]) for u, v in E)
+    off = [t for t in T if all(all(C[u]) for u in t)]; on = [t for t in T if t not in off]; assert len(off) == 4 and len(on) == 13
+    assert all(sum(orange(C[u]) for u in t) == 1 for t in on); bad = [t for t in off if not any(orange(C[u]) for u in t)]; assert len(bad) == 1
+    good = next(t for t in on if sum(all(C[u]) for u in t) == 2 and any(inside(C[u]) for u in t))
+    for name, t, title in (('corner-colour', None, 'Three planes at right angles; two opposite corners are orange'), ('corner-good', good, 'A triple with a direction in one of the planes: exactly one is orange'), ('corner-bad', bad[0], 'A triple clear of the planes, with no direction in the orange corners')):
+        f = Art(name, 260, 260, title); s = Sphere(f, 130, 130, 116, (1, .62, .5)); s.base()
+        s.region(lambda p: max(min(p), min(-x for x in p)), step=1.5, fill=ORANGE2)
+        for x in AX: s.circle(x, math.pi / 2, stroke=SOFT, sw=1.5)
+        f.dot((130, 130), 116, 'none', AXIS, 1.5)
+        if t is None:
+            for x in AX[:2]: f.dot(s.xy(x), 8, INK)
+        else:
+            P = [C[u] if s.z(C[u]) >= 0 else tuple(-x for x in C[u]) for u in t]
+            for i in range(3): s.arc(P[i], P[(i + 1) % 3], stroke=INK, sw=2.4)
+            for u, p in zip(t, P): f.dot(s.xy(p), 9, ORANGE if orange(C[u]) else '#fff', INK, 2)
+        f.save()
+
+def ring():
+    """what you see when you look along one direction"""
+    P = lambda r, a: (130 + r * math.cos(math.radians(a)), 130 - r * math.sin(math.radians(a)))
+    def disc(name, title): f = Art(name, 260, 260, title); f.dot((130, 130), 116, '#fafafa', AXIS, 1.5); return f
+    f = disc('ring-line', 'A line, and an arrow straight across it'); f.line(P(116, 20), P(116, 200), stroke=BLUE, sw=4); f.arrow((130, 130), P(84, 110), sw=2.4, head=10); f.dot(P(94, 110), 8, ORANGE); f.save()
+    f = disc('ring-arrows', 'Two arrows more than a quarter turn apart')
+    for a in (75, 205): f.arrow((130, 130), P(80, a), sw=2.4, head=10); f.dot(P(90, a), 8, ORANGE)
+    f.poly([P(36, 75 + 130 * i / 30) for i in range(31)], False, fill='none', stroke=SOFT, sw=2); x, y = P(66, 140); f.text(x, y + 6, '> 90°', 18, INK, 'middle'); f.save()
+    r = max(range(31), key=lambda v: len(N31[v])); K = [unit(v) for v in CK]; c = K[r]; a0 = K[min(N31[r])]; e = cross(c, a0); W = {}
+    f = disc('ring-real', 'The system of Conway and Kochen, seen along one of its directions: everything fits')
+    for v in range(31):
+        if v == r: continue
+        g = 1 if dot(K[v], c) > 0 else -1; x, y = dot(K[v], a0), dot(K[v], e)
+        if v in N31[r]: t = math.degrees(math.atan2(y, x)); f.line(P(116, t), P(116, t + 180), stroke=BLUE, sw=2)
+        else: W[v] = (math.degrees(math.atan2(g * y, g * x)), math.hypot(x, y))
+    assert len(N31[r]) == 8 and all(abs((W[v][0] - W[w][0] + 180) % 360 - 180) > 90 for v in W for w in N31[v] if w in W)
+    for t, h in W.values(): f.dot(P(112 * h, t), 6.5, ORANGE)
+    f.save()
+
 def sines():
     """the graph on 10 dots that is refuted by one multiplication; dots 1 to 10"""
     T = [(0, 3, 6), (4, 1, 8), (2, 5, 9)]; X = [(7, 0), (7, 4), (7, 2), (6, 1), (8, 5), (9, 3)]; n = [set() for _ in range(10)]
@@ -198,7 +242,7 @@ def above():
     f.save()
 
 def history():
-    f = Art('history', 640, 500, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25, 26 and 27 from below, of which 25 is verified by computer from start to finish, and provisionally 28')
+    f = Art('history', 640, 500, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25, 26 and 27 from below, of which 25 is verified by computer from start to finish, and provisionally 29')
     a = Axes(f, 44, 20, 560, 440, (1988.5, 2027.5), (15, 35)); a.ygrid([15, 20, 25, 30, 35]); a.xticks([1990, 2000, 2010, 2020]); a.bottom()
     steps = lambda L, end: [q for i, (x, y) in enumerate(L) for q in ((x, y), (L[i + 1][0] if i + 1 < len(L) else end, y))]
     up = [(1991, 33), (1993, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25), (2026.95, 27)]
@@ -207,9 +251,9 @@ def history():
     for (x, y), c in [(q, ORANGE) for q in up] + [(q, AQUA if q[1] == 25 else BLUE) for q in lo] + [((2026.95, 26), BLUE)]: f.dot(a.p(x, y), 7, c)
     for x, y, dx, dy, an in ((1991, 33, 0, -14, 'middle'), (1993, 31, 24, -14, 'middle'), (2009, 18, -12, 7, 'end'), (2014, 21, -12, 7, 'end'), (2016, 22, -8, -10, 'end'), (2022, 23, 0, 36, 'middle'), (2023, 24, -8, -10, 'end'), (2026, 25, 6, 45, 'middle')):
         p = a.p(x, y); f.text(p[0] + dx, p[1] + dy, y, 20, INK, an, bold=True)
-    for y, t, c, ink in ((26, '26 Yi Yu', BLUE, INK), (27, '27 ZchengH20', BLUE, INK), (28, '28 provisional', 'var(--prov)', 'var(--prov)')):
+    for y, t, c, ink in ((26, '26 Yi Yu', BLUE, INK), (27, '27 ZchengH20', BLUE, INK), (29, '29 provisional', 'var(--prov)', 'var(--prov)')):
         p = a.p(2026.95, y)
-        if y == 28: f.add('<circle cx="%.1f" cy="%.1f" r="5.5" fill="var(--paper)" stroke="%s" stroke-width="3.5"/>' % (*p, c))
+        if y == 29: f.add('<circle cx="%.1f" cy="%.1f" r="5.5" fill="var(--paper)" stroke="%s" stroke-width="3.5"/>' % (*p, c))
         f.add('<text x="%.1f" y="%.1f" font-size="17" font-weight="600" text-anchor="end" fill="%s">%s</text>' % (p[0] - 13, p[1] + 6, ink, t))
     f.save()
     svg = open(os.path.join(HERE, 'history.svg')).read().replace('font-size="12"', 'font-size="18"'); open(os.path.join(HERE, 'history.svg'), 'w').write(svg)
@@ -295,5 +339,5 @@ def tolerance():
 
 if __name__ == '__main__':
     os.makedirs(os.path.join(HERE, '../static/js'), exist_ok=True)
-    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, unembeddable, tree, triangles_first, cover, sines, above, history, gallery25, corners, altitudes, glueing, tolerance):
+    for g in (puzzle, rules, spin, cases, ckgraph, square, uncolourable, unembeddable, tree, triangles_first, cover, corners8, ring, sines, above, history, gallery25, corners, altitudes, glueing, tolerance):
         if len(sys.argv) < 2 or g.__name__ in sys.argv[1:]: g(); print(g.__name__)

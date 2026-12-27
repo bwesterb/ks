@@ -1,0 +1,33 @@
+<svg viewBox="0 0 260 260" role="img" aria-label="The system of Conway and Kochen, seen along one of its directions: everything fits">
+<circle cx="130.0" cy="130.0" r="116" fill="var(--ball)" stroke="var(--axis)" stroke-width="1.5"/>
+<path d="M246.0 130.0L14.0 130.0" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M26.2 78.1L233.8 181.9" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48.0 48.0L212.0 212.0" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130.0 14.0L130.0 246.0" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212.0 48.0L48.0 212.0" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M233.8 78.1L26.2 181.9" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78.1 26.2L181.9 233.8" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M181.9 26.2L78.1 233.8" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="29.8" cy="130.0" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="50.8" cy="130.0" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="209.2" cy="130.0" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="230.2" cy="130.0" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="79.9" cy="130.0" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="180.1" cy="130.0" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="221.4" cy="175.7" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="194.7" cy="194.7" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="130.0" cy="209.2" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="65.3" cy="194.7" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="38.6" cy="175.7" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="38.6" cy="84.3" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="65.3" cy="65.3" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="130.0" cy="50.8" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="194.7" cy="65.3" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="221.4" cy="84.3" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="84.3" cy="84.3" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="130.0" cy="79.9" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="175.7" cy="84.3" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="175.7" cy="221.4" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="130.0" cy="230.2" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<circle cx="84.3" cy="221.4" r="6.5" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+</svg>

@@ -11,7 +11,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <li>two perpendicular directions are never both orange.</li>
     </ul>
     <p>It cannot be done, whatever you try. A set of directions like this is called a <strong>Kochen–Specker system</strong>, and this one, found by Conway and Kochen, is the smallest anybody knows.</p>
-    <p>Is there a smaller one? It would need <strong>at least 25</strong> directions. <span class="tag">Provisionally, at least 28</span></p>
+    <p>Is there a smaller one? It would need <strong>at least 25</strong> directions. <span class="tag">Provisionally, at least 29</span></p>
   </div>
   <div class="puzzle" id="puzzle">
     {{< fig cube >}}
@@ -115,20 +115,57 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     </div>
   </article>
   <article class="step prov" id="provisional">
-    <div><div class="num">28</div><p class="who"><span class="tag">Provisional</span><br>Fable 5.2 (an AI), December 2026</p></div>
+    <div><div class="num">29</div><p class="who"><span class="tag">Provisional</span><br>Fable 5.2 and Opus 5.6 (AI models), December 2026</p></div>
     <div>
-      <h3>The same search, three sizes further</h3>
-      <p class="text">An AI model continued where Li and Ganesh stopped. It listed all arrangements of triangles with 25, 26 and 27 dots, and looked for lines to add that make them uncolourable. No Kochen–Specker system turned up, so there would have to be at least 28 directions. For 27 it went like this:</p>
-      <ol class="chain" aria-label="The search with 27 dots">
-        <li><b>425,593,323</b>arrangements of triangles</li>
-        <li><b>524</b>uncolourable graphs without a known unembeddable part</li>
-        <li><b>1</b>left after comparing signs</li>
-        <li><b>0</b>left after exact algebra</li>
+      <h3>The same search, four sizes further</h3>
+      <p class="text">An AI model continued where Li and Ganesh stopped. It listed all arrangements of triangles with 25, 26, 27 and 28 dots, and looked for lines to add that make them uncolourable. No Kochen–Specker system turned up, so there would have to be at least 29 directions. For 28 it went like this:</p>
+      <ol class="chain" aria-label="The search with 28 dots">
+        <li><b>@STRUCTURES@</b>arrangements of triangles</li>
+        <li><b>@CANDIDATES@</b>uncolourable graphs without a known unembeddable part</li>
+        <li><b>@AFTERSIGNS@</b>left after comparing signs</li>
+        <li><b>0</b>left after multiplying sines</li>
       </ol>
+      <p class="text">That took @DURATION@ on a desktop computer and two laptops.</p>
       <p class="text">Others got part of the way before this. <a href="#zcheng26">ZchengH20</a> put a search online on 13 December that gives at least 27, even if the directions may have complex coordinates. <a href="#yu26">Yi Yu</a> has a computer proof of at least 26, and also of 27. It relies on the list of cases being complete and on the recorded checks being correct; the paper tests both.</p>
-      <p class="text">Going further took a faster program and two more ideas.</p>
+      <p class="text">Going from 25 to 29 took a faster program and five ideas. Not all of them are ours.</p>
+      <div class="note">
+        <p><strong>New for 28 dots.</strong> We did not find these in the literature.</p>
+        <ul>
+          <li><a href="#four"><b>Four triangles must stay clear.</b></a> With 11 or 12 triangles the search became 4 to 5 times faster, with more triangles 1.3 to 1.6 times.</li>
+          <li><a href="#ring"><b>Look along one direction.</b></a> From 13 triangles on, this made it another 1.2 to 1.4 times faster, and a later version did better still.</li>
+        </ul>
+        <p style="margin-top:.9rem"><strong>Already used for the smaller sizes</strong></p>
+        <ul>
+          <li><a href="#few"><b>With too few triangles there is always a colouring.</b></a> From <a href="#lg26">Li and Ganesh</a>, who showed that at least nine are needed. We went to ten.</li>
+          <li><a href="#signs"><b>Sharp or blunt.</b></a> <a href="#zcheng26">ZchengH20</a> published a similar test before us, which also covers complex directions.</li>
+          <li><a href="#less"><b>Less than 1 is never 1.</b></a> Published first by <a href="#zcheng26">ZchengH20</a>.</li>
+        </ul>
+      </div>
+      <p class="text">The last two do not make the search faster. They show that the graphs it leaves over are not embeddable. The factors come from a few dozen timings; the very slowest cases were not among them. The rest of the gain comes from better programming. Before all this we expected 28 dots to take at least 2,400 hours on one processor core. It took @HOURS@.</p>
 
-      <h4>With too few triangles there is always a colouring</h4>
+      <h4 id="four">Four triangles must stay clear <span class="tag">new for 28 dots</span></h4>
+      <p class="text">The program adds lines one by one. Every new line says that two directions, the black dots below, are perpendicular. Together with the direction perpendicular to both, they give three planes that cut space into eight corners.</p>
+      <p class="text">Now try a very simple colouring: orange in two opposite corners, white everywhere else.</p>
+      <div class="panels">
+        <figure>{{< fig corner-colour >}}<figcaption>Two directions in these corners are never perpendicular, so that rule is safe.</figcaption></figure>
+        <figure>{{< fig corner-good >}}<figcaption>A triple that touches one of the planes has <b>exactly one</b> orange direction. That is fine too.</figcaption></figure>
+        <figure>{{< fig corner-bad >}}<figcaption>Only a triple that stays <b>clear of all three planes</b> can spoil it, by missing the orange corners.</figcaption></figure>
+      </div>
+      <p class="text">There are four pairs of opposite corners, so four such colourings. In a Kochen–Specker system each of them has to fail. But a triple misses only one pair of corners, so it spoils only one of the four. So at least <strong>four triples</strong> stay clear of the planes.</p>
+      <p class="text">For the program this is just counting. Everything joined to one of the two dots lies in one of the planes. Remove those dots: are fewer than four triangles left? Then stop, because this can never become a Kochen–Specker system. (This is for a line that is not part of a triangle.) The colouring by corners is <a href="#aow11">older</a>; we did not find the counting rule in the literature.</p>
+
+      <h4 id="ring">Look along one direction <span class="tag">new for 28 dots</span></h4>
+      <p class="text">Most branches die because the graph no longer fits in space. The sooner you notice, the better. So pick one direction and look straight along it. Everything perpendicular to it becomes a line through the centre, everything else an arrow.</p>
+      <div class="panels">
+        <figure>{{< fig ring-line >}}<figcaption>Perpendicular to a line: the arrow points <b>straight across</b> it.</figcaption></figure>
+        <figure>{{< fig ring-arrows >}}<figcaption>Two perpendicular arrows are always <b>more than 90°</b> apart.</figcaption></figure>
+        <figure>{{< fig ring-real >}}<figcaption>Conway and Kochen’s system, seen along one of its directions. Everything fits.</figcaption></figure>
+      </div>
+      <p class="text">So a question about space becomes a puzzle on a circle: can all lines and arrows be placed? If not, the graph is not embeddable. This takes about a twentieth of a millisecond, so the program can ask it all the time, while the graph is still half finished.</p>
+
+      <p class="text">A few arrangements still took longer than thousands of others together. Those were divided into smaller cases, a well-known technique, so that many processors could share them.</p>
+
+      <h4 id="few">With too few triangles there is always a colouring</h4>
       <p class="text">The search is slowest when there are few triangles, because then there is so much freedom in adding lines. Those cases can largely be settled without searching.</p>
       <p class="text">Point an arrow anywhere and colour every direction within 45° of it orange, the rest white. Two perpendicular directions are then never both orange. The only thing that can go wrong is a triple with all three directions too far from the arrow, and so all white. The pictures show in blue where the arrow must not point.</p>
       <div class="panels">
@@ -136,13 +173,14 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
         <figure>{{< fig spoil-10 >}}<figcaption><b>Ten triples</b>, spread as well as we could, still leave gaps. An arrow into an orange gap gives a valid colouring.</figcaption></figure>
         <figure>{{< fig spoil-13 >}}<figcaption><b>Thirteen triples</b> from the system of Peres leave no gap.</figcaption></figure>
       </div>
-      <p class="text">Eight triples rule out at most 8 × 12.1% = 97% of the sphere, so there is always a gap. So a Kochen–Specker system has at least nine. A refined version of the argument gives ten, and also shows that a system with few triples needs many extra perpendicular pairs. That leaves the search far fewer cases.</p>
+      <p class="text">Eight triples rule out at most 8 × 12.1% = 97% of the sphere, so there is always a gap. So a Kochen–Specker system has at least nine, as <a href="#lg26">Li and Ganesh</a> showed. A refined version of the argument gives ten, and also shows that a system with few triples needs many extra perpendicular pairs. That leaves the search far fewer cases.</p>
 
-      <h4>Sharp or blunt is often enough</h4>
-      <p class="text">Is one of the 524 graphs embeddable? Calculating coordinates is slow. But suppose it is, and make every direction an arrow. Any two arrows then make a sharp, a right or a blunt angle, and the right angles in the graph tie the others together: if these two are sharp, that one has to be blunt.</p>
-      <p class="text">So forget the sizes of the angles and let a computer look for a choice of sharp and blunt that fits everywhere. If there is none, the graph is not embeddable. This takes about a tenth of a second per graph, and settled 523 of the 524.</p>
+      <h4 id="signs">Sharp or blunt is often enough</h4>
+      <p class="text">With 27 dots, 514 graphs were left over. Is one of them embeddable? Calculating coordinates is slow. But suppose it is, and make every direction an arrow. Any two arrows then make a sharp, a right or a blunt angle, and the right angles in the graph tie the others together: if these two are sharp, that one has to be blunt.</p>
+      <p class="text">So forget the sizes of the angles and let a computer look for a choice of sharp and blunt that fits everywhere. If there is none, the graph is not embeddable. <a href="#zcheng26">ZchengH20</a> did something similar earlier, with complex numbers. This takes about a tenth of a second per graph, and settled all but one of the 514.</p>
+      <p class="text">With 28 dots there were far more, but they look alike. If a small part of a graph is not embeddable, the whole graph is not either. So we looked for small parts that come back in many of the graphs. About @CORES@ of them were enough to settle most.</p>
 
-      <h4>Less than 1 is never 1</h4>
+      <h4 id="less">Less than 1 is never 1</h4>
       <p class="text">For these leftover graphs there is also a proof you can check with pen and paper. <a href="#zcheng26">ZchengH20</a> published the method first. Take four dots in a row, <i>p</i>, <i>q</i>, <i>r</i> and <i>t</i>, each joined to the next. If they are directions in space, then the angles between them satisfy</p>
       <p class="eq">cos²(<i>p</i>,<i>t</i>) = sin²(<i>p</i>,<i>r</i>) × sin²(<i>q</i>,<i>t</i>)</p>
       <p class="text">Every row of four in the graph gives such an equation. In the graph below, combining them two by two gives three lines. Multiply those: the cosines on the left and the right cancel, and three sines are left.</p>
@@ -158,7 +196,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
         <p>None of these three angles can be a right angle: two dots would then get the same direction. So each of the three numbers is less than 1, and their product cannot be 1. The graph is not embeddable.</p>
         </div>
       </div>
-      <p class="text">In the same way, a computer found a multiplication for 1,618 of the 1,622 graphs left over with 25, 26 and 27 dots. For the other four, adding squares of cosines is enough. The proof checker Lean has confirmed all 1,622.</p>
+      <p class="text">In the same way, a computer found a multiplication for almost all graphs left over with 25, 26 and 27 dots. For the last few, adding squares of cosines is enough. The proof checker Lean has confirmed them all.</p>
 
       <h4>How sure is this?</h4>
       <div class="note two">
@@ -167,12 +205,13 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
           <li>The program also reproduces the earlier bound of 25.</li>
           <li>A second program, also by the AI, counted the same number of arrangements for 25 and 26. So did <a href="#zcheng26">ZchengH20</a>, independently.</li>
           <li>We compared the graphs left over with 26 dots with those of ZchengH20. Each of theirs is on our list too, or contains a graph we already knew to be unembeddable.</li>
-          <li>“At least ten triples” is proven in the proof checker Lean. So is the last step: none of the 1,622 leftover graphs is embeddable.</li>
+          <li>“At least ten triples” is proven in the proof checker Lean. So is the last step: none of the graphs left over with 25, 26 and 27 dots is embeddable.</li>
         </ul></div>
         <div><p><strong>What is missing</strong></p>
         <ul>
           <li>Certificates for the searches: whether they missed a graph cannot be checked without running them again.</li>
-          <li>An independent count for 27.</li>
+          <li>An independent count for 27 and 28.</li>
+          <li>For 28 the search used a newer and faster program. We tested it on 25 and 26, and its rules are proven in Lean, but not that the program follows them.</li>
           <li>A human who has gone through the programs and the arguments.</li>
         </ul></div>
       </div>
@@ -218,18 +257,19 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     </div>
     <div>
       <h3>From 22 dots: what the known obstructions leave over</h3>
-      <p>Later searches skip graphs with a known unembeddable part from the start. Each graph that is left needs a new reason. <span class="tag">25 to 27: provisional</span></p>
+      <p>Later searches skip graphs with a known unembeddable part from the start. Each graph that is left needs a new reason. <span class="tag">25 to 28: provisional</span></p>
       <div class="scroll"><table>
 <thead><tr><th class="n">dots</th><th class="n">arrangements of triangles</th><th class="n">candidates</th><th>ruled out by</th><th>file</th></tr></thead>
 <tbody>
 <tr><td class="n">up to 24</td><td class="n">1,748,733 at 24</td><td class="n">0</td><td></td><td></td></tr>
 <tr><td class="n">25</td><td class="n">9,897,405</td><td class="n">31</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order25/candidates.g6">graph6</a></td></tr>
-<tr><td class="n">26</td><td class="n">61,790,826</td><td class="n">1067</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order26/candidates.g6">graph6</a></td></tr>
-<tr><td class="n">27</td><td class="n">425,593,323</td><td class="n">524</td><td>523 by signs, 1 by exact algebra</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order27/candidates.g6">graph6</a></td></tr>
+<tr><td class="n">26</td><td class="n">61,790,826</td><td class="n">1,039</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order26/candidates.g6">graph6</a></td></tr>
+<tr><td class="n">27</td><td class="n">425,593,323</td><td class="n">514</td><td>all but one by signs, that one by exact algebra</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order27/candidates.g6">graph6</a></td></tr>
+<tr><td class="n">28</td><td class="n">@STRUCTURES@</td><td class="n">@CANDIDATES@</td><td>all but @AFTERSIGNS@ by signs, those by multiplying sines</td><td></td></tr>
 </tbody></table></div>
     </div>
   </div>
-  <figure>{{< fig order-25 >}}<figcaption>The 31 that were left with 25 dots. All fall to the test on signs. How many are left depends on the list of obstructions in use, so these counts say something about the method, not about mathematics.</figcaption></figure>
+  <figure>{{< fig order-25 >}}<figcaption>The 31 that were left with 25 dots. All fall to the test on signs. How many are left depends on the list of obstructions in use, so these counts say something about the method, not about mathematics. That goes for the arrangements too: the program for 28 skips more of them beforehand.</figcaption></figure>
 </section>
 
 <section class="band grey">
@@ -282,9 +322,9 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
 <section class="band grey" id="open">
   <div class="two">
     <div class="text">
-      <h2>What is left: 28, 29 and 30</h2>
-      <p>If the provisional bound holds up, three sizes remain. If it does not, there are six.</p>
-      <p>Each extra direction makes the search about 16 times as long, and no idea so far has changed that. The size 28 would take at least 2400 hours on one processor core with a faster program. The size 30, at the same pace, takes more than 25 years.</p>
+      <h2>What is left: 29 and 30</h2>
+      <p>If the provisional bound holds up, two sizes remain. If it does not, there are six.</p>
+      <p>Each extra direction makes the search about 16 times as long, and no idea so far has changed that. The size 28 took @HOURS@ hours on one processor core, with a much faster program than before. At the same pace 29 takes about two years, and 30 about thirty.</p>
       <p>So to get all the way to 31 a new idea is probably needed. Contributions are welcome: <a href="mailto:contact@kochen-specker.info">send an e-mail</a> or see <a href="https://github.com/bwesterb/ks">the repository</a>.</p>
     </div>
     <figure>
@@ -295,7 +335,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
         <dt>26</dt><dd><i class="p" style="width:51%"></i>5 days</dd>
         <dt>27</dt><dd><i class="p" style="width:62%"></i>2 months</dd>
       </dl>
-      <figcaption>Computing time for each number of directions on one core, all with the same program. The scale is logarithmic: equal steps are equal factors.</figcaption>
+      <figcaption>Computing time for each number of directions on one core, all with the same older program. The scale is logarithmic: equal steps are equal factors.</figcaption>
     </figure>
   </div>
 </section>
@@ -317,6 +357,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <tr><td>2026</td><td class="n">≥ 27</td><td><a href="#zcheng26">ZchengH20</a>, also for complex directions</td></tr>
       <tr><td>2026</td><td class="n">≥ 26</td><td><a href="#yu26">Yi Yu</a>, with 27 in the same paper</td></tr>
       <tr><td>2026</td><td class="n">≥ 28</td><td>Fable 5.2 <span class="tag">provisional</span></td></tr>
+      <tr><td>2026</td><td class="n">≥ 29</td><td>Fable 5.2 and Opus 5.6 <span class="tag">provisional</span></td></tr>
     </tbody>
   </table></div>
   <p class="text" style="margin-top:1.4rem">Other recent work: <a href="#bwx26">Bu, Wu and Xu</a>, a preprint with at least 25 for complex directions; <a href="#li26">Li, Bright, Trandafir, Cabello and Ganesh</a>; <a href="#kernaghan26">Kernaghan</a>; <a href="#williams25">Williams and Constantin</a>; <a href="#cabello25">Cabello</a>. <a href="#siddique26">Siddique and Mian</a> verified the geometric half of the 2023 bound in Lean.</p>

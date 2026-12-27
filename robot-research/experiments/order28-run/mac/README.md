@@ -40,8 +40,38 @@ not get into the repository.  `http://ADDRESS:8028/` shows the status.
    counts if nobody else has the part.  Ctrl-C gives parts back at once.
  * **Laptops**: on battery the worker pauses (`--battery` prevents that).
    On mains power it keeps the Mac awake, unless the lid is closed.
+ * **Updating**: `git pull` does not disturb a worker that is running.
  * `--workers N` sets the number of parts at a time; the default is the
    number of fast cores.  Take fewer to keep the Mac pleasant to use.
+
+A second client for the slow parts
+----------------------------------
+
+A few parts take more than two hours.  The main machine
+[takes them apart](../split/README.md) into cases, and those can be done here
+too.  Leave the first client running and start a second one next to it:
+
+    git pull
+    python3 worker.py http://ADDRESS:8028 TOKEN --cases
+
+```mermaid
+flowchart LR
+  P[slow part] --> Q[split.py on the main machine]
+  Q -- case --> H[a core there]
+  Q -- case --> S[server.py] --> C["Mac: worker.py --cases"]
+  H -- decided --> Q
+  C -- decided, or stopped at the limit --> Q
+  Q -- stopped cases are split again --> Q
+```
+
+ * It has its own name (`NAME-cases`), so the first client keeps its work.
+ * While the first client has parts, the second uses only as many cores as
+   that one leaves free.  When the parts are gone, the first stops by itself
+   and the second takes all fast cores.
+ * It builds its own solver: `../solver` with `../split/cube.patch`.
+ * Its first four cases are ones the main machine has decided.  The number of
+   conflicts must be exactly the same.  Later one case in 40 is a check.
+ * When nothing is on offer it waits.  Ctrl-C stops it.
 
 Instructions for a Claude session on the Mac
 --------------------------------------------
@@ -97,6 +127,7 @@ For the main machine
 
 `server.py ADDRESS [PORT]` on the machine that has the run.  It must listen
 on the address of the home network only.  Results from other machines go to
-`remote/res` and are not mixed with those of `run.sh`.  Not written yet:
-the final check over both together (`../runner/final.py` only knows
-the parts done by `run.sh`).
+`remote/res` and are not mixed with those of `run.sh`.  `../final-all.py`
+checks both together.  `remote/cases.log` says which cases were done by
+which machine; `remote/cube-source` holds the hash of the sources that a
+second client must have.

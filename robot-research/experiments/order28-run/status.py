@@ -54,7 +54,12 @@ def show():
     T = [l for f in F if f.endswith('.tries') for l in read('res/' + f).splitlines()]
     a, b = sum('result=timeout' in l for l in T), sum('result=fail' in l for l in T)
     sp = splits()
-    for x in sp: o.append('  split: part %-7s %d of %d structures decided, %d cases, %.1f CPU-h%s' % (x[0], x[2], x[1], x[3], x[4] / 3600, '  ' + c(GREEN, 'done') if x[6] else ''))
+    if sp:
+        Q = [x[0] for x in sp if not x[1] and not x[6]]; F = [x[0] for x in sp if x[6]]; o.append('\n  %s' % c(BOLD, 'slow parts, taken apart'))
+        for x in sp:
+            if x[1] and not x[6]: g = round(20 * (x[5] or 0)); o.append('    part %-7s %s %4s  %4d hard structure%s left, %4d cases solved, %5.1f CPU-h' % (x[0], c(CYAN, '█' * g) + c(DIM, '░' * (20 - g)), '%.0f%%' % (100 * x[5]) if x[5] is not None else '-', x[1] - x[2], ' ' if x[1] - x[2] == 1 else 's', x[3], x[4] / 3600))
+        for t, l in (('waiting', Q), ('finished', F)):
+            for i in range(0, len(l), 14): o.append('    %-9s %s' % ('%s %d:' % (t, len(l)) if not i else '', ' '.join(l[i:i + 14])))
     o.append('\n  over the time limit: %s   failed: %s' % (c(YELLOW if a else GREEN, str(a)), c(RED if b else GREEN, str(b))))
     if D: o.append('  last part finished %s ago' % hms(now - max(v[0] for v in seen.values())))
     m = re.findall(r'^(\S+) start', read('run.log'), re.M)
@@ -78,14 +83,15 @@ def show():
         o.append('\n  candidates: %s found, %s tested and ruled out, %s, %s' % (format(tot, ','), c(GREEN, format(out, ',')), c(RED, '%d OPEN' % op) if op else '0 open', c(YELLOW if tot > out + op else GREEN, '%s waiting for the test' % format(max(0, tot - out - op), ','))))
     try: M = json.loads(read('../remote/workers.json') or '{}')
     except ValueError: M = {}
-    M = {w: v for w, v in M.items() if v['done'] or v['checked'] or v['busy'] or v['blocked']}
+    M = {w: v for w, v in M.items() if v['done'] or v['checked'] or v['busy'] or v['blocked'] or v.get('incases')}
     if M:
         o.append('\n  %s' % c(BOLD, 'other machines'))
-        for w, v in sorted(M.items()):
-            ago = now - v['seen']; st = c(RED, 'blocked: ' + v['blocked']) if v['blocked'] else c(GREEN, '%d busy' % len(v['busy'])) if v['busy'] and ago < 180 else c(YELLOW, 'silent for ' + hms(ago)) if ago > 180 else c(YELLOW, 'waiting')
+        for w, v in sorted(M.items(), key=lambda x: (x[0].endswith('-cases'), x[0])):
+            ago = now - v['seen']; st = c(RED, 'blocked: ' + v['blocked']) if v['blocked'] else c(GREEN, '%d busy' % len(v['busy'] + v.get('incases', []))) if (v['busy'] or v.get('incases')) and ago < 180 else c(YELLOW, 'silent for ' + hms(ago)) if ago > 180 else c(YELLOW, 'waiting')
             sp = '   one worker %.2f times as fast as one here' % (v['here'] / v['cpu']) if v.get('cpu') else ''
             o.append('    %-20s %s   %d parts, %s structures, %d candidates%s' % (w, st, v['done'], format(v['structures'], ','), v['candidates'], sp))
-            q = ['part %6s %s%s' % (i, c(RED if s >= 3600 else YELLOW if s >= 600 else GREEN, hms(s)), ' check' if k else '') for i, s, k in v['busy']]
+            if w.endswith('-cases'): o[-1] = '    %-20s %s   %d cases of slow parts, %d checks matched' % (w, st, v.get('cases', 0), v['checked'])
+            q = ['part %6s %s%s' % (i, c(RED if s >= 3600 else YELLOW if s >= 600 else GREEN, hms(s)), ' check' if k else '') for i, s, k in v['busy']] + ['case of %-10s %s%s' % (i.replace('12+.', ''), hms(s), ' check' if k else '') for i, s, k in v.get('incases', [])]
             o += ['      ' + '    '.join(q[i:i + 4]) for i in range(0, len(q), 4)]
     return '\n'.join(o) + '\n'
 ORDER = []
@@ -132,7 +138,7 @@ def splits():
                 share = w if share is None else min(share, w)
         o.append([p.replace('12+.', ''), n, ok, cases, cpu, share, os.path.exists(D + p + '.done')])
         if o[-1][-1]: splitdone[p] = o[-1]
-    return o
+    return sorted(o, key=lambda x: (2 if x[6] else 0 if x[1] else 1, -(x[5] or 0), '.' not in x[0], float(x[0])))      # at work (furthest first), waiting, done
 def data():
     """the same as numbers, for the page of mac/server.py"""
     show(); now = time.time(); L = [l.split()[:2] for l in read('layers.txt').splitlines() if l.strip()]; N = sum(int(p) for _, p in L)
@@ -151,8 +157,8 @@ def data():
     try: M = json.loads(read('../remote/workers.json') or '{}')
     except ValueError: M = {}
     sp = splits()
-    macs = [dict(name=w, busy=v['busy'], blocked=v['blocked'], done=v['done'], checked=v['checked'], structures=v['structures'], candidates=v['candidates'], silent=now - v['seen'], speed=v['here'] / v['cpu'] if v.get('cpu') else None,
-        perhour=3 * sum(x[4] == w and x[0] > now - 1200 for x in V)) for w, v in sorted(M.items()) if v['done'] or v['checked'] or v['busy'] or v['blocked']]
+    macs = [dict(name=w, busy=v['busy'], incases=v.get('incases', []), cases=v.get('cases', 0), blocked=v['blocked'], done=v['done'], checked=v['checked'], structures=v['structures'], candidates=v['candidates'], silent=now - v['seen'], speed=v['here'] / v['cpu'] if v.get('cpu') else None,
+        perhour=3 * sum(x[4] == w and x[0] > now - 1200 for x in V)) for w, v in sorted(M.items(), key=lambda x: (x[0].endswith('-cases'), x[0])) if v['done'] or v['checked'] or v['busy'] or v['blocked'] or v.get('incases')]
     O = order(); pos = {p: k for k, p in enumerate(O)}; who = {m['name']: str(k + 1) for k, m in enumerate(macs)}; Z = ['.'] * len(O)
     for w in W: Z[pos['%s.%d' % (w[3], w[0])]] = 'w'
     for m in macs:

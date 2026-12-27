@@ -5,6 +5,8 @@
   --build          only build the solver, then stop
   --bench          redo parts that are finished on the main machine, compare results and CPU time, then stop; adds nothing to the run
   --bench-parts K  how many (default: as many as workers, at most 24)
+  --cases          a second client next to the first: does cases of the parts that were too slow and are taken apart (../split).  While the first one is at
+                   work it uses only the cores that has left free, later all fast ones.  Its solver is ../solver with ../split/cube.patch
   --battery        go on when a laptop runs on battery (default: pause until it is plugged in)
   --cxxflags F     other compiler flags than the default (for --build and --bench)
 Stop with Ctrl-C: parts in progress are given back.  Sleep, a lost connection or a crash do no harm: the main machine takes back the parts of a
@@ -15,15 +17,17 @@ NEED = {'nauty_2.9.3.orig.tar.gz': '1e7f595d42411ae2b1423af31f78fea94d0932e5e1ab
 HERE = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.join(HERE, '..', 'solver'); W = os.path.expanduser('~/.ks-worker')
 MAC = sys.platform == 'darwin'; ARM = platform.machine() in ('arm64', 'aarch64')
 a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument('url'); a.add_argument('token'); a.add_argument('--name', default=platform.node().split('.')[0])
-a.add_argument('--workers', type=int); a.add_argument('--build', action='store_true'); a.add_argument('--bench', action='store_true'); a.add_argument('--bench-parts', type=int); a.add_argument('--cxxflags'); a.add_argument('--battery', action='store_true'); a = a.parse_args(); URL = a.url.rstrip('/'); SESSION = uuid.uuid4().hex
+a.add_argument('--workers', type=int); a.add_argument('--build', action='store_true'); a.add_argument('--bench', action='store_true'); a.add_argument('--bench-parts', type=int); a.add_argument('--cxxflags'); a.add_argument('--battery', action='store_true'); a.add_argument('--cases', action='store_true'); a = a.parse_args(); URL = a.url.rstrip('/'); SESSION = uuid.uuid4().hex
+if a.bench and a.cases: sys.exit('--bench or --cases, not both')
 if a.bench: a.name += '-bench'
+if a.cases: a.name = a.name[:18] + '-cases'                 # another name: the main machine takes the parts back when a client with the same name starts
 def cores():
     if MAC:
         for k in ('hw.perflevel0.physicalcpu', 'hw.physicalcpu'):
             r = subprocess.run(['sysctl', '-n', k], capture_output=True, text=True)
             if r.returncode == 0: return int(r.stdout)
     return os.cpu_count() or 1
-N = a.workers or cores()
+N = a.workers or cores(); SPARE = max(2, (os.cpu_count() or 1) - cores()) if MAC else 2
 def call(path, d=None, tries=1):
     """POST d (or GET); None if the main machine cannot be reached"""
     for k in range(tries):
@@ -41,8 +45,19 @@ sha = lambda b: hashlib.sha256(b).hexdigest()
 def run(cmd, cwd, log):
     with open(os.path.join(W, log), 'a') as o:
         if subprocess.run(cmd, cwd=cwd, stdout=o, stderr=subprocess.STDOUT).returncode: sys.exit('failed: %s\nsee %s' % (' '.join(cmd), os.path.join(W, log)))
+def patched():
+    """a copy of the solver with the patch that lets it start from given pairs"""
+    p = os.path.join(HERE, '..', 'split', 'cube.patch'); F = sorted(f for f in os.listdir(SRC) if f.endswith(('.h', '.cpp')))
+    d = os.path.join(W, 'cube-src.' + sha(b''.join(open(x, 'rb').read() for x in [p] + [os.path.join(SRC, f) for f in F]))[:16])
+    if not os.path.isdir(d):
+        t = '%s.%d' % (d, os.getpid()); os.makedirs(t)
+        for f in F: open(os.path.join(t, f), 'wb').write(open(os.path.join(SRC, f), 'rb').read())
+        run(['patch', '-s', '-p1', '-i', os.path.abspath(p)], t, 'build.log'); os.rename(t, d)
+    return d
 def build():
+    global SRC
     os.makedirs(W, exist_ok=True)
+    if a.cases: SRC = patched()
     for f, h in NEED.items():
         p = os.path.join(W, f)
         if os.path.exists(p) and sha(open(p, 'rb').read()) == h: continue
@@ -96,6 +111,39 @@ def one(j):
         with L: tot[0] += cpu; tot[1] += r['here']
         x += '  (main machine: %.1f s, this one is %.2f times as fast)' % (r['here'], r['here'] / max(cpu, .01))
     print(time.strftime('%H:%M:%S'), x, 'ok' if r and r['ok'] else 'NOT ACCEPTED: %s' % (r or {}).get('why', 'no answer'), flush=True); return r
+def onecase(j):
+    """runs a case; the time limit counts only while the solver runs, not when the Mac sleeps or pauses"""
+    d = os.path.join(W, 'tmp.%d.%s' % (os.getpid(), re.sub(r'\W', '', j['id']))); args = [str(x) for x in j['args']]
+    if not re.fullmatch(r'\d+', args[0]) or any(not re.fullmatch(r'-?[\w,./+-]+', x) for x in args) or not re.fullmatch(r'S [\d, ]+', j['structure']) or not re.fullmatch(r'[\d,+-]*', j['cube']): sys.exit('strange arguments from the main machine')
+    open(d + '.st', 'w').write(j['structure'] + '\n'); args = [{'LIBRARY': os.path.join(W, 'library.txt'), 'STRUCTURE': d + '.st'}.get(x, x) for x in args]
+    with open(d + '.out', 'w+') as o, open(d + '.err', 'w+') as e:
+        p = subprocess.Popen(['nice', '-n', '10', BIN] + args, stdout=o, stderr=e, stdin=subprocess.DEVNULL, env={'LC_ALL': 'C', 'PATH': os.environ['PATH'], **({'CUBE': j['cube']} if j['cube'] else {})}, start_new_session=True)
+        with L:
+            active[j['id']] = p; procs.add(p)
+            if paused.is_set(): p.send_signal(signal.SIGSTOP)
+        used = 0.; late = False; t = time.monotonic()
+        while True:
+            pid, st, ru = os.wait4(p.pid, os.WNOHANG)
+            if pid: cpu = ru.ru_utime + ru.ru_stime; p.returncode = os.waitstatus_to_exitcode(st); break
+            u = time.monotonic(); used += 0 if paused.is_set() else min(2, u - t); t = u
+            if stop.is_set(): p.kill()
+            elif used > j['limit'] and not late: late = True; p.kill()
+            time.sleep(0.2)
+        with L: active.pop(j['id'], None); procs.discard(p)
+        o.seek(0); e.seek(0); out, err = o.read(), e.read()
+    for x in ('.st', '.out', '.err'): os.unlink(d + x)
+    if stop.is_set(): return
+    late = late and p.returncode != 0
+    r = call('/caseresult', {'id': j['id'], 'rc': p.returncode, 'timeout': late, 'out': '' if late else out, 'err': '' if late else err, 'cpu': cpu, 'source': SOURCE}, tries=1000)
+    print(time.strftime('%H:%M:%S'), 'case of %-16s %7.1f s CPU  %s' % (j['case'], cpu, 'stopped at the limit, will be split further' if late else '%d candidates' % out.count('CAND ')), ('ok, same as on the main machine' if r.get('check') else 'ok') if r and r.get('ok') else 'NOT ACCEPTED: %s' % (r or {}).get('why', 'no answer'), flush=True)
+def caseloop(k):
+    while not stop.is_set():
+        if paused.is_set(): stop.wait(5); continue
+        j = call('/case', {'spare': SPARE, 'source': SOURCE})
+        if not j: stop.wait(60); continue
+        if 'wait' in j: stop.wait(j['wait']); continue
+        if 'id' not in j: print('stopping:', j.get('stop', j.get('error')), flush=True); return
+        onecase(j)
 def loop(k):
     while not stop.is_set():
         if paused.is_set(): stop.wait(5); continue
@@ -131,7 +179,7 @@ def bench():
 threading.Thread(target=beat, daemon=True).start()
 if MAC and not a.battery: threading.Thread(target=battery, daemon=True).start()
 t0 = time.time()
-T = [threading.Thread(target=bench if a.bench else loop, args=() if a.bench else (k,), daemon=True) for k in range(N)]
+T = [threading.Thread(target=bench if a.bench else caseloop if a.cases else loop, args=() if a.bench else (k,), daemon=True) for k in range(N)]
 print('%d workers, name %s; Ctrl-C stops' % (N, a.name), flush=True)
 try:
     for t in T: t.start()

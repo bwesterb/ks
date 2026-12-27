@@ -52,6 +52,12 @@ busy for hours.  The version with chunks settled more than 27,000
 structures in its first 45 seconds.  On 69 structures, one of them slow,
 it gave the same 307 candidates as the solver in one go.
 
+Every case is put on offer as a file in `spool/`.  Whoever renames the file has
+the case: a free place on this machine, or the server for
+[another machine](../mac/README.md).  If that machine goes silent the case is
+on offer again.  The file `threads` holds the number of cases on offer at the
+same time.
+
 The check at the end
 --------------------
 

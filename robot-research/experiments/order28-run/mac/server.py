@@ -7,7 +7,9 @@ How it goes together with run.sh, which knows nothing of this server:
    If this server stops, the locks are gone: run.sh may then do such a part again, which costs time and nothing else.
  * results go to remote/res, never into run/res.
 A machine first gets a number of parts that are done here already and must find the same structures, split and candidates; later one part in EVERY is such
-a check too.  One mismatch and the machine gets no more work (delete it from remote/blocked.json to try again)."""
+a check too.  One mismatch and the machine gets no more work (delete it from remote/blocked.json to try again).
+A second client on the same machine (worker.py --cases) gets cases of the parts that ../split takes apart.  Its first four are cases decided here, where it
+must need exactly as many conflicts; remote/cases.log says who did which case."""
 import fcntl, glob, hashlib, hmac, json, os, random, re, resource, secrets, subprocess, sys, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 H = os.environ.get('KS_RUN_HOME') or os.path.expanduser('~/ks-results/order28'); RUN = H + '/run'; REM = H + '/remote'; RES = REM + '/res'; FILES = REM + '/files'
@@ -132,16 +134,90 @@ def result(w, d):
             LAYER, i, PARTS, ' '.join(ARGS + ['-p', '%d/%d' % (i, PARTS)]), g['structures'], len(g['candidates']), h(err), h(out), re.sub(r'[^0-9a-f]', '', str(d.get('source', '')))[:64], w, wall, cpu // 60, cpu % 60, time.strftime('%FT%T%z')))
     os.replace(p + 'rec.new', p + 'rec'); jobs.pop(k); save('jobs.json', jobs)
     me['done'] += 1; me['structures'] += g['structures']; me['candidates'] += len(g['candidates']); return {'ok': True}
+SPLIT = H + '/split'; SPOOL = SPLIT + '/spool'; CJ = load('cases.json', {})        # cases of parts that are taken apart: ../split/split.py offers them as files
+def putback(k):
+    j = CJ.pop(k); save('cases.json', CJ)
+    if not j['check']:
+        try: os.rename(SPOOL + '/' + j['case'] + '.out', SPOOL + '/' + j['case'] + '.job')
+        except OSError: pass
+def caseline(err, out, n):
+    """(conflicts, candidates) of a finished case, or None"""
+    w = re.search(r'^WORK conf=(\d+)', err, re.M); last = err.strip().split('\n')[-1]; C = [l for l in out.split('\n') if l]; lib = re.findall(r'^LIB (.*)$', err, re.M)
+    if not w or len(lib) != 1 or not last.startswith('n=%s ' % conf['N']) or 'TERMINATED' in err or ' hard=0 ' not in last or ' structures=1 ' not in last or ' candidates=%d ' % len(C) not in last: return None
+    if bool(n) != ('\nCUBE literals=%d' % n in '\n' + err) or any(not re.fullmatch(r'CAND [?-~]+', l) for l in C): return None
+    ref = next(iter(glob.iglob('%s/res/%s.*.rec' % (RUN, LAYER))))[:-3]
+    return (int(w[1]), len(C)) if lib[0] == re.search(r'^LIB (.*)$', open(ref + 'err').read(), re.M)[1] else None
+def finishedcase():
+    """a case that was decided here in 5 to 60 seconds: [name, cube, conflicts, candidates]"""
+    away = {tuple(l.split()[:2]) for l in open(REM + '/cases.log')} if os.path.exists(REM + '/cases.log') else set(); L = []
+    for f in glob.glob(SPLIT + '/*_*.log'):
+        q = os.path.basename(f)[:-4]
+        for x in map(str.split, open(f)):
+            if len(x) == 6 and x[0] == 'DONE' and x[1] != '*' and x[5] == '.' and 5 < float(x[2]) < 60 and (q, x[1]) not in away: L.append([q, x[1], int(x[3]), int(x[4])])
+    return random.choice(L) if L else None
+def case(w, d):
+    """a second client on a machine asks for a case; as long as the first one has parts it gets only as many as there are cores to spare"""
+    me = W.setdefault(w, {'checked': 0, 'done': 0, 'structures': 0, 'candidates': 0, 'first': time.time()}); me['seen'] = time.time()
+    if not w.endswith('-cases'): return {'stop': 'wrong name'}
+    if d.get('source') != open(REM + '/cube-source').read().strip(): return {'stop': 'solver from other sources than expected: git pull?'}
+    if me.get('session') != d.get('session'):
+        for k in [k for k, j in CJ.items() if j['w'] == w]: putback(k)
+        me['session'] = str(d.get('session'))[:40]
+    if w in BLOCK: return {'stop': 'blocked: ' + BLOCK[w]}
+    now = time.time(); mine = [j for j in CJ.values() if j['w'] == w]; sp = d.get('spare')
+    if any(j['w'] == w[:-6] and now - j['beat'] < 300 for j in jobs.values()) and len(mine) >= (min(8, max(1, sp)) if isinstance(sp, int) else 2): return {'wait': 30}
+    pend = sum(j['check'] for j in mine); chk = me['checked'] + pend < 4 or random.random() < 1 / EVERY
+    if me['checked'] < 4 and me['checked'] + pend >= 4: return {'wait': 15}
+    k = secrets.token_hex(8)
+    if chk:
+        c = finishedcase()
+        if not c: return {'wait': 60}
+        n = c[0]; st = open('%s/%s.st' % (SPLIT, n)).read(); opt = open(SPLIT + ('/opt' if int(st.split()[2]) <= 13 else '/opt14')).read().split(); j = {'cube': c[1], 'want': c[2:], 'case': n, 'limit': 3600}
+    else:
+        F = glob.glob(SPOOL + '/*.job'); random.shuffle(F)
+        for f in F:
+            try: os.rename(f, f[:-4] + '.out'); break        # whoever renames it has it
+            except OSError: pass
+        else: return {'wait': 15}
+        os.utime(f[:-4] + '.out'); x = json.load(open(f[:-4] + '.out')); st, opt = x['st'], x['opt']; j = {'cube': x['cube'], 'case': os.path.basename(f)[:-4], 'limit': x['limit']}
+    CJ[k] = dict(j, w=w, check=chk, t=now, beat=now); save('cases.json', CJ); opt = ['LIBRARY' if a == conf['LIB'] else a for a in opt]
+    return {'id': k, 'case': j['case'].split('~')[0], 'args': opt + ['-f', 'STRUCTURE'], 'structure': ' '.join(st.split()), 'cube': j['cube'], 'limit': j['limit']}
+def caseresult(w, d):
+    k = d.get('id'); j = CJ.get(k); me = W.get(w)
+    if not j or j['w'] != w: return {'ok': False, 'why': 'too late: this case was given to another'}
+    me['seen'] = time.time(); err, out = str(d.get('err', '')), str(d.get('out', '')); late = d.get('timeout') is True; n = len(j['cube'].split(',')) if j['cube'] else 0
+    r = None if late or d.get('rc') != 0 else caseline(err, out, n); secs = max(0., min(1e6, float(d.get('cpu', 0))))
+    if not late and r is None or late and j['check']:
+        putback(k); me['failed'] = me.get('failed', 0) + 1; open(REM + '/failed.log', 'a').write('%s %s case %s rc %s: %s\n' % (time.ctime(), w, j['case'], str(d.get('rc'))[:9], ascii(err[-200:])))
+        if me['failed'] >= 5 and me['failed'] > me.get('cases', 0): BLOCK[w] = 'too many failures'; save('blocked.json', BLOCK)
+        return {'ok': False, 'why': 'not a finished case'}
+    if j['check']:
+        putback(k)
+        if list(r) != j['want']:
+            BLOCK[w] = 'case of %s differs from the result here' % j['case']; save('blocked.json', BLOCK); open(REM + '/mismatch.%s.%s' % (w, k), 'w').write(json.dumps([j, r, err]))
+            for q in [q for q, x in CJ.items() if x['w'] == w]: putback(q)
+            return {'ok': False, 'why': BLOCK[w]}
+        me['checked'] += 1; return {'ok': True, 'check': True}
+    p = SPOOL + '/' + j['case']; CJ.pop(k); save('cases.json', CJ)
+    try: os.rename(p + '.out', p + '.got')
+    except OSError: return {'ok': False, 'why': 'too late: done elsewhere'}
+    with open(p + '.res.new', 'w') as o: json.dump({'timeout': late, 'rc': d.get('rc') if not late else 124, 'out': out, 'err': err, 'secs': secs}, o)
+    with open(REM + '/cases.log', 'a') as o: o.write('%s %s %s %s %s %.1f %s %s\n' % (j['case'].split('~')[0], j['cube'] or '*', 'STOPPED' if late else 'DONE', *(r or ('-', '-')), secs, w, d['source'] if re.fullmatch('[0-9a-f]{64}', str(d.get('source'))) else '?'))
+    os.rename(p + '.res.new', p + '.res'); os.unlink(p + '.got'); me['cases'] = me.get('cases', 0) + 1; return {'ok': True}
 def tidy():
     while True:
         time.sleep(TICK)
         with LOCK:
             for k in [k for k, j in jobs.items() if time.time() - j['beat'] > EXPIRE]: drop(k, True)
+            for k in [k for k, j in CJ.items() if time.time() - j['beat'] > EXPIRE]: putback(k)
+            for j in CJ.values():
+                try: j['check'] or os.utime(SPOOL + '/' + j['case'] + '.out')
+                except OSError: pass
         try: status()                                        # also when nobody looks: the chart needs the numbers
         except Exception as e: print('status:', repr(e), flush=True)
         with LOCK:
             now = time.time()
-            save('workers.json', {w: dict(v, busy=sorted(([j['part'], int(now - j['t']), j['check']] for j in jobs.values() if j['w'] == w), key=lambda x: -x[1]), blocked=BLOCK.get(w, '')) for w, v in W.items()})
+            save('workers.json', {w: dict(v, busy=sorted(([j['part'], int(now - j['t']), j['check']] for j in jobs.values() if j['w'] == w), key=lambda x: -x[1]), incases=sorted(([j['case'].split('~')[0], int(now - j['t']), j['check']] for j in CJ.values() if j['w'] == w), key=lambda x: -x[1]), blocked=BLOCK.get(w, '')) for w, v in W.items()})
 import importlib.util                                         # the numbers of ../status.py, which keeps what it has read
 argv, sys.argv = sys.argv, ['status.py', RUN]; spec = importlib.util.spec_from_file_location('status', H + '/status.py'); ST = importlib.util.module_from_spec(spec); spec.loader.exec_module(ST); sys.argv = argv
 TEST = load('tested.json', [])                               # [time, candidates ruled out], for the chart
@@ -176,7 +252,11 @@ class S(BaseHTTPRequestHandler):
             with LOCK:
                 if self.path == '/job': r = newjob(w, d)
                 elif self.path == '/result': r = result(w, d)
+                elif self.path == '/case': r = case(w, d)
+                elif self.path == '/caseresult': r = caseresult(w, d)
                 elif self.path == '/beat':
+                    for k in d.get('ids', []):
+                        if k in CJ and CJ[k]['w'] == w: CJ[k]['beat'] = time.time()
                     mineids = [k for k in d.get('ids', []) if k in jobs and jobs[k]['w'] == w]
                     for k in mineids: jobs[k]['beat'] = time.time()
                     if w in W: W[w]['seen'] = time.time()
@@ -184,10 +264,12 @@ class S(BaseHTTPRequestHandler):
                 elif self.path == '/giveup':
                     for k in d.get('ids', []):
                         if k in jobs and jobs[k]['w'] == w: drop(k)
+                        if k in CJ and CJ[k]['w'] == w: putback(k)
                     r = {}
                 else: return self.send(404, b'{}')
             self.send(200, json.dumps(r).encode())
         except (ValueError, KeyError, TypeError, AttributeError) as e: self.send(400, json.dumps({'error': type(e).__name__}).encode())
+for j in CJ.values(): j['beat'] = time.time()                # given out before a restart
 if __name__ == '__main__':
     threading.Thread(target=tidy, daemon=True).start(); ThreadingHTTPServer.daemon_threads = True
     print('http://%s:%d/  (token in %s/token)' % (ADDR, PORT, REM), flush=True); ThreadingHTTPServer((ADDR, PORT), S).serve_forever()

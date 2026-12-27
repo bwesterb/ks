@@ -52,7 +52,11 @@ the sparse structures and are too low.
 The solver of [round 23](../notebook/23-sharper-rules.md) brings order 28
 down to 350 to 600 CPU-hours: 390 from 240 random parts, more to allow for
 rare slow structures.  That run was started on 26 December 2026
-(`../experiments/order28-run/`).
+(`../experiments/order28-run/`).  **It turned out too low**: after a day, with
+94% of the parts done, it had used about 930, and the hardest structures
+were still to come ([round 24](../notebook/24-the-run-of-order-28.md)).
+
+![Shares of structures, time and candidates in the run of order 28, by number of bases](img/run-28.svg)
 
 Changes to the enumeration
 --------------------------

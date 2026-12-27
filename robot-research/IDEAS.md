@@ -22,7 +22,7 @@ More proposals, ten of them worked out in round 19: [round 18](notebook/18-propo
 
 | what | why it matters | notes |
 |------|----------------|-------|
-| Order 28 by compute | bound 29; running since 26 December 2026, 350 to 600 CPU-hours with the solver of round 23 (2400 without) | [cost.md](writeup/cost.md), [R23][r23] |
+| Order 28 by compute | bound 29; running since 26 December 2026, 94% of the parts done after a day; at least 930 CPU-hours | [cost.md](writeup/cost.md), [R24][r24] |
 | Every set on at most 30 rays has a colouring that is not balanced | would give 31; the weakest of five such conjectures; no proof in sight | [R22][r22] |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
@@ -179,6 +179,7 @@ The notebook
 | [R21][r21] | 26 | the covering conjecture and its counterexample; few bases; types; ten proposals |
 | [R22][r22] | 26 | colouring rules after the cover; triangle rules; ring test; faster solver |
 | [R23][r23] | 26 | frame lemma, rules V and B; rules in Lean; the solver made faster and reviewed |
+| [R24][r24] | 26 to 27 | the run of order 28: time, slow structures, candidates, what to follow up |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -207,3 +208,4 @@ which draw the two figures on this page.
 [r21]: notebook/21-the-covering-conjecture.md
 [r22]: notebook/22-colouring-rules.md
 [r23]: notebook/23-sharper-rules.md
+[r24]: notebook/24-the-run-of-order-28.md

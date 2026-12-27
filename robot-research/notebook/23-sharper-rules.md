@@ -1,7 +1,7 @@
 Twenty-third round (26 December, evening): sharper rules, a faster solver
 =========================================================================
 
-[index](../IDEAS.md) | [previous](22-colouring-rules.md)
+[index](../IDEAS.md) | [previous](22-colouring-rules.md) | [next](24-the-run-of-order-28.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

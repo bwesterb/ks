@@ -221,7 +221,7 @@ def tidy():
             for j in CJ.values():
                 try: j['check'] or os.utime(SPOOL + '/' + j['case'] + '.out')
                 except OSError: pass
-        try: status()                                        # also when nobody looks: the chart needs the numbers
+        try: (time.time() - page[2] < 60 or time.time() - page[1] > 300) and status(True)                                        # also when nobody looks: the chart needs the numbers
         except Exception as e: print('status:', repr(e), flush=True)
         with LOCK:
             now = time.time()
@@ -229,8 +229,11 @@ def tidy():
 import importlib.util                                         # the numbers of ../status.py, which keeps what it has read
 argv, sys.argv = sys.argv, ['status.py', RUN]; spec = importlib.util.spec_from_file_location('status', H + '/status.py'); ST = importlib.util.module_from_spec(spec); spec.loader.exec_module(ST); sys.argv = argv
 TEST = load('tested.json', [])                               # [time, candidates ruled out], for the chart
-page = [b'{}', 0]; plock = threading.Lock(); HTML = open(os.path.dirname(os.path.abspath(__file__)) + '/status.html', 'rb').read()
-def status():
+page = [b'{}', 0, 0]; plock = threading.Lock(); HTML = open(os.path.dirname(os.path.abspath(__file__)) + '/status.html', 'rb').read()
+def status(fresh=False):
+    """visitors get the last version at once; tidy() makes a new one: every TICK seconds while somebody looks, else every 5 minutes"""
+    if not fresh: page[2] = time.time()
+    if page[1] and not fresh: return page[0]
     with plock:
         if time.time() - page[1] > 8:
             d = ST.data(); d['tested'] = TEST

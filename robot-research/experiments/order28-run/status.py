@@ -116,15 +116,21 @@ def timeleft(L, W, M, slow=()):
         work += max(0, mean * (int(p) - len(S) - sum(('.' in x and x.split('.')[0] or '12+') == n for x in slow)) - e)
     a, b = left * 1200 / r, work / len(run); return [min(a, b), 1.1 * max(a, b)]
 splitdone = {}                                             # finished ones, read once
+splitlast = [0, []]
 def splits():
+    if time.time() - splitlast[0] > 5: splitlast[1] = readsplits(); splitlast[0] = time.time()
+    return splitlast[1]
+def readsplits():
     """parts over the time limit, taken apart by ../split/hard.py: [part, structures, decided, cases done, CPU seconds, share of the slowest open structure, all done]"""
-    D = R + '/../split/'; o = []; names = os.listdir(D)
+    D = R + '/../split/'; o = []; logs = {}
+    for q in os.listdir(D):                                # tens of thousands of files: once through, not once for every part
+        if q.endswith('.log') and '_' in q: a, b = q[:-4].rsplit('_', 1); b.isdigit() and logs.setdefault(a, set()).add(int(b))
     for f in sorted(os.listdir(R + '/res')):
         if not f.endswith('.tries') or f[:-6] + '.rec' in seen or 'result=timeout' not in read('res/' + f): continue
         p = f[:-6]
         if p in splitdone: o.append(splitdone[p]); continue
         n = len(read('../split/' + p + '.parts').splitlines()); cases = 0; chunked = {k for l in read('../split/' + p + '.chunks').splitlines() if l.endswith(' .') for k in map(int, l.split()[3].split(','))}; ok = len(chunked); cpu = 0.; share = None
-        for k in sorted({int(m[1]) for m in (re.match(re.escape(p) + r'_(\d+)\.log$', q) for q in names) if m} - chunked):
+        for k in sorted(logs.get(p, set()) - chunked):
             q = '../split/%s_%d' % (p, k); fin = ' COMPLETE:' in read(q + '.res'); ok += fin; S = {}; C = []; cut = 0     # cut: time spent on cases that were stopped and split again
             for l in read(q + '.log').splitlines():
                 x = l.split(); c = () if len(x) < 2 or x[1] == '*' else tuple(x[1].split(','))

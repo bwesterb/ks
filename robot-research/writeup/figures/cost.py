@@ -35,6 +35,22 @@ def order28():
         x += w
     f.text(40, 206, 'The three orange parts are lower bounds: 29 of the 46 structures with 11 bases hit the limit of one hour.', 12.5, SOFT); f.save()
 
+def run28():
+    # 27 December 2026, 20:00, 94% of the parts; bases: structures, CPU-hours, candidates (from the records of the run)
+    D = {11: (12, 5.0, 0), 12: (913, 135.5, 0), 13: (25779, 273.8, 0), 14: (601637, 137.2, 2), 15: (9614926, 85.4, 19), 16: (82779816, 57.7, 12), 17: (274993004, 33.0, 45532), 18: (223274684, 9.4, 69174), 19: (27106808, .5, 690)}
+    f = Fig('run-28', 860, 396, 'Order 28 by number of bases')
+    f.text(24, 34, 'Order 28: what costs time gives hardly any candidates', 16, bold=True)
+    f.text(24, 54, 'Share of each number of bases, with 94% of the parts done; parts over the time limit not included.', 12.5, SOFT)
+    f.text(60, 88, 'bases', 12.5, SOFT, 'middle')
+    for k, (t, c) in enumerate((('structures', AQUA), ('time', BLUE), ('candidates', ORANGE))):
+        x = 110 + 250 * k; f.text(x, 88, t, 13.5, bold=True); S = sum(v[k] for v in D.values()); f.line((x, 98), (x, 376), stroke=AXIS, sw=1.2)
+        for i, (n, v) in enumerate(D.items()):
+            y = 104 + 30 * i; q = 100 * v[k] / S; w = 2.6 * q
+            if v[k]: f.rect(x + 1, y, max(1.5, w), 20, c, 3)
+            f.text(x + max(1.5, w) + 8, y + 15, ('%.0f%%' % q if q >= 1 else 'under 1%') if v[k] else 'none', 12.5, INK if q >= 1 else SOFT)
+    for i, n in enumerate(D): f.text(60, 119 + 30 * i, n, 13.5, INK, 'middle', bold=True)
+    f.save()
+
 def gains():
     f = Fig('speed-ups', 860, 480, 'What made the search faster, and what did not')
     f.text(24, 34, 'What helped and what did not', 16, bold=True)
@@ -63,4 +79,4 @@ def patterns():
     for i, (t, v) in enumerate((('these two', 50), ('the first ten', 82), ('all 128 patterns', 100))):
         y = 116 + 40 * i; f.text(672, y + 14, t, 12.5, INK, 'end'); hbar(f, 682, y, 1.2 * v, 20); f.text(690 + 1.2 * v, y + 14, '%d%%' % v, 12.5)
     f.lines(560, 262, ['Neither can be drawn with right angles, so any', 'partial solution that contains one is dropped.'], size=12.5, fill=SOFT); f.save()
-ALL = [cpu, sparse, order28, gains, patterns]
+ALL = [cpu, sparse, order28, run28, gains, patterns]

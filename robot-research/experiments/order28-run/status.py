@@ -76,7 +76,7 @@ def show():
             i, p = x[x.index('-p') + 1].split('/')
             if p in P: W.append((int(x[0]), P[p], i, int(x[1]) / 1024))
     if W:
-        W.sort(reverse=True); o.append('\n  %s %s' % (c(BOLD, '%d workers on this machine' % len(W)), c(DIM, '(time on the present part; yellow from 10 minutes, red from 1 hour)')))
+        W.sort(reverse=True); o.append('\n  %s %s' % (c(BOLD, '%d workers on this machine: %d on ordinary parts, %d on slow ones' % (len(W) + len(herecases()), len(W), len(herecases()))), c(DIM, '(time on the present part; yellow from 10 minutes, red from 1 hour)')))
         q = ['bases %-4s part %6s %s %4.0f MB' % (n, i, c(RED if s >= 3600 else YELLOW if s >= 600 else GREEN, '%8s' % hms(s)), mb) for s, n, i, mb in W]; k = (len(q) + 1) // 2
         o += ['    ' + q[i] + ('     ' + q[i + k] if i + k < len(q) else '') for i in range(k)]
     if os.path.exists(R + '/../cand/verdicts.txt'):
@@ -117,6 +117,13 @@ def timeleft(L, W, M, slow=()):
     a, b = left * 1200 / r, work / len(run); return [min(a, b), 1.1 * max(a, b)]
 splitdone = {}                                             # finished ones, read once
 splitlast = [0, []]
+def herecases():
+    """what the splitter runs on this machine: (name, seconds, MB), longest first"""
+    L = []
+    for l in subprocess.run(['ps', '-eo', 'etimes,rss,args'], capture_output=True, text=True).stdout.split('\n'):
+        x = l.split(None, 2)
+        if len(x) == 3 and '-f ' in x[2] and re.match(r'\S*/?kb\.cube ', x[2]): L.append((re.search(r'-f (\S+)', x[2])[1].split('/')[-1].replace('.st', ''), int(x[0]), int(x[1]) // 1024))
+    return sorted(L, key=lambda x: -x[1])
 def splits():
     if time.time() - splitlast[0] > 5: splitlast[1] = readsplits(); splitlast[0] = time.time()
     return splitlast[1]
@@ -193,7 +200,7 @@ def data():
         'layers': [[n, sum(f.rsplit('.', 2)[0] == n for f in seen), int(p)] for n, p in L], 'perhour': len(r) * 3600 / h, 'sperhour': sum(v[1] for v in r) * 3600 / h,
         'bases': [[b, base.get(b, (0, 0))[0], base.get(b, (0, 0.))[1] / tt, KNOWN.get(b) if o28 else None, cand.get(b, 0)] for b in sorted(set(base) | set(cand))],
         'history': {'step': step, 'bars': [H.get(k, [0, 0]) for k in range(max(H, default=-1) + 1)] if min(H, default=0) >= 0 else []},
-        'timeouts': sum('result=timeout' in l for l in T), 'failed': sum('result=fail' in l for l in T), 'cand': [tot, out, op], 'here': sorted(W, key=lambda x: -x[1]),
+        'timeouts': sum('result=timeout' in l for l in T), 'failed': sum('result=fail' in l for l in T), 'cand': [tot, out, op], 'here': sorted(W, key=lambda x: -x[1]), 'herecases': herecases(),
         'split': sp, 'splitters': sum(' ./kb.cube ' in ' ' + ' '.join(l.split()[2:]) and l.split()[2] == './kb.cube' for l in subprocess.run(['ps', '-eo', 'etimes=,rss=,args='], capture_output=True, text=True).stdout.splitlines() if len(l.split()) > 2), 'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs, [x[0] for x in sp]), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
 try:
     while __name__ == '__main__':

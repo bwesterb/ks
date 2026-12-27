@@ -164,7 +164,7 @@ def finishedcase():
             if len(x) == 6 and x[0] == 'DONE' and x[1] != '*' and x[5] == '.' and 5 < float(x[2]) < 60 and (q, x[1]) not in away: L.append([q, x[1], int(x[3]), int(x[4])])
     return random.choice(L) if L else None
 def case(w, d):
-    """a second client on a machine asks for a case; as long as the first one has parts it gets only as many as there are cores to spare"""
+    """a second client on a machine asks for a case; as long as the first one has more than two parts it gets only as many as there are cores to spare"""
     me = W.setdefault(w, {'checked': 0, 'done': 0, 'structures': 0, 'candidates': 0, 'first': time.time()}); me['seen'] = time.time()
     if not w.endswith('-cases'): return {'stop': 'wrong name'}
     if d.get('source') != open(REM + '/cube-source').read().strip(): return {'stop': 'solver from other sources than expected: git pull?'}
@@ -173,7 +173,7 @@ def case(w, d):
         me['session'] = str(d.get('session'))[:40]
     if w in BLOCK: return {'stop': 'blocked: ' + BLOCK[w]}
     now = time.time(); mine = [j for j in CJ.values() if j['w'] == w]; sp = d.get('spare')
-    if any(j['w'] == w[:-6] and now - j['beat'] < 300 for j in jobs.values()) and len(mine) >= (min(8, max(1, sp)) if isinstance(sp, int) else 2): return {'wait': 30}
+    if sum(j['w'] == w[:-6] and now - j['beat'] < 300 for j in jobs.values()) > 2 and len(mine) >= (min(8, max(1, sp)) if isinstance(sp, int) else 2): return {'wait': 30}
     pend = sum(j['check'] for j in mine); chk = me['checked'] + pend < 4 or random.random() < 1 / EVERY
     if me['checked'] < 4 and me['checked'] + pend >= 4: return {'wait': 15}
     k = secrets.token_hex(8)

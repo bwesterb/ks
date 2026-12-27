@@ -88,16 +88,22 @@ def newjob(w, d):
     else:
         while ptr < len(BACK):
             i = BACK[ptr]; ptr += 1
-            if not local(i) and not remote(i) and i not in held and lock(i):
+            if not local(i) and not remote(i) and not slow(i) and i not in held and lock(i):
                 if local(i): unlock(i); continue
                 break
         else: return {'stop': 'no work left'}
     k = secrets.token_hex(8); jobs[k] = {'w': w, 'part': i, 'check': chk, 't': time.time(), 'beat': time.time()}; save('jobs.json', jobs)
-    return {'id': k, 'part': i, 'args': ARGS + ['-p', '%d/%d' % (i, PARTS)], 'limit': 14400}
+    return {'id': k, 'part': i, 'args': ARGS + ['-p', '%d/%d' % (i, PARTS)], 'limit': 7200}      # as in run/conf.sh
+def tries(i): return '%s/res/%s.%d.tries' % (RUN, LAYER, i)
+def slow(i): return os.path.exists(tries(i)) and 'result=timeout' in open(tries(i)).read()        # these are for ../split
+def tooslow(w, i, wall):
+    """the same note as job.sh leaves when a part is over the limit: run.sh then leaves the part alone, and ../split takes it apart"""
+    if not slow(i):
+        with open(tries(i), 'a') as o: o.write('%s rung=0 limit=7200 result=timeout wall=%d host=%s (note by server.py)\n' % (time.strftime('%FT%T%z'), wall, w))
 def drop(k, late=False):
     """the part can be given out again; late: a result that still comes is welcome as long as nobody else has the part"""
     j = jobs.pop(k)
-    if not j['check'] and not remote(j['part']): unlock(j['part']); BACK.append(j['part'])
+    if not j['check'] and not remote(j['part']): unlock(j['part']); slow(j['part']) or BACK.append(j['part'])
     if late and not j.get('bench'): old[k] = j
     while len(old) > 1000: old.pop(next(iter(old)))
     save('jobs.json', jobs); return j
@@ -114,6 +120,8 @@ def result(w, d):
     i = j['part']; me = W[w]; me['seen'] = time.time(); err, out = str(d.get('err', '')), str(d.get('out', ''))
     g = digest(err, out, i) if d.get('rc') == 0 else None
     if j.get('bench'): drop(k); return {'ok': g is not None and g == mine(i), 'why': 'differs from the result here', 'here': here(i)}
+    if g is None and d.get('rc') == -9 and not j['check'] and time.time() - j['t'] > 7000:
+        tooslow(w, i, int(time.time() - j['t'])); drop(k); return {'ok': False, 'why': 'over the time limit: will be taken apart'}
     if g is None:
         me['failed'] = me.get('failed', 0) + 1; drop(k); open(REM + '/failed.log', 'a').write('%s %s part %d rc %s: %s\n' % (time.ctime(), w, i, str(d.get('rc'))[:9], ascii(err[-200:])))
         if me['failed'] >= 5 and me['failed'] > me['done']: BLOCK[w] = 'too many failures'; save('blocked.json', BLOCK)

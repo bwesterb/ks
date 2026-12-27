@@ -107,18 +107,22 @@ def timeleft(L, W, M):
         mean = (sum(v[5] for v in S) + e) / len(S) if S else max(4 * 3600, 2 * e)                                 # nothing finished yet: a guess of 4 hours
         work += max(0, mean * (int(p) - len(S)) - e)
     a, b = left * 1200 / r, work / len(run); return [min(a, b), 1.1 * max(a, b)]
+splitdone = {}                                             # finished ones, read once
 def splits():
     """parts over the time limit, taken apart by ../split/hard.py: [part, structures, decided, cases done, CPU seconds, share of the slowest open structure, all done]"""
-    D = R + '/../split/'; o = []
+    D = R + '/../split/'; o = []; names = os.listdir(D)
     for f in sorted(os.listdir(R + '/res')):
         if not f.endswith('.tries') or f[:-6] + '.rec' in seen or 'result=timeout' not in read('res/' + f): continue
-        p = f[:-6]; n = len(read('../split/' + p + '.parts').splitlines()); ok = cases = 0; cpu = 0.; share = None
-        for k in range(n):
-            q = '../split/%s_%d' % (p, k); fin = ' COMPLETE:' in read(q + '.res'); ok += fin; S = {}; C = []
+        p = f[:-6]
+        if p in splitdone: o.append(splitdone[p]); continue
+        n = len(read('../split/' + p + '.parts').splitlines()); cases = 0; chunked = {k for l in read('../split/' + p + '.chunks').splitlines() if l.endswith(' .') for k in map(int, l.split()[3].split(','))}; ok = len(chunked); cpu = 0.; share = None
+        for k in sorted({int(m[1]) for m in (re.match(re.escape(p) + r'_(\d+)\.log$', q) for q in names) if m} - chunked):
+            q = '../split/%s_%d' % (p, k); fin = ' COMPLETE:' in read(q + '.res'); ok += fin; S = {}; C = []; cut = 0     # cut: time spent on cases that were stopped and split again
             for l in read(q + '.log').splitlines():
                 x = l.split(); c = () if len(x) < 2 or x[1] == '*' else tuple(x[1].split(','))
+                if x and x[0] == 'SPLIT' and c: cut += 300 * 2 ** min(4, sum(z[0] == '+' for z in c))
                 if x and x[-1] == '.': S.__setitem__(c, len(x[3].split(',')) + 1) if x[0] == 'SPLIT' else C.append((c, float(x[2])))
-            cases += len(C); cpu += sum(t for _, t in C)
+            cases += len(C); m = re.search(r'CPU (\d+) s', read(q + '.res')); cpu += float(m[1]) if m else sum(t for _, t in C) + cut
             if not fin and (C or S):                           # every split shares its weight equally among its cases
                 w = 0.
                 for c, _ in C:
@@ -127,6 +131,7 @@ def splits():
                     w += y
                 share = w if share is None else min(share, w)
         o.append([p.replace('12+.', ''), n, ok, cases, cpu, share, os.path.exists(D + p + '.done')])
+        if o[-1][-1]: splitdone[p] = o[-1]
     return o
 def data():
     """the same as numbers, for the page of mac/server.py"""

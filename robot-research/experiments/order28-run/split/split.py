@@ -30,14 +30,26 @@ def walk(c, f):
     if c in split: [walk(k, f) for k in kids(c, *split[c])]
     else: f(c)
 walk((), lambda c: c in done or todo.append(c)); log = open(LOG, 'a')
+def take():                 # one of the slots shared by everything the splitter runs; their number is in the file slots
+    import fcntl
+    while True:
+        try: n = int(open('slots').read())
+        except (OSError, ValueError): n = 4
+        for i in range(n):
+            f = open('slot.%d' % i, 'w')
+            try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB); return f
+            except OSError: f.close()
+        time.sleep(0.5)
 def one(c):
     if sum(x[0] == '+' for x in c) < FORCE and len(done) + len(split) < 4000 and not (c and all(x[0] == '-' for x in c)):      # for tests
         v, W = choose(c)
         with L: split[c] = (v, W); todo.extend(kids(c, v, W)); log.write('SPLIT %s %d %s .\n' % (','.join(c) or '*', v, ','.join(map(str, W)))); log.flush()
         return
+    slot = take()
     lim = SEC * 2 ** min(4, sum(x[0] == '+' for x in c)) if c else SEC; s = ','.join(c); r0 = time.time()
     try: r = subprocess.run(['timeout', str(lim), 'nice', '-n', '6', './kb.cube'] + OPT + ['-f', name + '.st'], env={'LC_ALL': 'C', 'PATH': os.environ['PATH'], **({'CUBE': s} if s else {})}, capture_output=True, text=True)
     except Exception as e: print('ERROR', e, flush=True); os._exit(2)
+    slot.close()
     e = r.stderr; w = re.search(r'^WORK conf=(\d+)', e, re.M); last = e.strip().split('\n')[-1]; C = [l for l in r.stdout.split('\n') if l]
     if r.returncode == 124:
         v, W = choose(c)

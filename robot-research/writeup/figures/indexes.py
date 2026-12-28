@@ -53,7 +53,7 @@ def rounds():
     f.text(24, 648, 'Bound:', 13, bold=True)
     for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 29, '28', ORANGE)):
         f.rect(X(a) + (50 if a == 18 else 0), 632, X(b) - X(a) - (50 if a == 18 else 0), 24, c, 0)
-        if t: f.text((X(a) + X(b)) / 2 + (24 if a == 18 else 4 if t == '26' else 0), 649, t, 13, INK, 'middle', bold=True)
+    for x, t in ((X(18) + 60, '25'), (X(18.95) + 12, '26'), (X(21.4), '27'), (X(26.35), '28')): f.text(x, 649, t, 13, INK, 'middle', bold=True)
     f.save()
 
 def files():                                                       # data/README.md

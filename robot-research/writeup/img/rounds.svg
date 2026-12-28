@@ -102,11 +102,11 @@
 <text x="756.0" y="611.2" font-size="12" fill="#191919" text-anchor="end">minimality and the sphere</text>
 <text x="24.0" y="648.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Bound:</text>
 <rect x="80.0" y="632.0" width="19.3" height="24.0" rx="0" fill="#cce3fd"/>
-<text x="88.7" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">25</text>
 <rect x="99.3" y="632.0" width="8.8" height="24.0" rx="0" fill="#b4d5fb"/>
-<text x="107.7" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">26</text>
 <rect x="108.1" y="632.0" width="338.0" height="24.0" rx="0" fill="#9dc8f7"/>
-<text x="277.1" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">27</text>
 <rect x="446.1" y="632.0" width="386.9" height="24.0" rx="0" fill="#f47230"/>
-<text x="639.5" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">28</text>
+<text x="90.0" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">25</text>
+<text x="111.3" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">26</text>
+<text x="278.2" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">27</text>
+<text x="639.6" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">28</text>
 </svg>

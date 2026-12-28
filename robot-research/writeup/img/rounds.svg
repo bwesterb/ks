@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 676" width="860" height="676" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 698" width="860" height="698" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
 <title>The rounds of the notebook</title>
-<rect width="860" height="676" rx="10" fill="#ffffff"/>
-<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The notebook: twenty-five rounds in eleven days</text>
-<path d="M30.0 66.0L30.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M103.0 66.0L103.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M176.0 66.0L176.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M249.0 66.0L249.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M322.0 66.0L322.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M395.0 66.0L395.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M468.0 66.0L468.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M541.0 66.0L541.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M614.0 66.0L614.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M687.0 66.0L687.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M760.0 66.0L760.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M833.0 66.0L833.0 618.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect width="860" height="698" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The notebook: twenty-six rounds in eleven days</text>
+<path d="M30.0 66.0L30.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.0 66.0L103.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176.0 66.0L176.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M249.0 66.0L249.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322.0 66.0L322.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M395.0 66.0L395.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M468.0 66.0L468.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M541.0 66.0L541.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M614.0 66.0L614.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M687.0 66.0L687.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760.0 66.0L760.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M833.0 66.0L833.0 640.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="70.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">18 Dec</text>
 <text x="143.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">19 Dec</text>
 <text x="216.0" y="60.0" font-size="12.5" fill="#666666" text-anchor="middle">20 Dec</text>
@@ -100,13 +100,16 @@
 <rect x="763.0" y="597.2" width="67.0" height="19.0" rx="5" fill="#cce3fd"/>
 <text x="770.0" y="611.2" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R25</text>
 <text x="756.0" y="611.2" font-size="12" fill="#191919" text-anchor="end">minimality and the sphere</text>
-<text x="24.0" y="648.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Bound:</text>
-<rect x="80.0" y="632.0" width="19.3" height="24.0" rx="0" fill="#cce3fd"/>
-<rect x="99.3" y="632.0" width="8.8" height="24.0" rx="0" fill="#b4d5fb"/>
-<rect x="108.1" y="632.0" width="338.0" height="24.0" rx="0" fill="#9dc8f7"/>
-<rect x="446.1" y="632.0" width="386.9" height="24.0" rx="0" fill="#f47230"/>
-<text x="90.0" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">25</text>
-<text x="111.3" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">26</text>
-<text x="278.2" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">27</text>
-<text x="639.6" y="649.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">28</text>
+<rect x="763.0" y="619.0" width="67.0" height="19.0" rx="5" fill="#cce3fd"/>
+<text x="770.0" y="633.0" font-size="12" fill="#191919" text-anchor="start" font-weight="600">R26</text>
+<text x="756.0" y="633.0" font-size="12" fill="#191919" text-anchor="end">what a base does</text>
+<text x="24.0" y="670.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Bound:</text>
+<rect x="80.0" y="654.0" width="19.3" height="24.0" rx="0" fill="#cce3fd"/>
+<rect x="99.3" y="654.0" width="8.8" height="24.0" rx="0" fill="#b4d5fb"/>
+<rect x="108.1" y="654.0" width="338.0" height="24.0" rx="0" fill="#9dc8f7"/>
+<rect x="446.1" y="654.0" width="386.9" height="24.0" rx="0" fill="#f47230"/>
+<text x="90.0" y="671.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">25</text>
+<text x="111.3" y="671.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">26</text>
+<text x="278.2" y="671.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">27</text>
+<text x="639.6" y="671.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">28</text>
 </svg>

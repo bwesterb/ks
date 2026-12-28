@@ -240,7 +240,8 @@ bases, which the enumeration above excludes.
 For 11, 12, 13, 14 disjoint bases the greedy inequality asks for E' >=
 33, 34, 35, 36 with the uncertified constants.  As a constraint on E' in the
 search it saves no time.  Used base by base it doubles the speed on slow
-structures with 11 bases ([round 25](../notebook/25-minimality-and-the-sphere.md)).
+structures with 11 bases ([round 25](../notebook/25-minimality-and-the-sphere.md);
+the table was checked again in [round 26](../notebook/26-what-a-base-does.md)).
 
 **A ray in only one base.**  If the other bases and one half of the gap of
 its own base cannot cover the sphere, such a ray has a neighbour outside its

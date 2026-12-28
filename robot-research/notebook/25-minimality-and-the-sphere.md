@@ -1,7 +1,7 @@
 Twenty-fifth round (28 December): minimality and embeddability together
 ========================================================================
 
-[index](../IDEAS.md) | [previous](24-the-run-of-order-28.md)
+[index](../IDEAS.md) | [previous](24-the-run-of-order-28.md) | [next](26-what-a-base-does.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
@@ -15,7 +15,7 @@ systems, solver changes and a check in `experiments/few-bases/`.
 
 | question | answer |
 |----------|--------|
-| must a small system have a ray in three bases? | open; without one, 66 rays are now enough (was 72) |
+| must a small system have a ray in three bases? | open; without one, 66 rays are now enough (was 72; 55 since [round 26](26-what-a-base-does.md)) |
 | a ray in one base: how many neighbours outside it? | with 11 bases two, if ten bases and half a gap cannot cover the sphere |
 | can a system that moves be moved until two rays coincide? | no |
 | must every system contain a theorem of geometry, such as the altitudes? | no; up to 38 rays every known one has the altitudes |
@@ -76,7 +76,8 @@ Base by base it says more, because G is halved when some d_i is 1.  On 28
 rays with 11 bases, a base with such a ray costs seven to eight further
 pairs.  In a half-finished graph one takes for d_i the largest number still
 possible.  It excludes 13 of the 20 candidates.  The certification is by
-hand and in padded floating point; it has had no second check.
+hand and in padded floating point; [round 26](26-what-a-base-does.md) has a
+second check.
 
 3. What they gain
 -----------------
@@ -127,6 +128,8 @@ moves in one small loop, and no two rays come closer than about 9 degrees
 Now there are two smaller ones: **66 rays, 27 bases, 171 pairs** and 67 rays,
 26 bases, 166 pairs.  Neither can be coloured, and leaving out any ray makes
 it colourable; the coordinates are numerical.  That is still far from 30.
+[Round 26](26-what-a-base-does.md) has one with 55 rays, and exact
+coordinates.
 
 6. Turning the frame
 --------------------
@@ -196,5 +199,5 @@ Yu and Oh.
 
  1. Prove that ten bases and half a gap do not cover the sphere.
  2. A second check of the certified table of section 2; then it can be
-    used at order 29.
+    used at order 29.  (Done in [round 26](26-what-a-base-does.md).)
  3. An idea for 12 to 14 bases.  That is where most of the time goes.

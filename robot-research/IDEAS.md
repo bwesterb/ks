@@ -13,7 +13,7 @@ Rule for experiments: test on orders 22 to 24 (17 seconds, 2 minutes and
 20 minutes of CPU with the old program; known answer: no candidates) and
 judge by the growth per order, not by a constant speed-up.
 
-![All 76 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
+![All 83 ideas by subject, in three columns: worked, some gain or partial, no use for the bound](writeup/img/ideas.svg)
 
 Still open
 ----------
@@ -60,8 +60,11 @@ Making the search faster
 | Richer skeleton with pendant edges | slower | [R1][r1] |
 | Lines first, or embeddability first | far slower | [R3][r3] |
 | Parity labels in the search | removes only cheap structures | [R3][r3] |
-| Greedy inequality as a constraint | on the number of pairs no gain; base by base 2x at 11 bases, none at 12 | [R6][r6], [R25][r25] |
+| Greedy inequality as a constraint | on the number of pairs no gain; base by base 2x at 11 bases, none at 12; table has had a second check | [R6][r6], [R25][r25], [R26][r26] |
 | Two neighbours outside the base for a ray in one base | 8x on slow structures with 11 bases, but **not proved**; the version for 12 gains nothing | [R25][r25] |
+| Search apart for a ray with one neighbour outside its base | too slow by far | [R26][r26] |
+| Core first, loose bases last | no gain | [R26][r26] |
+| Divide slow structures at the solver's own decisions | about 2x less work than the division used, on four cases; not in use | [R26][r26] |
 | Colourings from rings of five rays | true; refute nothing that the ring test lets through | [R25][r25] |
 | Build sparse graphs base by base | at least 100 times slower | [R6][r6] |
 | More symmetry breaking on sparse structures | nothing left to break | [R6][r6] |
@@ -85,7 +88,9 @@ Number of bases
 | Covering at threshold 1/2 | 13 numerically, which is also the ceiling; proof by brute force infeasible | [R6][r6] |
 | Best possible colouring rules | no pure rule excludes 14 or more bases | [R4][r4] |
 | Cells and Euler's formula | nothing proved | [R10][r10], [cells.md](writeup/cells.md) |
-| Must a small system have a ray in 3 bases? | probably, up to 30 rays: a matching rule colours every flat set found; no proof; without one 66 rays are enough | [R15][r15], [R25][r25] |
+| Must a small system have a ray in 3 bases? | probably, up to 30 rays: a matching rule colours every flat set found; no proof; without one 55 rays are enough | [R15][r15], [R25][r25], [R26][r26] |
+| How many bases are really needed? | at least 10, probably 13; Peres needs 13 of its 16; no help in a search | [R26][r26] |
+| Too few right angles fit between few bases | **false**: more fit than are needed | [R26][r26] |
 | Few rays cannot cover (45-degree rule) | **false**: 17 bases on 28 rays cover, certified | [R21][r21], [bases.md](writeup/bases.md) |
 | At most 13 bases on at most 29 rays cannot cover | probably true; ten routes to a proof closed; would save 63% of order 28 | [R21][r21], [R22][r22] |
 | Which part of a base makes it cover badly | not two pieces sharing a cusp (a bow-tie), as first thought: 48 of them nearly cover; numerical | [R13][r13], [R14][r14], [cells.md](writeup/cells.md) |
@@ -133,7 +138,9 @@ Arguments without enumeration
 | Graph of rays two apart | the home of the products of sines; no gain in a search | [R21][r21] |
 | A theorem of geometry in every system, such as the altitudes | **false**: a system on 39 rays has no altitudes, one on 104 has no pair that follows from the others | [R25][r25] |
 | Moving a system until two rays coincide | not always possible: 36 rays | [R25][r25] |
-| Four colours while the frame turns | a condition for embeddability on the graph alone, too weak as a test; open whether few bases force a good colouring | [R25][r25] |
+| Four colours while the frame turns | a condition for embeddability on the graph alone, too weak as a test; eleven bases can keep every box filled, so boxes give no more than 11 | [R25][r25], [R26][r26] |
+| What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 28 rays; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
+| A ring of five bases with six loose ones | no proof: false for graphs, numerically true in space | [R26][r26] |
 | Approximate orthogonality | not practical: rays on a cone are uncolourable at small tolerance | [R8][r8], [arithmetic.md](writeup/arithmetic.md) |
 
 Looking for a smaller system
@@ -158,7 +165,7 @@ Looking for a smaller system
 The notebook
 ------------
 
-![The twenty rounds from 18 to 26 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
+![The twenty-six rounds from 18 to 28 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -187,6 +194,7 @@ The notebook
 | [R23][r23] | 26 | frame lemma, rules V and B; rules in Lean; the solver made faster and reviewed |
 | [R24][r24] | 26 to 27 | the run of order 28: time, slow structures, candidates, what to follow up |
 | [R25][r25] | 28 | minimality with embeddability: two neighbours outside a base, turning the frame, pentagons, altitudes |
+| [R26][r26] | 28 | what a base does: forced rays, when a base fits, needed bases, every ray in two bases |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -217,3 +225,4 @@ which draw the two figures on this page.
 [r23]: notebook/23-sharper-rules.md
 [r24]: notebook/24-the-run-of-order-28.md
 [r25]: notebook/25-minimality-and-the-sphere.md
+[r26]: notebook/26-what-a-base-does.md

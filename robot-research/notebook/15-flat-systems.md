@@ -17,7 +17,8 @@ Call a set of rays *flat* if every ray lies in at most two of its bases.
 > **Conjecture.** A Kochen-Specker system on at most 30 rays is not flat.
 
 The smallest flat system found has 72 rays (66 since
-[round 25](25-minimality-and-the-sphere.md)).  The graph alone does not
+[round 25](25-minimality-and-the-sphere.md), 55 since
+[round 26](26-what-a-base-does.md)).  The graph alone does not
 suffice: there are 984 flat candidates of orders 26 and 27, all of them
 unembeddable.
 

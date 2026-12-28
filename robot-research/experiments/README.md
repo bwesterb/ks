@@ -11,6 +11,7 @@ run elsewhere as they are.
 | what | contents | notes |
 |------|----------|-------|
 | `bulk-solver/` | the new solver, 4 to 6 times faster (`kbH.cpp`, `mini.h`, `trie.h`); needs AVX-512; reviewed by a second agent | [cost](../writeup/cost.md), [round 7](../notebook/07-reassessment.md), [round 11](../notebook/11-solver-review.md) |
+| `few-bases/` | systems with every ray in at most two bases (66 and 67 rays), a system without the altitudes (39 rays), ten bases and half a gap, `check.py`, and the trial rules for 11 and 12 bases as a change to the solver of `order28-run/` | [round 25](../notebook/25-minimality-and-the-sphere.md) |
 | `order28-run/` | the solver of round 23 with the triangle rules and the ring test, and the scripts of the run of order 28 | [round 23](../notebook/23-sharper-rules.md), [cost](../writeup/cost.md) |
 | `audit/` | independent programs that check the search: enumerator, stage 2, sign test, algebra | [lower-bound](../writeup/lower-bound.md#audit-of-the-search-program) |
 | `bases-constraint.diff`, `ten-bases-cert.py` | the constraint on ten bases in the search, and its certified constants | [bases](../writeup/bases.md) |

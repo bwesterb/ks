@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Four colours that change when the frame turns</title>
+<rect width="900" height="440" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Conway-Kochen from above: four quarters, four colours</text>
+<circle cx="210.0" cy="235.0" r="150" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M210.0 235.0L372.0 235.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210.0 235.0L210.0 73.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210.0 235.0L48.0 235.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210.0 235.0L210.0 397.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M237.8 132.0L81.4 270.4L282.0 338.1Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="237.8" cy="132.0" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="217.0" cy="186.6" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="201.4" cy="231.4" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="170.0" cy="332.9" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="162.0" cy="377.1" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="252.8" cy="99.0" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="186.6" cy="276.5" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="161.7" cy="368.7" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="307.0" cy="130.4" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="331.1" cy="146.6" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="81.4" cy="270.4" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="121.0" cy="204.4" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="158.5" cy="171.3" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="298.3" cy="164.2" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="330.0" cy="196.0" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="351.9" cy="282.9" r="6.5" fill="#8f6bd8" stroke="#fff" stroke-width="2"/>
+<circle cx="129.4" cy="128.3" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="171.4" cy="121.4" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="274.3" cy="210.4" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="284.8" cy="259.7" r="6.5" fill="#8f6bd8" stroke="#fff" stroke-width="2"/>
+<circle cx="282.0" cy="338.1" r="6.5" fill="#8f6bd8" stroke="#fff" stroke-width="2"/>
+<circle cx="252.7" cy="378.7" r="6.5" fill="#8f6bd8" stroke="#fff" stroke-width="2"/>
+<circle cx="191.2" cy="91.3" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="246.6" cy="292.4" r="6.5" fill="#8f6bd8" stroke="#fff" stroke-width="2"/>
+<circle cx="237.6" cy="344.0" r="6.5" fill="#8f6bd8" stroke="#fff" stroke-width="2"/>
+<circle cx="223.9" cy="376.6" r="6.5" fill="#8f6bd8" stroke="#fff" stroke-width="2"/>
+<circle cx="353.5" cy="192.0" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="65.2" cy="236.0" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="89.2" cy="193.8" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="349.3" cy="231.7" r="6.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="95.6" cy="146.1" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M369.7 176.9L366.5 168.6L362.8 160.5L358.7 152.6L354.2 144.9L349.3 137.5L344.0 130.3L338.3 123.5L332.3 116.9L325.9 110.7L319.3 104.8L312.3 99.2L305.1 94.1L297.6 89.3L289.8 84.9" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M289.8 84.9L281.8 80.9" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M287.4 88.0L281.8 80.9L290.8 81.0" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210.0" y="424.0" font-size="13" fill="#666666" text-anchor="middle">each dot is a ray, the triangle is a base</text>
+<text x="470.0" y="84.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Every base sits in the box of the colour it misses</text>
+<rect x="470.0" y="104.0" width="92.0" height="180.0" rx="8" fill="#fff" stroke="#257de0" stroke-width="2.4"/>
+<path d="M494.0 249.0L482.7 268.5L505.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M538.0 249.0L526.7 268.5L549.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M494.0 215.0L482.7 234.5L505.3 234.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="516.0" y="306.0" font-size="13" fill="#191919" text-anchor="middle">3 bases</text>
+<rect x="572.0" y="104.0" width="92.0" height="180.0" rx="8" fill="#fff" stroke="#f47230" stroke-width="2.4"/>
+<path d="M596.0 249.0L584.7 268.5L607.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640.0 249.0L628.7 268.5L651.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596.0 215.0L584.7 234.5L607.3 234.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640.0 215.0L628.7 234.5L651.3 234.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M596.0 181.0L584.7 200.5L607.3 200.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640.0 181.0L628.7 200.5L651.3 200.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="618.0" y="306.0" font-size="13" fill="#191919" text-anchor="middle">6 bases</text>
+<rect x="674.0" y="104.0" width="92.0" height="180.0" rx="8" fill="#fff" stroke="#00b894" stroke-width="2.4"/>
+<path d="M698.0 249.0L686.7 268.5L709.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M742.0 249.0L730.7 268.5L753.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698.0 215.0L686.7 234.5L709.3 234.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M742.0 215.0L730.7 234.5L753.3 234.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698.0 181.0L686.7 200.5L709.3 200.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="720.0" y="306.0" font-size="13" fill="#191919" text-anchor="middle">5 bases</text>
+<rect x="776.0" y="104.0" width="92.0" height="180.0" rx="8" fill="#fff" stroke="#8f6bd8" stroke-width="2.4"/>
+<path d="M800.0 249.0L788.7 268.5L811.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M844.0 249.0L832.7 268.5L855.3 268.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800.0 215.0L788.7 234.5L811.3 234.5Z" fill="#f4f4f4" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="822.0" y="306.0" font-size="13" fill="#191919" text-anchor="middle">3 bases</text>
+<text x="470.0" y="340.0" font-size="13" fill="#666666" text-anchor="start">Turn the frame: one ray at a time takes the next colour, and</text>
+<text x="470.0" y="359.0" font-size="13" fill="#666666" text-anchor="start">its bases move to another box. An empty box would be a good</text>
+<text x="470.0" y="378.0" font-size="13" fill="#666666" text-anchor="start">colouring, so in a Kochen-Specker system no box is ever empty.</text>
+</svg>

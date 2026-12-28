@@ -238,8 +238,16 @@ bases, which the enumeration above excludes.
 ![The directions in which the greedy rule can fail at one base, for two, four and all possible neighbours per ray: polygons with 3 and 6 sides, then the cusped triangles](img/greedy-regions.svg)
 
 For 11, 12, 13, 14 disjoint bases the greedy inequality asks for E' >=
-33, 34, 35, 36 with the uncertified constants.  As a constraint in the
-search it saves no time.
+33, 34, 35, 36 with the uncertified constants.  As a constraint on E' in the
+search it saves no time.  Used base by base it doubles the speed on slow
+structures with 11 bases ([round 25](../notebook/25-minimality-and-the-sphere.md)).
+
+**A ray in only one base.**  If the other bases and one half of the gap of
+its own base cannot cover the sphere, such a ray has a neighbour outside its
+base on each side.  For 11 bases that is likely (ten bases and half a gap
+leave at least 5.7% in every arrangement tried) but not proved.
+
+![The gap of a base in two halves: one neighbour of a leaves a half open](img/leaf-rule.svg)
 
 Twelve and more
 ---------------
@@ -264,4 +272,5 @@ touched.  What may be true is that 13 bases need 33 rays.
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
 (path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),
-[6](../notebook/06-number-of-bases.md) and [21](../notebook/21-the-covering-conjecture.md).
+[6](../notebook/06-number-of-bases.md) [21](../notebook/21-the-covering-conjecture.md) and
+[25](../notebook/25-minimality-and-the-sphere.md).

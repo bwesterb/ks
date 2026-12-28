@@ -1,7 +1,7 @@
 Twenty-fourth round (26 and 27 December): the run of order 28
 =============================================================
 
-[index](../IDEAS.md) | [previous](23-sharper-rules.md)
+[index](../IDEAS.md) | [previous](23-sharper-rules.md) | [next](25-minimality-and-the-sphere.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

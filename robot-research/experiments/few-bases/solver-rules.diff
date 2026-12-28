@@ -1,0 +1,134 @@
+--- a/greedy.h
++++ b/greedy.h
+@@ -0,0 +1,39 @@
++// Greedy inequality (greedycert): the sum over the bases of U(d1,d2,d3) is at least 1, d = degree - 2; U certified upper bounds, 0 if some d = 0, 7 = seven or more.
++#pragma once
++#include <map>
++#include <vector>
++#include <array>
++#include <algorithm>
++#include <cstdint>
++static const double GU[512] = {0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.02497,0.040718,0.043371,0.046722,0.049979,0.05363,0.05363,0,0.040718,0.04994,0.052594,0.05606,0.059192,0.060676,0.060676,0,0.043371,0.052594,0.055518,0.059706,0.060676,0.060676,0.060676,0,0.046722,0.05606,0.059706,0.060676,0.060676,0.060676,0.060676,0,0.049979,0.059192,0.060676,0.060676,0.060676,0.060676,0.060676,0,0.05363,0.060676,0.060676,0.060676,0.060676,0.060676,0.060676,0,0.05363,0.060676,0.060676,0.060676,0.060676,0.060676,0.060676,0,0,0,0,0,0,0,0,0,0.040718,0.04994,0.052594,0.05606,0.059192,0.060676,0.060676,0,0.04994,0.093343,0.095419,0.097598,0.098975,0.100454,0.102674,0,0.052594,0.095419,0.097743,0.100204,0.10147,0.102838,0.105059,0,0.05606,0.097598,0.100204,0.10288,0.104077,0.105273,0.107494,0,0.059192,0.098975,0.10147,0.104077,0.105197,0.106393,0.108274,0,0.060676,0.100454,0.102838,0.105273,0.106393,0.107565,0.108274,0,0.060676,0.102674,0.105059,0.107494,0.108274,0.108274,0.108274,0,0,0,0,0,0,0,0,0,0.043371,0.052594,0.055518,0.059706,0.060676,0.060676,0.060676,0,0.052594,0.095419,0.097743,0.100204,0.10147,0.102838,0.105059,0,0.055518,0.097743,0.100304,0.103011,0.104182,0.10543,0.10765,0,0.059706,0.100204,0.103011,0.105921,0.107477,0.108112,0.110302,0,0.060676,0.10147,0.104182,0.107477,0.108043,0.109154,0.111344,0,0.060676,0.102838,0.10543,0.108112,0.109154,0.110264,0.112454,0,0.060676,0.105059,0.10765,0.110302,0.111344,0.112454,0.114632,0,0,0,0,0,0,0,0,0,0.046722,0.05606,0.059706,0.060676,0.060676,0.060676,0.060676,0,0.05606,0.097598,0.100204,0.10288,0.104077,0.105273,0.107494,0,0.059706,0.100204,0.103011,0.105921,0.107477,0.108112,0.110302,0,0.060676,0.10288,0.105921,0.1091,0.110996,0.11114,0.113179,0,0.060676,0.104077,0.107477,0.110996,0.111317,0.112427,0.114108,0,0.060676,0.105273,0.108112,0.11114,0.112427,0.113179,0.115219,0,0.060676,0.107494,0.110302,0.113179,0.114108,0.115219,0.117258,0,0,0,0,0,0,0,0,0,0.049979,0.059192,0.060676,0.060676,0.060676,0.060676,0.060676,0,0.059192,0.098975,0.10147,0.104077,0.105197,0.106393,0.108274,0,0.060676,0.10147,0.104182,0.107477,0.108043,0.109154,0.111344,0,0.060676,0.104077,0.107477,0.110996,0.111317,0.112427,0.114108,0,0.060676,0.105197,0.108043,0.111317,0.111888,0.112998,0.115038,0,0.060676,0.106393,0.109154,0.112427,0.112998,0.114108,0.116148,0,0.060676,0.108274,0.111344,0.114108,0.115038,0.116148,0.118187,0,0,0,0,0,0,0,0,0,0.05363,0.060676,0.060676,0.060676,0.060676,0.060676,0.060676,0,0.060676,0.100454,0.102838,0.105273,0.106393,0.107565,0.108274,0,0.060676,0.102838,0.10543,0.108112,0.109154,0.110264,0.112454,0,0.060676,0.105273,0.108112,0.11114,0.112427,0.113179,0.115219,0,0.060676,0.106393,0.109154,0.112427,0.112998,0.114108,0.116148,0,0.060676,0.107565,0.110264,0.113179,0.114108,0.115219,0.117258,0,0.060676,0.108274,0.112454,0.115219,0.116148,0.117258,0.119298,0,0,0,0,0,0,0,0,0,0.05363,0.060676,0.060676,0.060676,0.060676,0.060676,0.060676,0,0.060676,0.102674,0.105059,0.107494,0.108274,0.108274,0.108274,0,0.060676,0.105059,0.10765,0.110302,0.111344,0.112454,0.114632,0,0.060676,0.107494,0.110302,0.113179,0.114108,0.115219,0.117258,0,0.060676,0.108274,0.111344,0.114108,0.115038,0.116148,0.118187,0,0.060676,0.108274,0.112454,0.115219,0.116148,0.117258,0.119298,0,0.060676,0.108274,0.114632,0.117258,0.118187,0.119298,0.121321};
++struct Greedy {
++    // best[c1][c2][c3][t]: largest U with outside neighbours at most c_i per ray and t together, on top of the fixed ones f_i
++    typedef std::vector<float> Tab; std::map<std::array<int,3>, Tab> memo;
++    int T = 0, n = 0; int ray[32][3], fx[32]; uint32_t bs[32], dis[32]; const Tab* tab[32]; const uint32_t* base;
++    static int cap(int x) { return x < 7 ? x : 7; }
++    const Tab& get(std::array<int,3> f) {
++        auto it = memo.find(f); if (it != memo.end()) return it->second;
++        Tab& t = memo[f]; t.assign(8 * 8 * 8 * 32, 0);
++        for (int a = 0; a < 8; a++) for (int b = 0; b < 8; b++) for (int c = 0; c < 8; c++) for (int s = 0; s < 32; s++) {
++            double m = 0;
++            // a cap of 7 stands for any number, so there the total only bounds the other two
++            for (int x = 0; x <= a; x++) for (int y = 0; y <= b; y++) for (int z = 0; z <= c; z++) if (x + y + z <= s) m = std::max(m, GU[cap(x + f[0]) * 64 + cap(y + f[1]) * 8 + cap(z + f[2])]);
++            t[((a * 8 + b) * 8 + c) * 32 + s] = (float)m;
++        }
++        return t;
++    }
++    void init(const uint32_t* b, int T_, const uint32_t* base_, int n_) {
++        T = T_; n = n_; base = base_;
++        for (int i = 0; i < T; i++) { bs[i] = b[i]; int k = 0; std::array<int,3> f; for (uint32_t t = b[i]; t; t &= t - 1) { int r = __builtin_ctz(t); ray[i][k] = r; f[k++] = __builtin_popcount(base[r]) - 2; } tab[i] = &get(f); }
++        for (int i = 0; i < T; i++) { dis[i] = 0; for (int j = 0; j < T; j++) if (!(b[i] & b[j])) dis[i] |= 1u << j; }
++    }
++    // av: neighbours still possible (or present)
++    double sum(const uint32_t* av) const {
++        uint32_t H[32];                                  // bases that the possible outside neighbours of a ray meet
++        int c[32];
++        for (int r = 0; r < n; r++) { uint32_t o = av[r] & ~base[r] & ~(1u << r); H[r] = 0; for (int j = 0; j < T; j++) H[r] |= (uint32_t)((bs[j] & o) != 0) << j; c[r] = std::min(7, std::min(__builtin_popcount(o), __builtin_popcount(H[r]))); }
++        double S = 0;
++        for (int i = 0; i < T; i++) { const int* r = ray[i]; int t = __builtin_popcount((H[r[0]] | H[r[1]] | H[r[2]])); S += (*tab[i])[((c[r[0]] * 8 + c[r[1]]) * 8 + c[r[2]]) * 32 + std::min(t, 31)]; }
++        return S;
++    }
++};
+--- a/kbH.cpp
++++ b/kbH.cpp
+@@ -320,6 +320,8 @@
+         std::vector<int> c;
+         for (int w = 0; w < n; w++) if (var[v][w]) c.push_back(var[v][w]);
+         if (c.empty()) dead = true;
++        static const int leaf2 = getenv("LEAF2") ? atoi(getenv("LEAF2")) : 0;      // trial, not proved: with at most LEAF2 bases at least two outside neighbours
++        if (s.m <= leaf2) { if (c.size() < 2) dead = true; else for (size_t i = 0; i < c.size(); i++) { std::vector<int> d(c); d.erase(d.begin() + i); clauses.push_back(d); } }
+         clauses.push_back(c);
+     }
+     TM[1][curT]+=__rdtsc()-q0;
+@@ -384,6 +386,13 @@
+             }
+         }
+     }
++    // trial, not proved: with at most LEAF12 bases at most one ray of a base has fewer than two outside neighbours (rays in two bases always have two)
++    { static const int L12 = getenv("LEAF12") ? atoi(getenv("LEAF12")) : 0;
++      if (s.m <= L12) { int aux = nvars + cardAux; std::vector<int> single(n, 0);
++        for (int v = 0; v < n; v++) if (s.deg[v] == 1) { std::vector<int> c; for (int w = 0; w < n; w++) if (var[v][w]) c.push_back(var[v][w]);
++            single[v] = ++aux; for (size_t i = 0; i < c.size(); i++) { std::vector<int> d(c); d[i] = single[v]; sol.clause(d); } }
++        for (int i = 0; i < s.m; i++) for (mask t = s.b[i]; t; t &= t - 1) for (mask u = t & (t - 1); u; u &= u - 1) { int x = single[__builtin_ctz(t)], y = single[__builtin_ctz(u)]; if (x && y) sol.clause(-x, -y); }
++        cardAux = aux - nvars; } }
+     TM[2][curT]+=__rdtsc()-q1; q1=__rdtsc();
+     // Symmetry breaking: lex-leader for generators of Aut(structure).
+     if (symBreak) {
+@@ -429,6 +438,12 @@
+         }
+     }
+     TM[3][curT]+=__rdtsc()-q1; q1=__rdtsc();
++    // CUBE="+u-v,-u-v,...": only solutions with (+) or without (-) these X-edges.  The formula is fixed at this point (lex-leader clauses
++    // included), so cubes that cover all cases find together what one run finds.
++    if (const char* q = getenv("CUBE")) { int k = 0; while (*q) { char sg = *q; int u, v, l; if ((sg != '+' && sg != '-') || sscanf(q + 1, "%d-%d%n", &u, &v, &l) != 2 || u < 0 || v < 0 || u >= n || v >= n || u == v) die("bad CUBE");
++        int x = var[u][v]; k++; q += 1 + l; if (*q == ',') q++; else if (*q) die("bad CUBE");
++        if (x) sol.clause(sg == '+' ? x : -x); else if (sg == '+') { fprintf(stderr, "CUBE literals=%d impossible\n", k); nPre++; return; } }
++        fprintf(stderr, "CUBE literals=%d\n", k); }
+     int extraVars = 0; for (int x : sol.a) extraVars = std::max(extraVars, std::abs(x));
+     nSolved++;
+     mask ga[MAXV];
+@@ -462,6 +477,7 @@
+     if (miniLimit) {
+         mini.init(n, adj, var, nvars); mini.ensure(std::max(nvars, extraVars));
+         mini.nextRestart = mini.restartInt; mini.ringNext = 0; mini.reqNext = 0; if (mini.ring.fast) mini.ring.resetW(); mini.Bs = s.b; mini.nBs = s.m;
++        { static const int g = getenv("GREEDY") ? atoi(getenv("GREEDY")) : 0; mini.grOn = s.m <= g; if (mini.grOn) mini.gr.init(s.b, s.m, mini.base, n); }
+         std::vector<int> c;
+         mini.tr = partK ? &trieX : nullptr; if (partK) trieX.setTri(s.deg, n);
+         if (partK && (!genPrune || s.m < splitDepth)) {            // the bare structure itself
+@@ -954,6 +970,7 @@
+       for(int k=0;k<11;k++){double x=0; for(int t=0;t<32;t++)x+=TM[k][t]*f; if(!k)pr=x; fprintf(stderr," %s=%.2f",nm[k],x);} fprintf(stderr," tpat=%.2f",mini.tPat*f); fprintf(stderr," gen=%.2f conf=%llu fall=%llu baredead=%llu pruned=%llu patconf=%llu steps=%llu\n",sec-pr,nConf,nFall,nBareDead,nPruned,mini.nPat,trieX.steps);
+       for(int t=0;t<32;t++) if(NS[t]) fprintf(stderr,"T%d n=%llu calls=%llu time=%.2f\n",t,NS[t],NC[t],TM[0][t]*f); }
+     if (mini.four) { fprintf(stderr, "FOUR mode=%d dead=%llu dead0=%llu conflicts=%llu forced=%llu static2=%llu added:", mini.four, nFourDead, mini.nBd, mini.nB, mini.nBp, mini.nS2); for (int i = 0; i < 40; i++) if (mini.hB[i]) fprintf(stderr, " %d:%llu", i, mini.hB[i]); fputc('\n', stderr); }
++    if (mini.nGr) fprintf(stderr, "GREEDY calls=%llu hits=%llu meanlen=%.1f sec=%.1f\n", mini.nGr, mini.nGrHit, mini.nGrHit ? (double)mini.grLen / mini.nGrHit : 0., mini.tGr / 3e9);
+     fprintf(stderr, "WORK conf=%llu dec=%llu props=%llu\n", nConf, nDec, nProp);
+     if (mini.fw | mini.fb) fprintf(stderr, "FRAME w=%d b=%d prop=%d conflicts=%llu forbidden=%llu forced=%llu Bconflicts=%llu dead0=%llu tests=%llu Btests=%llu\n", mini.fw, mini.fb, mini.fprop, mini.nFW, mini.nFWp, mini.nFWq, mini.nFB, mini.nFW0, mini.nFWt, mini.nFBt);
+     if (mini.pickK || locMax) fprintf(stderr, "PICK %d used=%llu  LOC %d,%d sets=%llu\n", mini.pickK, mini.nPickPos, locMax, locBases, nLoc);
+--- a/mini.h
++++ b/mini.h
+@@ -2,6 +2,7 @@
+ // Edge variables 1..ne are pairs of vertices; triangles and 4-cycles are
+ // propagated natively on adjacency masks (no clauses, lazy reasons).
+ // Other variables (aux) are plain.  Literals: 2v = v true, 2v+1 = v false.
++#include "greedy.h"
+ #include <cstdint>
+ #include <vector>
+ #include <string>
+@@ -636,6 +637,7 @@
+             unsigned long long z0 = __rdtsc(); bool hit = tr && pattern(); tPat += __rdtsc() - z0;
+             if (hit) { if (pc.empty() || !addBlocking(pc)) { ok = false; return 20; } if (conflicts >= maxConf) return 0; continue; }
+             if (conflicts >= nextReduce) { if (lim.size()) { cancel(0); continue; } reduce(); }
++            if (grOn && greedyClause()) { if (pc.empty() || !addBlocking(pc)) { ok = false; return 20; } if (conflicts >= maxConf) return 0; continue; }
+             if (ringEvery && decisions >= ringNext && !ringHit.empty()) { ringNext = decisions + ringEvery; if (ringClause()) { ringNext = decisions + ringAgain; if (pc.empty() || !addBlocking(pc)) { ok = false; return 20; } if (conflicts >= maxConf) return 0; continue; } }
+             if (reqEvery && decisions >= reqNext) { if (reqClause()) { if (pc.empty() || !addBlocking(pc)) { ok = false; return 20; } if (conflicts >= maxConf) return 0; continue; } }
+             if (dumpEvery && decisions % dumpEvery == 0) dumpG();
+@@ -651,6 +653,19 @@
+     Ring2 ring; unsigned long long ringAgain = 0, ringEvery = 0, ringNext = 0, nRing = 0, tRing = 0, ringLen = 0, ringIn = 0; int ringMin = 0; std::vector<unsigned long long> ringHit = std::vector<unsigned long long>(40);
+     // RING(1) with requirements, every reqEvery decisions, at reqMin..reqMax added pairs
+     unsigned long long reqEvery = 0, reqNext = 0, nReq = 0, tReq = 0, reqLen = 0; int reqPath = 0, reqMin = 0, reqMax = 99, nBs = 0; const uint32_t* Bs = nullptr; std::vector<unsigned long long> reqHit = std::vector<unsigned long long>(40);
++    Greedy gr; int grOn = 0; unsigned long long nGr = 0, nGrHit = 0, tGr = 0, grLen = 0;
++    bool greedyClause() {                             // sum of U over the bases below 1 for the pairs still possible: a clause of excluded pairs, one of which is needed
++        static constexpr double LIM = 0.9999; unsigned long long z = __rdtsc(); nGr++; bool h = gr.sum(av) < LIM;
++        if (h) {
++            nGrHit++; pc.clear(); uint32_t a[32]; memcpy(a, av, sizeof(a));
++            for (int t = tn - 1; t >= 0; t--) { int l = trail[t], x = l >> 1; if (!(l & 1) || x > ne) continue;   // latest first
++                int u = eu[x], v = ev[x]; a[u] |= 1u << v; a[v] |= 1u << u;
++                if (gr.sum(a) < LIM) continue;
++                a[u] &= ~(1u << v); a[v] &= ~(1u << u); pc.push_back(2 * x); }
++            for (int l : pc) blk.push_back(l >> 1); blk.push_back(0); grLen += pc.size();
++        }
++        tGr += __rdtsc() - z; return h;
++    }
+     bool reqClause() {
+         int p = 0; for (int i = 0; i < n; i++) p += __builtin_popcount(G[i] ^ base[i]);
+         p /= 2; if (p < reqMin || p > reqMax) return false;

@@ -40,9 +40,12 @@ def show():
         seen[f] = (os.path.getmtime(R + '/' + d + f), g('structures'), g('candidates'), sum(60 * int(x) + float(y) for x, y in re.findall(r'(\d+)m([\d.]+)s', cpu[1] if cpu else '')), (re.search(r'^host=(.*)$', t, re.M) or ['', ''])[1] if d != 'res/' else '', g('wall'))
     N = sum(int(p) for _, p in L); D = len(seen); o = ['']
     pg = read('run.pgid').strip(); alive = bool(pg) and subprocess.run(['pgrep', '-g', pg], capture_output=True).returncode == 0
-    o.append('  %s   %s' % (c(BOLD, 'Kochen-Specker search, order ' + (re.search(r'^N=(\d+)', read('conf.sh'), re.M) or ['', '?'])[1]), c('1;32', '● running') if alive else c(RED, '● not running') if D < N else c('1;32', '✔ all parts done')))
+    o.append('  %s   %s' % (c(BOLD, 'Kochen-Specker search, order ' + (re.search(r'^N=(\d+)', read('conf.sh'), re.M) or ['', '?'])[1]), c('1;32', '● running') if alive else c('1;32', '● only slow parts left, being solved') if subprocess.run(['pgrep', '-f', '^python3 hard2.py'], capture_output=True).returncode == 0 else c(RED, '● not running') if D < N else c('1;32', '✔ all parts done')))
     sp = splits(); fin = sum(x[6] for x in sp); o.append('\n  %s %s  %s of %s parts' % (bar(D + fin, N, 60), c(BOLD, '%.1f%%' % (100 * (D + fin) / N)), format(D + fin, ','), format(N, ',')))
-    if sp: o.append('  %s %s  slow parts: %d of %d finished; the percentage is rough and counts those being solved' % (bar(sum(1 if x[6] else x[5] or 0 for x in sp), len(sp), 60), c(BOLD, '%4.0f%%' % (100 * sum(1 if x[6] else x[5] or 0 for x in sp) / len(sp))), fin, len(sp)))
+    if sp:
+        w = slowwork(sp); a, b = (w['done'], w['done'] + w['left']) if w else (sum(1 if x[6] else x[5] or 0 for x in sp), len(sp))
+        o.append('  %s %s  slow parts: %d of %d finished%s' % (bar(a, b, 60), c(BOLD, '%4.0f%%' % (100 * a / b)), fin, len(sp), '; %.0f CPU-hours done, roughly %.0f left' % (w['done'], w['left']) if w else ''))
+        if w and w['eta']: o.append('  everything ready in roughly %.0f to %.0f hours' % (w['eta'][0] / 3600, w['eta'][1] / 3600))
     o.append('')
     for n, p in L:
         S = [v for f, v in seen.items() if f.rsplit('.', 2)[0] == n]; k = sum(v[2] for v in S)
@@ -124,6 +127,27 @@ def herecases():
         x = l.split(None, 2)
         if len(x) == 3 and '-f ' in x[2] and re.match(r'\S*/?kb\.cube ', x[2]): L.append((re.search(r'-f (\S+)', x[2])[1].split('/')[-1].replace('.st', ''), int(x[0]), int(x[1]) // 1024))
     return sorted(L, key=lambda x: -x[1])
+def slowwork(sp):
+    """work on the slow parts, from ../progress.log (progress.py): CPU hours done, CPU hours left (a guess), CPU hours per hour in the last two hours, seconds left [low, high], bars per half hour [start, hours, parts finished].
+    Left: a part in progress costs its time so far / its share; one that has yet to start the mean of the finished ones of its kind (11 bases, or 12 and more).
+    The margin is 1 + 1/sqrt(finished parts with 12 bases and more), so it shrinks as more of them are done."""
+    now = time.time(); P = []
+    for l in read('../progress.log').splitlines():
+        try: P.append(json.loads(l))
+        except ValueError: pass
+    P.append([now, sp]); top = {}; T = []                   # top: the time of a part never goes down (when it is finished only the time on this machine is reported)
+    for t, S in P:
+        for x in S: top[x[0]] = max(top.get(x[0], 0), x[4])
+        T.append((t, sum(top.values()) / 3600, sum(x[6] for x in S)))
+    if len(T) < 3 or T[-1][0] - T[0][0] < 3600: return None
+    kind = lambda x: '.' in x[0]; F = {k: [top[x[0]] / 3600 for x in sp if x[6] and kind(x) == k] for k in (True, False)}; left = 0
+    for x in sp:
+        m = sum(F[kind(x)]) / len(F[kind(x)]) if F[kind(x)] else 10.; h = top[x[0]] / 3600
+        if not x[6]: left += h * (1 - x[5]) / x[5] if (x[5] or 0) > .1 and x[3] > 5 else m
+    a = min(T, key=lambda v: abs(v[0] - now + 7200)); pace = (T[-1][1] - a[1]) / max(1, T[-1][0] - a[0]) * 3600; g = 1 + max(1, len(F[False])) ** -.5; B = []
+    at = lambda t: next((v for v in reversed(T) if v[0] <= t + 60), T[0]); t = T[0][0]
+    while t < now - 60: u, v = at(t), at(min(now, t + 1800)); B.append([t, round(v[1] - u[1], 2), v[2] - u[2]]); t += 1800
+    return {'done': T[-1][1], 'left': left, 'pace': pace, 'eta': [left / g / pace * 3600, left * g / pace * 3600] if pace > 1 and left else None, 'bars': B}
 def splits():
     if time.time() - splitlast[0] > 5: splitlast[1] = readsplits(); splitlast[0] = time.time()
     return splitlast[1]
@@ -201,7 +225,7 @@ def data():
         'bases': [[b, base.get(b, (0, 0))[0], base.get(b, (0, 0.))[1] / tt, KNOWN.get(b) if o28 else None, cand.get(b, 0)] for b in sorted(set(base) | set(cand))],
         'history': {'step': step, 'bars': [H.get(k, [0, 0]) for k in range(max(H, default=-1) + 1)] if min(H, default=0) >= 0 else []},
         'timeouts': sum('result=timeout' in l for l in T), 'failed': sum('result=fail' in l for l in T), 'cand': [tot, out, op], 'here': sorted(W, key=lambda x: -x[1]), 'herecases': herecases(),
-        'split': sp, 'splitters': sum(' ./kb.cube ' in ' ' + ' '.join(l.split()[2:]) and l.split()[2] == './kb.cube' for l in subprocess.run(['ps', '-eo', 'etimes=,rss=,args='], capture_output=True, text=True).stdout.splitlines() if len(l.split()) > 2), 'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs, [x[0] for x in sp]), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
+        'split': sp, 'slowwork': slowwork(sp) if sp else None, 'splitters': sum(' ./kb.cube ' in ' ' + ' '.join(l.split()[2:]) and l.split()[2] == './kb.cube' for l in subprocess.run(['ps', '-eo', 'etimes=,rss=,args='], capture_output=True, text=True).stdout.splitlines() if len(l.split()) > 2), 'macs': macs, 'map': ''.join(Z), 'eta': timeleft(L, W, macs, [x[0] for x in sp]), 'alarms': al, 'events': sorted(ev, reverse=True)[:12], 'found': sorted([v[0], v[2]] for v in V if v[2]), 'hererate': 3 * sum(not v[4] and v[0] > now - 1200 for v in V)}
 try:
     while __name__ == '__main__':
         s = show()

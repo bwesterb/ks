@@ -157,6 +157,7 @@ Arguments without enumeration
 | How many rays a forced 0 needs | **20**, exactly (computer; the four hardest graphs in Lean) | [R32][r32], [R34][r34] |
 | Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open; some graphs with 16 and 17 bases cannot be excluded this way | [R33][r33], [R34][r34], [R35][r35] |
 | Taking over the 1 from a ray of the same base | **theorem** for all graphs, in Lean; at least 29 extra right angles for 11 bases with three loose ones; nearly sharp in real systems; the largest share per base by a formula, exact for two neighbours per ray | [R35][r35] |
+| The cap rule: one inequality for every ray | **theorem**, in Lean; excludes all 31 candidates on 25 rays and most on 26 and 27; for all graphs with 11 bases open, the hardest found is 5% below the line | [R36][r36] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; alone **no bound** | [R33][r33] |
@@ -231,6 +232,7 @@ The notebook
 | [R33][r33] | 29 | one mistake and how it moves, islands, the pattern rule |
 | [R34][r34] | 29 | hand proofs of rounds 32 and 33 in Lean |
 | [R35][r35] | 29 | taking over the 1: a rule for all graphs; limits of the pattern rule |
+| [R36][r36] | 30 | the cap rule: one inequality for every ray |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -271,3 +273,4 @@ which draw the two figures on this page.
 [r33]: notebook/33-the-pattern-rule.md
 [r34]: notebook/34-more-proofs-in-lean.md
 [r35]: notebook/35-taking-over.md
+[r36]: notebook/36-the-cap-rule.md

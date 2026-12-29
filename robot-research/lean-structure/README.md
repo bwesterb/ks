@@ -2,10 +2,11 @@ Lean proofs about the structure of a system
 ===========================================
 
 Lean 4 / Mathlib proofs, written by an AI model, of theorems that were first
-proved by hand in [rounds 20 to 35](../IDEAS.md#the-notebook).  What was learned:
+proved by hand in [rounds 20 to 36](../IDEAS.md#the-notebook).  What was learned:
 [round 31](../notebook/31-hand-proofs-in-lean.md),
-[round 34](../notebook/34-more-proofs-in-lean.md) and
-[round 35](../notebook/35-taking-over.md).
+[round 34](../notebook/34-more-proofs-in-lean.md),
+[round 35](../notebook/35-taking-over.md) and
+[round 36](../notebook/36-the-cap-rule.md).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
 
@@ -14,6 +15,8 @@ proved by hand in [rounds 20 to 35](../IDEAS.md#the-notebook).  What was learned
 ![`TakeOver/`: a ray takes over the 1 from a ray of its own base](../writeup/img/take-over.svg)
 
 ![`Polygon/`: three polygons round the rays of a base leave little room for a failure](../writeup/img/blame-polygons.svg)
+
+![`CapRule/`: the circle of a ray must be covered by the regions where a base fails](../writeup/img/cap-rule.svg)
 
 | folder | what is proved |
 |--------|----------------|
@@ -30,6 +33,7 @@ proved by hand in [rounds 20 to 35](../IDEAS.md#the-notebook).  What was learned
 | `FourGraphs/` | four graphs on 16 to 18 rays that are not embeddable |
 | `TakeOver/` | the take-over theorem for any graph and any order, its shares on the sphere, also for groups of bases; the bound from colourings with one mistake |
 | `Polygon/` | the largest share of directions at which a base fails, by the numbers of its neighbours; exact for two at every ray |
+| `CapRule/` | the cap rule: one inequality for every ray; two exact numbers; the 31 candidates on 25 rays have no rays in space |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

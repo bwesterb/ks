@@ -14,7 +14,7 @@ Raw work: `~/ks-results/agents/outside`.
 |----------|--------|
 | a rule that works for every graph? | yes: a ray may take over the 1 from a ray of its base that lies in no other base |
 | what does it say about 11 bases with three loose ones? | at least 29 extra right angles, before 27 |
-| how far can it go? | in the real systems, with 16 and 17 bases, it wastes at most 1.4%, if half is paid when two bases fail |
+| how far can it go? | in the real systems, with 13 and 17 needed bases, it wastes at most 1.4%, if half is paid when two bases fail |
 | how often can a base fail at most? | with two neighbours at every ray exactly 9.331% of the directions, in Lean |
 | does the pattern rule have a limit? | yes: it cannot exclude some graphs with 16 and 17 bases that are not embeddable |
 | do two swaps in a row help? | not in the way we hoped |
@@ -73,7 +73,8 @@ the 18 structures with 11 bases on 29 rays at least 29 extra right angles are ne
 
 If two bases fail at the same direction, half the blame for each is enough.  With that the
 total is 1.014 in Conway-Kochen and 1.001 in Peres.  So the
-method itself could reach 14 or 15 bases.  What is lost is lost in the bounds:
+method itself could exclude at most 12 bases.  (Corrected in [round 36](36-the-cap-rule.md); this said 14 or 15.
+Peres needs only 13 of its 16 bases.)  What is lost is lost in the bounds:
 
  * we charge a base for its own worst position, 9.3% or more, while the average in Peres is 6.3%;
  * for the half we need to know how often a second base fails too.
@@ -139,6 +140,8 @@ The 31 candidates with 25 rays have no colouring and are not embeddable.  With t
 | 17 bases, none loose | 3 | 0 | 0 |
 | 16 bases, none loose | 11 | 0 | 2 |
 | 16 bases, one loose | 0 | 10 | 5 |
+
+(Added: the cap rule of [round 36](36-the-cap-rule.md) excludes all 31.)
 
 With only the three numbers 30 of the 31 pass.  The reason: each base with its neighbours fits in space, but not all of
 them together, and the rule looks at one base at a time.

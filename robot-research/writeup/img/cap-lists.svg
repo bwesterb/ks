@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>What the cap rule excludes</title>
+<rect width="860" height="270" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Graphs without a colouring: excluded by the cap rule with two numbers</text>
+<text x="260.0" y="76.0" font-size="13.5" fill="#191919" text-anchor="end">25 rays, all 31</text>
+<rect x="272.0" y="58.0" width="480.0" height="25.0" rx="2" fill="#00b894"/>
+<text x="280.0" y="75.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">31</text>
+<text x="764.0" y="76.0" font-size="13" fill="#191919" text-anchor="start">100%</text>
+<text x="260.0" y="110.0" font-size="13.5" fill="#191919" text-anchor="end">26 rays, all 1067</text>
+<rect x="272.0" y="92.0" width="435.5" height="25.0" rx="2" fill="#00b894"/>
+<rect x="707.5" y="92.0" width="44.5" height="25.0" rx="2" fill="#fde0d1"/>
+<text x="280.0" y="109.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">968</text>
+<text x="764.0" y="110.0" font-size="13" fill="#191919" text-anchor="start">91%</text>
+<text x="744.0" y="109.0" font-size="13" fill="#191919" text-anchor="end">99</text>
+<text x="260.0" y="144.0" font-size="13.5" fill="#191919" text-anchor="end">27 rays, all 524</text>
+<rect x="272.0" y="126.0" width="387.5" height="25.0" rx="2" fill="#00b894"/>
+<rect x="659.5" y="126.0" width="92.5" height="25.0" rx="2" fill="#fde0d1"/>
+<text x="280.0" y="143.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">423</text>
+<text x="764.0" y="144.0" font-size="13" fill="#191919" text-anchor="start">81%</text>
+<text x="744.0" y="143.0" font-size="13" fill="#191919" text-anchor="end">101</text>
+<text x="260.0" y="178.0" font-size="13.5" fill="#191919" text-anchor="end">28 rays, 200 of 153,991</text>
+<rect x="272.0" y="160.0" width="405.6" height="25.0" rx="2" fill="#00b894"/>
+<rect x="677.6" y="160.0" width="74.4" height="25.0" rx="2" fill="#fde0d1"/>
+<text x="280.0" y="177.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">169</text>
+<text x="764.0" y="178.0" font-size="13" fill="#191919" text-anchor="start">84%</text>
+<text x="744.0" y="177.0" font-size="13" fill="#191919" text-anchor="end">31</text>
+<text x="260.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="end">29 rays, 15 graphs, 11 bases</text>
+<rect x="272.0" y="194.0" width="480.0" height="25.0" rx="2" fill="#00b894"/>
+<text x="280.0" y="211.0" font-size="13" fill="#fff" text-anchor="start" font-weight="600">15</text>
+<text x="764.0" y="212.0" font-size="13" fill="#191919" text-anchor="start">100%</text>
+<rect x="272.0" y="241.0" width="14.0" height="14.0" rx="3" fill="#00b894"/>
+<text x="294.0" y="252.0" font-size="12.5" fill="#666666" text-anchor="start">excluded</text>
+<rect x="367.2" y="241.0" width="14.0" height="14.0" rx="3" fill="#fde0d1"/>
+<text x="389.2" y="252.0" font-size="12.5" fill="#666666" text-anchor="start">passes</text>
+</svg>

@@ -325,6 +325,15 @@ neighbours at every ray at most 9.331% of the directions is left, and that is ex
 
 ![Three polygons round the rays of a base leave eight small triangles; each polygon touches the circle of 45 degrees](img/blame-polygons.svg)
 
+**The cap rule.**  One inequality for every ray v: among the directions within 45 degrees of v, which are 29.29% of all, some base
+must fail everywhere, though v has the 1.  With two numbers from space this excludes all 31 candidates on 25 rays (in Lean), with 16 and 17
+bases, and most on 26 and 27.  Conway-Kochen and Peres reach 36.7% and 37.3%.  The hardest graph with 11 bases found
+reaches 27.7%; whether all stay below 29.29% is open ([round 36](../notebook/36-the-cap-rule.md)).
+
+![Left: the circle of v on the sphere.  Right: in Conway-Kochen the regions where a base fails cover this circle](img/cap-rule.svg)
+
+![A line from 14 to 40 per cent: graphs with 11, 12 and 13 bases left of 29.29, real systems right of it](img/cap-scale.svg)
+
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
 (path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),
@@ -333,5 +342,6 @@ History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/0
 [27](../notebook/27-loose-bases-and-angles.md),
 [32](../notebook/32-forcing-a-zero.md),
 [33](../notebook/33-the-pattern-rule.md),
-[34](../notebook/34-more-proofs-in-lean.md) and
-[35](../notebook/35-taking-over.md).
+[34](../notebook/34-more-proofs-in-lean.md),
+[35](../notebook/35-taking-over.md) and
+[36](../notebook/36-the-cap-rule.md).

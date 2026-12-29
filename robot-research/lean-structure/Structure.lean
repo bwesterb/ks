@@ -41,6 +41,8 @@ import FourGraphs.Examples
 import FourGraphs.Main
 import TakeOver.Examples
 import Polygon.Examples
+import CapRule.Examples
+import CapRule.Order25
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -377,3 +379,43 @@ end
 #print axioms Polygon.isTable_two
 #print axioms Polygon.eleven_bases
 #print axioms Polygon.sharp
+
+section
+open CapRule
+#print axioms rule_inside_measure
+#print axioms rule_inside
+#print axioms cap_share
+#print axioms cap_rule_measure
+#print axioms cap_rule
+#print axioms cap_rule_all
+#print axioms ks_cap_rule
+#print axioms cap_charges
+#print axioms numbers_lean
+#print axioms numbers_half
+#print axioms numbers_exact
+#print axioms no_rays_of
+#print axioms no_rays_quarter
+#print axioms no_rays_half
+#print axioms no_rays_exact
+#print axioms candidate25_quarter
+#print axioms order25
+#print axioms take_over_inside
+#print axioms take_over_cap
+#print axioms cap_take_over
+#print axioms cap_take_over_all
+#print axioms ks_cap_take_over
+#print axioms sh_tri_le
+#print axioms lens
+#print axioms q_convex
+#print axioms one_exact
+#print axioms bisector
+#print axioms k_exact
+#print axioms kx_eq
+#print axioms kx_bounds
+#print axioms Examples.ck_cap
+#print axioms Examples.ck_charges_cost
+#print axioms Examples.ck_cheap
+#print axioms Examples.contains_needed
+#print axioms Examples.share_sharp
+#print axioms Examples.uncolourable_needed
+end

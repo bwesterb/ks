@@ -18,8 +18,8 @@ well below that.
 
 ![The largest bound each kind of argument can give, against 29 from the search and the known 31](img/ceilings.svg)
 
-The last row is for a rule with one threshold.  Finer rules after a random rotation have no known limit below 16 bases, the
-number in Peres's system ([round 35](../notebook/35-taking-over.md)).
+The last row is for a rule with one threshold.  Finer rules after a random rotation can exclude at most 12 bases, because Peres's
+system needs only 13 of its 16 ([round 36](../notebook/36-the-cap-rule.md)).
 
 So a proof that 31 is the minimum has to use the ordering of the reals.
 

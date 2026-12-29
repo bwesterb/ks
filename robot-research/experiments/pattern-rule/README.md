@@ -1,7 +1,8 @@
 The pattern rule
 ================
 
-Programs and certificates of [round 33](../../notebook/33-the-pattern-rule.md).
+Programs and certificates of [round 33](../../notebook/33-the-pattern-rule.md) and
+[round 35](../../notebook/35-taking-over.md).
 
 ![A base that goes wrong is weighed by which of its neighbours are in the circle](../../writeup/img/pattern-rule.svg)
 
@@ -15,6 +16,8 @@ Programs and certificates of [round 33](../../notebook/33-the-pattern-rule.md).
 | `gen.py`, `lp2.py` | make a certificate: `gen.py FILE.g6 INDEX OUT.json 45 120 720 4 2000`; needs scipy |
 | `one-mistake.py` | all colourings that fail at exactly one base, and the test that the mistake can be moved; try `one-mistake.py < conway-kochen.g6` |
 | `every-ray-needs-seven.jsonl` | for each of the 17 open structures of 11 bases on 29 rays, a graph without a colouring in which every ray needs seven bases or more to be forced to 0; not embeddable |
+| `take-over.py` | how often a base fails in a real system, with take-over and with half payment; needs numpy, a few seconds |
+| `extra-pairs.py` | the largest total blame for three loose bases and four bow-ties, by the number of extra right angles |
 | `loose-base.py` | whether a loose base is needed to keep its neighbours at 0 |
 
 `f26` and `f27` are candidates found on 26 and 27 rays, with their number in the

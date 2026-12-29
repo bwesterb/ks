@@ -218,6 +218,8 @@ left in it:
 > **Open.**  Has every graph without a colouring, with 11 bases on 29 rays and no ring of four, a value
 > below 1?
 
+(Added in round 35: with the true numbers.  With the numbers proved in Lean three graphs reach 1.001 to 1.016.)
+
 If so, 11 bases on 29 rays are excluded.  Every graph tried has, but they are not a random sample.
 
 6. For all graphs
@@ -236,12 +238,13 @@ worst position (numerical, by an agent):
 |--------|---:|
 | give a free ray the 1, toss a coin | 10.2% |
 | in a fixed order, the greedy rule | 9.3%; best possible with one step |
-| two swaps in a row, in a model without rings and bow-ties | 7.4%; 9.7% with three neighbours per ray |
+| two swaps in a row, in a symmetric model without rings and bow-ties | 7.4%; 9.7% with three neighbours per ray |
 
 The obstacle to single steps is one position: every neighbour halfway between two rays of the base, and
 the bases of the neighbours placed as in Peres's system.  All three rays are then blocked for
 8.2% of the directions (checked separately), and no neighbour can give up its 1.
-Two swaps in a row resolve it in the model.
+Two swaps in a row resolve it in the model, but not in general.  (Corrected in [round 35](35-taking-over.md): other
+positions spoil them too, and a set without rings always has a colouring.)
 
 Another is to list graphs with a solver and exclude them one by one.  A first estimate by an agent says that
 is hopeless as such: four bow-ties and three loose bases alone allow at least 360,000 graphs in
@@ -250,7 +253,7 @@ which every right angle is needed, and probably about a hundred million.
 7. Next
 -------
 
- 1. The open question of section 5; a recipe of two swaps is one way in.
+ 1. The open question of section 5.  Round 35 has a rule for all graphs.
  2. The graph with 11 bases that comes closest to 1.
  3. How many rays three sets that force perpendicular 0s must have together.
 

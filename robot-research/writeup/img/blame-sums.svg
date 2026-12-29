@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Total blame in two real systems</title>
+<rect width="860" height="300" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Total blame in two real systems: at least 1, and hardly more</text>
+<path d="M290.0 56.0L290.0 246.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290.0" y="264.0" font-size="12.5" fill="#191919" text-anchor="middle">0</text>
+<path d="M410.0 56.0L410.0 246.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="410.0" y="264.0" font-size="12.5" fill="#191919" text-anchor="middle">0.5</text>
+<path d="M530.0 56.0L530.0 246.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530.0" y="264.0" font-size="12.5" fill="#191919" text-anchor="middle">1</text>
+<path d="M650.0 56.0L650.0 246.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="650.0" y="264.0" font-size="12.5" fill="#191919" text-anchor="middle">1.5</text>
+<path d="M770.0 56.0L770.0 246.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="770.0" y="264.0" font-size="12.5" fill="#191919" text-anchor="middle">2</text>
+<text x="276.0" y="93.0" font-size="13.5" fill="#191919" text-anchor="end">every failure counts</text>
+<rect x="290.0" y="66.0" width="494.6" height="19.0" rx="2" fill="#257de0"/>
+<text x="791.6" y="80.0" font-size="12.5" fill="#191919" text-anchor="start">2.061</text>
+<rect x="290.0" y="88.0" width="467.3" height="19.0" rx="2" fill="#00b894"/>
+<text x="764.3" y="102.0" font-size="12.5" fill="#191919" text-anchor="start">1.947</text>
+<text x="276.0" y="153.0" font-size="13.5" fill="#191919" text-anchor="end">with take-over</text>
+<rect x="290.0" y="126.0" width="307.0" height="19.0" rx="2" fill="#257de0"/>
+<text x="604.0" y="140.0" font-size="12.5" fill="#191919" text-anchor="start">1.279</text>
+<rect x="290.0" y="148.0" width="271.2" height="19.0" rx="2" fill="#00b894"/>
+<text x="568.2" y="162.0" font-size="12.5" fill="#191919" text-anchor="start">1.130</text>
+<text x="276.0" y="213.0" font-size="13.5" fill="#191919" text-anchor="end">and half when two or more fail</text>
+<rect x="290.0" y="186.0" width="243.4" height="19.0" rx="2" fill="#257de0"/>
+<text x="540.4" y="200.0" font-size="12.5" fill="#191919" text-anchor="start">1.014</text>
+<rect x="290.0" y="208.0" width="240.2" height="19.0" rx="2" fill="#00b894"/>
+<text x="537.2" y="222.0" font-size="12.5" fill="#191919" text-anchor="start">1.001</text>
+<rect x="290.0" y="277.0" width="14.0" height="14.0" rx="3" fill="#257de0"/>
+<text x="312.0" y="288.0" font-size="12.5" fill="#666666" text-anchor="start">Conway-Kochen, 17 bases</text>
+<rect x="488.7" y="277.0" width="14.0" height="14.0" rx="3" fill="#00b894"/>
+<text x="510.7" y="288.0" font-size="12.5" fill="#666666" text-anchor="start">Peres, 16 bases</text>
+</svg>

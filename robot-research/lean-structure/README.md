@@ -2,13 +2,16 @@ Lean proofs about the structure of a system
 ===========================================
 
 Lean 4 / Mathlib proofs, written by an AI model, of theorems that were first
-proved by hand in [rounds 20 to 33](../IDEAS.md#the-notebook).  What was learned:
-[round 31](../notebook/31-hand-proofs-in-lean.md) and
-[round 34](../notebook/34-more-proofs-in-lean.md).
+proved by hand in [rounds 20 to 35](../IDEAS.md#the-notebook).  What was learned:
+[round 31](../notebook/31-hand-proofs-in-lean.md),
+[round 34](../notebook/34-more-proofs-in-lean.md) and
+[round 35](../notebook/35-taking-over.md).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
 
-![Five drawings, one for each of the last five folders](../writeup/img/five-theorems.svg)
+![Five drawings, one for each of the next five folders](../writeup/img/five-theorems.svg)
+
+![The last folder: a ray takes over the 1 from a ray of its own base](../writeup/img/take-over.svg)
 
 | folder | what is proved |
 |--------|----------------|
@@ -23,6 +26,7 @@ proved by hand in [rounds 20 to 33](../IDEAS.md#the-notebook).  What was learned
 | `OneMistake/` | colourings with one mistake and how it moves; islands; repair recipes as weights |
 | `ThreeLoose/` | the score lemma; 14 to 43 extra right angles for 11 bases on 29 rays with exactly three loose ones |
 | `FourGraphs/` | four graphs on 16 to 18 rays that are not embeddable |
+| `TakeOver/` | the take-over theorem for any graph and any order, its shares on the sphere, also for groups of bases; the bound from colourings with one mistake |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -30,6 +34,7 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
 **What it does not prove.**
 
  * That the lists of candidates are complete, so no bound on the number of rays.
+ * The table with the largest share per base: a hypothesis (`IsTable`) in `TakeOver/`, so "29 extra right angles" is not in Lean.
  * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/`.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.

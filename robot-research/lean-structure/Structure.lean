@@ -39,6 +39,7 @@ import ThreeLoose.General
 import ThreeLoose.Main
 import FourGraphs.Examples
 import FourGraphs.Main
+import TakeOver.Examples
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -324,3 +325,43 @@ section
 #print axioms FourGraphs.On.lin
 #print axioms FourGraphs.On.last
 end
+
+#print axioms TakeOver.procedure
+#print axioms TakeOver.procedure_step
+#print axioms TakeOver.take_over_order
+#print axioms TakeOver.private_iff
+#print axioms TakeOver.counts_iff
+#print axioms TakeOver.take_over_point
+#print axioms TakeOver.ties_null
+#print axioms TakeOver.procedure_ae
+#print axioms TakeOver.take_over_ae
+#print axioms TakeOver.groups_cover
+#print axioms TakeOver.theorem_A
+#print axioms TakeOver.theorem_B
+#print axioms TakeOver.ks_take_over
+#print axioms TakeOver.ks_theorem_A
+#print axioms TakeOver.ks_theorem_B
+#print axioms TakeOver.levels_valid
+#print axioms TakeOver.half_valid
+#print axioms TakeOver.half_cost
+#print axioms TakeOver.two_sided
+#print axioms TakeOver.three_numbers
+#print axioms TakeOver.value_lt_one
+#print axioms TakeOver.cost_ge_one
+#print axioms TakeOver.half_excludes
+#print axioms TakeOver.event_le
+#print axioms TakeOver.table_sum
+#print axioms TakeOver.ks_table_sum
+#print axioms TakeOver.table_gap
+#print axioms TakeOver.numbers_exist
+#print axioms TakeOver.many_mistakes
+#print axioms TakeOver.levels_value
+#print axioms TakeOver.lp_value_ge_one
+#print axioms TakeOver.sum_least_ge
+#print axioms TakeOver.Examples.ck_theorem_A
+#print axioms TakeOver.Examples.ck_table_sum
+#print axioms TakeOver.Examples.uncolourable_needed
+#print axioms TakeOver.Examples.mates_needed
+#print axioms TakeOver.Examples.ties_matter
+#print axioms TakeOver.Examples.volume_needed
+#print axioms TakeOver.Examples.half_needed

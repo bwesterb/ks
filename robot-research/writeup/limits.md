@@ -14,9 +14,12 @@ well below that.
 | uses the graph only (topology, cohomology, proof complexity) | 17 to 20 | non-colourable squarefree graphs exist from 17 vertices and look like the real systems |
 | works over every field | 20 | a 20-vertex graph embeds over C with the bilinear form |
 | arithmetic of rational coordinates | 17 mod 4, 22 mod 8, 24 mod 16, 25 or 26 mod 32 | [arithmetic.md](arithmetic.md) |
-| random rotation and a colouring rule | 10 bases, about 16 rays | [bases.md](bases.md) |
+| random rotation and one threshold | 10 bases, about 16 rays | [bases.md](bases.md) |
 
 ![The largest bound each kind of argument can give, against 29 from the search and the known 31](img/ceilings.svg)
+
+The last row is for a rule with one threshold.  Finer rules after a random rotation have no known limit below 16 bases, the
+number in Peres's system ([round 35](../notebook/35-taking-over.md)).
 
 So a proof that 31 is the minimum has to use the ordering of the reals.
 

@@ -152,10 +152,12 @@ Arguments without enumeration
 | Counting loose bases: at least 2 rays - 5 bases | **lemma**, in Lean, with an exact formula: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29], [R31][r31] |
 | A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; **no two large blocks** (computer): a rigid set of at most 16 rays forces nothing; other cases closed if search results hold | [R30][r30] |
 | Loose bases must stop the rest for enough directions | **theorem**, in Lean, for bases through one ray and at most six others: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30], [R31][r31] |
-| Eleven bases with three loose ones | open; between 27 and 43 extra right angles; the graph allows it, none of the graphs found is embeddable | [R30][r30], [R32][r32] |
+| Eleven bases with three loose ones | open; between 29 and 43 extra right angles; the graph allows it, none of the graphs found is embeddable | [R30][r30], [R32][r32], [R35][r35] |
 | Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; nine bases can; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
 | How many rays a forced 0 needs | **20**, exactly (computer; the four hardest graphs in Lean) | [R32][r32], [R34][r34] |
-| Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open, a question without space | [R33][r33], [R34][r34] |
+| Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open; some graphs with 16 and 17 bases cannot be excluded this way | [R33][r33], [R34][r34], [R35][r35] |
+| Taking over the 1 from a ray of the same base | **theorem** for all graphs, in Lean; at least 29 extra right angles for 11 bases with three loose ones; nearly sharp in real systems | [R35][r35] |
+| Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; alone **no bound** | [R33][r33] |
 | Greedy table with larger neighbourhoods, local averages | **no gain**, by hand: only rings of five could change it | [R32][r32] |
@@ -228,6 +230,7 @@ The notebook
 | [R32][r32] | 29 | cutting at a ray, forced 0s, covering a cap, extra right angles, ideas from other fields |
 | [R33][r33] | 29 | one mistake and how it moves, islands, the pattern rule |
 | [R34][r34] | 29 | hand proofs of rounds 32 and 33 in Lean |
+| [R35][r35] | 29 | taking over the 1: a rule for all graphs; limits of the pattern rule |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -267,3 +270,4 @@ which draw the two figures on this page.
 [r32]: notebook/32-forcing-a-zero.md
 [r33]: notebook/33-the-pattern-rule.md
 [r34]: notebook/34-more-proofs-in-lean.md
+[r35]: notebook/35-taking-over.md

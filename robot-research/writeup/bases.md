@@ -282,8 +282,8 @@ balanced colourings ([round 28](../notebook/28-three-forced-ones.md)).
 structures is excluded: the loose rays must stop the other bases for 27% of all
 directions and can do so for 22% ([round 30](../notebook/30-rigidity-and-loose-bases.md)).
 Both are proved in Lean ([round 31](../notebook/31-hand-proofs-in-lean.md)).
-The structure with exactly three loose bases needs at least 27 right angles outside
-its bases, and at most 43 fit ([round 32](../notebook/32-forcing-a-zero.md)); Lean has
+The structure with exactly three loose bases needs at least 29 right angles outside
+its bases ([round 35](../notebook/35-taking-over.md)), and at most 43 fit ([round 32](../notebook/32-forcing-a-zero.md)); Lean has
 "at least 14 and at most 43" ([round 34](../notebook/34-more-proofs-in-lean.md)).
 
 **Cutting at a ray.**  The bases that do not contain a ray v force it to 0, so they
@@ -309,6 +309,17 @@ colouring with 11 bases on 29 rays stays below 1 is open, and is a question abou
 
 ![39 graphs with 11 bases lie below 1, two real systems above](img/pattern-values.svg)
 
+**Taking over the 1.**  A rule for all graphs.  Go through the rays from near a direction p to far away and give each
+the 1 if no neighbour has it; a ray may take it away from a ray of its own base that lies in no other base.  In a system some base still fails, for almost
+every p, and the shares of these failures add up to at least 1 (proved in Lean).  For 11 bases with exactly three
+loose ones this gives the 29 right angles above; from 31 on it is open.  If half is paid when two bases
+fail, the total is 1.014 in Conway-Kochen and 1.001 in Peres, so more may be possible
+([round 35](../notebook/35-taking-over.md)).
+
+![The left base keeps a 1 and the right one gains one](img/take-over.svg)
+
+![Total blame in Conway-Kochen and Peres: every failure, with take-over, and with half payment](img/blame-sums.svg)
+
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
 (path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),
@@ -316,5 +327,6 @@ History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/0
 [25](../notebook/25-minimality-and-the-sphere.md),
 [27](../notebook/27-loose-bases-and-angles.md),
 [32](../notebook/32-forcing-a-zero.md),
-[33](../notebook/33-the-pattern-rule.md) and
-[34](../notebook/34-more-proofs-in-lean.md).
+[33](../notebook/33-the-pattern-rule.md),
+[34](../notebook/34-more-proofs-in-lean.md) and
+[35](../notebook/35-taking-over.md).

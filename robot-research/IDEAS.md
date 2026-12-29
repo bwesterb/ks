@@ -23,7 +23,7 @@ More proposals, ten of them worked out in round 19: [round 18](notebook/18-propo
 | what | why it matters | notes |
 |------|----------------|-------|
 | Order 29 by compute | bound 30; 26,000 to 60,000 CPU-hours with the program of order 28, which gave bound 29 in about 2,100 | [cost.md](writeup/cost.md), [R24][r24] |
-| Every set on at most 30 rays has a colouring that is not balanced | would give 31; the weakest of five such conjectures; no proof in sight | [R22][r22] |
+| Every set on at most 30 rays has a colouring that is not balanced | would give 31; the weakest of five such conjectures; no proof in sight; a base can be hung on every balanced colouring | [R22][r22], [R28][r28] |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
 | Prove that 44 bow-ties (two pieces sharing a cusp) do not cover the sphere | at least 12 bases from a problem about one unit with three parameters; at most 0.9% to spare | [R14][r14] |
@@ -163,7 +163,7 @@ Looking for a smaller system
 | Lowering the number of colourings | finds Conway-Kochen by itself, not Peres; nothing on 28 to 30 rays | [R14][r14] |
 | Lowering the share of arrows or wedges that work | finds Conway-Kochen by itself in minutes, not Peres; nothing on 28 to 30 rays | [R22][r22] |
 | Moving a flexible system until rays coincide | finds Conway-Kochen; nothing below 31; not every motion ends in a coincidence | [R16][r16], [R17][r17] |
-| Systems that contain the 13 rays of Yu and Oh | **none up to 29 rays** without a superfluous ray; no bound | [R19][r19], [R20][r20] |
+| Systems that contain the 13 rays of Yu and Oh | **none up to 29 rays** without a superfluous ray; no bound; no proof that a small system must contain them | [R19][r19], [R20][r20], [R28][r28] |
 | Uncolourable by counting alone | exist with 136 rays; far too large | [R19][r19] |
 | Turning a system into one with the 13 rays | does not work by moving, dropping pairs or identifying rays | [R20][r20] |
 | Folding: identify two rays and close up | nothing below 31 from 650 real sets; not finished | [R17][r17] |
@@ -203,7 +203,7 @@ The notebook
 | [R25][r25] | 28 | minimality with embeddability: two neighbours outside a base, turning the frame, pentagons, altitudes |
 | [R26][r26] | 28 | what a base does: forced rays, when a base fits, needed bases, every ray in two bases |
 | [R27][r27] | 28 to 29 | loose bases, Conway-Kochen as 13 + 18, case trees, angles forced by the colouring |
-| [R28][r28] | 29 | three forced 1s in four cases; three squared cosines round a base |
+| [R28][r28] | 29 | three forced 1s in four cases; three squared cosines round a base; balance and loose bases; a stretched cube |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,

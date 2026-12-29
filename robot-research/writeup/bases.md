@@ -272,10 +272,11 @@ touched.  What may be true is that 13 bases need 33 rays.
 
 **Bases that share nothing.**  A system does not need bases with common
 rays: 69 bases on 207 rays, each ray in one base, have no colouring
-([round 27](../notebook/27-loose-bases-and-angles.md)).  The more such loose
-bases, the more rays the smallest known system has.
+([round 27](../notebook/27-loose-bases-and-angles.md)).  More such loose bases
+mostly mean more rays; the system on 42 rays with seven of them comes from
+balanced colourings ([round 28](../notebook/28-three-forced-ones.md)).
 
-![Smallest known systems with 0 to 6 loose bases: 31, 33, 34, 36, 37, 39 and 43 rays](img/loose-sizes.svg)
+![Smallest known systems with 0 to 7 loose bases: 31, 33, 34, 36, 37, 39, 43 and 42 rays](img/loose-sizes.svg)
 
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)

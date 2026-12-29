@@ -10,7 +10,8 @@ has only one neighbour outside it.  Can that happen in a smallest system?  We
 reasoned backwards, one step at a time.  The question is still open, but on
 the way we found a short rule that holds for every base and excludes every
 candidate we tried.
-Raw work: `~/ks-results/agents/five28`, `main/deg1`, `main/three1`, `AB`.
+Raw work: `~/ks-results/agents/five28` (`main/deg1`, `main/three1`, `AB`),
+`~/ks-results/agents/punch` and `three-rule`.
 
 | question | answer |
 |----------|--------|
@@ -19,7 +20,9 @@ Raw work: `~/ks-results/agents/five28`, `main/deg1`, `main/three1`, `AB`.
 | is one of the four excluded? | not by a proof; up to 28 rays only by the search |
 | what holds in all four? | the squared cosines between the three 1s add up to at most 1 |
 | what does that give? | a test in whole numbers: all 1622 candidates of orders 25 to 27 |
-| does it make the search shorter? | no |
+| does it make the search shorter? | no, measured |
+| does "every colouring is balanced" lead anywhere? | to loose bases: one hangs on every balanced colouring |
+| must a small system contain the 13 rays of Yu and Oh? | no proof; every known one up to 35 rays does |
 
 1. Backwards from the loose base
 --------------------------------
@@ -99,16 +102,82 @@ papers we read.
 ----------------------
 
  * It tests a given graph.  It does not say how many rays are needed.
- * It has not been tried inside the search.  The similar rule of round 27 made
-   the search 13 to 20% slower, because it acts too late.
+ * It does not help inside the search.  An agent tested 3600 half-finished
+   graphs from structures with 11 to 14 bases, 750 of them with 11: the rule
+   excludes 24, none with 11 bases, and never before 10 right angles were
+   added.  The solver drops 23 of the 24 at once by itself.
+ * No rule about space alone can exclude the 67 slow structures of
+   [order 28](24-the-run-of-order-28.md) from their bases: all 67 exist as
+   rays (numerical, by the agent).  A rule that helps there must use
+   colourings as well.
  * A separate search for this loose base saves nothing: the search for order 29
    meets the same graphs.  We stopped it after a ninth of its first part.
 
-4. What to follow up
+4. Balanced colourings and loose bases
+--------------------------------------
+
+A colouring is *balanced* if weights on its 1s make the sum of w v v^T the
+identity ([round 22](22-colouring-rules.md)).  If every set on at most 30 rays
+has a colouring that is not balanced, the minimum is 31.  An agent tried again,
+with the case trees and angles of round 27.  **No proof, and no counterexample
+up to 30 rays.**  But there is a link with section 1:
+
+> On every balanced colouring a base can be hung that stops it.
+
+**Proof.**  Take the 1s with positive weight and the matrix of their inner
+products, scaled by the weights.  It is a projection of rank 3.  If the
+product of the three inner products were positive for every triple, signs could
+be chosen that make all entries positive, and the largest eigenvalue would be
+simple (Perron), not threefold.  So some triple has a negative product.  Then
+the condition for a base with one ray perpendicular to each of the three is
+always met ([round 26](26-what-a-base-does.md)).  In that colouring the new
+base has three 0s.
+
+So a set whose colourings are all balanced becomes a system by hanging at most
+one base per colouring.  The 33 rays of round 22 have 12 balanced colourings,
+and three bases stop them all: **a system on 42 rays with seven loose bases**,
+fewer rays than the 43 known for six.  It is in
+`experiments/loose-bases/seven-loose-42.txt`, to 55 digits; `check.py` finds no
+colouring, and every ray is needed.
+
+![Smallest known systems with 0 to 7 loose bases: 31, 33, 34, 36, 37, 39, 43 and 42 rays](../writeup/img/loose-sizes.svg)
+
+5. The 13 rays of Yu and Oh, and a stretched cube
+-------------------------------------------------
+
+If a smallest system had to contain the 13, a search of 400 to 900 CPU-hours
+would settle 30 rays ([round 20](20-checked-searches.md)).
+
+| known systems | with the 13 | without |
+|---------------|-------------|---------|
+| 31 to 35 rays | 60 | 0 |
+| 36 rays | 119 | 1 |
+| 37 rays | 372 | 1 |
+
+Nearly all known systems belong to a few families around the cube, so this may
+say more about them than about small systems.  The agent found a system on 39
+rays with at most five of the 13.  There is a list of pieces of which every
+system contains one, except for one open case, and that case is as hard as the
+bound itself.
+
+**What two diagonals fix.**  Leave out two of the four space diagonals.  The
+other eleven rays, as a graph, can be placed in space in one way only: as a
+cube stretched along an axis, by any factor (by hand).  With three diagonals
+only the cube itself is left.
+
+![Eleven rays of a cube, and the same graph with the cube stretched by 1.8](../writeup/img/stretched-cube.svg)
+
+A search for systems that contain a stretched cube would look in the likeliest
+place, but would give no bound.
+
+6. What to follow up
 --------------------
 
  1. Why do three fixed 1s on few rays end up too close together?  With 30 rays
     there is a set where a loose base fits, so a proof must use the number of
     rays.
- 2. The new rule in Lean.  The proof is short and the sums are in whole
+ 2. Four attempts stopped at the same place.  We know what one impossible pair
+    costs in rays, up to 16 rays, but not what two cost together.  Started:
+    two pairs that share a ray.
+ 3. The new rule in Lean.  The proof is short and the sums are in whole
     numbers.

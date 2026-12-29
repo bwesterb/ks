@@ -5,11 +5,11 @@ from itertools import combinations
 AR = os.path.join(HERE, '../../experiments/angle-rule/'); LB = os.path.join(HERE, '../../experiments/loose-bases/')
 
 def loose_sizes():
-    N = [31, 33, 34, 36, 37, 39, 43]; assert sum(1 for l in open(LB + 'core24-39.txt') if l.strip()) == 39 and sum(1 for l in open(LB + 'all-loose-207.txt') if l.strip()) == 207
-    f = Fig('loose-sizes', 860, 360, 'Smallest known systems by number of loose bases'); f.text(24, 34, 'The more loose bases, the larger the smallest known system', 16, bold=True)
-    a = Axes(f, 70, 66, 420, 226, (-.6, 6.6), (0, 46)); a.ygrid([0, 10, 20, 30, 40]); a.bottom(); a.xticks(range(7)); a.titles('loose bases', 'rays')
+    N = [31, 33, 34, 36, 37, 39, 43, 42]; assert sum(1 for l in open(LB + 'seven-loose-42.txt') if l.strip() and l[0] != '#') == 42 and sum(1 for l in open(LB + 'core24-39.txt') if l.strip()) == 39 and sum(1 for l in open(LB + 'all-loose-207.txt') if l.strip()) == 207
+    f = Fig('loose-sizes', 860, 360, 'Smallest known systems by number of loose bases'); f.text(24, 34, 'More loose bases, mostly more rays', 16, bold=True)
+    a = Axes(f, 70, 66, 420, 226, (-.6, 7.6), (0, 46)); a.ygrid([0, 10, 20, 30, 40]); a.bottom(); a.xticks(range(8)); a.titles('loose bases', 'rays')
     for k, n in enumerate(N): a.col(k, n, 34, BLUE3, label=str(n))
-    for k in range(7): f.line(a.p(k - .36, 31 + (3 * k + 1) // 2), a.p(k + .36, 31 + (3 * k + 1) // 2), stroke=ORANGE, sw=3)
+    for k in range(8): f.line(a.p(k - .36, 31 + (3 * k + 1) // 2), a.p(k + .36, 31 + (3 * k + 1) // 2), stroke=ORANGE, sw=3)
     f.key(530, 96, [('box', BLUE3, 'rays of the smallest system known'), ('line', ORANGE, '31 + 1.5 per loose base, rounded up')])
     f.lines(530, 164, ['A loose base shares no ray with another base.', '', 'With enough of them nothing else is needed:', '207 rays, 69 bases, every base loose.', '', 'The orange line is a pattern, not a theorem.'], size=13)
     f.save()

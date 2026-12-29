@@ -29,7 +29,7 @@ A base is *loose* if it shares no ray with another base; the *core* is what
 is left without the loose bases.  The guess was that the core of a system
 has at least 25 rays.  It is false.
 
-![Smallest known systems with 0 to 6 loose bases: 31, 33, 34, 36, 37, 39 and 43 rays](../writeup/img/loose-sizes.svg)
+![Smallest known systems with 0 to 7 loose bases: 31, 33, 34, 36, 37, 39, 43 and 42 rays](../writeup/img/loose-sizes.svg)
 
 The way it fails: take a few bases, list their good colourings, and for each
 of them find three 1s on which a new base fits, by the angle rule of

@@ -35,4 +35,18 @@ def three_squares():
     f.rect(420, 214, 400, 28, 'none', 0, INK, 1.5); f.text(820, 260, '1', 13, INK, 'middle'); f.text(420, 260, '0', 13, INK, 'middle')
     f.lines(420, 296, ['In this picture they add up to %.2f.' % sum(c), 'Three angles of 45° would give 1.5: impossible.'], size=13); f.save()
 
-ALL = [four_cases, three_squares]
+def stretched_cube():
+    f = Fig('stretched-cube', 880, 360, 'Eleven rays of a cube, and the same graph stretched'); f.text(24, 34, 'Eleven of the 13 rays, with one freedom: stretch the cube', 16, bold=True)
+    Q = lambda t: [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, -1, 0), (0, 1, t), (0, -t, 1), (1, 0, t), (t, 0, -1), (1, 1, t), (t, t, -1)]
+    k = unit((.8, .47, .5)); up = lambda v: v if dot(v, k) >= 0 else tuple(-x for x in v); E0 = None
+    for i, (t, h) in enumerate(((1, 'the cube'), (1.8, 'stretched by 1.8'))):
+        V = [unit(v) for v in Q(t)]; E = graph(V, 1e-9); assert len(E) == 18 and E0 in (None, sorted(E)); E0 = sorted(E)
+        s = Sphere(f, 150 + 270 * i, 190, 112, k); s.base()
+        for a, b, c in triangles(11, E):
+            for x, y in ((a, b), (a, c), (b, c)): s.arc(up(V[x]), up(V[y]), stroke=BLUE3, sw=1.6)
+        for j, v in enumerate(V): f.dot(s.xy(up(v)), 7, ORANGE if j > 8 else BLUE)
+        f.text(150 + 270 * i, 332, h, 13.5, INK, 'middle', bold=True)
+    f.key(580, 100, [('dot', BLUE, 'four bases'), ('dot', ORANGE, 'two space diagonals')])
+    f.lines(580, 170, ['Both have the same 18 right angles.', '', 'A third space diagonal allows only', 'the cube itself.'], size=13.5); f.save()
+
+ALL = [four_cases, three_squares, stretched_cube]

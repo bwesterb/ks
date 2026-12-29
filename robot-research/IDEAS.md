@@ -150,7 +150,7 @@ Arguments without enumeration
 | No closed ring of bases in a real system | **false**: 39 rays; none in 21,153 known systems, in 94% of the candidates of order 28 | [R29][r29] |
 | Every system has a ray with seven right angles | **false** in general: 136 rays with at most four; open for a system with fewest rays; true for all known ones up to 46 rays | [R29][r29] |
 | Counting loose bases: at least 2 rays - 5 bases | **lemma**, in Lean, with an exact formula: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29], [R31][r31] |
-| A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; cases closed if a forced 0 costs 20 rays and two forced 1s cost 25 | [R30][r30] |
+| A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; **no two large blocks** (computer): a rigid set of at most 16 rays forces nothing; other cases closed if search results hold | [R30][r30] |
 | Loose bases must stop the rest for enough directions | **theorem**, in Lean, for bases through one ray and at most six others: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30], [R31][r31] |
 | Eleven bases with three loose ones | open; the graph allows it, none of the 15 graphs found is embeddable | [R30][r30] |
 | Topological Hall theorem | about eight bases at most | [R29][r29] |

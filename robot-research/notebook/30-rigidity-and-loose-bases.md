@@ -16,7 +16,7 @@ Raw work: `~/ks-results/agents/rigid`, `field`, `chains/E3` and `chains/E4`.
 |----------|--------|
 | are the graphs of the search rigid? | all candidates and all known systems, by count; the bare structures are far from it |
 | does the graph show whether a set is rigid? | "flexible" for certain; "rigid" only usually |
-| is a system on at most 30 rays rigid by count? | open; false for graphs; several cases closed if two search results hold |
+| is a system on at most 30 rays rigid by count? | open; false for graphs; two large blocks are impossible, other cases closed if search results hold |
 | does the field of the coordinates give a bound? | no; but every system has a second position or obeys arithmetic at 2 |
 | can 11 bases on 29 rays be excluded? | one structure of 18 is; four more, and one on 30 rays, only under a condition |
 | does the graph alone exclude them? | no: 15 graphs with three loose bases, none of them embeddable |
@@ -64,19 +64,31 @@ least 12 rays, so there are at most two large blocks.
 
 | what could move | status |
 |-----------------|--------|
-| one block and at most 9 further rays | closed if two rays that are always 1 need 25 rays: all ten possible pieces ask for two |
-| one block and 10 or more further rays | open |
-| two blocks, simplest form | closed if a ray that is always 0 needs 20 rays, see below |
-| two blocks, 264 other forms, list not complete | open |
-| no large block | open |
+| two large blocks, all forms | closed (second attempt, see below) |
+| one block and 6 to 11 further rays | closed if a ray that is always 1 needs 23 rays, and two need 25 |
+| one block and 12 to 15 further rays | closed; for blocks of 17 and 18 rays only if a ray that is always 0 needs 20 |
+| one block and 16 to 18 further rays | open |
+| no large block, 29 or 30 rays | open |
 
 *The simplest form with two blocks.*  Each block has at most 15 rays, among them
 u and v that are never both 0.  Then the ray perpendicular to u and v is always 0,
 in a set of at most 16 rays.  Our searches found none below 20.
 
-Both numbers, 25 and 20, are results of searches, not proofs
-([round 26](26-what-a-base-does.md)).  The list of ten pieces was not counted a
-second time.  With one block and two loose bases the piece of the
+*All forms with two blocks*, later the same day, without that search result:
+
+> **Theorem** (computer).  In a set of at most 16 rays that is rigid by count,
+> other than a base, no ray is always 0, none is always 1, and no two are never both 0.
+
+There are 759,132 graphs to look at, on 12 to 16 vertices; 2,611 of them do force
+something, all on at least 14, and none of these is embeddable.  A second program
+found the same 2,611 graphs, and a numerical search no position for any of them.  The exact
+proofs are the agent's: 1,018 contain a graph of our library, 773 were
+refuted by z3, and 820 contain one of those.  With this theorem every
+arrangement of two blocks and up to five bases between them has a colouring; that
+case analysis was not repeated.
+
+The numbers 25, 23 and 20 are results of searches, not proofs
+([round 26](26-what-a-base-does.md)).  With one block and two loose bases the piece of the
 picture is the only possible one; that is why all known systems that move, up to
 37 rays, look alike.
 
@@ -162,6 +174,6 @@ Then the other eight bases form four *bow-ties*: pairs of bases with one common 
 
  1. The four bow-ties alone: 20 rays.  Which right angles fit between them, and can
     three loose bases stop every colouring that is left?  Started.
- 2. The open cases of section 2.  Started.
+ 2. The open cases of section 2: one block with 16 to 18 further rays, and no block.
  3. A proof of a price: how many rays force a ray to 0?  Loose bases, rays forced to 1
-    and rigidity all wait for it.
+    and rigidity all wait for it.  Started.

@@ -1,0 +1,47 @@
+name = "structure"
+version = "0.1.0"
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0"
+
+[[require]]
+name = "rules"
+path = "../lean-rules"
+
+[[require]]
+name = "ten_bases"
+path = "../lean-ten-bases"
+
+[[lean_lib]]
+name = "Structure"
+
+[[lean_lib]]
+name = "ThreeSquares"
+globs = ["ThreeSquares.+"]
+
+[[lean_lib]]
+name = "Exchange"
+globs = ["Exchange.+"]
+
+[[lean_lib]]
+name = "BowTies"
+globs = ["BowTies.+"]
+
+[[lean_lib]]
+name = "Balance"
+globs = ["Balance.+"]
+
+[[lean_lib]]
+name = "StarBases"
+globs = ["StarBases.+"]
+
+[[lean_lib]]
+name = "Fields"
+globs = ["Fields.+"]

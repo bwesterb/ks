@@ -1,7 +1,7 @@
 Thirtieth round (29 December): rigidity, fields and eleven bases
 ================================================================
 
-[index](../IDEAS.md) | [previous](29-chains-and-switches.md)
+[index](../IDEAS.md) | [previous](29-chains-and-switches.md) | [next](31-hand-proofs-in-lean.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
@@ -94,7 +94,8 @@ so his graph has a symmetry that is no rotation or reflection of the set.
 system has a second real position with the same graph and other angles, or
 its coordinates obey an odd-even arithmetic at a place above 2, as the rational
 ones do.  It uses the result on odd primes of [round 19](19-ten-ideas-worked-out.md) and
-Hilbert reciprocity.  Conway-Kochen is of the second kind, Peres of the first.
+Hilbert reciprocity.  Now in Lean, with Hilbert reciprocity as a hypothesis
+([round 31](31-hand-proofs-in-lean.md)).  Conway-Kochen is of the second kind, Peres of the first.
 
 **Using the freedom of a system that moves.**  One can often choose the free
 number so that all coordinates become rational.  That gives no
@@ -126,7 +127,8 @@ loose bases.  So 11 bases on 29 rays with one ray in five of them is impossible.
 To stop the bases through z one needs three loose rays, perpendicular to the
 three rays of one base.  Their circles have at most 2.05% of the sphere in
 common, and there are too few such triples: 22.3% at most.  (Read step by step;
-the two areas are numerical, the first computed twice.)
+the two areas are numerical, the first computed twice.  Later the same day
+proved in Lean without them: [round 31](31-hand-proofs-in-lean.md).)
 
 | structures | |
 |---|---|

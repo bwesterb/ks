@@ -145,16 +145,16 @@ Arguments without enumeration
 | What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 29 rays, with order 28; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
 | A core of at least 25 rays without the loose bases | **false**: a system on 207 rays has only loose bases; two loose bases on at most 30 rays stay open | [R27][r27] |
 | Adding up the prices of impossible pairs | **does not work**: two tied pairs at 35.3 degrees fit on 24 rays, one needs at least 17 | [R28][r28] |
-| Chains between two colourings, one of them a circle of 45 degrees | **theorem**: only gaps linked to a needed right angle count; proves a loss of 21 to 22% with 11 bases where 25% is needed | [R29][r29] |
+| Chains between two colourings, one of them a circle of 45 degrees | **theorem**, in Lean: only gaps linked to a needed right angle count; proves a loss of 21 to 22% with 11 bases where 25% is needed | [R29][r29] |
 | No gap is more than half free of the others | **false**: 67.6% in a part of Peres's system; on average it is the old covering question | [R29][r29] |
 | No closed ring of bases in a real system | **false**: 39 rays; none in 21,153 known systems, in 94% of the candidates of order 28 | [R29][r29] |
 | Every system has a ray with seven right angles | **false** in general: 136 rays with at most four; open for a system with fewest rays; true for all known ones up to 46 rays | [R29][r29] |
-| Counting loose bases: at least 2 rays - 5 bases | **lemma**: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29] |
+| Counting loose bases: at least 2 rays - 5 bases | **lemma**, in Lean, with an exact formula: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29], [R31][r31] |
 | A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; cases closed if a forced 0 costs 20 rays and two forced 1s cost 25 | [R30][r30] |
-| Loose bases must stop the rest for enough directions | **theorem** for bases through one ray and at most six loose ones: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30] |
+| Loose bases must stop the rest for enough directions | **theorem**, in Lean, for bases through one ray and at most six others: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30], [R31][r31] |
 | Eleven bases with three loose ones | open; the graph allows it, none of the 15 graphs found is embeddable | [R30][r30] |
 | Topological Hall theorem | about eight bases at most | [R29][r29] |
-| The field of the coordinates | **theorem**: a second position or arithmetic at 2; no bound | [R30][r30] |
+| The field of the coordinates | **theorem**, in Lean over Q: a second position or arithmetic at 2; no bound | [R30][r30], [R31][r31] |
 | A loose base with one outside neighbour per ray | open; needs three rays that are always 1, in four cases; it exists in systems from 33 rays on | [R28][r28] |
 | Exchanging rays in a smallest system | the graph does not show which exchange works; Peres resists four for three | [R27][r27] |
 | Case trees | **at least six leaves** for every system, six for Conway-Kochen; that six leaves need 31 rays is open | [R27][r27] |
@@ -217,6 +217,7 @@ The notebook
 | [R28][r28] | 29 | three forced 1s in four cases; three squared cosines round a base; balance and loose bases; a stretched cube |
 | [R29][r29] | 29 | chains between colourings, linked gaps, rings of bases, a ray in many bases as a switch |
 | [R30][r30] | 29 | is a small system rigid; the field of the coordinates; 11 bases with loose ones |
+| [R31][r31] | 29 | hand proofs of rounds 20 to 30 in Lean; an exact count of loose bases |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -252,3 +253,4 @@ which draw the two figures on this page.
 [r28]: notebook/28-three-forced-ones.md
 [r29]: notebook/29-chains-and-switches.md
 [r30]: notebook/30-rigidity-and-loose-bases.md
+[r31]: notebook/31-hand-proofs-in-lean.md

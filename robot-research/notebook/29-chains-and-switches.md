@@ -30,7 +30,8 @@ Raw work: `~/ks-results/agents/chains` and `~/ks-results/agents/play`.
 at the rays where they differ and join two of them if they are perpendicular.
 In each connected part the two colourings can be exchanged without touching
 the rest.  So in a set that cannot be coloured some part contains a mistake of
-both: otherwise an exchange would repair one of them.  This is the argument of
+both, unless the two share a mistake: otherwise an exchange would repair one
+of them.  This is the argument of
 Kempe chains.
 
 **One of them from the sphere.**  Leave out one needed right angle: there is a
@@ -41,8 +42,12 @@ the *gap* of such a base.
 
 > **Theorem.**  For every direction p a chain of right angles runs from the
 > one wrong right angle to a base with p in its gap.  Its rays are in turn 1s
-> of the colouring, more than 45 degrees from p, and 0s, less than 45 degrees
+> of the colouring, at least 45 degrees from p, and 0s, less than 45 degrees
 > from p.
+
+(Corrected on 29 December: this said "more than 45 degrees", which is wrong for
+p halfway between the two wrong 1s.  Found while putting the proof into Lean,
+[round 31](31-hand-proofs-in-lean.md).)
 
 ![Conway-Kochen seen from p: a chain of perpendicular rays, in turn outside and inside the circle of 45 degrees, from the wrong right angle to a base round p](../writeup/img/linked-gap.svg)
 

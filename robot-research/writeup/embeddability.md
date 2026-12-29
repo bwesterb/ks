@@ -238,7 +238,8 @@ lines ([round 28](../notebook/28-three-forced-ones.md)).
 Added to the linear program of section 2, with nothing about colourings:
 
  * Refutes all 1622 candidates of orders 25 to 27, and 200 of 200 tried of
-   order 28.  Certificates in whole numbers: `../experiments/three-squares/`.
+   order 28.  Certificates in whole numbers: `../experiments/three-squares/`; also
+   checked in Lean (`../lean-structure/`).
  * Refutes none of 240 known systems.
  * No use inside the search: it acts too late.
  * Not found in the [literature](literature.md#embeddability).

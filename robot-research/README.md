@@ -42,11 +42,12 @@ uncertified; *evidence* = not exhaustive.
 | **Number of bases** (orthogonal triples) | | | |
 | At least 10 | Lean | [bases](writeup/bases.md) | `lean-ten-bases/` |
 | At least 11 | computed, with hand proofs | [bases](writeup/bases.md) | `experiments/eleven-bases/` |
+| With 11 bases on 29 rays no ray lies in five of them, and at least three bases are loose | Lean | [round 31](notebook/31-hand-proofs-in-lean.md) | `lean-structure/` |
 | **Special systems** | | | |
 | A symmetric system contains one with a symmetry of prime order and few fixed rays | Lean | [symmetric](writeup/symmetric.md) | `lean-symmetry/` |
 | None of the 1622 graphs left over at 25 to 27 rays is embeddable | Lean | [embeddability](writeup/embeddability.md) | `lean-unembeddable/` |
 | The same 1622 graphs, a second way: angles forced by the colouring | hand proofs and exact certificates | [embeddability](writeup/embeddability.md) | `experiments/angle-rule/` |
-| The same 1622 graphs, a third way: three squared cosines round a base | hand proof and exact certificates | [embeddability](writeup/embeddability.md) | `experiments/three-squares/` |
+| The same 1622 graphs, a third way: three squared cosines round a base | Lean | [embeddability](writeup/embeddability.md) | `experiments/three-squares/`, `lean-structure/` |
 | No symmetric system with at most 29 rays; on 30 only half-turns are open | computed | [symmetric](writeup/symmetric.md) | `symmetric/`, `data/symmetric/` |
 | A system over Q has at least 25 rays, by residues mod 32 alone | computed | [arithmetic](writeup/arithmetic.md) | |
 | **Structure** | | | |
@@ -84,7 +85,7 @@ Layout
 | `embeddability/oracle/` | the lazy z3 oracle (`lazy.py`, `oracle.py`) and tools around it |
 | `embeddability/algebra/` | the Singular and msolve pipeline (`ksalg.py`, `decide.py`); `packages.txt` lists the Ubuntu packages used |
 | `types/` | search for graphs with boundary vertices realising a type (`kst.cpp`, `drive.py`), tables (`tables.txt`) and witnesses (`res-*.json`); lower bounds above order 14 in the tables rest partly on a numerical test |
-| [lean-ten-bases/](lean-ten-bases/README.md), [lean-symmetry/](lean-symmetry/README.md), [lean-unembeddable/](lean-unembeddable/README.md), [lean-rules/](lean-rules/README.md) | Lean 4 proofs (Mathlib v4.34.0) |
+| [lean-ten-bases/](lean-ten-bases/README.md), [lean-symmetry/](lean-symmetry/README.md), [lean-unembeddable/](lean-unembeddable/README.md), [lean-rules/](lean-rules/README.md), [lean-structure/](lean-structure/README.md) | Lean 4 proofs (Mathlib v4.34.0) |
 | [experiments/](experiments/README.md) | the new solver, the audit, and smaller experiments |
 | [data/](data/README.md) | candidates and unembeddable graphs |
 

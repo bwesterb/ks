@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A chain can start at exactly 45 degrees</title>
+<rect width="900" height="340" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Where "more than 45°" was wrong</text>
+<text x="200.0" y="66.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">p halfway between u and v</text>
+<path d="M200.0 268.0L327.3 140.7L320.4 134.2L313.3 128.1L305.8 122.4L298.0 117.0L290.0 112.1L281.7 107.6L273.2 103.6L264.5 100.0L255.6 96.8L246.6 94.1L237.4 91.9L228.2 90.2L218.8 89.0L209.4 88.2L200.0 88.0L190.6 88.2L181.2 89.0L171.8 90.2L162.6 91.9L153.4 94.1L144.4 96.8L135.5 100.0L126.8 103.6L118.3 107.6L110.0 112.1L102.0 117.0L94.2 122.4L86.7 128.1L79.6 134.2L72.7 140.7Z" fill="#cce3fd"/>
+<path d="M380.0 268.0L379.8 258.6L379.0 249.2L377.8 239.8L376.1 230.6L373.9 221.4L371.2 212.4L368.0 203.5L364.4 194.8L360.4 186.3L355.9 178.0L351.0 170.0L345.6 162.2L339.9 154.7L333.8 147.6L327.3 140.7L320.4 134.2L313.3 128.1L305.8 122.4L298.0 117.0L290.0 112.1L281.7 107.6L273.2 103.6L264.5 100.0L255.6 96.8L246.6 94.1L237.4 91.9L228.2 90.2L218.8 89.0L209.4 88.2L200.0 88.0L190.6 88.2L181.2 89.0L171.8 90.2L162.6 91.9L153.4 94.1L144.4 96.8L135.5 100.0L126.8 103.6L118.3 107.6L110.0 112.1L102.0 117.0L94.2 122.4L86.7 128.1L79.6 134.2L72.7 140.7L66.2 147.6L60.1 154.7L54.4 162.2L49.0 170.0L44.1 178.0L39.6 186.3L35.6 194.8L32.0 203.5L28.8 212.4L26.1 221.4L23.9 230.6L22.2 239.8L21.0 249.2L20.2 258.6L20.0 268.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0 268.0L327.3 140.7" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="338.6" y="133.4" font-size="15" fill="#f47230" text-anchor="middle" font-weight="600">v</text>
+<path d="M200.0 268.0L72.7 140.7" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="61.4" y="133.4" font-size="15" fill="#f47230" text-anchor="middle" font-weight="600">u</text>
+<path d="M200.0 268.0L200.0 88.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="210.0" y="118.0" font-size="15" fill="#257de0" text-anchor="start" font-weight="600">p</text>
+<text x="200.0" y="298.0" font-size="13.5" fill="#191919" text-anchor="middle">both exactly 45° away</text>
+<text x="640.0" y="66.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">any other direction p in that plane</text>
+<path d="M640.0 268.0L721.7 107.6L713.2 103.6L704.5 100.0L695.6 96.8L686.6 94.1L677.4 91.9L668.2 90.2L658.8 89.0L649.4 88.2L640.0 88.0L630.6 88.2L621.2 89.0L611.8 90.2L602.6 91.9L593.4 94.1L584.4 96.8L575.5 100.0L566.8 103.6L558.3 107.6L550.0 112.1L542.0 117.0L534.2 122.4L526.7 128.1L519.6 134.2L512.7 140.7L506.2 147.6L500.1 154.7L494.4 162.2L489.0 170.0L484.1 178.0L479.6 186.3Z" fill="#cce3fd"/>
+<path d="M820.0 268.0L819.8 258.6L819.0 249.2L817.8 239.8L816.1 230.6L813.9 221.4L811.2 212.4L808.0 203.5L804.4 194.8L800.4 186.3L795.9 178.0L791.0 170.0L785.6 162.2L779.9 154.7L773.8 147.6L767.3 140.7L760.4 134.2L753.3 128.1L745.8 122.4L738.0 117.0L730.0 112.1L721.7 107.6L713.2 103.6L704.5 100.0L695.6 96.8L686.6 94.1L677.4 91.9L668.2 90.2L658.8 89.0L649.4 88.2L640.0 88.0L630.6 88.2L621.2 89.0L611.8 90.2L602.6 91.9L593.4 94.1L584.4 96.8L575.5 100.0L566.8 103.6L558.3 107.6L550.0 112.1L542.0 117.0L534.2 122.4L526.7 128.1L519.6 134.2L512.7 140.7L506.2 147.6L500.1 154.7L494.4 162.2L489.0 170.0L484.1 178.0L479.6 186.3L475.6 194.8L472.0 203.5L468.8 212.4L466.1 221.4L463.9 230.6L462.2 239.8L461.0 249.2L460.2 258.6L460.0 268.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640.0 268.0L767.3 140.7" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="778.6" y="133.4" font-size="15" fill="#f47230" text-anchor="middle" font-weight="600">v</text>
+<path d="M640.0 268.0L512.7 140.7" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="501.4" y="133.4" font-size="15" fill="#f47230" text-anchor="middle" font-weight="600">u</text>
+<path d="M640.0 268.0L584.4 96.8" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="602.4" y="125.5" font-size="15" fill="#257de0" text-anchor="start" font-weight="600">p</text>
+<text x="640.0" y="298.0" font-size="13.5" fill="#191919" text-anchor="middle">u is 27° away, v is 63° away</text>
+<text x="24.0" y="328.0" font-size="13" fill="#191919" text-anchor="start">Blue: less than 45° from p.  u and v are the two wrong 1s, perpendicular; a chain has to start at one that is not in the blue part.</text>
+</svg>

@@ -281,6 +281,7 @@ balanced colourings ([round 28](../notebook/28-three-forced-ones.md)).
 **Eleven bases on 29 rays** need at least three loose ones, and one of the 18
 structures is excluded: the loose rays must stop the other bases for 27% of all
 directions and can do so for 22% ([round 30](../notebook/30-rigidity-and-loose-bases.md)).
+Both are proved in Lean ([round 31](../notebook/31-hand-proofs-in-lean.md)).
 
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)

@@ -154,8 +154,8 @@ Arguments without enumeration
 | Loose bases must stop the rest for enough directions | **theorem**, in Lean, for bases through one ray and at most six others: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30], [R31][r31] |
 | Eleven bases with three loose ones | open; between 27 and 43 extra right angles; the graph allows it, none of the graphs found is embeddable | [R30][r30], [R32][r32] |
 | Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; nine bases can; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
-| How many rays a forced 0 needs | **20**, exactly (computer; four graphs by formulas and exact certificates) | [R32][r32] |
-| Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open, a question without space | [R33][r33] |
+| How many rays a forced 0 needs | **20**, exactly (computer; the four hardest graphs in Lean) | [R32][r32], [R34][r34] |
+| Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open, a question without space | [R33][r33], [R34][r34] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; alone **no bound** | [R33][r33] |
 | Greedy table with larger neighbourhoods, local averages | **no gain**, by hand: only rings of five could change it | [R32][r32] |
@@ -227,6 +227,7 @@ The notebook
 | [R31][r31] | 29 | hand proofs of rounds 20 to 30 in Lean; an exact count of loose bases |
 | [R32][r32] | 29 | cutting at a ray, forced 0s, covering a cap, extra right angles, ideas from other fields |
 | [R33][r33] | 29 | one mistake and how it moves, islands, the pattern rule |
+| [R34][r34] | 29 | hand proofs of rounds 32 and 33 in Lean |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -265,3 +266,4 @@ which draw the two figures on this page.
 [r31]: notebook/31-hand-proofs-in-lean.md
 [r32]: notebook/32-forcing-a-zero.md
 [r33]: notebook/33-the-pattern-rule.md
+[r34]: notebook/34-more-proofs-in-lean.md

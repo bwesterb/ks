@@ -89,7 +89,8 @@ that was partly numerical.  Now:
    write the others as formulas; the last right angle is then a polynomial in three or
    four parameters that is never 0.  The proof is by hand up to the
    formulas and exact after that.  The formulas were read again, and in 1.4 million
-   random positions, computed separately, the last angle never closed.
+   random positions, computed separately, the last angle never closed.  The proof is now in
+   Lean ([round 34](34-more-proofs-in-lean.md)).
 
 So the case "one block and 12 to 15 further rays" of
 [round 30](30-rigidity-and-loose-bases.md) has lost its condition.  A ray that is

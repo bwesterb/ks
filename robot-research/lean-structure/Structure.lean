@@ -21,6 +21,24 @@ import Fields.Examples
 import Fields.General
 import Fields.Main
 import Fields.Moving
+import Cutting.Examples
+import Cutting.General
+import Cutting.Main
+import PatternRule.Examples
+import PatternRule.Excluded
+import PatternRule.General
+import PatternRule.Main
+import PatternRule.Original
+import PatternRule.Pairs
+import OneMistake.Examples
+import OneMistake.General
+import OneMistake.Main
+import OneMistake.Rules
+import ThreeLoose.Examples
+import ThreeLoose.General
+import ThreeLoose.Main
+import FourGraphs.Examples
+import FourGraphs.Main
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -86,3 +104,223 @@ import Fields.Moving
 #print axioms Fields.system_twin_or_dyadic
 #print axioms Fields.moving36_isKS
 #print axioms Fields.moving36_moves
+
+section
+#print axioms Cutting.always_zero
+#print axioms Cutting.forced
+#print axioms Cutting.always_zero_iff_forced
+#print axioms Cutting.three_sets
+#print axioms Cutting.isKS_iff_three_sets
+#print axioms Cutting.covers_cap
+#print axioms Cutting.covers_cap_angle
+#print axioms Cutting.price_of_rays
+#print axioms Cutting.through_le
+#print axioms Cutting.dropped_together
+#print axioms Cutting.once_each
+#print axioms Cutting.needed_iff_in_all
+#print axioms Cutting.needed_iff_one
+#print axioms Cutting.spare_pair
+#print axioms Cutting.closed_family
+#print axioms Cutting.closed_family_count
+#print axioms Cutting.leaves_closed
+#print axioms Cutting.leaves_count
+#print axioms Cutting.needed_base_one
+#print axioms Cutting.needed_base
+#print axioms Cutting.needed_angle
+#print axioms Cutting.needed_angle_private
+#print axioms Cutting.needed_loose_base
+#print axioms Cutting.Examples.colourable
+#print axioms Cutting.Examples.border
+#print axioms Cutting.Examples.closed24
+#print axioms Cutting.Examples.forced24
+#print axioms Cutting.Examples.shared_ray
+#print axioms Cutting.Examples.loose36
+#print axioms Cutting.Examples.spare_not_together
+#print axioms Cutting.General.cut
+#print axioms Cutting.General.local_iff
+#print axioms Cutting.General.one_set
+#print axioms Cutting.General.closed
+#print axioms Cutting.General.needed_edge
+#print axioms Cutting.General.cover_weights
+#print axioms Cutting.General.cosSq_add
+#print axioms Cutting.General.cover_space
+#print axioms Cutting.General.basePrice_three
+#print axioms Cutting.General.closed_family_three
+#print axioms Cutting.General.outside_one
+#print axioms Cutting.General.needed_base_three
+end
+
+section
+open PatternRule
+#print axioms core
+#print axioms pattern_rule_measure
+#print axioms pattern_rule_dir
+#print axioms pattern_rule_graph
+#print axioms pattern_rule
+#print axioms excluded
+#print axioms more_right_angles
+#print axioms J_range
+#print axioms certificate
+#print axioms three_areas
+#print axioms no_rays
+#print axioms eleven_bases
+#print axioms twelve_bases
+#print axioms rays_29
+#print axioms needs_seven
+#print axioms covers_of_check
+#print axioms f27_8
+#print axioms f27_16
+#print axioms f26_1
+#print axioms e29_0
+#print axioms pattern_rule_space
+#print axioms star_iff
+#print axioms mistakes_star
+#print axioms greedy_rule
+#print axioms excluded_hom
+#print axioms Examples.ck_star
+#print axioms Examples.gaps_cover
+#print axioms Examples.star_needed
+#print axioms Examples.right_angles_needed
+#print axioms Examples.ck_no_charges
+#print axioms Examples.cover_needed
+end
+
+section
+open OneMistake
+#print axioms move_mistake
+#print axioms exactly_one
+#print axioms mistake_at_iff_needed
+#print axioms exists_minimal_family
+#print axioms critical_mistake
+#print axioms critical_has_mistake
+#print axioms ks_move_mistake
+#print axioms smallest_has_mistake
+#print axioms outside_circle
+#print axioms just_outside
+#print axioms island_caps
+#print axioms island_mirror
+#print axioms island_convex
+#print axioms island_same
+#print axioms islands_touch
+#print axioms islands_share_no_arc
+#print axioms greedy_free
+#print axioms greedy_sum
+#print axioms select_and_split
+#print axioms coin_star
+#print axioms allBlocked_local
+#print axioms swap_star
+#print axioms failing_add_stuck
+#print axioms coin_two_star
+#print axioms swap_and_coin_star
+#print axioms repair_star
+#print axioms chain_star
+#print axioms chain_and_coin_star
+#print axioms chain_zero
+#print axioms chain_succ
+#print axioms chain_one_of_repairable
+#print axioms repair_iff_chain
+#print axioms repair_and_coin
+#print axioms ks_star
+#print axioms least_exchange
+#print axioms free_count
+#print axioms just_outside_general
+#print axioms component_eq_cell
+#print axioms cell_convex
+#print axioms cell_union_neg
+#print axioms same_caps
+#print axioms touch
+#print axioms count_star
+#print axioms successive_star
+#print axioms repair_step
+#print axioms OneMistake.Examples.ck_I
+#print axioms OneMistake.Examples.ck_J
+#print axioms OneMistake.Examples.ck_chain_alone_fails
+#print axioms OneMistake.Examples.ck_single
+#print axioms OneMistake.Examples.ck_touching_point
+#print axioms OneMistake.Examples.critical_two_mistakes
+#print axioms OneMistake.Examples.k4_swap_false
+end
+
+section
+open ThreeLoose ThreeLoose.Examples
+#print axioms score_lemma
+#print axioms special_ray
+#print axioms score_lemma_space
+#print axioms one_scores_a_third
+#print axioms no_low_ring
+#print axioms low_of_degree
+#print axioms no_ring_of_degree_three
+#print axioms extra_pairs
+#print axioms fourteen
+#print axioms bowtie_centre
+#print axioms at_most_43
+#print axioms between_14_and_43
+#print axioms price_le
+#print axioms seven_bases
+#print axioms forces_of_isKS
+#print axioms at_most_T_sub_seven
+#print axioms score_general
+#print axioms extend
+#print axioms TriangleRules.Critical.no_piece
+#print axioms TriangleRules.Critical.chosen
+#print axioms low_count
+#print axioms pieces_of_count
+#print axioms between_le
+#print axioms weighted_blocked
+#print axioms nine_of_balanced
+#print axioms extra_count_shared
+#print axioms extra_ge_pieces
+#print axioms between_15_and_43
+#print axioms extra_le_pieces
+#print axioms bases_of_price
+#print axioms few_common
+#print axioms one_needs
+#print axioms score_sharp
+#print axioms special_needed
+#print axioms one_pair_needed
+#print axioms eight_bases_stopped
+#print axioms score36
+#print axioms degree_three_needs_space
+#print axioms critical8
+#print axioms critical_needed
+#print axioms uncolourable_needed
+#print axioms price_at_most_30
+end
+
+section
+#print axioms FourGraphs.no_embedding0
+#print axioms FourGraphs.no_embedding1
+#print axioms FourGraphs.no_embedding2
+#print axioms FourGraphs.no_embedding3
+#print axioms FourGraphs.no_solution0
+#print axioms FourGraphs.no_solution1
+#print axioms FourGraphs.no_solution2
+#print axioms FourGraphs.no_solution3
+#print axioms FourGraphs.last_not_orth0
+#print axioms FourGraphs.last_not_orth1
+#print axioms FourGraphs.last_not_orth2
+#print axioms FourGraphs.last_not_orth3
+#print axioms FourGraphs.no_copy0
+#print axioms FourGraphs.no_copy1
+#print axioms FourGraphs.no_copy2
+#print axioms FourGraphs.no_copy3
+#print axioms FourGraphs.Examples.open_embeds0
+#print axioms FourGraphs.Examples.open_embeds1
+#print axioms FourGraphs.Examples.open_embeds2
+#print axioms FourGraphs.Examples.open_embeds3
+#print axioms FourGraphs.Examples.needs_different0
+#print axioms FourGraphs.Examples.needs_different1
+#print axioms FourGraphs.Examples.needs_different2
+#print axioms FourGraphs.Examples.needs_different3
+#print axioms FourGraphs.Examples.count0
+#print axioms FourGraphs.Examples.count1
+#print axioms FourGraphs.Examples.count2
+#print axioms FourGraphs.Examples.count3
+#print axioms FourGraphs.to_coords
+#print axioms FourGraphs.reference
+#print axioms FourGraphs.satellite
+#print axioms FourGraphs.pole_base
+#print axioms FourGraphs.On.cross
+#print axioms FourGraphs.On.lin
+#print axioms FourGraphs.On.last
+end

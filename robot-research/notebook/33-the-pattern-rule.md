@@ -1,7 +1,7 @@
 Thirty-third round (29 December): one mistake, islands, and the pattern rule
 ============================================================================
 
-[index](../IDEAS.md) | [previous](32-forcing-a-zero.md)
+[index](../IDEAS.md) | [previous](32-forcing-a-zero.md) | [next](34-more-proofs-in-lean.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
@@ -197,8 +197,8 @@ proved in Lean.  The true second and third number are numerical.
 
 *In Lean:* the rule, the three areas, and 55 graphs that have no rays in space, not even with
 several vertices on one line: 20 with 11 bases on 26 and 27 rays, 5 with 12 bases, and 30 of
-those on 29 rays in the table.  Rebuilt from scratch, only the three standard axioms; the files are not in
-this repository yet.
+those on 29 rays in the table.  Rebuilt from scratch, only the three standard axioms: `PatternRule/` in
+[`lean-structure/`](../lean-structure/README.md), see [round 34](34-more-proofs-in-lean.md).
 
 *How far it goes.*  In a small sample all four candidates of orders 25 to 27 with 12 to 14 bases were
 excluded, and none of 298 with 16 to 19 bases (by an agent).  It is a tool for few bases.

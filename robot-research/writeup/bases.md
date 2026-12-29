@@ -283,7 +283,8 @@ structures is excluded: the loose rays must stop the other bases for 27% of all
 directions and can do so for 22% ([round 30](../notebook/30-rigidity-and-loose-bases.md)).
 Both are proved in Lean ([round 31](../notebook/31-hand-proofs-in-lean.md)).
 The structure with exactly three loose bases needs at least 27 right angles outside
-its bases, and at most 43 fit ([round 32](../notebook/32-forcing-a-zero.md)).
+its bases, and at most 43 fit ([round 32](../notebook/32-forcing-a-zero.md)); Lean has
+"at least 14 and at most 43" ([round 34](../notebook/34-more-proofs-in-lean.md)).
 
 **Cutting at a ray.**  The bases that do not contain a ray v force it to 0, so they
 cover the cap of 45 degrees round v.  If eight bases cannot, no ray of a system
@@ -314,5 +315,6 @@ History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/0
 [6](../notebook/06-number-of-bases.md), [21](../notebook/21-the-covering-conjecture.md),
 [25](../notebook/25-minimality-and-the-sphere.md),
 [27](../notebook/27-loose-bases-and-angles.md),
-[32](../notebook/32-forcing-a-zero.md) and
-[33](../notebook/33-the-pattern-rule.md).
+[32](../notebook/32-forcing-a-zero.md),
+[33](../notebook/33-the-pattern-rule.md) and
+[34](../notebook/34-more-proofs-in-lean.md).

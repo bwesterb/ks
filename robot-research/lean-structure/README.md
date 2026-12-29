@@ -2,10 +2,13 @@ Lean proofs about the structure of a system
 ===========================================
 
 Lean 4 / Mathlib proofs, written by an AI model, of theorems that were first
-proved by hand in [rounds 20 to 30](../IDEAS.md#the-notebook).  What was learned:
-[round 31](../notebook/31-hand-proofs-in-lean.md).
+proved by hand in [rounds 20 to 33](../IDEAS.md#the-notebook).  What was learned:
+[round 31](../notebook/31-hand-proofs-in-lean.md) and
+[round 34](../notebook/34-more-proofs-in-lean.md).
 
-![Six drawings, one for each folder](../writeup/img/six-theorems.svg)
+![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
+
+![Five drawings, one for each of the last five folders](../writeup/img/five-theorems.svg)
 
 | folder | what is proved |
 |--------|----------------|
@@ -15,6 +18,11 @@ proved by hand in [rounds 20 to 30](../IDEAS.md#the-notebook).  What was learned
 | `Balance/` | a base that stops a balanced colouring; the system that results; how many right angles rigidity needs |
 | `StarBases/` | bases through one ray need at least seven others; no ray in five of 11 bases on 29 rays |
 | `Fields/` | odd primes give colourings; the second position; rational systems; the parity theorem; the system on 36 rays moves |
+| `Cutting/` | without its own bases a ray is always 0; no colouring exactly if the three rays of a base are forced to 0; what a needed loose base does for its neighbours |
+| `PatternRule/` | the pattern rule; three areas on the sphere; 55 graphs that have no rays in space, not even with coinciding rays |
+| `OneMistake/` | colourings with one mistake and how it moves; islands; repair recipes as weights |
+| `ThreeLoose/` | the score lemma; 14 to 43 extra right angles for 11 bases on 29 rays with exactly three loose ones |
+| `FourGraphs/` | four graphs on 16 to 18 rays that are not embeddable |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -22,6 +30,7 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
 **What it does not prove.**
 
  * That the lists of candidates are complete, so no bound on the number of rays.
+ * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/`.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.
 

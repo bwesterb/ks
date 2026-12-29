@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -45,3 +45,23 @@ globs = ["StarBases.+"]
 [[lean_lib]]
 name = "Fields"
 globs = ["Fields.+"]
+
+[[lean_lib]]
+name = "Cutting"
+globs = ["Cutting.+"]
+
+[[lean_lib]]
+name = "PatternRule"
+globs = ["PatternRule.+"]
+
+[[lean_lib]]
+name = "OneMistake"
+globs = ["OneMistake.+"]
+
+[[lean_lib]]
+name = "ThreeLoose"
+globs = ["ThreeLoose.+"]
+
+[[lean_lib]]
+name = "FourGraphs"
+globs = ["FourGraphs.+"]

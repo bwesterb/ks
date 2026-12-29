@@ -34,7 +34,7 @@ Sets that force rays to be 1, by random shrinking in whole vectors:
 
 | forced in every colouring | smallest found | at least |
 |---------------------------|----------------|----------|
-| one ray 0 | 20 ([round 21](21-the-covering-conjecture.md)); 22 in whole vectors | 20, partly numerical |
+| one ray 0 | 20 ([round 21](21-the-covering-conjecture.md)); 22 in whole vectors | 20, partly numerical (since [round 32](32-forcing-a-zero.md) exact) |
 | one ray 1 | 25 | 23 |
 | two, three or even five rays 1 | 29 | 25 |
 | three rays 1 on which a new base fits | 30 | 25 |

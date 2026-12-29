@@ -52,6 +52,7 @@ uncertified; *evidence* = not exhaustive.
 | A system over Q has at least 25 rays, by residues mod 32 alone | computed | [arithmetic](writeup/arithmetic.md) | |
 | **Structure** | | | |
 | A minimal system with at most 30 rays has a 3-connected graph; a ray of forced colour 1 needs at least 23 rays | computed | [write-up](writeup/README.md#smaller-results) | `types/` |
+| A ray that is 0 in every colouring needs exactly 20 rays | computed, exact certificates | [round 32](notebook/32-forcing-a-zero.md) | `types/`, `experiments/forcing-a-zero/` |
 | A proof that a system has no colouring needs at least six cases; Conway-Kochen has six | hand proof | [round 27](notebook/27-loose-bases-and-angles.md) | `experiments/loose-bases/` |
 | Arguments that use only the graph, or work over every field, cannot prove more than 20 | computed | [limits](writeup/limits.md) | |
 | **Looking for fewer than 31** | | | |

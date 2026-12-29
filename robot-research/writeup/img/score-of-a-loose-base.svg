@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The score of a loose base</title>
+<rect width="900" height="300" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">From three loose bases to one: the score of a base for one colouring</text>
+<path d="M120.0 96.0L80.2 165.0L159.8 165.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="120.0" cy="96.0" r="9" fill="#f47230" stroke="#191919" stroke-width="1.6"/>
+<circle cx="80.2" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<circle cx="159.8" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<text x="135.0" y="100.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">g</text>
+<text x="120.0" y="206.0" font-size="13" fill="#666666" text-anchor="middle">g can still be 1</text>
+<text x="120.0" y="240.0" font-size="22" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<path d="M340.0 96.0L300.2 165.0L379.8 165.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="340.0" cy="96.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<path d="M334.0 90.0L346.0 102.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M334.0 102.0L346.0 90.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300.2" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<circle cx="379.8" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<text x="355.0" y="100.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">g</text>
+<text x="340.0" y="206.0" font-size="13" fill="#666666" text-anchor="middle">only g is blocked</text>
+<text x="340.0" y="240.0" font-size="22" fill="#191919" text-anchor="middle" font-weight="600">¼</text>
+<path d="M560.0 96.0L520.2 165.0L599.8 165.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="560.0" cy="96.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<path d="M554.0 90.0L566.0 102.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M554.0 102.0L566.0 90.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520.2" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<path d="M514.2 159.0L526.2 171.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M514.2 171.0L526.2 159.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="599.8" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<text x="575.0" y="100.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">g</text>
+<text x="560.0" y="206.0" font-size="13" fill="#666666" text-anchor="middle">g and one more</text>
+<text x="560.0" y="240.0" font-size="22" fill="#191919" text-anchor="middle" font-weight="600">½</text>
+<path d="M780.0 96.0L740.2 165.0L819.8 165.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="780.0" cy="96.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<path d="M774.0 90.0L786.0 102.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M774.0 102.0L786.0 90.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="740.2" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<path d="M734.2 159.0L746.2 171.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M734.2 171.0L746.2 159.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="819.8" cy="165.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.6"/>
+<path d="M813.8 159.0L825.8 171.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M813.8 171.0L825.8 159.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="795.0" y="100.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600" font-style="italic">g</text>
+<text x="780.0" y="206.0" font-size="13" fill="#666666" text-anchor="middle">all three</text>
+<text x="780.0" y="240.0" font-size="22" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<text x="24.0" y="280.0" font-size="13" fill="#191919" text-anchor="start">g has no right angle to another loose base.  If three loose bases block a colouring, their scores add up to at least 1.</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Leave out the bases through one ray</title>
+<rect width="900" height="380" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Leave out every base through v: in the rest v is always 0</text>
+<path d="M140.0 200.0L167.2 144.3L112.8 144.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.0 200.0L78.2 204.3L105.3 251.4Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.0 200.0L174.7 251.4L201.8 204.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M288.0 80.0L267.2 116.0L308.8 116.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M339.9 154.2L336.2 195.7L373.9 178.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M331.6 236.6L345.8 275.6L372.6 243.8Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M258.8 299.8L288.2 329.2L299.0 289.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167.2 144.3L267.2 116.0" fill="none" stroke="#00b894" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M201.8 204.3L336.2 195.7" fill="none" stroke="#00b894" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M201.8 204.3L345.8 275.6" fill="none" stroke="#00b894" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174.7 251.4L288.2 329.2" fill="none" stroke="#00b894" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308.8 116.0L339.9 154.2" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M373.9 178.1L372.6 243.8" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M345.8 275.6L258.8 299.8" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="167.2" cy="144.3" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="112.8" cy="144.3" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="78.2" cy="204.3" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="105.3" cy="251.4" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="174.7" cy="251.4" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="201.8" cy="204.3" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="288.0" cy="80.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="267.2" cy="116.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="308.8" cy="116.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="339.9" cy="154.2" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="336.2" cy="195.7" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="373.9" cy="178.1" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="331.6" cy="236.6" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="345.8" cy="275.6" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="372.6" cy="243.8" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="258.8" cy="299.8" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="288.2" cy="329.2" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="299.0" cy="289.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="140.0" cy="200.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="140.0" y="228.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">v</text>
+<path d="M590.0 200.0L617.2 144.3L562.8 144.3Z" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M590.0 200.0L528.2 204.3L555.3 251.4Z" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M590.0 200.0L624.7 251.4L651.8 204.3Z" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M738.0 80.0L717.2 116.0L758.8 116.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M789.9 154.2L786.2 195.7L823.9 178.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M781.6 236.6L795.8 275.6L822.6 243.8Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M708.8 299.8L738.2 329.2L749.0 289.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M617.2 144.3L717.2 116.0" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M651.8 204.3L786.2 195.7" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M651.8 204.3L795.8 275.6" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M624.7 251.4L738.2 329.2" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M758.8 116.0L789.9 154.2" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M823.9 178.1L822.6 243.8" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M795.8 275.6L708.8 299.8" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="617.2" cy="144.3" r="5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="562.8" cy="144.3" r="5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="528.2" cy="204.3" r="5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="555.3" cy="251.4" r="5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="624.7" cy="251.4" r="5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="651.8" cy="204.3" r="5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="738.0" cy="80.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="717.2" cy="116.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="758.8" cy="116.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="789.9" cy="154.2" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="786.2" cy="195.7" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="823.9" cy="178.1" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="781.6" cy="236.6" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="795.8" cy="275.6" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="822.6" cy="243.8" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="708.8" cy="299.8" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="738.2" cy="329.2" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="749.0" cy="289.0" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="590.0" cy="200.0" r="9" fill="#fff" stroke="#191919" stroke-width="2"/>
+<text x="590.0" y="228.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">v = 0</text>
+<path d="M410.0 200.0L470.0 200.0" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M461.9 196.1L470.0 200.0L461.9 203.9" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="362.0" font-size="13" fill="#191919" text-anchor="start">Why: if v could be 1 on the right, that single 1 would serve all bases through v, and the whole system would have a colouring.</text>
+</svg>

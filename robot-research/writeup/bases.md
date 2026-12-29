@@ -282,10 +282,19 @@ balanced colourings ([round 28](../notebook/28-three-forced-ones.md)).
 structures is excluded: the loose rays must stop the other bases for 27% of all
 directions and can do so for 22% ([round 30](../notebook/30-rigidity-and-loose-bases.md)).
 Both are proved in Lean ([round 31](../notebook/31-hand-proofs-in-lean.md)).
+The structure with exactly three loose bases needs at least 27 right angles outside
+its bases, and at most 43 fit ([round 32](../notebook/32-forcing-a-zero.md)).
+
+**Cutting at a ray.**  The bases that do not contain a ray v force it to 0, so they
+cover the cap of 45 degrees round v.  If eight bases cannot, no ray of a system
+with 11 bases lies in three of them.  Numerically eight leave 2.1% open.
+
+![The cap round v, and the part left open by 7 to 10 bases](img/cap-cover.svg)
 
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
 (path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),
 [6](../notebook/06-number-of-bases.md), [21](../notebook/21-the-covering-conjecture.md),
-[25](../notebook/25-minimality-and-the-sphere.md) and
-[27](../notebook/27-loose-bases-and-angles.md).
+[25](../notebook/25-minimality-and-the-sphere.md),
+[27](../notebook/27-loose-bases-and-angles.md) and
+[32](../notebook/32-forcing-a-zero.md).

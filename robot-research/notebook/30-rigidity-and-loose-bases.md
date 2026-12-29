@@ -66,7 +66,7 @@ least 12 rays, so there are at most two large blocks.
 |-----------------|--------|
 | two large blocks, all forms | closed (second attempt, see below) |
 | one block and 6 to 11 further rays | closed if a ray that is always 1 needs 23 rays, and two need 25 |
-| one block and 12 to 15 further rays | closed; for blocks of 17 and 18 rays only if a ray that is always 0 needs 20 |
+| one block and 12 to 15 further rays | closed; for blocks of 17 and 18 rays only if a ray that is always 0 needs 20, which is now known ([round 32](32-forcing-a-zero.md)) |
 | one block and 16 to 18 further rays | open |
 | no large block, 29 or 30 rays | open |
 

@@ -152,7 +152,11 @@ Arguments without enumeration
 | Counting loose bases: at least 2 rays - 5 bases | **lemma**, in Lean, with an exact formula: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29], [R31][r31] |
 | A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; **no two large blocks** (computer): a rigid set of at most 16 rays forces nothing; other cases closed if search results hold | [R30][r30] |
 | Loose bases must stop the rest for enough directions | **theorem**, in Lean, for bases through one ray and at most six others: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30], [R31][r31] |
-| Eleven bases with three loose ones | open; the graph allows it, none of the 15 graphs found is embeddable | [R30][r30] |
+| Eleven bases with three loose ones | open; between 27 and 43 extra right angles; the graph allows it, none of the graphs found is embeddable | [R30][r30], [R32][r32] |
+| Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
+| How many rays a forced 0 needs | **20**, exactly (computer; four graphs by formulas and exact certificates) | [R32][r32] |
+| Greedy table with larger neighbourhoods, local averages | **no gain**, by hand: only rings of five could change it | [R32][r32] |
+| Stresses | Conway-Kochen has exactly one position (exact); no bound | [R32][r32] |
 | Topological Hall theorem | about eight bases at most | [R29][r29] |
 | The field of the coordinates | **theorem**, in Lean over Q: a second position or arithmetic at 2; no bound | [R30][r30], [R31][r31] |
 | A loose base with one outside neighbour per ray | open; needs three rays that are always 1, in four cases; it exists in systems from 33 rays on | [R28][r28] |
@@ -218,6 +222,7 @@ The notebook
 | [R29][r29] | 29 | chains between colourings, linked gaps, rings of bases, a ray in many bases as a switch |
 | [R30][r30] | 29 | is a small system rigid; the field of the coordinates; 11 bases with loose ones |
 | [R31][r31] | 29 | hand proofs of rounds 20 to 30 in Lean; an exact count of loose bases |
+| [R32][r32] | 29 | cutting at a ray, forced 0s, covering a cap, extra right angles, ideas from other fields |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -254,3 +259,4 @@ which draw the two figures on this page.
 [r29]: notebook/29-chains-and-switches.md
 [r30]: notebook/30-rigidity-and-loose-bases.md
 [r31]: notebook/31-hand-proofs-in-lean.md
+[r32]: notebook/32-forcing-a-zero.md

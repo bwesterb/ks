@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How many extra right angles are needed</title>
+<rect width="900" height="250" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Four bow-ties and three loose bases: extra right angles</text>
+<rect x="60.0" y="120.0" width="459.0" height="34.0" rx="0" fill="#f9d5d5"/>
+<rect x="519.0" y="120.0" width="272.0" height="34.0" rx="0" fill="#cce3fd"/>
+<rect x="791.0" y="120.0" width="51.0" height="34.0" rx="0" fill="#f9d5d5"/>
+<path d="M60.0 154.0L60.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<path d="M145.0 154.0L145.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="145.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">5</text>
+<path d="M230.0 154.0L230.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="230.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">10</text>
+<path d="M315.0 154.0L315.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">15</text>
+<path d="M400.0 154.0L400.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="400.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">20</text>
+<path d="M485.0 154.0L485.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="485.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">25</text>
+<path d="M570.0 154.0L570.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">30</text>
+<path d="M655.0 154.0L655.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="655.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">35</text>
+<path d="M740.0 154.0L740.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="740.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">40</text>
+<path d="M825.0 154.0L825.0 160.0" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="825.0" y="176.0" font-size="12" fill="#666666" text-anchor="middle">45</text>
+<path d="M298.0 106.0L298.0 154.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="298.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">14: counting</text>
+<text x="298.0" y="98.0" font-size="12.5" fill="#191919" text-anchor="middle">on the graph</text>
+<path d="M519.0 106.0L519.0 154.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="519.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">27: greedy rule</text>
+<text x="519.0" y="98.0" font-size="12.5" fill="#191919" text-anchor="middle">and minimality</text>
+<path d="M791.0 106.0L791.0 154.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="791.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">43: at most</text>
+<text x="791.0" y="98.0" font-size="12.5" fill="#191919" text-anchor="middle">in space</text>
+<text x="655.0" y="142.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">still possible</text>
+<text x="179.0" y="142.0" font-size="13.5" fill="#191919" text-anchor="middle">too few</text>
+<path d="M434.0 120.0L434.0 154.0" fill="none" stroke="#f47230" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="218.0" font-size="13" fill="#191919" text-anchor="start">Orange: 22 is what fits without a coincidence.  So such a system exists only if at least five right angles come for free.</text>
+</svg>

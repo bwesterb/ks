@@ -164,10 +164,10 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <p class="text">So a question about space becomes a puzzle on a circle: can all lines and arrows be placed? You do not have to guess any angles for that. Take two of the lines that are not perpendicular, <i>a</i> and <i>b</i>, and draw what is straight across them. Now all that matters is <b>on or between which lines</b> an arrow lies. That leaves only sixteen places.</p>
       <div class="panels">
         <figure>{{< fig ring-places >}}<figcaption><b>Sixteen places:</b> eight half-lines and the eight gaps between them. Whatever the angle between <i>a</i> and <i>b</i>, the order round the circle stays the same.</figcaption></figure>
-        <figure>{{< fig ring-second >}}<figcaption>Dot 1 is perpendicular to <i>a</i>. Dot 2 is perpendicular to 1, so it lies in the orange half, and to <i>b</i>. <b>One place is left.</b></figcaption></figure>
-        <figure>{{< fig ring-third >}}<figcaption>Dot 3 is perpendicular to both 1 and 2. <b>One gap is left.</b> A dot with no place left is a contradiction.</figcaption></figure>
+        <figure>{{< fig ring-second >}}<figcaption>Dot 1 is perpendicular to <i>a</i>. Dot 2 is perpendicular to 1, so it lies in the orange half, and to <i>b</i>. <b>One place is left for dot 2.</b></figcaption></figure>
+        <figure>{{< fig ring-third >}}<figcaption>Dot 3 is perpendicular to both 1 and 2. <b>One gap is left for dot 3.</b> A dot with no place left is a contradiction.</figcaption></figure>
       </div>
-      <p class="text">So the computer keeps a list of places for every dot and crosses out what is impossible. If a dot has several left, it tries them one by one. If it gets stuck every time, the graph is not embeddable, whatever the angles are. If everything fits, that proves nothing yet, and the search goes on.</p>
+      <p class="text">So the computer keeps a list of places for every dot and crosses out what is impossible. Several dots may share a place, as long as they are not perpendicular to each other: the picture does not show how steeply an arrow rises. If a dot has several places left, it tries them one by one. If it gets stuck every time, the graph is not embeddable, whatever the angles are. If everything fits, that proves nothing yet, and the search goes on.</p>
       <p class="text">Crossing out sixteen places is very little work: the whole test takes about a twentieth of a millisecond. So the program can repeat it all the time, while the graph is still half finished.</p>
 
       <h4 id="few">With too few triangles there is always a colouring</h4>

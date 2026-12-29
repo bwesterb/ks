@@ -9,6 +9,7 @@ Programs and certificates of [round 32](../../notebook/32-forcing-a-zero.md).
 |------|--------------|
 | `always0.cpp` | removes bases at random while a ray stays always 0; the least number of bases found per graph (graph6 on standard input) |
 | `cap.cpp` | places bases so that they cover a cap of 45 degrees, or the sphere, as well as possible |
+| `nine-bases.txt`, `nine-bases.py` | nine bases that cover the cap and do not force a 0 |
 | `price-19-20.jsonl.gz` | 3,436 certificates for graphs that would force a 0 on fewer than 20 rays; check with `../three-squares/check-cert.py` |
 | `four-graphs/` | the four graphs without such a certificate: formulas, certificates, `check.py` (exact, standard library) and `sample.py` (random positions, needs numpy) |
 | `extra-pairs.py` | the least number of extra right angles, 27 and 29 (25 and 27 with `CENTRE=0`) |

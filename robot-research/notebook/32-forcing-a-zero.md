@@ -65,8 +65,13 @@ in v.  The edge of the cap follows by taking limits.
 
 By hand this gives at least four bases.  Section 3 gives seven: six bases and v have
 at most 19 rays.  Numerically seven leave at least 7.1% of the
-cap open and eight at least 2.1%; nine probably suffice.  A proof that eight cannot do it gives the
-row k = 9 of the table.  A loose base makes three such demands, one per ray;
+cap open and eight at least 2.1%.  An agent has a certificate, in padded floating point,
+that six cannot do it, which gives k = 7 again without any search.
+
+**Nine bases cover the cap** (certificate of the agent; 10 million random points
+checked separately, none open).  They force nothing: v can still be 1.  So a
+covering proves k = 9 at best, and only if eight bases cannot do it.  The
+row k = 10 needs the colourings themselves.  A loose base makes three such demands, one per ray;
 together its three caps are all that the base does not take care of itself.
 
 3. The price of a forced 0 is 20 rays
@@ -135,10 +140,18 @@ core has a balanced colouring; bases with more are open.
    right angles follows from the other 70 (numerical).  No bound follows.  A loose base with one neighbour
    per ray fits in two ways, so "rigid" and "one position" differ.
 
+ * **The part that only a loose base takes care of** ([round 25](25-minimality-and-the-sphere.md)).
+   With one neighbour outside the base per ray it is at most 2.05% of the sphere, with two 8.2%, with three
+   9.2% (numerical, two programs).  Ten other bases leave at least 8.0% open in all
+   tries, so with 11 bases a loose base would need two neighbours for every ray and
+   more.  But the 8.0% is not proved, and a proof of such numbers would probably
+   exclude 11 bases at once.  So this is no way round the covering question.
+
 6. Next
 -------
 
- 1. Prove that eight bases do not cover a cap.
+ 1. Prove that seven, then eight bases do not cover a cap.  A division into cells is
+    out of reach for eight.
  2. Loose bases with four or more right angles to the core.
  3. Try to break the guess of ten bases with sets unlike the known ones.
 

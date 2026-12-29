@@ -153,7 +153,7 @@ Arguments without enumeration
 | A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; **no two large blocks** (computer): a rigid set of at most 16 rays forces nothing; other cases closed if search results hold | [R30][r30] |
 | Loose bases must stop the rest for enough directions | **theorem**, in Lean, for bases through one ray and at most six others: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30], [R31][r31] |
 | Eleven bases with three loose ones | open; between 27 and 43 extra right angles; the graph allows it, none of the graphs found is embeddable | [R30][r30], [R32][r32] |
-| Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
+| Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; nine bases can; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
 | How many rays a forced 0 needs | **20**, exactly (computer; four graphs by formulas and exact certificates) | [R32][r32] |
 | Greedy table with larger neighbourhoods, local averages | **no gain**, by hand: only rings of five could change it | [R32][r32] |
 | Stresses | Conway-Kochen has exactly one position (exact); no bound | [R32][r32] |

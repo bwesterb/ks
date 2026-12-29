@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A case tree for Conway-Kochen</title>
+<rect width="880" height="360" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Six cases, and in each one the rest follows until it goes wrong</text>
+<rect x="330.0" y="58.0" width="220.0" height="40.0" rx="8" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1"/>
+<text x="440.0" y="83.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">which axis has the 1?</text>
+<path d="M440.0 100.0L150.0 146.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156.7 148.0L150.0 146.0L155.7 142.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="88.0" y="150.0" width="124.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="150.0" y="173.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(0, 0, 1)</text>
+<path d="M150.0 188.0L82.0 230.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.0 229.3L82.0 230.0L85.8 224.1" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="22.0" y="234.0" width="120.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="82.0" y="257.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(0, 1, −1)</text>
+<path d="M75.0 285.0L89.0 299.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75.0 299.0L89.0 285.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150.0 188.0L218.0 230.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.2 224.1L218.0 230.0L211.0 229.3" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="158.0" y="234.0" width="120.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="218.0" y="257.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(0, 1, 1)</text>
+<path d="M211.0 285.0L225.0 299.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M211.0 299.0L225.0 285.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440.0 100.0L440.0 146.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M443.0 139.7L440.0 146.0L437.0 139.7" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="378.0" y="150.0" width="124.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="440.0" y="173.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(0, 1, 0)</text>
+<path d="M440.0 188.0L372.0 230.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M379.0 229.3L372.0 230.0L375.8 224.1" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="312.0" y="234.0" width="120.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="372.0" y="257.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(0, 1, −1)</text>
+<path d="M365.0 285.0L379.0 299.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M365.0 299.0L379.0 285.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440.0 188.0L508.0 230.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M504.2 224.1L508.0 230.0L501.0 229.3" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="448.0" y="234.0" width="120.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="508.0" y="257.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(0, 1, 1)</text>
+<path d="M501.0 285.0L515.0 299.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M501.0 299.0L515.0 285.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440.0 100.0L730.0 146.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M724.3 142.0L730.0 146.0L723.3 148.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="668.0" y="150.0" width="124.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="730.0" y="173.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(1, 0, 0)</text>
+<path d="M730.0 188.0L662.0 230.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M669.0 229.3L662.0 230.0L665.8 224.1" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="602.0" y="234.0" width="120.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="662.0" y="257.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(1, 0, −1)</text>
+<path d="M655.0 285.0L669.0 299.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M655.0 299.0L669.0 285.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730.0 188.0L798.0 230.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M794.2 224.1L798.0 230.0L791.0 229.3" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="738.0" y="234.0" width="120.0" height="36.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="798.0" y="257.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">(1, 0, 1)</text>
+<path d="M791.0 285.0L805.0 299.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M791.0 299.0L805.0 285.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24.0" y="332.0" font-size="12.5" fill="#666666" text-anchor="start">Red: a leaf. Without another choice a base gets three 0s, or two perpendicular rays get a 1.  No system has fewer than six.</text>
+</svg>

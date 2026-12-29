@@ -77,6 +77,7 @@ Making the search faster
 | Rules V and B, ring test with colouring requirements | **theorems in Lean**; 3x at 12 and 13 bases, 1.5x at 14 | [R23][r23] |
 | Learnt clauses shared between structures | none usable on slow structures | [R23][r23] |
 | Refuting structures before the search | removes a fifth, but the quick ones | [R22][r22] |
+| Angle rules inside the solver | act too late: never below 11 added pairs | [R27][r27] |
 
 Number of bases
 ---------------
@@ -105,6 +106,7 @@ Embeddability
 | Signs of inner products and determinants | **works**: refutes all candidates of orders 25 to 27 but one | [R3][r3], [embeddability.md](writeup/embeddability.md) |
 | Products of sines (first published by ZchengH20) | **works**: 1777 of 1781 candidates; with four more by squared cosines all 1622 up to order 27 in Lean | [R19][r19], [R20][r20], [embeddability.md](writeup/embeddability.md) |
 | Ring test: the order of the rays round one ray | **works**: 1621 of 1622 candidates in 0.05 ms each, all 1622 with two linked rings | [R22][r22] |
+| Angles forced by the colouring, with squared cosines | **works**: excludes all 1622 candidates of orders 25 to 27 from hand-proved ingredients, exact certificates; no known system | [R27][r27], [embeddability.md](writeup/embeddability.md) |
 
 Restricted theorems
 -------------------
@@ -140,6 +142,9 @@ Arguments without enumeration
 | Moving a system until two rays coincide | not always possible: 36 rays | [R25][r25] |
 | Four colours while the frame turns | a condition for embeddability on the graph alone, too weak as a test; eleven bases can keep every box filled, so boxes give no more than 11 | [R25][r25], [R26][r26] |
 | What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 29 rays, with order 28; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
+| A core of at least 25 rays without the loose bases | **false**: a system on 207 rays has only loose bases; two loose bases on at most 30 rays stay open | [R27][r27] |
+| Exchanging rays in a smallest system | the graph does not show which exchange works; Peres resists four for three | [R27][r27] |
+| Case trees | **at least six leaves** for every system, six for Conway-Kochen; that six leaves need 31 rays is open | [R27][r27] |
 | A ring of five bases with six loose ones | no proof: false for graphs, numerically true in space | [R26][r26] |
 | Approximate orthogonality | not practical: rays on a cone are uncolourable at small tolerance | [R8][r8], [arithmetic.md](writeup/arithmetic.md) |
 
@@ -195,6 +200,7 @@ The notebook
 | [R24][r24] | 26 to 29 | the run of order 28, bound 29: time, slow structures, candidates, what to follow up |
 | [R25][r25] | 28 | minimality with embeddability: two neighbours outside a base, turning the frame, pentagons, altitudes |
 | [R26][r26] | 28 | what a base does: forced rays, when a base fits, needed bases, every ray in two bases |
+| [R27][r27] | 28 to 29 | loose bases, Conway-Kochen as 13 + 18, case trees, angles forced by the colouring |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -226,3 +232,4 @@ which draw the two figures on this page.
 [r24]: notebook/24-the-run-of-order-28.md
 [r25]: notebook/25-minimality-and-the-sphere.md
 [r26]: notebook/26-what-a-base-does.md
+[r27]: notebook/27-loose-bases-and-angles.md

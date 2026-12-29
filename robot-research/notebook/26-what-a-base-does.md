@@ -1,7 +1,7 @@
 Twenty-sixth round (28 December): what does a base do?
 ======================================================
 
-[index](../IDEAS.md) | [previous](25-minimality-and-the-sphere.md)
+[index](../IDEAS.md) | [previous](25-minimality-and-the-sphere.md) | [next](27-loose-bases-and-angles.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

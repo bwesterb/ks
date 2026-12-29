@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Few derived 1s force a large angle</title>
+<rect width="880" height="380" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Two 1s that lead to a contradiction in few steps are far apart</text>
+<path d="M70.0 312.0L470.0 312.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="316.0" font-size="12" fill="#666666" text-anchor="end">0°</text>
+<path d="M70.0 230.0L470.0 230.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="234.0" font-size="12" fill="#666666" text-anchor="end">30°</text>
+<path d="M70.0 148.0L470.0 148.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="152.0" font-size="12" fill="#666666" text-anchor="end">60°</text>
+<path d="M70.0 66.0L470.0 66.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="70.0" font-size="12" fill="#666666" text-anchor="end">90°</text>
+<path d="M70.0 312.0L470.0 312.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="108.7" y="330.0" font-size="12" fill="#666666" text-anchor="middle">2</text>
+<text x="173.2" y="330.0" font-size="12" fill="#666666" text-anchor="middle">3</text>
+<text x="237.7" y="330.0" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<text x="302.3" y="330.0" font-size="12" fill="#666666" text-anchor="middle">5</text>
+<text x="366.8" y="330.0" font-size="12" fill="#666666" text-anchor="middle">6</text>
+<text x="431.3" y="330.0" font-size="12" fill="#666666" text-anchor="middle">7</text>
+<text x="270.0" y="350.0" font-size="12.5" fill="#666666" text-anchor="middle">forced new 1s before the contradiction</text>
+<text x="62.0" y="52.0" font-size="12.5" fill="#666666" text-anchor="start">smallest possible angle</text>
+<path d="M88.7 312.0V123.2Q88.7 119.2 92.7 119.2H124.7Q128.7 119.2 128.7 123.2V312.0Z" fill="#257de0"/>
+<text x="108.7" y="113.2" font-size="12" fill="#191919" text-anchor="middle">70.5°</text>
+<path d="M153.2 312.0V142.6Q153.2 138.6 157.2 138.6H189.2Q193.2 138.6 193.2 142.6V312.0Z" fill="#257de0"/>
+<text x="173.2" y="132.6" font-size="12" fill="#191919" text-anchor="middle">63.4°</text>
+<path d="M217.7 312.0V162.7Q217.7 158.7 221.7 158.7H253.7Q257.7 158.7 257.7 162.7V312.0Z" fill="#9dc8f7"/>
+<text x="237.7" y="152.7" font-size="12" fill="#191919" text-anchor="middle">56.1°</text>
+<path d="M282.3 312.0V179.7Q282.3 175.7 286.3 175.7H318.3Q322.3 175.7 322.3 179.7V312.0Z" fill="#9dc8f7"/>
+<text x="302.3" y="169.7" font-size="12" fill="#191919" text-anchor="middle">49.9°</text>
+<path d="M346.8 312.0V193.6Q346.8 189.6 350.8 189.6H382.8Q386.8 189.6 386.8 193.6V312.0Z" fill="#9dc8f7"/>
+<text x="366.8" y="183.6" font-size="12" fill="#191919" text-anchor="middle">44.8°</text>
+<path d="M411.3 312.0V206.1Q411.3 202.1 415.3 202.1H447.3Q451.3 202.1 451.3 206.1V312.0Z" fill="#9dc8f7"/>
+<text x="431.3" y="196.1" font-size="12" fill="#191919" text-anchor="middle">40.2°</text>
+<rect x="520.0" y="73.0" width="14.0" height="14.0" rx="3" fill="#257de0"/>
+<text x="542.0" y="84.0" font-size="12.5" fill="#666666" text-anchor="start">proved by hand</text>
+<rect x="520.0" y="95.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="542.0" y="106.0" font-size="12.5" fill="#666666" text-anchor="start">computed</text>
+<text x="520.0" y="150.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">One ray against a base</text>
+<text x="520.0" y="170.0" font-size="13" fill="#191919" text-anchor="start">The squared cosines of its three angles add</text>
+<text x="520.0" y="187.0" font-size="13" fill="#191919" text-anchor="start">up to exactly 1.</text>
+<text x="520.0" y="226.0" font-size="13.5" fill="#191919" text-anchor="start">Three angles of at least 70.5°:</text>
+<text x="520.0" y="243.0" font-size="13.5" fill="#191919" text-anchor="start">at most 1/9 + 1/9 + 1/9 = 1/3.</text>
+<text x="520.0" y="260.0" font-size="13.5" fill="#191919" text-anchor="start"></text>
+<text x="520.0" y="277.0" font-size="13.5" fill="#191919" text-anchor="start">So a graph that forces this</text>
+<text x="520.0" y="294.0" font-size="13.5" fill="#191919" text-anchor="start">does not exist in space.</text>
+</svg>

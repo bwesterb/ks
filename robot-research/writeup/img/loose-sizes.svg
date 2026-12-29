@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Smallest known systems by number of loose bases</title>
+<rect width="860" height="360" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The more loose bases, the larger the smallest known system</text>
+<path d="M70.0 292.0L490.0 292.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="296.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<path d="M70.0 242.9L490.0 242.9" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="246.9" font-size="12" fill="#666666" text-anchor="end">10</text>
+<path d="M70.0 193.7L490.0 193.7" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="197.7" font-size="12" fill="#666666" text-anchor="end">20</text>
+<path d="M70.0 144.6L490.0 144.6" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="148.6" font-size="12" fill="#666666" text-anchor="end">30</text>
+<path d="M70.0 95.5L490.0 95.5" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="99.5" font-size="12" fill="#666666" text-anchor="end">40</text>
+<path d="M70.0 292.0L490.0 292.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="105.0" y="310.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<text x="163.3" y="310.0" font-size="12" fill="#666666" text-anchor="middle">1</text>
+<text x="221.7" y="310.0" font-size="12" fill="#666666" text-anchor="middle">2</text>
+<text x="280.0" y="310.0" font-size="12" fill="#666666" text-anchor="middle">3</text>
+<text x="338.3" y="310.0" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<text x="396.7" y="310.0" font-size="12" fill="#666666" text-anchor="middle">5</text>
+<text x="455.0" y="310.0" font-size="12" fill="#666666" text-anchor="middle">6</text>
+<text x="280.0" y="330.0" font-size="12.5" fill="#666666" text-anchor="middle">loose bases</text>
+<text x="62.0" y="52.0" font-size="12.5" fill="#666666" text-anchor="start">rays</text>
+<path d="M88.0 292.0V143.7Q88.0 139.7 92.0 139.7H118.0Q122.0 139.7 122.0 143.7V292.0Z" fill="#9dc8f7"/>
+<text x="105.0" y="133.7" font-size="12" fill="#191919" text-anchor="middle">31</text>
+<path d="M146.3 292.0V133.9Q146.3 129.9 150.3 129.9H176.3Q180.3 129.9 180.3 133.9V292.0Z" fill="#9dc8f7"/>
+<text x="163.3" y="123.9" font-size="12" fill="#191919" text-anchor="middle">33</text>
+<path d="M204.7 292.0V129.0Q204.7 125.0 208.7 125.0H234.7Q238.7 125.0 238.7 129.0V292.0Z" fill="#9dc8f7"/>
+<text x="221.7" y="119.0" font-size="12" fill="#191919" text-anchor="middle">34</text>
+<path d="M263.0 292.0V119.1Q263.0 115.1 267.0 115.1H293.0Q297.0 115.1 297.0 119.1V292.0Z" fill="#9dc8f7"/>
+<text x="280.0" y="109.1" font-size="12" fill="#191919" text-anchor="middle">36</text>
+<path d="M321.3 292.0V114.2Q321.3 110.2 325.3 110.2H351.3Q355.3 110.2 355.3 114.2V292.0Z" fill="#9dc8f7"/>
+<text x="338.3" y="104.2" font-size="12" fill="#191919" text-anchor="middle">37</text>
+<path d="M379.7 292.0V104.4Q379.7 100.4 383.7 100.4H409.7Q413.7 100.4 413.7 104.4V292.0Z" fill="#9dc8f7"/>
+<text x="396.7" y="94.4" font-size="12" fill="#191919" text-anchor="middle">39</text>
+<path d="M438.0 292.0V84.7Q438.0 80.7 442.0 80.7H468.0Q472.0 80.7 472.0 84.7V292.0Z" fill="#9dc8f7"/>
+<text x="455.0" y="74.7" font-size="12" fill="#191919" text-anchor="middle">43</text>
+<path d="M84.0 139.7L126.0 139.7" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M142.3 129.9L184.3 129.9" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.7 125.0L242.7 125.0" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M259.0 115.1L301.0 115.1" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M317.3 110.2L359.3 110.2" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375.7 100.4L417.7 100.4" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M434.0 95.5L476.0 95.5" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="530.0" y="85.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="552.0" y="96.0" font-size="12.5" fill="#666666" text-anchor="start">rays of the smallest system known</text>
+<path d="M530.0 114.0L545.0 114.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="552.0" y="118.0" font-size="12.5" fill="#666666" text-anchor="start">31 + 1.5 per loose base, rounded up</text>
+<text x="530.0" y="164.0" font-size="13" fill="#191919" text-anchor="start">A loose base shares no ray with another base.</text>
+<text x="530.0" y="181.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="530.0" y="198.0" font-size="13" fill="#191919" text-anchor="start">With enough of them nothing else is needed:</text>
+<text x="530.0" y="215.0" font-size="13" fill="#191919" text-anchor="start">207 rays, 69 bases, every base loose.</text>
+<text x="530.0" y="232.0" font-size="13" fill="#191919" text-anchor="start"></text>
+<text x="530.0" y="249.0" font-size="13" fill="#191919" text-anchor="start">The orange line is a pattern, not a theorem.</text>
+</svg>

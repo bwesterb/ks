@@ -1,4 +1,4 @@
-Four tests for unembeddability
+Five tests for unembeddability
 ===============================
 
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
@@ -196,3 +196,32 @@ logarithms and checked with whole numbers.
  * The relation also holds for complex rays.
  * The relation itself is one of Napier's rules (1614) for right-angled
    spherical triangles.
+
+5. Angles forced by the colouring
+---------------------------------
+
+The other tests use the graph only as a list of right angles.  This one also
+uses the rules for colouring.  Suppose v and w are both 1, and the rules lead
+to a contradiction without a choice.  If that takes only two forced new 1s,
+the angle between v and w is at least arccos(1/3), so its squared cosine is at
+most 1/9; with three it is at least arctan 2.  Both are proved by hand
+([round 27](../notebook/27-loose-bases-and-angles.md)).
+
+![The smallest angle between two 1s that lead to a contradiction in 2 to 7 steps](img/leaf-angles.svg)
+
+But the squared cosines of one ray with a base add up to 1.  If all three are
+at most 1/9, the graph does not exist in space.
+
+Added to the linear program of section 2, with the products of sines in a
+linear form:
+
+ * Refutes all 1622 candidates of orders 25 to 27, with only the bound 1/9, and
+   200 of 200 tried of order 28.
+ * The certificates for 25 to 27 are in `../experiments/angle-rule/`, and are
+   checked with whole numbers and fractions.
+ * Refutes no known system.
+ * No use inside the search: it acts too late.
+ * That a gadget's angle excludes graphs in this way was not found in the
+   [literature](literature.md#embeddability).
+
+![Of the 524 candidates of order 27: 296, 461, 521 and all 524 excluded, as conditions are added](img/angle-counts.svg)

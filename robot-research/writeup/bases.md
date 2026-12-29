@@ -270,8 +270,16 @@ touched.  What may be true is that 13 bases need 33 rays.
 
 ![Sixteen bases on 25 rays leave three holes; one more base fails on triangles that contain all three](img/three-holes.svg)
 
+**Bases that share nothing.**  A system does not need bases with common
+rays: 69 bases on 207 rays, each ray in one base, have no colouring
+([round 27](../notebook/27-loose-bases-and-angles.md)).  The more such loose
+bases, the more rays the smallest known system has.
+
+![Smallest known systems with 0 to 6 loose bases: 31, 33, 34, 36, 37, 39 and 43 rays](img/loose-sizes.svg)
+
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
 (path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),
-[6](../notebook/06-number-of-bases.md) [21](../notebook/21-the-covering-conjecture.md) and
-[25](../notebook/25-minimality-and-the-sphere.md).
+[6](../notebook/06-number-of-bases.md), [21](../notebook/21-the-covering-conjecture.md),
+[25](../notebook/25-minimality-and-the-sphere.md) and
+[27](../notebook/27-loose-bases-and-angles.md).

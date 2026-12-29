@@ -1,7 +1,7 @@
 Twenty-seventh round (28 and 29 December): loose bases, case trees, angles
 =========================================================================
 
-[index](../IDEAS.md) | [previous](26-what-a-base-does.md)
+[index](../IDEAS.md) | [previous](26-what-a-base-does.md) | [next](28-three-forced-ones.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

@@ -1,5 +1,5 @@
-Five tests for unembeddability
-===============================
+Six tests for unembeddability
+=============================
 
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
 
@@ -225,3 +225,20 @@ linear form:
    [literature](literature.md#embeddability).
 
 ![Of the 524 candidates of order 27: 296, 461, 521 and all 524 excluded, as conditions are added](img/angle-counts.svg)
+
+6. Three squares round a base
+-----------------------------
+
+Let a, b, c be a base, u perpendicular to a, v to b and w to c.  Then the
+squared cosines between u, v and w add up to at most 1.  The proof takes a few
+lines ([round 28](../notebook/28-three-forced-ones.md)).
+
+![A base with the three circles perpendicular to its rays, and one ray on each; the squared cosines between them add up to 0.75](img/three-squares.svg)
+
+Added to the linear program of section 2, with nothing about colourings:
+
+ * Refutes all 1622 candidates of orders 25 to 27, and 200 of 200 tried of
+   order 28.  Certificates in whole numbers: `../experiments/three-squares/`.
+ * Refutes none of 240 known systems.
+ * Not tried inside the search.
+ * Not found in the [literature](literature.md#embeddability).

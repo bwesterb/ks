@@ -107,6 +107,7 @@ Embeddability
 | Products of sines (first published by ZchengH20) | **works**: 1777 of 1781 candidates; with four more by squared cosines all 1622 up to order 27 in Lean | [R19][r19], [R20][r20], [embeddability.md](writeup/embeddability.md) |
 | Ring test: the order of the rays round one ray | **works**: 1621 of 1622 candidates in 0.05 ms each, all 1622 with two linked rings | [R22][r22] |
 | Angles forced by the colouring, with squared cosines | **works**: excludes all 1622 candidates of orders 25 to 27 from hand-proved ingredients, exact certificates; no known system | [R27][r27], [embeddability.md](writeup/embeddability.md) |
+| Three squares round a base: rays perpendicular to a, to b and to c have squared cosines that add up to at most 1 | **works**: with the sums over bases it excludes all 1622 candidates of orders 25 to 27, exact certificates; no known system | [R28][r28], [embeddability.md](writeup/embeddability.md) |
 
 Restricted theorems
 -------------------
@@ -143,6 +144,7 @@ Arguments without enumeration
 | Four colours while the frame turns | a condition for embeddability on the graph alone, too weak as a test; eleven bases can keep every box filled, so boxes give no more than 11 | [R25][r25], [R26][r26] |
 | What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 29 rays, with order 28; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
 | A core of at least 25 rays without the loose bases | **false**: a system on 207 rays has only loose bases; two loose bases on at most 30 rays stay open | [R27][r27] |
+| A loose base with one outside neighbour per ray | open; needs three rays that are always 1, in four cases; it exists in systems from 33 rays on | [R28][r28] |
 | Exchanging rays in a smallest system | the graph does not show which exchange works; Peres resists four for three | [R27][r27] |
 | Case trees | **at least six leaves** for every system, six for Conway-Kochen; that six leaves need 31 rays is open | [R27][r27] |
 | A ring of five bases with six loose ones | no proof: false for graphs, numerically true in space | [R26][r26] |
@@ -170,7 +172,7 @@ Looking for a smaller system
 The notebook
 ------------
 
-![The twenty-six rounds from 18 to 29 December and the bound over time: 25, 26, 27, 28, 29](writeup/img/rounds.svg)
+![The twenty-eight rounds from 18 to 29 December and the bound over time: 25, 26, 27, 28, 29](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -201,6 +203,7 @@ The notebook
 | [R25][r25] | 28 | minimality with embeddability: two neighbours outside a base, turning the frame, pentagons, altitudes |
 | [R26][r26] | 28 | what a base does: forced rays, when a base fits, needed bases, every ray in two bases |
 | [R27][r27] | 28 to 29 | loose bases, Conway-Kochen as 13 + 18, case trees, angles forced by the colouring |
+| [R28][r28] | 29 | three forced 1s in four cases; three squared cosines round a base |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -233,3 +236,4 @@ which draw the two figures on this page.
 [r25]: notebook/25-minimality-and-the-sphere.md
 [r26]: notebook/26-what-a-base-does.md
 [r27]: notebook/27-loose-bases-and-angles.md
+[r28]: notebook/28-three-forced-ones.md

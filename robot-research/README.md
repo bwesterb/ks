@@ -46,6 +46,7 @@ uncertified; *evidence* = not exhaustive.
 | A symmetric system contains one with a symmetry of prime order and few fixed rays | Lean | [symmetric](writeup/symmetric.md) | `lean-symmetry/` |
 | None of the 1622 graphs left over at 25 to 27 rays is embeddable | Lean | [embeddability](writeup/embeddability.md) | `lean-unembeddable/` |
 | The same 1622 graphs, a second way: angles forced by the colouring | hand proofs and exact certificates | [embeddability](writeup/embeddability.md) | `experiments/angle-rule/` |
+| The same 1622 graphs, a third way: three squared cosines round a base | hand proof and exact certificates | [embeddability](writeup/embeddability.md) | `experiments/three-squares/` |
 | No symmetric system with at most 29 rays; on 30 only half-turns are open | computed | [symmetric](writeup/symmetric.md) | `symmetric/`, `data/symmetric/` |
 | A system over Q has at least 25 rays, by residues mod 32 alone | computed | [arithmetic](writeup/arithmetic.md) | |
 | **Structure** | | | |

@@ -122,15 +122,20 @@ For a base t let N(t) be the rays outside t at a right angle to a ray of t.  Giv
 > (∗) for every set D of rays without a right angle, the weights φ(t, D ∩ N(t)) of the bases
 > that miss D add up to at least 1.
 
-> **Theorem.**  In a system, the averages over all directions p of φ(t, rays of N(t) within 45 degrees of p),
-> counted where t fails and added over all bases t, are together at least 1.
+There is no average in (∗): it is a condition on the graph alone, for every D.
+
+Now fix the rays in space and let p be a direction.  Write Y(t, p) for the rays of N(t) within 45
+degrees of p, and let A(t) be the average of φ(t, Y(t, p)) over p, uniform on the whole
+sphere, where a p at which t does not fail counts as 0.
+
+> **Theorem.**  In a system, the sum of A(t) over all bases t is at least 1.
 
 *Proof.*  Let D be the rays within 45 degrees of p.  It has no right angle, and the bases that miss it
 are those that fail.  By (∗) the weights add up to at least 1 at every p.  Average.
 
-The graph decides which weights are allowed; space decides how large each average can
-be, over all positions of the neighbours.  If the largest averages add up to less than 1, the graph is
-no system.  The best weights are a linear programme.  The rule of
+The graph decides which weights are allowed; space decides how large A(t) can be.  For each base t
+separately, take the largest value of A(t) over all positions of its neighbours relative to t.  If these
+largest values add up to less than 1, the graph is no system.  The best weights are a linear programme.  The rule of
 [round 29](29-chains-and-switches.md) is the special case of weights 0 and 1 from one
 colouring with one mistake.
 

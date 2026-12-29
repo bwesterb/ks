@@ -130,9 +130,9 @@ counts 4,014,401 instead of 9,897,405, at order 26 21,092,893 instead of
 -----------------
 
 A part may take two hours.  70 did not make it, one in 430, and they took
-more than half of all the time.  **Nearly all of that, 1,100 hours, went to 66
+more than half of all the time.  **Nearly all of that, 1,100 hours, went to 67
 structures in which every ray lies in at most two bases.**  The slowest, with
-11 bases, took about 100.
+11 bases, took about 150.
 
 [`split/`](../experiments/order28-run/split/README.md) takes such parts apart.
 First all structures run with a short limit; what is left is divided into

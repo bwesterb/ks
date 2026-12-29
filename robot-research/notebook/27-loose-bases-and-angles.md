@@ -122,8 +122,10 @@ found by two agents apart:
 > angles: exactly if these angles add up to at least 180 degrees.
 
 This is the same condition as for a base that fits on three rays.  Proved
-with interval arithmetic: 63.36, 53.7 and 39.2 degrees for three, four and
-five steps.  The values in the figure for four and more are numerical.
+with interval arithmetic: more than 56.0 degrees for four steps and more than
+49.4 for five (`experiments/angle-rule/bb.cpp`; no second program has checked
+this).  The values in the figure for four and more are numerical, and nothing
+is proved for six and seven.
 
 5. From angles to a test
 ------------------------
@@ -182,7 +184,14 @@ question.
 --------------------
 
  1. A system on at most 30 rays has a ray in three bases
-    ([round 15](15-flat-systems.md)).  It would remove the 66 structures that
-    took more than half of the time at order 28.
+    ([round 15](15-flat-systems.md)).  It would remove the 67 structures that
+    took more than half of the time at order 28.  An agent tried it once more
+    with the angles and case trees of this round: **no proof, and no case from
+    11 bases up is closed.**  The missing step is the covering question of
+    [round 21](21-the-covering-conjecture.md), whether the gaps of 11 or 12
+    bases can cover the sphere; that no ray is in three bases did not help.
+    For 12 bases or fewer it would already remove nearly all of that time.
+    So would a proof that these structures never have two or more loose bases:
+    95% of it.  In that sense loose bases still matter.
  2. The angle of a refutation with one case distinction.
  3. The certificates of section 5 in Lean.

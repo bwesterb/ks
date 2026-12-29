@@ -11,7 +11,7 @@ reasoned backwards, one step at a time.  The question is still open, but on
 the way we found a short rule that holds for every base and excludes every
 candidate we tried.
 Raw work: `~/ks-results/agents/five28` (`main/deg1`, `main/three1`, `AB`),
-`~/ks-results/agents/punch` and `three-rule`.
+`~/ks-results/agents/punch` `three-rule` and `two-pairs`.
 
 | question | answer |
 |----------|--------|
@@ -22,6 +22,7 @@ Raw work: `~/ks-results/agents/five28` (`main/deg1`, `main/three1`, `AB`),
 | what does that give? | a test in whole numbers: all 1622 candidates of orders 25 to 27 |
 | does it make the search shorter? | no, measured |
 | does "every colouring is balanced" lead anywhere? | to loose bases: one hangs on every balanced colouring |
+| do the prices of the pieces add up? | no: two impossible pairs cost little more than one |
 | must a small system contain the 13 rays of Yu and Oh? | no proof; every known one up to 35 rays does |
 
 1. Backwards from the loose base
@@ -170,14 +171,30 @@ only the cube itself is left.
 A search for systems that contain a stretched cube would look in the likeliest
 place, but would give no bound.
 
-6. What to follow up
+6. What two impossible pairs cost together
+------------------------------------------
+
+An impossible pair is two rays that cannot both be 1.  We knew what one costs:
+11 rays at 63.4 degrees, 15 at 36.9.  A bound by adding such prices needs that
+two pairs share little.  They share nearly everything.
+
+![At 63.4, 45, 36.9 and 35.3 degrees: one pair 11, 15, 15 and 17 rays; two tied pairs together 17, 19, 23 and 24; without sharing 23, 31, 31 and 35](../writeup/img/two-pairs.svg)
+
+ * The four sets are in `experiments/two-pairs/`; `check.py` confirms them.
+ * Of the 136 smallest graphs on 15 rays for one pair, 131 contain a second
+   pair already (by the agent).
+ * No set on 16 rays or fewer has the tie of case B at any angle (numerical;
+   exact certificates for 34 of the 146 graphs).
+ * Two pairs of case B at 35.3 degrees fit on 24 rays, and we would have to
+   exclude 26 and 27.  **So this part of case B cannot exclude it alone.**
+
+A proof that adds the prices of pieces is closed.
+
+7. What to follow up
 --------------------
 
  1. Why do three fixed 1s on few rays end up too close together?  With 30 rays
     there is a set where a loose base fits, so a proof must use the number of
     rays.
- 2. Four attempts stopped at the same place.  We know what one impossible pair
-    costs in rays, up to 16 rays, but not what two cost together.  Started:
-    two pairs that share a ray.
- 3. The new rule in Lean.  The proof is short and the sums are in whole
+ 2. The new rule in Lean.  The proof is short and the sums are in whole
     numbers.

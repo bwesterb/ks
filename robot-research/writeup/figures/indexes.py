@@ -11,7 +11,7 @@ IDEAS = [
  ('Number of bases', ['threshold: 10 bases', 'greedy: 11 bases'], ['covering: 13?', 'flat systems', 'few bases', 'needed bases'], ['pairs that fit', 'best pure rules', 'cells and Euler', 'bow-ties', 'few rays cover']),
  ('Embeddability', ['z3, Singular, msolve', 'squared cosines', 'signs', 'products of sines', 'ring test', 'forced angles', 'three squares'], [], []),
  ('Restricted theorems', ['no symmetry', 'over Q: 25 rays', '3-connected'], ['Q(√2)', 'odd primes'], ['list of fields']),
- ('Arguments without enumeration', [], ['degeneration', 'rule of 23', 'triangle rules', 'colouring rules', 'a loose base', 'case trees', 'three forced 1s'], ['ring and loose bases', 'theorems on lines', 'topology', 'finite fields', 'short proofs', 'fractional colouring', 'edge counts', 'tolerance', 'types: replacing', 'two apart', 'five or more triangles', 'altitudes', 'moving together', 'turning the frame', 'core of 25 rays', 'exchanging rays']),
+ ('Arguments without enumeration', [], ['degeneration', 'rule of 23', 'triangle rules', 'colouring rules', 'a loose base', 'case trees', 'three forced 1s'], ['ring and loose bases', 'theorems on lines', 'topology', 'finite fields', 'short proofs', 'fractional colouring', 'edge counts', 'tolerance', 'types: replacing', 'two apart', 'five or more triangles', 'altitudes', 'moving together', 'turning the frame', 'core of 25 rays', 'exchanging rays', 'prices of pairs']),
  ('Looking for a smaller system', ['7 rays outside C-K', 'with the 13: none to 29'], ['colourings left', 'hub bases', 'moving rays', 'folding', 'wedges that work'], ['counting alone', 'rebuild to the 13', 'other fields', 'cross products', 'near misses', 'surplus of pairs'])]
 def ideas():
     rows = {}

@@ -144,6 +144,7 @@ Arguments without enumeration
 | Four colours while the frame turns | a condition for embeddability on the graph alone, too weak as a test; eleven bases can keep every box filled, so boxes give no more than 11 | [R25][r25], [R26][r26] |
 | What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 29 rays, with order 28; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
 | A core of at least 25 rays without the loose bases | **false**: a system on 207 rays has only loose bases; two loose bases on at most 30 rays stay open | [R27][r27] |
+| Adding up the prices of impossible pairs | **does not work**: two tied pairs at 35.3 degrees fit on 24 rays, one needs at least 17 | [R28][r28] |
 | A loose base with one outside neighbour per ray | open; needs three rays that are always 1, in four cases; it exists in systems from 33 rays on | [R28][r28] |
 | Exchanging rays in a smallest system | the graph does not show which exchange works; Peres resists four for three | [R27][r27] |
 | Case trees | **at least six leaves** for every system, six for Conway-Kochen; that six leaves need 31 rays is open | [R27][r27] |

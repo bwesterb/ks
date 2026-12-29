@@ -49,4 +49,15 @@ def stretched_cube():
     f.key(580, 100, [('dot', BLUE, 'four bases'), ('dot', ORANGE, 'two space diagonals')])
     f.lines(580, 170, ['Both have the same 18 right angles.', '', 'A third space diagonal allows only', 'the cube itself.'], size=13.5); f.save()
 
-ALL = [four_cases, three_squares, stretched_cube]
+def two_pairs():
+    L = [('63.4°', 11, 23, 17), ('45°', 15, 31, 19), ('36.9°', 15, 31, 23), ('35.3°', 17, 35, 24)]; TP = os.path.join(HERE, '../../experiments/two-pairs/')
+    for _, _, _, n in L: assert sum(1 for l in open(TP + 'tie-%d.txt' % n) if l.strip() and l[0] != '#') == n
+    f = Fig('two-pairs', 880, 340, 'Two impossible pairs share most of their rays'); f.text(24, 34, 'Two impossible pairs together cost little more than one', 16, bold=True)
+    a = Axes(f, 70, 62, 500, 210, (-.5, 3.5), (0, 40)); a.ygrid([0, 10, 20, 30, 40]); a.bottom(); a.titles('angle of both pairs, at most', 'rays')
+    for i, (t, one, two, n) in enumerate(L):
+        for d, v, c in ((-.27, one, BLUE3), (0, n, ORANGE), (.27, two, GRID)): a.col(i + d, v, 30, c, label=str(v))
+        f.text(a.X(i), 290, t, 13, INK, 'middle')
+    f.key(610, 92, [('box', BLUE3, 'one pair'), ('box', ORANGE, 'both together, smallest found'), ('box', GRID, 'both, sharing nothing')])
+    f.lines(610, 190, ['The two pairs are tied as in case B.', 'At 35.3° the first and last number', 'are lower limits.'], size=13); f.save()
+
+ALL = [four_cases, three_squares, stretched_cube, two_pairs]

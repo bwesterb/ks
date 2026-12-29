@@ -1,0 +1,22 @@
+# two impossible pairs with the tie of case B (round 28), 19 rays, both pairs 45.000 degrees apart
+# pair 1 16
+# pair 7 10
+-2 -2 -2
+-2 -2 0
+-2 -2 2
+-2 -1 -1
+-2 -1 0
+-2 -1 1
+-2 0 -2
+-2 0 0
+-2 0 2
+-2 2 -2
+-2 2 0
+-2 2 2
+-1 2 -1
+-1 2 0
+-1 2 1
+0 -2 -2
+0 -2 0
+0 -2 2
+0 0 -2

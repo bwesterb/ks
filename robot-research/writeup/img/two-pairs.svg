@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Two impossible pairs share most of their rays</title>
+<rect width="880" height="340" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Two impossible pairs together cost little more than one</text>
+<path d="M70.0 272.0L570.0 272.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="276.0" font-size="12" fill="#666666" text-anchor="end">0</text>
+<path d="M70.0 219.5L570.0 219.5" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="223.5" font-size="12" fill="#666666" text-anchor="end">10</text>
+<path d="M70.0 167.0L570.0 167.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="171.0" font-size="12" fill="#666666" text-anchor="end">20</text>
+<path d="M70.0 114.5L570.0 114.5" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="118.5" font-size="12" fill="#666666" text-anchor="end">30</text>
+<path d="M70.0 62.0L570.0 62.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="66.0" font-size="12" fill="#666666" text-anchor="end">40</text>
+<path d="M70.0 272.0L570.0 272.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320.0" y="310.0" font-size="12.5" fill="#666666" text-anchor="middle">angle of both pairs, at most</text>
+<text x="62.0" y="48.0" font-size="12.5" fill="#666666" text-anchor="start">rays</text>
+<path d="M83.8 272.0V218.2Q83.8 214.2 87.8 214.2H109.8Q113.8 214.2 113.8 218.2V272.0Z" fill="#9dc8f7"/>
+<text x="98.8" y="208.2" font-size="12" fill="#191919" text-anchor="middle">11</text>
+<path d="M117.5 272.0V186.8Q117.5 182.8 121.5 182.8H143.5Q147.5 182.8 147.5 186.8V272.0Z" fill="#f47230"/>
+<text x="132.5" y="176.8" font-size="12" fill="#191919" text-anchor="middle">17</text>
+<path d="M151.2 272.0V155.2Q151.2 151.2 155.2 151.2H177.2Q181.2 151.2 181.2 155.2V272.0Z" fill="#e7e7e7"/>
+<text x="166.2" y="145.2" font-size="12" fill="#191919" text-anchor="middle">23</text>
+<text x="132.5" y="290.0" font-size="13" fill="#191919" text-anchor="middle">63.4°</text>
+<path d="M208.8 272.0V197.2Q208.8 193.2 212.8 193.2H234.8Q238.8 193.2 238.8 197.2V272.0Z" fill="#9dc8f7"/>
+<text x="223.8" y="187.2" font-size="12" fill="#191919" text-anchor="middle">15</text>
+<path d="M242.5 272.0V176.2Q242.5 172.2 246.5 172.2H268.5Q272.5 172.2 272.5 176.2V272.0Z" fill="#f47230"/>
+<text x="257.5" y="166.2" font-size="12" fill="#191919" text-anchor="middle">19</text>
+<path d="M276.2 272.0V113.2Q276.2 109.2 280.2 109.2H302.2Q306.2 109.2 306.2 113.2V272.0Z" fill="#e7e7e7"/>
+<text x="291.2" y="103.2" font-size="12" fill="#191919" text-anchor="middle">31</text>
+<text x="257.5" y="290.0" font-size="13" fill="#191919" text-anchor="middle">45°</text>
+<path d="M333.8 272.0V197.2Q333.8 193.2 337.8 193.2H359.8Q363.8 193.2 363.8 197.2V272.0Z" fill="#9dc8f7"/>
+<text x="348.8" y="187.2" font-size="12" fill="#191919" text-anchor="middle">15</text>
+<path d="M367.5 272.0V155.2Q367.5 151.2 371.5 151.2H393.5Q397.5 151.2 397.5 155.2V272.0Z" fill="#f47230"/>
+<text x="382.5" y="145.2" font-size="12" fill="#191919" text-anchor="middle">23</text>
+<path d="M401.2 272.0V113.2Q401.2 109.2 405.2 109.2H427.2Q431.2 109.2 431.2 113.2V272.0Z" fill="#e7e7e7"/>
+<text x="416.2" y="103.2" font-size="12" fill="#191919" text-anchor="middle">31</text>
+<text x="382.5" y="290.0" font-size="13" fill="#191919" text-anchor="middle">36.9°</text>
+<path d="M458.8 272.0V186.8Q458.8 182.8 462.8 182.8H484.8Q488.8 182.8 488.8 186.8V272.0Z" fill="#9dc8f7"/>
+<text x="473.8" y="176.8" font-size="12" fill="#191919" text-anchor="middle">17</text>
+<path d="M492.5 272.0V150.0Q492.5 146.0 496.5 146.0H518.5Q522.5 146.0 522.5 150.0V272.0Z" fill="#f47230"/>
+<text x="507.5" y="140.0" font-size="12" fill="#191919" text-anchor="middle">24</text>
+<path d="M526.2 272.0V92.2Q526.2 88.2 530.2 88.2H552.2Q556.2 88.2 556.2 92.2V272.0Z" fill="#e7e7e7"/>
+<text x="541.2" y="82.2" font-size="12" fill="#191919" text-anchor="middle">35</text>
+<text x="507.5" y="290.0" font-size="13" fill="#191919" text-anchor="middle">35.3°</text>
+<rect x="610.0" y="81.0" width="14.0" height="14.0" rx="3" fill="#9dc8f7"/>
+<text x="632.0" y="92.0" font-size="12.5" fill="#666666" text-anchor="start">one pair</text>
+<rect x="610.0" y="103.0" width="14.0" height="14.0" rx="3" fill="#f47230"/>
+<text x="632.0" y="114.0" font-size="12.5" fill="#666666" text-anchor="start">both together, smallest found</text>
+<rect x="610.0" y="125.0" width="14.0" height="14.0" rx="3" fill="#e7e7e7"/>
+<text x="632.0" y="136.0" font-size="12.5" fill="#666666" text-anchor="start">both, sharing nothing</text>
+<text x="610.0" y="190.0" font-size="13" fill="#191919" text-anchor="start">The two pairs are tied as in case B.</text>
+<text x="610.0" y="207.0" font-size="13" fill="#191919" text-anchor="start">At 35.3° the first and last number</text>
+<text x="610.0" y="224.0" font-size="13" fill="#191919" text-anchor="start">are lower limits.</text>
+</svg>

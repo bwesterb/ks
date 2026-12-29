@@ -294,11 +294,19 @@ with 11 bases lies in three of them.  Numerically eight leave 2.1% open.
 **The pattern rule.**  Weigh a base that fails by which of its neighbours lie within 45
 degrees of the chosen direction.  If the graph makes the weights add up to at least 1
 wherever a base fails, and space keeps their average below 1, the graph is no system.
-Seven graphs with 11 bases that passed every earlier rule come out at 0.73 to 0.86,
-with certificates.  The weights are still made per graph
+Space enters through three numbers: a base fails for 12.13% of the directions, together with one
+given neighbour in the circle for at most 5.1%, with two of different rays for at most 2.3%.
+All 39 graphs with 11 bases tried come out between 0.65 and 0.91, Conway-Kochen and Peres at 1.22 and
+1.24.  The rule and slightly weaker numbers are proved in Lean, and with those 37 of the 39 are
+excluded.  The weights are still made per graph; whether every graph without a
+colouring with 11 bases on 29 rays stays below 1 is open, and is a question about graphs only
 ([round 33](../notebook/33-the-pattern-rule.md)).
 
 ![Three cases of a base that fails, with a high, a lower and a low weight](img/pattern-rule.svg)
+
+![The directions at which a base goes wrong, alone, with one neighbour in the circle, and with two](img/three-numbers.svg)
+
+![39 graphs with 11 bases lie below 1, two real systems above](img/pattern-values.svg)
 
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)

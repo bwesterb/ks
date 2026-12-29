@@ -155,7 +155,7 @@ Arguments without enumeration
 | Eleven bases with three loose ones | open; between 27 and 43 extra right angles; the graph allows it, none of the graphs found is embeddable | [R30][r30], [R32][r32] |
 | Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; nine bases can; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
 | How many rays a forced 0 needs | **20**, exactly (computer; four graphs by formulas and exact certificates) | [R32][r32] |
-| Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule), with a certificate per graph: eight graphs with 11 bases excluded, seven of them passed all earlier rules; no weights for all graphs yet | [R33][r33] |
+| Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open, a question without space | [R33][r33] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; alone **no bound** | [R33][r33] |
 | Greedy table with larger neighbourhoods, local averages | **no gain**, by hand: only rings of five could change it | [R32][r32] |

@@ -5,7 +5,7 @@ Limits: what no argument of a given kind can prove
 
 Uncertified; hand proofs unchecked unless a Lean proof is named.
 
-The lower bound from the search is 28.  Four kinds of argument that do
+The lower bound from the search is 29 (provisional).  Four kinds of argument that do
 not enumerate were pushed until they stopped, and each has a ceiling
 well below that.
 
@@ -16,7 +16,7 @@ well below that.
 | arithmetic of rational coordinates | 17 mod 4, 22 mod 8, 24 mod 16, 25 or 26 mod 32 | [arithmetic.md](arithmetic.md) |
 | random rotation and a colouring rule | 10 bases, about 16 rays | [bases.md](bases.md) |
 
-![The largest bound each kind of argument can give, against 28 from the search and the known 31](img/ceilings.svg)
+![The largest bound each kind of argument can give, against 29 from the search and the known 31](img/ceilings.svg)
 
 So a proof that 31 is the minimum has to use the ordering of the reals.
 

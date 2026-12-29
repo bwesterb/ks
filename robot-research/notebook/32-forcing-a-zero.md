@@ -105,7 +105,7 @@ Its *extra* right angles are those in no base.
 
 | step | at least | from |
 |------|---:|------|
-| rays with three right angles never close a ring, except inside a base | 14 | critical graphs, by hand |
+| rays with three right angles never close a ring, except inside a base | 14 | critical graphs without a ring of four, by hand |
 | the greedy inequality of [round 6](06-number-of-bases.md) for this structure | 25 | its table, computer-assisted |
 | the shared ray of a bow-tie has a neighbour outside the bow-tie | 27 | minimality, by hand |
 

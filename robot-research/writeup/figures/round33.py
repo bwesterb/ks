@@ -37,14 +37,50 @@ def pattern_rule():
         f.text(X, 288, t, 13.5, INK, 'middle'); f.text(X, 312, w, 14, INK, 'middle', bold=True)
     f.lines(24, 356, ['Orange circle: directions within 45 degrees of p.  Filled dots get the 1.  The graph fixes the weights: wherever bases go wrong, their', 'weights add up to at least 1.  Space limits how often each case occurs.  If the average stays below 1, the graph is no system.'], size=13, dy=21); f.save()
 
-def pattern_values():
-    L = [('26 rays, no. 1', 1.046, .7315), ('27 rays, no. 8', 1.040, .8151), ('27 rays, no. 9', 1.040, .8151), ('27 rays, no. 10', 1.040, .8151), ('27 rays, no. 11', 1.040, .8151), ('27 rays, no. 12', 1.040, .8151), ('27 rays, no. 16', 1.051, .8619), ('29 rays, three loose', None, .6897), ('Peres, 16 bases', None, 1.054), ('Conway-Kochen, 17', None, 1.002)]
-    f = Fig('pattern-values', 860, 420, 'Values of the pattern rule'); f.text(24, 34, 'Below 1 a graph is no system', 16, bold=True); X = lambda v: 220 + 520 * (v - .5) / .65
-    for v in (.6, .8, 1): f.line((X(v), 56), (X(v), 374), INK if v == 1 else GRID, 1.6 if v == 1 else 1); f.text(X(v), 394, v, 12.5, INK, 'middle')
-    for i, (t, o, v) in enumerate(L):
-        y = 74 + 31 * i; f.text(208, y + 5, t, 13, INK, 'end'); real = i > 7
-        if o: f.line((X(v) + 8, y), (X(o) - 7, y), AXIS, 1.4); f.dot((X(o), y), 6, '#fff', SOFT, 1.8)
-        f.dot((X(v), y), 7.5, AQUA if real else BLUE); 
-    f.key(24, 412, [('ring', SOFT, 'best earlier rule'), ('dot', BLUE, 'pattern rule, certified, 11 bases'), ('dot', AQUA, 'real system')], horizontal=True); f.save()
+def coin():
+    f = Fig('coin', 900, 330, 'The coin'); f.text(24, 34, 'Blame for a base that goes wrong: the coin', 16, bold=True)
+    def base(x, y, free, names, out=()):
+        R = [(x + 52 * math.cos(math.radians(a)), y - 52 * math.sin(math.radians(a))) for a in (90, 210, 330)]
+        for i, q in enumerate(R):
+            if i in out: continue
+            a = math.radians((90, 210, 330)[i]); b = (q[0] + 44 * math.cos(a), q[1] - 44 * math.sin(a)); f.line(q, b, AQUA, 2); f.dot(b, 7, '#fff' if i in free else ORANGE, INK, 1.4)
+        f.poly(R, close=True, stroke=BLUE, sw=2)
+        for i, q in enumerate(R):
+            f.dot(q, 9, '#fff', INK, 1.6)
+            if i not in free: f.cross(q, 5)
+            if names[i]: f.text(q[0], q[1] + 25, names[i], 14, INK, 'middle', bold=True)
+        return R
+    base(140, 175, (), ('', '', '')); f.text(140, 276, 'all three rays blocked', 13.5, INK, 'middle'); f.text(140, 300, 'blame 1', 15, INK, 'middle', bold=True)
+    P = base(400, 175, (2,), ('', '', 'b'), (2,)); Q = base(640, 175, (1,), ('', 'e', ''), (1,)); f.line((P[2][0] + 9, P[2][1]), (Q[1][0] - 9, Q[1][1]), AQUA, 2.4)
+    f.text(520, 180, 'only one of b and e', 12.5, SOFT, 'middle'); f.text(520, 226, 'can get the 1', 12.5, SOFT, 'middle')
+    f.text(400, 276, 'b is free', 13.5, INK, 'middle'); f.text(400, 300, 'blame 1/2', 15, INK, 'middle', bold=True); f.text(640, 276, 'e is free', 13.5, INK, 'middle'); f.text(640, 300, 'blame 1/2', 15, INK, 'middle', bold=True)
+    f.lines(738, 110, ['Orange: has the 1.', 'Crossed: blocked by it.', '', 'One base alone with a', 'free ray would be', 'repaired: a colouring.'], size=13, dy=20); f.save()
 
-ALL = [islands, three_zeros, pattern_rule, pattern_values]
+def three_numbers():
+    f = Fig('three-numbers', 900, 372, 'Three numbers from space'); f.text(24, 34, 'How often one base goes wrong, at a random direction', 16, bold=True)
+    A = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]; v, w = unit((0, 1, 1)), unit((1, 0, -1)); gap = lambda p: .5 - max(x * x for x in p); near = lambda p, u: dot(p, u) ** 2 - .5
+    for X, g, t, n, U in ((150, gap, 'it goes wrong', '12.13%', ()), (450, lambda p: min(gap(p), near(p, v)), '... and one neighbour has the 1', 'at most 5.1%', (v,)), (750, lambda p: min(gap(p), near(p, v), near(p, w)), '... and two neighbours have it', 'at most 2.3%', (v, w))):
+        S = Sphere(f, X, 180, 108, look=(-.55, 1, .8)); S.base(); S.region(gap, step=1.6, fill='#f0f0f0', stroke=AXIS, sw=.8); S.region(g, step=1.6, fill=ORANGE2, stroke=ORANGE, sw=1)
+        for u in U: S.circle(u, pi / 4, stroke=AQUA, sw=1.6)
+        for a in A:
+            q = a if S.z(a) > 0 else tuple(-x for x in a); f.dot(S.xy(q), 6, BLUE, '#fff', 1.2)
+        for u in U:
+            q = u if S.z(u) > 0 else tuple(-x for x in u); f.dot(S.xy(q), 6, AQUA, '#fff', 1.2)
+        f.text(X, 316, t, 13.5, INK, 'middle'); f.text(X, 338, n, 15, INK, 'middle', bold=True)
+    f.key(24, 362, [('dot', BLUE, 'the base'), ('dot', AQUA, 'neighbours, each with its circle of 45 degrees'), ('box', ORANGE2, 'directions counted')], horizontal=True); f.save()
+
+# experiments/pattern-rule/three-numbers.py on three-numbers.g6: (with the numbers proved in Lean, with the true numbers)
+VALUES = {'26 and 27 rays': [(.7854, .6869)] + [(.8552, .7631)] * 5 + [(.8884, .8025)],
+    '29 rays, three loose': [(.7550, .6585), (.8550, .7731), (.7257, .6514), (.8672, .7489), (.8953, .7912), (.8278, .7321), (.7459, .6585), (.7671, .6811), (.7580, .6869), (.8490, .7605), (.8610, .7860), (.7883, .7095), (.8778, .7831), (.8831, .7876), (.8186, .7321)],
+    '29 rays, the hardest': [(.8672, .7715), (.8793, .7773), (.9005, .7999), (.8870, .7831), (.9322, .8269), (.9537, .8477), (.9612, .8567), (.7671, .6811), (.8612, .7744), (.9520, .8625), (1.0011, .8974), (.8329, .7379), (.9486, .8365), (.9142, .8136), (.8444, .7605), (.9067, .8044), (1.0035, .9116)],
+    'Conway-Kochen, Peres': [(1.3581, 1.2235), (1.3581, 1.2390)]}
+def pattern_values():
+    f = Fig('pattern-values', 860, 330, 'Values of the pattern rule'); f.text(24, 34, 'Below 1 a graph is no system: 39 graphs with 11 bases, and two real systems', 16, bold=True); X = lambda v: 210 + 600 * (v - .6) / .8
+    for v in (.6, .8, 1, 1.2, 1.4): f.line((X(v), 56), (X(v), 270), INK if v == 1 else GRID, 1.8 if v == 1 else 1); f.text(X(v), 290, v, 12.5, INK, 'middle')
+    assert [len(l) for l in VALUES.values()] == [7, 15, 17, 2]
+    for i, (t, l) in enumerate(VALUES.items()):
+        y = 82 + 54 * i; f.text(196, y + 5, t, 13, INK, 'end')
+        for a, b in l: f.dot((X(a), y + 9), 5, '#fff', SOFT, 1.6); f.dot((X(b), y - 7), 5.5, AQUA if i == 3 else BLUE, '#fff', .8, op=.8)
+    f.key(24, 320, [('dot', BLUE, 'with the true numbers'), ('dot', AQUA, 'the same, real system'), ('ring', SOFT, 'with the numbers proved in Lean')], horizontal=True); f.save()
+
+ALL = [islands, three_zeros, pattern_rule, coin, three_numbers, pattern_values]

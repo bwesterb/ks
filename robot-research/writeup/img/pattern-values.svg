@@ -1,51 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
 <title>Values of the pattern rule</title>
-<rect width="860" height="420" rx="10" fill="#ffffff"/>
-<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Below 1 a graph is no system</text>
-<path d="M300.0 56.0L300.0 374.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="300.0" y="394.0" font-size="12.5" fill="#191919" text-anchor="middle">0.6</text>
-<path d="M460.0 56.0L460.0 374.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="460.0" y="394.0" font-size="12.5" fill="#191919" text-anchor="middle">0.8</text>
-<path d="M620.0 56.0L620.0 374.0" fill="none" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="620.0" y="394.0" font-size="12.5" fill="#191919" text-anchor="middle">1</text>
-<text x="208.0" y="79.0" font-size="13" fill="#191919" text-anchor="end">26 rays, no. 1</text>
-<path d="M413.2 74.0L649.8 74.0" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="656.8" cy="74.0" r="6" fill="#fff" stroke="#666666" stroke-width="1.8"/>
-<circle cx="405.2" cy="74.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="110.0" font-size="13" fill="#191919" text-anchor="end">27 rays, no. 8</text>
-<path d="M480.1 105.0L645.0 105.0" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="652.0" cy="105.0" r="6" fill="#fff" stroke="#666666" stroke-width="1.8"/>
-<circle cx="472.1" cy="105.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="141.0" font-size="13" fill="#191919" text-anchor="end">27 rays, no. 9</text>
-<path d="M480.1 136.0L645.0 136.0" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="652.0" cy="136.0" r="6" fill="#fff" stroke="#666666" stroke-width="1.8"/>
-<circle cx="472.1" cy="136.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="172.0" font-size="13" fill="#191919" text-anchor="end">27 rays, no. 10</text>
-<path d="M480.1 167.0L645.0 167.0" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="652.0" cy="167.0" r="6" fill="#fff" stroke="#666666" stroke-width="1.8"/>
-<circle cx="472.1" cy="167.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="203.0" font-size="13" fill="#191919" text-anchor="end">27 rays, no. 11</text>
-<path d="M480.1 198.0L645.0 198.0" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="652.0" cy="198.0" r="6" fill="#fff" stroke="#666666" stroke-width="1.8"/>
-<circle cx="472.1" cy="198.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="234.0" font-size="13" fill="#191919" text-anchor="end">27 rays, no. 12</text>
-<path d="M480.1 229.0L645.0 229.0" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="652.0" cy="229.0" r="6" fill="#fff" stroke="#666666" stroke-width="1.8"/>
-<circle cx="472.1" cy="229.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="265.0" font-size="13" fill="#191919" text-anchor="end">27 rays, no. 16</text>
-<path d="M517.5 260.0L653.8 260.0" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="660.8" cy="260.0" r="6" fill="#fff" stroke="#666666" stroke-width="1.8"/>
-<circle cx="509.5" cy="260.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="296.0" font-size="13" fill="#191919" text-anchor="end">29 rays, three loose</text>
-<circle cx="371.8" cy="291.0" r="7.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="327.0" font-size="13" fill="#191919" text-anchor="end">Peres, 16 bases</text>
-<circle cx="663.2" cy="322.0" r="7.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
-<text x="208.0" y="358.0" font-size="13" fill="#191919" text-anchor="end">Conway-Kochen, 17</text>
-<circle cx="621.6" cy="353.0" r="7.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
-<circle cx="31.0" cy="408.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
-<text x="46.0" y="412.0" font-size="12.5" fill="#666666" text-anchor="start">best earlier rule</text>
-<circle cx="188.3" cy="408.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="203.3" y="412.0" font-size="12.5" fill="#666666" text-anchor="start">pattern rule, certified, 11 bases</text>
-<circle cx="456.0" cy="408.0" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/>
-<text x="471.0" y="412.0" font-size="12.5" fill="#666666" text-anchor="start">real system</text>
+<rect width="860" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Below 1 a graph is no system: 39 graphs with 11 bases, and two real systems</text>
+<path d="M210.0 56.0L210.0 270.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210.0" y="290.0" font-size="12.5" fill="#191919" text-anchor="middle">0.6</text>
+<path d="M360.0 56.0L360.0 270.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360.0" y="290.0" font-size="12.5" fill="#191919" text-anchor="middle">0.8</text>
+<path d="M510.0 56.0L510.0 270.0" fill="none" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="510.0" y="290.0" font-size="12.5" fill="#191919" text-anchor="middle">1</text>
+<path d="M660.0 56.0L660.0 270.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660.0" y="290.0" font-size="12.5" fill="#191919" text-anchor="middle">1.2</text>
+<path d="M810.0 56.0L810.0 270.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="810.0" y="290.0" font-size="12.5" fill="#191919" text-anchor="middle">1.4</text>
+<text x="196.0" y="87.0" font-size="13" fill="#191919" text-anchor="end">26 and 27 rays</text>
+<circle cx="349.1" cy="91.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="275.2" cy="75.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="401.4" cy="91.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="332.3" cy="75.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="401.4" cy="91.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="332.3" cy="75.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="401.4" cy="91.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="332.3" cy="75.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="401.4" cy="91.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="332.3" cy="75.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="401.4" cy="91.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="332.3" cy="75.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="426.3" cy="91.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="361.9" cy="75.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<text x="196.0" y="141.0" font-size="13" fill="#191919" text-anchor="end">29 rays, three loose</text>
+<circle cx="326.2" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="253.9" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="401.2" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="339.8" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="304.3" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="248.6" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="410.4" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="321.7" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="431.5" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="353.4" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="380.9" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="309.1" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="319.4" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="253.9" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="335.3" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="270.8" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="328.5" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="275.2" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="396.8" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="330.4" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="405.8" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="349.5" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="351.2" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="292.1" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="418.4" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="347.3" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="422.3" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="350.7" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="373.9" cy="145.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="309.1" cy="129.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<text x="196.0" y="195.0" font-size="13" fill="#191919" text-anchor="end">29 rays, the hardest</text>
+<circle cx="410.4" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="338.6" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="419.5" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="343.0" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="435.4" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="359.9" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="425.2" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="347.3" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="459.1" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="380.2" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="475.3" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="395.8" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="480.9" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="402.5" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="335.3" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="270.8" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="405.9" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="340.8" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="474.0" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="406.9" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="510.8" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="433.0" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="384.7" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="313.4" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="471.4" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="387.4" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="445.6" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="370.2" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="393.3" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="330.4" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="440.0" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="363.3" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="512.6" cy="199.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="443.7" cy="183.0" r="5.5" fill="#257de0" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<text x="196.0" y="249.0" font-size="13" fill="#191919" text-anchor="end">Conway-Kochen, Peres</text>
+<circle cx="778.6" cy="253.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="677.6" cy="237.0" r="5.5" fill="#00b894" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="778.6" cy="253.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<circle cx="689.3" cy="237.0" r="5.5" fill="#00b894" stroke="#fff" stroke-width="0.8" opacity="0.8"/>
+<circle cx="31.0" cy="316.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="46.0" y="320.0" font-size="12.5" fill="#666666" text-anchor="start">with the true numbers</text>
+<circle cx="215.9" cy="316.0" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<text x="230.9" y="320.0" font-size="12.5" fill="#666666" text-anchor="start">the same, real system</text>
+<circle cx="400.8" cy="316.0" r="5" fill="#fff" stroke="#666666" stroke-width="1.6"/>
+<text x="415.8" y="320.0" font-size="12.5" fill="#666666" text-anchor="start">with the numbers proved in Lean</text>
 </svg>

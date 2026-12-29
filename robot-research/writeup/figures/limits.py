@@ -5,7 +5,7 @@ def ceilings():
     f = Fig('ceilings', 860, 350, 'What each kind of argument can reach')
     f.text(24, 34, 'How far arguments without enumeration can get', 16, bold=True)
     a = Axes(f, 250, 76, 480, 210, (0, 33), (0, 1)); a.xgrid([0, 10, 20, 30])
-    L = [('random rotation and a rule', 16, 16, 'about 16 (10 bases)'), ('the graph only', 17, 20, '17 to 20'), ('algebra over every field', 20, 20, '20'), ('residues mod 32, rational only', 25, 26, '25 or 26'), ('exhaustive search', 28, 28, '28')]
+    L = [('random rotation and a rule', 16, 16, 'about 16 (10 bases)'), ('the graph only', 17, 20, '17 to 20'), ('algebra over every field', 20, 20, '20'), ('residues mod 32, rational only', 25, 26, '25 or 26'), ('exhaustive search', 29, 29, '29')]
     for i, (t, lo, hi, n) in enumerate(L):
         y = 90 + 40 * i; f.text(238, y + 14, t, 12.5, INK, 'end'); 
         if hi > lo: hbar(f, 250, y, a.X(hi) - 250, 20, BLUE2)
@@ -60,7 +60,7 @@ def finite():
         if hi > lo: a.col(i + 1, hi, 24, BLUE2)
         a.col(i + 1, lo, 24, BLUE, label=None if hi > lo else lo)
         if hi > lo: f.text(a.X(i + 1), a.Y(hi) - 6, '24 to 31', 12, INK, 'middle')
-    a.ref(28, 'bound over the real numbers: 28', anchor='start'); a.xticks(range(1, 8), ['5', '7', '9', '11', '13', '17', '19']); a.bottom(); a.titles('size q of the field', 'rays')
+    a.ref(29, 'bound over the real numbers: 29', anchor='start'); a.xticks(range(1, 8), ['5', '7', '9', '11', '13', '17', '19']); a.bottom(); a.titles('size q of the field', 'rays')
     f.lines(620, 120, ['Smallest uncolourable set in', 'the plane over the field with', 'q elements.', '', 'None of these has a real', 'counterpart.  A proof for the', 'real numbers must use', 'something that fails here:', 'the ordering.'], size=12.5); f.save()
 
 def mod3():

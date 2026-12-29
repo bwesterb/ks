@@ -25,8 +25,8 @@
 <path d="M250.0 210.0h359.6q4 0 4 4v12q0 4 -4 4h-359.6Z" fill="#257de0"/>
 <text x="636.2" y="224.0" font-size="12.5" fill="#191919" text-anchor="start">25 or 26</text>
 <text x="238.0" y="264.0" font-size="12.5" fill="#191919" text-anchor="end">exhaustive search</text>
-<path d="M250.0 250.0h403.3q4 0 4 4v12q0 4 -4 4h-403.3Z" fill="#f47230"/>
-<text x="649.3" y="264.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">28</text>
+<path d="M250.0 250.0h417.8q4 0 4 4v12q0 4 -4 4h-417.8Z" fill="#f47230"/>
+<text x="663.8" y="264.0" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">29</text>
 <path d="M700.9 76.0L700.9 286.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <text x="706.9" y="278.0" font-size="12" fill="#666666" text-anchor="start">smallest known: 31</text>
 <text x="250.0" y="330.0" font-size="12.5" fill="#666666" text-anchor="start">rays</text>

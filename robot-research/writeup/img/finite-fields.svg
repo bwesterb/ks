@@ -25,8 +25,8 @@
 <text x="464.4" y="88.9" font-size="12" fill="#191919" text-anchor="middle">24 to 31</text>
 <path d="M524.7 290.0V149.2Q524.7 145.2 528.7 145.2H544.7Q548.7 145.2 548.7 149.2V290.0Z" fill="#257de0"/>
 <text x="536.7" y="139.2" font-size="12" fill="#191919" text-anchor="middle">23</text>
-<path d="M60.0 113.8L580.0 113.8" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
-<text x="64.0" y="107.8" font-size="12" fill="#666666" text-anchor="start">bound over the real numbers: 28</text>
+<path d="M60.0 107.5L580.0 107.5" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="64.0" y="101.5" font-size="12" fill="#666666" text-anchor="start">bound over the real numbers: 29</text>
 <text x="103.3" y="308.0" font-size="12" fill="#666666" text-anchor="middle">5</text>
 <text x="175.6" y="308.0" font-size="12" fill="#666666" text-anchor="middle">7</text>
 <text x="247.8" y="308.0" font-size="12" fill="#666666" text-anchor="middle">9</text>

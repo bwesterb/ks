@@ -1,0 +1,22 @@
+<svg viewBox="0 0 260 260" role="img" aria-label="For dot 3 a single gap is left">
+<circle cx="130.0" cy="130.0" r="116" fill="var(--ball)" stroke="var(--axis)" stroke-width="1.5"/>
+<path d="M130.0 130.0L21.9 169.3L22.5 171.0L23.2 172.6L23.9 174.2L24.5 175.9L25.3 177.5L26.0 179.1L26.7 180.6L27.5 182.2L28.3 183.8L29.2 185.3L30.0 186.8L30.9 188.4L31.8 189.9L32.7 191.4L33.7 192.8L34.7 194.3L35.7 195.8L36.7 197.2L37.7 198.6L38.8 200.0L39.8 201.4L40.9 202.8L42.1 204.1L43.2 205.4L44.4 206.8L45.6 208.1L46.8 209.3L48.0 210.6L49.2 211.8L50.5 213.1L51.8 214.3L53.0 215.5L54.4 216.6L55.7 217.8L57.0 218.9L58.4 220.0L59.8 221.1L61.2 222.1L62.6 223.2L64.0 224.2Z" fill="var(--one2)"/>
+<path d="M90.3 21.0L169.7 239.0" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M35.0 63.5L225.0 196.5" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M239.0 90.3L21.0 169.7" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.7" y="88.5" font-size="17" fill="var(--ink)" text-anchor="middle" font-weight="600" font-style="italic">a</text>
+<path d="M196.5 35.0L63.5 225.0" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="173.0" y="47.9" font-size="17" fill="var(--ink)" text-anchor="middle" font-weight="600" font-style="italic">b</text>
+<path d="M130.0 130.0L104.7 60.5" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.7 70.4L104.7 60.5L111.9 67.4" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.2" cy="48.2" r="12" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<text x="100.2" y="53.7" font-size="15" fill="var(--ink)" text-anchor="middle" font-weight="600">1</text>
+<path d="M130.0 130.0L190.6 172.4" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185.7 163.7L190.6 172.4L180.7 170.8" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="201.3" cy="179.9" r="12" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<text x="201.3" y="185.4" font-size="15" fill="var(--ink)" text-anchor="middle" font-weight="600">2</text>
+<path d="M130.0 130.0L71.3 175.0" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M81.1 173.0L71.3 175.0L75.8 166.1" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="61.0" cy="183.0" r="12" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<text x="61.0" y="188.5" font-size="15" fill="var(--ink)" text-anchor="middle" font-weight="600">3</text>
+</svg>

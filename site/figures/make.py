@@ -206,6 +206,23 @@ def ring():
     f = disc('ring-arrows', 'Two arrows more than a quarter turn apart')
     for a in (75, 205): f.arrow((130, 130), P(80, a), sw=2.4, head=10); f.dot(P(90, a), 8, ORANGE)
     f.poly([P(36, 75 + 130 * i / 30) for i in range(31)], False, fill='none', stroke=SOFT, sw=2); x, y = P(66, 140); f.text(x, y + 6, '> 90°', 18, INK, 'middle'); f.save()
+    # sixteen places: lines a and b and what is straight across them; in steps of one place, a quarter turn is 4
+    A = [20, 37.5, 55, 82.5]; at = lambda k: (A + [x + 90 for x in A])[k % 8] + 180 * (k // 8 % 2)
+    across = lambda k: {(k + d) % 16 for d in range(4, 13) if not (d in (4, 12) and k % 2 == 0) and (k % 2 or d not in (4, 12)) and not (k % 2 and (k + d) % 2 == 0 and d in (4, 12))}
+    one = 4; two = [k for k in (6, 14) if k in across(one)]; assert two == [14]; three = across(one) & across(two[0]); assert three == {9}
+    for ang in range(1, 90):                                         # the same outcome for every angle between a and b
+        g = lambda x, y: abs((x - y + 180) % 360 - 180) > 90; assert g(90, ang + 270) and not g(90, ang + 90)
+        ok = [t for t in [i + .5 for i in range(360)] if g(t, 90) and g(t, ang + 270)]; assert all(180 < t < 180 + ang for t in ok) and len(ok) == ang
+    def wedge(f, u, v, c): f.poly([(130, 130)] + [P(115, u + (v - u) * i / 40) for i in range(41)], True, fill=c)
+    for name, title, step in (('ring-places', 'Two lines and what is straight across them divide the circle into sixteen places', 0), ('ring-second', 'Dot 1 leaves a half circle for dot 2, and only one place straight across the second line', 1), ('ring-third', 'For dot 3 a single gap is left', 2)):
+        f = disc(name, title)
+        if step == 1: wedge(f, 200, 380, ORANGE2)
+        if step == 2: wedge(f, 200, 235, ORANGE2)
+        for t in (110, 145): f.line(P(116, t), P(116, t + 180), stroke=SOFT, sw=1.6, dash='5 5')
+        for t, n in ((20, 'a'), (55, 'b')): f.line(P(116, t), P(116, t + 180), stroke=BLUE, sw=3.5); x, y = P(98, t + 9); f.text(x, y + 6, n, 17, INK, 'middle', bold=True, italic=True)
+        for n, t in ((1, 110), (2, 325), (3, 217.5))[:0 if step == 0 else step + 1]:
+            f.arrow((130, 130), P(74, t), sw=2.4, head=10); f.dot(P(87, t), 12, ORANGE); x, y = P(87, t); f.text(x, y + 5.5, str(n), 15, INK, 'middle', bold=True)
+        f.save()
     r = max(range(31), key=lambda v: len(N31[v])); K = [unit(v) for v in CK]; c = K[r]; a0 = K[min(N31[r])]; e = cross(c, a0); W = {}
     f = disc('ring-real', 'The system of Conway and Kochen, seen along one of its directions: everything fits')
     for v in range(31):

@@ -58,7 +58,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
 <section class="band">
   <div class="text">
     <h2>Forget the directions, keep the graph</h2>
-    <p>There are infinitely many ways to choose 24 directions, so they cannot be tried one by one. But the rules only ask which directions are perpendicular. Draw a dot for every direction and a line for every perpendicular pair: a triple becomes a triangle.</p>
+    <p>There are infinitely many ways to choose 30 directions, so they cannot be tried one by one. But the rules only ask which directions are perpendicular. Draw a dot for every direction and a line for every perpendicular pair: a triple becomes a triangle.</p>
   </div>
   <div class="panels of2">
     <figure>{{< fig cube-31 >}}<figcaption>31 directions …</figcaption></figure>
@@ -90,7 +90,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     <div><div class="num">18–22</div><p class="who"><a href="#aow11">Arends, Ouaknine and Wampler</a>, 2009<br><a href="#uw">Uijlen and Westerbaan</a>, 2014 and 2016</p></div>
     <div>
       <h3>List all graphs and look for a flaw</h3>
-      <p class="text">Generate every graph without squares in which each dot has at least three lines, and keep the uncolourable ones. There are surprisingly few: one with 17 dots, two with 18, nineteen with 19. Every one of them contains a small part that is not embeddable, shown here in red.</p>
+      <p class="text">Generate every graph without squares in which each dot has at least three lines, and keep the uncolourable ones. (A dot with fewer lines never gets in the way: colour the rest first, and there is always a colour left for it.) There are surprisingly few: one with 17 dots, two with 18, nineteen with 19. Every one of them contains a small part that is not embeddable, shown here in red.</p>
       <figure>{{< fig uncolourable >}}<figcaption>The 22 smallest uncolourable graphs. The red parts are among the <a href="#small">small unembeddable graphs</a>.</figcaption></figure>
     </div>
   </article>
@@ -107,7 +107,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     <div><div class="num">25</div><p class="who"><a href="#lg26">Li and Ganesh</a>, 2026</p></div>
     <div>
       <h3>Place the triangles first</h3>
-      <p class="text">Every direction in a smallest system belongs to a triple. So first list all ways to fit triangles together, which are fairly few: 1.7 million with 24 dots. Only then add single lines until no colouring is left. The bound comes with certificates, checked by programs that were themselves proven correct.</p>
+      <p class="text">Every direction in a smallest system belongs to a triple. Otherwise you could leave it out, colour the rest, and make it white. So first list all ways to fit triangles together, which are fairly few: 1.7 million with 24 dots. Only then add single lines until no colouring is left. The bound comes with certificates, checked by programs that were themselves proven correct.</p>
       <div class="panels of2">
         <figure>{{< fig triangles >}}<figcaption>First only triangles. This can still be coloured.</figcaption></figure>
         <figure>{{< fig triangles-more >}}<figcaption>Four more lines (green) and it cannot. This one has 25 dots and turns out to be unembeddable.</figcaption></figure>
@@ -122,11 +122,11 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <ol class="chain" aria-label="The search with 28 dots">
         <li><b>654,621,513</b>arrangements of triangles</li>
         <li><b>153,991</b>uncolourable graphs without a known unembeddable part</li>
-        <li><b>10</b>left after comparing signs</li>
-        <li><b>0</b>left after multiplying sines</li>
+        <li><b>10</b>left after <a href="#signs">comparing signs</a></li>
+        <li><b>0</b>left after <a href="#less">multiplying sines</a></li>
       </ol>
       <p class="text">That took just over two days on a desktop computer and two laptops.</p>
-      <p class="text">Others got part of the way before this. <a href="#zcheng26">ZchengH20</a> put a search online on 13 December that gives at least 27, even if the directions may have complex coordinates. <a href="#yu26">Yi Yu</a> has a computer proof of at least 26, and also of 27. It relies on the list of cases being complete and on the recorded checks being correct; the paper tests both.</p>
+      <p class="text">Others reached 26 and 27 before us. <a href="#zcheng26">ZchengH20</a> put a search online on 13 December that gives at least 27, even if the directions may have complex coordinates. <a href="#yu26">Yi Yu</a> has a computer proof of at least 26, and also of 27. It relies on the list of cases being complete and on the recorded checks being correct; the paper tests both.</p>
       <p class="text">Going from 25 to 29 took a faster program and five ideas. Not all of them are ours.</p>
       <div class="note">
         <p><strong>New for 28 dots.</strong> We did not find these in the literature.</p>
@@ -141,7 +141,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
           <li><a href="#less"><b>Less than 1 is never 1.</b></a> Published first by <a href="#zcheng26">ZchengH20</a>.</li>
         </ul>
       </div>
-      <p class="text">The last two do not make the search faster. They show that the graphs it leaves over are not embeddable. The factors come from a few dozen timings; the very slowest cases were not among them. The rest of the gain comes from better programming. Before all this we expected 28 dots to take at least 2,400 hours on one processor core, without knowing how long the slowest cases would take. It took about 2,100 hours, those included.</p>
+      <p class="text">The last two do not make the search faster. They show that the graphs it leaves over are not embeddable. The factors come from a few dozen timings; the very slowest cases were not among them. The rest of the gain comes from better programming, and from dividing the slowest arrangements into cases that several processors can share, a well-known technique.</p>
 
       <h4 id="four">Four triangles must stay clear <span class="tag">new for 28 dots</span></h4>
       <p class="text">The program adds lines one by one. Every new line says that two directions, the black dots below, are perpendicular. Together with the direction perpendicular to both, they give three planes that cut space into eight corners.</p>
@@ -161,9 +161,14 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
         <figure>{{< fig ring-arrows >}}<figcaption>Two perpendicular arrows are always <b>more than 90°</b> apart.</figcaption></figure>
         <figure>{{< fig ring-real >}}<figcaption>Conway and Kochen’s system, seen along one of its directions. Everything fits.</figcaption></figure>
       </div>
-      <p class="text">So a question about space becomes a puzzle on a circle: can all lines and arrows be placed? If not, the graph is not embeddable. This takes about a twentieth of a millisecond, so the program can ask it all the time, while the graph is still half finished.</p>
-
-      <p class="text">A few arrangements still took longer than thousands of others together. Those were divided into smaller cases, a well-known technique, so that many processors could share them.</p>
+      <p class="text">So a question about space becomes a puzzle on a circle: can all lines and arrows be placed? You do not have to guess any angles for that. Take two of the lines that are not perpendicular, <i>a</i> and <i>b</i>, and draw what is straight across them. Now all that matters is <b>on or between which lines</b> an arrow lies. That leaves only sixteen places.</p>
+      <div class="panels">
+        <figure>{{< fig ring-places >}}<figcaption><b>Sixteen places:</b> eight half-lines and the eight gaps between them. Whatever the angle between <i>a</i> and <i>b</i>, the order round the circle stays the same.</figcaption></figure>
+        <figure>{{< fig ring-second >}}<figcaption>Dot 1 is perpendicular to <i>a</i>. Dot 2 is perpendicular to 1, so it lies in the orange half, and to <i>b</i>. <b>One place is left.</b></figcaption></figure>
+        <figure>{{< fig ring-third >}}<figcaption>Dot 3 is perpendicular to both 1 and 2. <b>One gap is left.</b> A dot with no place left is a contradiction.</figcaption></figure>
+      </div>
+      <p class="text">So the computer keeps a list of places for every dot and crosses out what is impossible. If a dot has several left, it tries them one by one. If it gets stuck every time, the graph is not embeddable, whatever the angles are. If everything fits, that proves nothing yet, and the search goes on.</p>
+      <p class="text">Crossing out sixteen places is very little work: the whole test takes about a twentieth of a millisecond. So the program can repeat it all the time, while the graph is still half finished.</p>
 
       <h4 id="few">With too few triangles there is always a colouring</h4>
       <p class="text">The search is slowest when there are few triangles, because then there is so much freedom in adding lines. Those cases can largely be settled without searching.</p>
@@ -196,7 +201,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
         <p>None of these three angles can be a right angle: two dots would then get the same direction. So each of the three numbers is less than 1, and their product cannot be 1. The graph is not embeddable.</p>
         </div>
       </div>
-      <p class="text">In the same way, a computer found a multiplication for almost all graphs left over with 25, 26 and 27 dots. For the last few, adding squares of cosines is enough. The proof checker Lean has confirmed them all.</p>
+      <p class="text">In the same way, a computer found a multiplication for almost all graphs left over with 25, 26 and 27 dots. For the last few, adding squares of cosines is enough. The proof checker Lean has confirmed them all. With 28 dots this settled the ten graphs that passed the test on signs.</p>
 
       <h4>How sure is this?</h4>
       <div class="note two">
@@ -206,11 +211,13 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
           <li>A second program, also by the AI, counted the same number of arrangements for 25 and 26. So did <a href="#zcheng26">ZchengH20</a>, independently.</li>
           <li>We compared the graphs left over with 26 dots with those of ZchengH20. Each of theirs is on our list too, or contains a graph we already knew to be unembeddable.</li>
           <li>“At least ten triples” is proven in the proof checker Lean. So is the last step: none of the graphs left over with 25, 26 and 27 dots is embeddable.</li>
+          <li>For 28 we compared the arrangements with up to 14 triangles, the slowest ones, with a separate list. The only ones the search skipped contain a part known to be unembeddable.</li>
         </ul></div>
         <div><p><strong>What is missing</strong></p>
         <ul>
           <li>Certificates for the searches: whether they missed a graph cannot be checked without running them again.</li>
-          <li>An independent count for 27 and 28.</li>
+          <li>An independent count for 27, and for 28 with 15 triangles or more.</li>
+          <li>A proof in Lean for the graphs left over with 28 dots. Those were ruled out by ordinary programs.</li>
           <li>For 28 the search used a newer and faster program. We tested it on 25 and 26, and its rules are proven in Lean, but not that the program follows them.</li>
           <li>A human who has gone through the programs and the arguments.</li>
         </ul></div>
@@ -323,19 +330,24 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
   <div class="two">
     <div class="text">
       <h2>What is left: 29 and 30</h2>
-      <p>If the provisional bound holds up, two sizes remain. If it does not, there are six.</p>
-      <p>Each extra direction makes the search about 16 times as long, and no idea so far has changed that. The size 28 took about 2,100 hours, or three months, on one processor core, with a much faster program than before. We expect 29 to take three to seven years on one core, and 30 fifty to two hundred. With the three computers we used, 29 would take one to two and a half months. More than half of the time for 28 went to a few dozen arrangements in which every dot is in at most two triangles.</p>
+      <p>If the provisional bound holds up, two sizes remain. If it does not, there are at most six.</p>
+      <p>Each extra direction makes the search about 16 times as long, and no idea so far has changed that. A faster program helps only once: thanks to that, 28 took hardly longer than 27.</p>
+      <p>For 28 we used three computers for just over two days. The same three would need one to two and a half months for 29, and one to six years for 30.</p>
+      <p>More than half of the time for 28 went to only 66 of the 655 million arrangements. In those, every dot is in at most two triangles. Show that no system of up to 30 directions looks like that, and they can be skipped.</p>
       <p>So to get all the way to 31 a new idea is probably needed. Contributions are welcome: <a href="mailto:contact@kochen-specker.info">send an e-mail</a> or see <a href="https://github.com/bwesterb/ks">the repository</a>.</p>
     </div>
     <figure>
       <dl class="bars">
-        <dt>23</dt><dd><i style="width:12%"></i>2 minutes</dd>
-        <dt>24</dt><dd><i style="width:24%"></i>25 minutes</dd>
-        <dt>25</dt><dd><i style="width:36%"></i>4 hours</dd>
-        <dt>26</dt><dd><i class="p" style="width:51%"></i>5 days</dd>
-        <dt>27</dt><dd><i class="p" style="width:62%"></i>2 months</dd>
+        <dt>23</dt><dd><i style="width:7%"></i>2 minutes</dd>
+        <dt>24</dt><dd><i style="width:15%"></i>25 minutes</dd>
+        <dt>25</dt><dd><i style="width:22%"></i>4 hours</dd>
+        <dt>26</dt><dd><i class="p" style="width:33%"></i>5 days</dd>
+        <dt>27</dt><dd><i class="p" style="width:40%"></i>2 months</dd>
+        <dt>28</dt><dd><i class="p" style="width:41%"></i>3 months</dd>
+        <dt>29</dt><dd><i class="e" style="width:50%"></i>3 to 7 years</dd>
+        <dt>30</dt><dd><i class="e" style="width:60%"></i>50 to 200 years</dd>
       </dl>
-      <figcaption>Computing time for each number of directions on one core, all with the same older program. The scale is logarithmic: equal steps are equal factors.</figcaption>
+      <figcaption>Computing time for each number of directions, as if on one processor core. Up to 27 with the older program, from 28 on with the new one. <b>Dashed:</b> estimates. The scale is logarithmic: equal steps are equal factors.</figcaption>
     </figure>
   </div>
 </section>

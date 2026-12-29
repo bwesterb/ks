@@ -1,0 +1,9 @@
+<svg viewBox="0 0 260 260" role="img" aria-label="Two lines and what is straight across them divide the circle into sixteen places">
+<circle cx="130.0" cy="130.0" r="116" fill="var(--ball)" stroke="var(--axis)" stroke-width="1.5"/>
+<path d="M90.3 21.0L169.7 239.0" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M35.0 63.5L225.0 196.5" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M239.0 90.3L21.0 169.7" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.7" y="88.5" font-size="17" fill="var(--ink)" text-anchor="middle" font-weight="600" font-style="italic">a</text>
+<path d="M196.5 35.0L63.5 225.0" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="173.0" y="47.9" font-size="17" fill="var(--ink)" text-anchor="middle" font-weight="600" font-style="italic">b</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 260 260" role="img" aria-label="Dot 1 leaves a half circle for dot 2, and only one place straight across the second line">
+<circle cx="130.0" cy="130.0" r="116" fill="var(--ball)" stroke="var(--axis)" stroke-width="1.5"/>
+<path d="M130.0 130.0L21.9 169.3L25.4 177.7L29.4 185.8L34.1 193.5L39.4 200.8L45.2 207.7L51.6 214.1L58.4 220.0L65.7 225.3L73.4 230.1L81.4 234.2L89.7 237.7L98.3 240.5L107.1 242.7L116.0 244.1L125.0 244.9L134.0 244.9L143.0 244.3L151.9 242.9L160.7 240.8L169.3 238.1L177.7 234.6L185.8 230.6L193.5 225.9L200.8 220.6L207.7 214.8L214.1 208.4L220.0 201.6L225.3 194.3L230.1 186.6L234.2 178.6L237.7 170.3L240.5 161.7L242.7 152.9L244.1 144.0L244.9 135.0L244.9 126.0L244.3 117.0L242.9 108.1L240.8 99.3L238.1 90.7Z" fill="var(--one2)"/>
+<path d="M90.3 21.0L169.7 239.0" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M35.0 63.5L225.0 196.5" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M239.0 90.3L21.0 169.7" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215.7" y="88.5" font-size="17" fill="var(--ink)" text-anchor="middle" font-weight="600" font-style="italic">a</text>
+<path d="M196.5 35.0L63.5 225.0" fill="none" stroke="var(--blue)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="173.0" y="47.9" font-size="17" fill="var(--ink)" text-anchor="middle" font-weight="600" font-style="italic">b</text>
+<path d="M130.0 130.0L104.7 60.5" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.7 70.4L104.7 60.5L111.9 67.4" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.2" cy="48.2" r="12" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<text x="100.2" y="53.7" font-size="15" fill="var(--ink)" text-anchor="middle" font-weight="600">1</text>
+<path d="M130.0 130.0L190.6 172.4" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185.7 163.7L190.6 172.4L180.7 170.8" fill="none" stroke="var(--soft)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="201.3" cy="179.9" r="12" fill="var(--one)" stroke="var(--paper)" stroke-width="2"/>
+<text x="201.3" y="185.4" font-size="15" fill="var(--ink)" text-anchor="middle" font-weight="600">2</text>
+</svg>

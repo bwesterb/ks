@@ -65,7 +65,7 @@ td.n { white-space: nowrap; }
 .bars dt { text-align: right; color: var(--soft); }
 .bars dd { margin: 0; display: flex; align-items: center; gap: .6rem; }
 .bars i { display: block; height: 1.3rem; border-radius: 0 4px 4px 0; background: var(--blue); flex: 0 0 auto; }
-.bars i.b { background: var(--bad); } .bars i.p { background: var(--prov); } .bars i.g { background: var(--axis); }
+.bars i.b { background: var(--bad); } .bars i.p { background: var(--prov); } .bars i.g { background: var(--axis); } .bars i.e { background: none; border: 2px dashed var(--prov); box-sizing: border-box; }
 .bars .stack { gap: 0; width: 100%; } .bars .stack i { border-radius: 0; }
 .chain { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; list-style: none; padding: 0; margin: 1.4rem 0; }
 .chain li { background: var(--prov2); border-radius: 8px; padding: .8rem .75rem; font-size: .95rem; line-height: 1.4; }

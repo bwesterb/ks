@@ -49,6 +49,10 @@ They hold only data; `site/static/js/graph.js` draws them in the browser.
     cd code && python3 generateSite.py
     cd ../site && hugo
 
+`graphs/class-reasons.json` holds the reasons why small graphs are not
+embeddable, and `graphs/class-embeddings-rounded.txt` directions for those
+that are, found and proved to exist by `code/embeddings.py`.
+
 The pictures on the main page are drawn by `site/figures/make.py`; its
 output is in the repository.
 

@@ -1,7 +1,8 @@
 {{- $p := .Params -}}
 {{- $d := dict "section" (path.Base .File.Dir) "name" .Title "can" $p.embeddable -}}
 {{- with $p.script }}{{ $d = merge $d (dict "script" .) }}{{ end -}}
-{{- with $p.embedding }}{{ $d = merge $d (dict "rays" . "approx" (default false $p.approximate)) }}{{ end -}}
+{{- with $p.why }}{{ $d = merge $d (dict "why" .) }}{{ end -}}
+{{- with $p.embedding }}{{ $d = merge $d (dict "rays" .) }}{{ with $p.decimals }}{{ $d = merge $d (dict "decimals" .) }}{{ end }}{{ end -}}
 {{- with $p.unembeddablesubgraph }}{{ $d = merge $d (dict "sub" (slice (index . 0) (index . 2))) }}{{ end -}}
 <!DOCTYPE html>
 <html lang="en">
@@ -10,6 +11,19 @@
 <title>The graph {{ .Title }}</title>
 <link rel="stylesheet" href="../{{ partialCached "asset.html" "css/main.css" "css/main.css" }}">
 <body>
+{{ if $p.cited -}}
+<noscript>
+<main class="wrap graph">
+<h1>The graph <code>{{ .Title }}</code></h1>
+<p>This graph is not embeddable.{{ if not $p.reduce_script }} When the paper was written this was not known. Comparing signs settled it in December 2026: <a href="../#signs">how that works</a>.{{ end }}</p>
+{{ readFile (printf "figures/cited-%s.svg" $p.safe_name) | safeHTML }}
+{{ with $p.reduce_script }}<h2>Reduce script</h2>
+<p>Whether the graph is embeddable comes down to a formula over the real numbers. <a href="https://reduce-algebra.sourceforge.io/">Reduce</a> decided it with this script.</p>
+<pre class="script">{{ . }}</pre>
+{{ end }}</main>
+</noscript>
+{{- else -}}
 <noscript>This page needs JavaScript. The data is at <a href="https://github.com/bwesterb/ks/tree/master/graphs">GitHub</a>.</noscript>
+{{- end }}
 <script type="application/json" id="graph">{{ $d | jsonify | safeJS }}</script>
 <script src="../{{ partialCached "asset.html" "js/graph.js" "js/graph.js" }}"></script>

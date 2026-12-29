@@ -135,9 +135,8 @@ summary { cursor: pointer; font-weight: 650; min-height: 30px; }
 
 /* pages of single graphs */
 #nav { display: block; font-size: .95rem; margin-bottom: 1rem; }
-img.graph { float: right; width: min(50%, 26rem); margin: 0 0 1rem 1.5rem; background: #fff; border-radius: 8px; }
-@media (max-width: 560px) { img.graph { float: none; width: 100%; margin: 0 0 1rem; } }
-div.embedding, ol.embedding { columns: 9rem; }
+ol.embedding { columns: 9rem; }
+ul.equations { list-style: none; padding: 0; margin: .4rem 0 1rem; columns: 17rem; }
 ol.embedding.long { columns: 17rem; }
 ol.embedding li { margin-left: .6rem; }
 main.graph h1 { font-size: clamp(1.7rem, 4vw, 2.5rem); overflow-wrap: anywhere; }

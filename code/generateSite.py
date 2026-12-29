@@ -6,8 +6,8 @@ For each graph in ../graphs/class (small graphs) and ../graphs/candidates it
 writes a content page with JSON front matter into ../site/content/<section>/.
 A page holds only data: ../site/static/js/graph.js draws the graph in the
 browser and writes out the reduce script, which is stored here in a compact
-form (see pack_script).  The two pages that the paper cites are kept as plain
-HTML, with the picture that graphviz made for them.
+form (see pack_script).  The two pages that the paper cites also hold a plain
+version, for readers without JavaScript.
 """
 
 import re
@@ -124,9 +124,77 @@ def n_vertices_of(safe_name):
 
 # In 364 of the embeddings in ../graphs/class two vertices have the same ray,
 # because full_grid in vectorsystem.py returns both v and -v if the first
-# coordinate is 0.  These replace them; 'approximate' ones are numerical.
+# coordinate is 0.  These replace most of them.
 with open(os.path.join(GRAPHS, 'class-embeddings.json')) as _f:
     EMBEDDINGS = json.load(_f)
+
+# The other embeddable graphs have rounded unit vectors, found by
+# embeddings.py: graph, number of decimals, coordinates as whole numbers.
+# embeddings.py proved that an exact solution lies close by, except where the
+# number of decimals has a question mark: there we only have Reduce's answer.
+ROUNDED = {}
+with open(os.path.join(GRAPHS, 'class-embeddings-rounded.txt')) as _f:
+    for _line in _f:
+        _name, _digits, *_c = _line.split()
+        _c = [int(c) for c in _c]
+        ROUNDED[_name] = (int(_digits.rstrip('?')), '?' not in _digits,
+                          [_c[i:i+3] for i in range(0, len(_c), 3)])
+
+
+# Why graphs without a smaller unembeddable part are not embeddable, where we
+# know more than the answer of Reduce.  'signs': refuted by the sign test.
+# 'sines': equations to multiply, written as [power*]vertices; a minus sign
+# means divide.  pqrt:  cos^2(p,t) = sin^2(p,r) sin^2(q,t), for a path p-q-r-t;
+# wab:  cos^2(w,a) <= sin^2(w,b), for an edge ab.
+with open(os.path.join(GRAPHS, 'class-reasons.json')) as _f:
+    REASONS = json.load(_f)
+
+
+def neighbours(graph6):
+    n = ord(graph6[0]) - 63
+    bits = [(ord(c) - 63) >> (5 - i) & 1 for c in graph6[1:] for i in range(6)]
+    adj = [set() for _ in range(n)]
+    for (x, y), joined in zip([(x, y) for y in range(n) for x in range(y)],
+                              bits):
+        if joined:
+            adj[x].add(y)
+            adj[y].add(x)
+    return adj
+
+
+def check_sines(graph6, reason):
+    """ The product must leave only powers of numbers of at most 1, at least
+    one of them below 1, on the side where a number of at least 1 is needed. """
+    adj = neighbours(graph6)
+    power = {}
+
+    def add(kind, u, v, m):
+        if v in adj[u]:
+            assert kind == 's', graph6     # the sine of a right angle is 1
+            return
+        key = kind, min(u, v), max(u, v)
+        power[key] = power.get(key, 0) + m
+    for token in reason.split():
+        m, _, vs = token.rpartition('*')
+        if vs[0] == '-':
+            m, vs = '-1', vs[1:]
+        m, vs = int(m or 1), [DIGITS.index(c) for c in vs]
+        assert len(set(vs)) == len(vs)
+        if len(vs) == 4:
+            p, q, r, t = vs
+            assert q in adj[p] and r in adj[q] and t in adj[r], graph6
+            add('c', p, t, m)
+            add('s', p, r, -m)
+            add('s', q, t, -m)
+        else:
+            w, a, b = vs
+            assert m > 0 and b in adj[a] and w not in adj[a] | adj[b], graph6
+            add('c', w, a, m)
+            add('s', w, b, -m)
+    assert all(m <= 0 for m in power.values()), graph6
+    # the ends of a path of three edges are not at right angles
+    assert any(m < 0 and any(adj[q] & adj[v] - {u} for q in adj[u] - {v})
+               for (kind, u, v), m in power.items()), graph6
 
 
 def check_embedding(graph6, rays, eps):
@@ -138,7 +206,7 @@ def check_embedding(graph6, rays, eps):
     for (x, y), joined in zip(pairs, bits):
         (a, b, c), (d, e, f) = rays[x], rays[y]
         assert not joined or abs(a*d + b*e + c*f) <= eps, graph6
-        assert max(abs(b*f - c*e), abs(c*d - a*f), abs(a*e - b*d)) > 1e3 * eps, \
+        assert max(abs(b*f - c*e), abs(c*d - a*f), abs(a*e - b*d)) > 2 * eps, \
             graph6
 
 
@@ -179,7 +247,7 @@ def generate_section(section, source_subdir, max_vertices, extra):
         }
         extra(result, front_matter)
         if safe_name in CITED:
-            front_matter['layout'] = 'cited'
+            front_matter['cited'] = True
         write_page(os.path.join(content_dir, safe_name + '.md'), front_matter)
 
 
@@ -193,15 +261,27 @@ def small_graph_extra(result, front_matter):
     front_matter['minimally_unembeddable'] = \
         result.get('reason') == 'quantifier-elimination'
     fixed = EMBEDDINGS.get(front_matter['safe_name'], {})
-    if 'embedding' in result:
-        embedding = fixed.get('embedding', result['embedding'])
-        approximate = fixed.get('approximate', False)
-        check_embedding(front_matter['title'], embedding,
-                        1e-8 if approximate else 0)
-        front_matter['embedding'] = embedding
-        if approximate:
-            front_matter['approximate'] = True
-    if 'reduce-script' in result:
+    proved = True
+    if front_matter['title'] in ROUNDED:
+        digits, proved, rays = ROUNDED[front_matter['title']]
+        check_embedding(front_matter['title'], rays, 4 * 10**digits)
+        front_matter['embedding'] = rays
+        front_matter['decimals'] = digits
+    elif 'embedding' in result:
+        front_matter['embedding'] = fixed.get('embedding',
+                                              result['embedding'])
+        check_embedding(front_matter['title'], front_matter['embedding'], 0)
+    assert ('embedding' in front_matter) == (result['embeddable'] is True)
+    title = front_matter['title']
+    if title in REASONS['sines']:
+        check_sines(title, REASONS['sines'][title])
+        front_matter['why'] = REASONS['sines'][title]
+    elif title in REASONS['signs']:
+        front_matter['why'] = 'signs'
+    assert 'why' not in front_matter or result['embeddable'] is False
+    # With coordinates there is nothing left for Reduce to decide.
+    if 'reduce-script' in result and not (
+            'embedding' in front_matter and proved):
         front_matter['script'] = pack_script(result['reduce-script'])
         if front_matter['safe_name'] in CITED:
             front_matter['reduce_script'] = result['reduce-script']

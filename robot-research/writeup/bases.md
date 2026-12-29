@@ -320,6 +320,11 @@ fail, the total is 1.014 in Conway-Kochen and 1.001 in Peres, so more may be pos
 
 ![Total blame in Conway-Kochen and Peres: every failure, with take-over, and with half payment](img/blame-sums.svg)
 
+How often a base can fail has a formula, proved by hand and in Lean: three polygons round its rays are free of failures.  With two
+neighbours at every ray at most 9.331% of the directions is left, and that is exact; 11 bases need 9.091% on average.
+
+![Three polygons round the rays of a base leave eight small triangles; each polygon touches the circle of 45 degrees](img/blame-polygons.svg)
+
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
 (path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),

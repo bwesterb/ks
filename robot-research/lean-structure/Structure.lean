@@ -40,6 +40,7 @@ import ThreeLoose.Main
 import FourGraphs.Examples
 import FourGraphs.Main
 import TakeOver.Examples
+import Polygon.Examples
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -365,3 +366,14 @@ end
 #print axioms TakeOver.Examples.ties_matter
 #print axioms TakeOver.Examples.volume_needed
 #print axioms TakeOver.Examples.half_needed
+
+#print axioms Polygon.polygon_le
+#print axioms Polygon.isTable
+#print axioms Polygon.two
+#print axioms Polygon.bisectors
+#print axioms Polygon.number
+#print axioms Polygon.two_lt
+#print axioms Polygon.table_two
+#print axioms Polygon.isTable_two
+#print axioms Polygon.eleven_bases
+#print axioms Polygon.sharp

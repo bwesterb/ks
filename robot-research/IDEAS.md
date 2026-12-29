@@ -156,7 +156,7 @@ Arguments without enumeration
 | Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; nine bases can; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
 | How many rays a forced 0 needs | **20**, exactly (computer; the four hardest graphs in Lean) | [R32][r32], [R34][r34] |
 | Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open; some graphs with 16 and 17 bases cannot be excluded this way | [R33][r33], [R34][r34], [R35][r35] |
-| Taking over the 1 from a ray of the same base | **theorem** for all graphs, in Lean; at least 29 extra right angles for 11 bases with three loose ones; nearly sharp in real systems | [R35][r35] |
+| Taking over the 1 from a ray of the same base | **theorem** for all graphs, in Lean; at least 29 extra right angles for 11 bases with three loose ones; nearly sharp in real systems; the largest share per base by a formula, exact for two neighbours per ray | [R35][r35] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; alone **no bound** | [R33][r33] |

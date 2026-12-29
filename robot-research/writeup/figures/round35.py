@@ -35,4 +35,21 @@ def blame_extra():
     f.text(430, 336, 'extra right angles', 13, SOFT, 'middle'); f.text(796, Y(1) + 4, 'needed', 12.5)
     f.key(90, 360, [('dot', BLUE, 'each base alone (certified)'), ('dot', ORANGE, 'a bow-tie counts once (numerical)')], horizontal=True); f.save()
 
-ALL = [take_over, blame_sums, blame_extra]
+def blame_polygons():
+    f = Fig('blame-polygons', 900, 452, 'Where a base cannot fail'); f.text(24, 34, 'Three polygons in which the base cannot fail', 16, bold=True)
+    A = [(1, 0, 0), (0, 1, 0), (0, 0, 1)]; C = [BLUE2, AQUA2, '#ece4fa']; r = math.sqrt(.5)
+    N = [[(0, r, r), (0, r, -r)], [(r, 0, r), (r, 0, -r)], [(r, r, 0), (r, -r, 0)]]; q = lambda p, v: abs(dot(p, v))
+    free = lambda i: lambda p: q(p, A[i]) - max(q(p, w) for w in [A[j] for j in range(3) if j != i] + N[i])
+    S = Sphere(f, 220, 222, 150, look=(1, .8, .62)); S.base(ORANGE)
+    for i in range(3): S.region(free(i), step=1.5, fill=C[i], stroke=INK, sw=1)
+    S2 = Sphere(f, 660, 222, 150, look=(1, 0, 0)); S2.base('#fafafa'); S2.region(free(0), step=1.5, fill=C[0], stroke=INK, sw=1.2); S2.circle(A[0], pi / 4, stroke=BLUE, sw=1.6, dash='5 4')
+    for i in range(3): x, y = S.xy(A[i]); f.dot((x, y), 5, INK); f.text(x + 9, y - 8, 'abc'[i], 15, INK, bold=True)
+    f.dot((660, 222), 5, INK); f.text(669, 214, 'a', 15, INK, bold=True)
+    for w, t in ((A[1], 'b'), (A[2], 'c'), (N[0][0], ''), (N[0][1], '')):
+        for s in (1, -1):
+            x, y = S2.xy(tuple(s * z for z in w)); f.dot((x, y), 5, INK if t else '#fff', INK, 1.4)
+            if t: f.text(x + (14 if t == 'b' else 0) * (1 if x > 660 else -1), y + (5 if t == 'b' else -10 if y < 222 else 20), t, 14, INK, 'middle', bold=True)
+    f.text(220, 418, 'orange: here the base can fail, 9.33%', 13.5, INK, 'middle'); f.text(660, 418, 'seen along a: eight sides, all touching 45 degrees', 13.5, INK, 'middle')
+    f.text(660, 438, 'white dots: the two neighbours of a', 12.5, SOFT, 'middle'); f.save()
+
+ALL = [take_over, blame_sums, blame_extra, blame_polygons]

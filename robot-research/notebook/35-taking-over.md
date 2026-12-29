@@ -15,6 +15,7 @@ Raw work: `~/ks-results/agents/outside`.
 | a rule that works for every graph? | yes: a ray may take over the 1 from a ray of its base that lies in no other base |
 | what does it say about 11 bases with three loose ones? | at least 29 extra right angles, before 27 |
 | how far can it go? | in the real systems, with 16 and 17 bases, it wastes at most 1.4%, if half is paid when two bases fail |
+| how often can a base fail at most? | with two neighbours at every ray exactly 9.331% of the directions, in Lean |
 | does the pattern rule have a limit? | yes: it cannot exclude some graphs with 16 and 17 bases that are not embeddable |
 | do two swaps in a row help? | not in the way we hoped |
 
@@ -77,7 +78,35 @@ method itself could reach 14 or 15 bases.  What is lost is lost in the bounds:
  * we charge a base for its own worst position, 9.3% or more, while the average in Peres is 6.3%;
  * for the half we need to know how often a second base fails too.
 
-4. Only one mistake
+4. The largest share, by hand
+-----------------------------
+
+The table of round 26 comes from a computation.  There is also a formula, with a proof by hand.  Take for each ray of the base the directions that
+are nearer to it than to the other two and to all its neighbours that count.
+
+![Left: three polygons and eight triangles fill the sphere.  Right: a polygon with eight sides touches the circle of 45 degrees](../writeup/img/blame-polygons.svg)
+
+This is a polygon and its opposite, and every side touches the circle of 45 degrees round the ray.  In such a polygon the base does not fail,
+and the three of them do not overlap.  So a base fails on at most what they leave free.
+
+ * With d neighbours that count there are 2(d + 2) sides: each neighbour, and each of the other two rays of the base, gives two.
+ * Such a polygon is smallest when it is regular.  Its share, with the opposite one, is then
+   q(n) = 1 - n + (2n/π) arccos(sin(π/2n) / √2) with n = d + 2.
+
+> **Theorem.**  A base whose rays have d₁, d₂, d₃ ≥ 1 neighbours that count fails for at most
+> 1 - q(d₁ + 2) - q(d₂ + 2) - q(d₃ + 2) of the directions.
+
+For two neighbours at every ray this is (6/π) arccos((2√2 - 1)/4) - 2 = 9.331%, and that is exact: if the neighbours are halfway
+between the other two rays, polygons and failures fill the sphere.  In Lean: `Polygon/`.
+
+ * For 11 bases 9.091% is needed on average, so this alone does not exclude them.  It does prove in Lean that a system has at least 11
+   bases *if* no ray has more than two neighbours that count.
+ * For rays with one neighbour the formula is weak, up to 2.8 times the table.  For three loose bases and four bow-ties it gives 28
+   extra right angles, the table 29.
+ * It is a sum over single rays, and each term depends on the angles at that ray only.  That may help to show that not all
+   bases can be at their worst together.
+
+5. Only one mistake
 -------------------
 
 For the weights of round 33 there is a bound from both sides.  Let L be the least cost of weights that
@@ -100,7 +129,7 @@ The bound itself is in Lean.  The open question of round 33 is **false** with th
 have values 1.001 to 1.016.  With the true numbers they have 0.90 to 0.91, and no graph with 11 bases at 1 or above
 is known.
 
-5. Graphs that the pattern rule cannot exclude
+6. Graphs that the pattern rule cannot exclude
 ----------------------------------------------
 
 The 31 candidates with 25 rays have no colouring and are not embeddable.  With the finest weights (numerical):
@@ -114,7 +143,7 @@ The 31 candidates with 25 rays have no colouring and are not embeddable.  With t
 With only the three numbers 30 of the 31 pass.  The reason: each base with its neighbours fits in space, but not all of
 them together, and the rule looks at one base at a time.
 
-6. Two swaps in a row
+7. Two swaps in a row
 ---------------------
 
 Round 33 had hopes for this recipe, from a model without rings.  Two things are wrong with it.
@@ -125,7 +154,7 @@ Round 33 had hopes for this recipe, from a model without rings.  Two things are 
 
 A ring closes, so in space it is an equation.  That is where to look next.
 
-7. Next
+8. Next
 -------
 
  1. Larger groups that every graph must contain: rows, stars and rings of bases.

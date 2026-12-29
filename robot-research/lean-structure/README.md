@@ -11,7 +11,9 @@ proved by hand in [rounds 20 to 35](../IDEAS.md#the-notebook).  What was learned
 
 ![Five drawings, one for each of the next five folders](../writeup/img/five-theorems.svg)
 
-![The last folder: a ray takes over the 1 from a ray of its own base](../writeup/img/take-over.svg)
+![`TakeOver/`: a ray takes over the 1 from a ray of its own base](../writeup/img/take-over.svg)
+
+![`Polygon/`: three polygons round the rays of a base leave little room for a failure](../writeup/img/blame-polygons.svg)
 
 | folder | what is proved |
 |--------|----------------|
@@ -27,6 +29,7 @@ proved by hand in [rounds 20 to 35](../IDEAS.md#the-notebook).  What was learned
 | `ThreeLoose/` | the score lemma; 14 to 43 extra right angles for 11 bases on 29 rays with exactly three loose ones |
 | `FourGraphs/` | four graphs on 16 to 18 rays that are not embeddable |
 | `TakeOver/` | the take-over theorem for any graph and any order, its shares on the sphere, also for groups of bases; the bound from colourings with one mistake |
+| `Polygon/` | the largest share of directions at which a base fails, by the numbers of its neighbours; exact for two at every ray |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -34,7 +37,8 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
 **What it does not prove.**
 
  * That the lists of candidates are complete, so no bound on the number of rays.
- * The table with the largest share per base: a hypothesis (`IsTable`) in `TakeOver/`, so "29 extra right angles" is not in Lean.
+ * The computed table with the largest share per base.  `Polygon/` proves a slightly weaker one, much weaker for rays with one
+   neighbour, so "29 extra right angles" is not in Lean.
  * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/`.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.

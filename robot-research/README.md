@@ -53,6 +53,7 @@ uncertified; *evidence* = not exhaustive.
 | **Structure** | | | |
 | A minimal system with at most 30 rays has a 3-connected graph; a ray of forced colour 1 needs at least 23 rays | computed | [write-up](writeup/README.md#smaller-results) | `types/` |
 | A ray that is 0 in every colouring needs exactly 20 rays | computed, exact certificates | [round 32](notebook/32-forcing-a-zero.md) | `types/`, `experiments/forcing-a-zero/` |
+| The pattern rule: a graph is no system if weighted failures of its bases average below 1; excludes eight graphs with 11 bases | hand proof, certificates per graph | [round 33](notebook/33-the-pattern-rule.md) | `experiments/pattern-rule/` |
 | A proof that a system has no colouring needs at least six cases; Conway-Kochen has six | hand proof | [round 27](notebook/27-loose-bases-and-angles.md) | `experiments/loose-bases/` |
 | Arguments that use only the graph, or work over every field, cannot prove more than 20 | computed | [limits](writeup/limits.md) | |
 | **Looking for fewer than 31** | | | |

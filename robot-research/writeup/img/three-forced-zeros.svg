@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A system is three sets that force a 0</title>
+<rect width="860" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">No colouring = the three rays of one base are all forced to 0</text>
+<circle cx="300.0" cy="128.0" r="78" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" opacity="0.6"/>
+<circle cx="246.3" cy="221.0" r="78" fill="#fde0d1" stroke="#f47230" stroke-width="1.6" opacity="0.6"/>
+<circle cx="353.7" cy="221.0" r="78" fill="#c9f0e7" stroke="#00b894" stroke-width="1.6" opacity="0.6"/>
+<path d="M300.0 146.0L261.9 212.0L338.1 212.0Z" fill="#fff" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300.0" cy="146.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.8"/>
+<text x="300.0" y="150.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<text x="300.0" y="125.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">a</text>
+<circle cx="261.9" cy="212.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.8"/>
+<text x="261.9" y="216.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<text x="239.4" y="230.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">b</text>
+<circle cx="338.1" cy="212.0" r="9" fill="#fff" stroke="#191919" stroke-width="1.8"/>
+<text x="338.1" y="216.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<text x="360.6" y="230.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">c</text>
+<text x="500.0" y="120.0" font-size="13.5" fill="#191919" text-anchor="start">Blue: bases without a, they force a to 0.</text>
+<text x="500.0" y="142.0" font-size="13.5" fill="#191919" text-anchor="start">Orange: the same for b.  Green: for c.</text>
+<text x="500.0" y="164.0" font-size="13.5" fill="#191919" text-anchor="start"></text>
+<text x="500.0" y="186.0" font-size="13.5" fill="#191919" text-anchor="start">Each has at least 20 rays, so in 29 or</text>
+<text x="500.0" y="208.0" font-size="13.5" fill="#191919" text-anchor="start">30 rays the three share most of theirs.</text>
+</svg>

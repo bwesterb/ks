@@ -1,7 +1,7 @@
 Thirty-second round (29 December): cutting at a ray, and ideas from other fields
 ================================================================================
 
-[index](../IDEAS.md) | [previous](31-hand-proofs-in-lean.md)
+[index](../IDEAS.md) | [previous](31-hand-proofs-in-lean.md) | [next](33-the-pattern-rule.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

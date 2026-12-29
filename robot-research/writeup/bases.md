@@ -291,10 +291,20 @@ with 11 bases lies in three of them.  Numerically eight leave 2.1% open.
 
 ![The cap round v, and the part left open by 7 to 10 bases](img/cap-cover.svg)
 
+**The pattern rule.**  Weigh a base that fails by which of its neighbours lie within 45
+degrees of the chosen direction.  If the graph makes the weights add up to at least 1
+wherever a base fails, and space keeps their average below 1, the graph is no system.
+Seven graphs with 11 bases that passed every earlier rule come out at 0.73 to 0.86,
+with certificates.  The weights are still made per graph
+([round 33](../notebook/33-the-pattern-rule.md)).
+
+![Three cases of a base that fails, with a high, a lower and a low weight](img/pattern-rule.svg)
+
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
 (path 6), [4](../notebook/04-sharper-inequality.md), [5](../notebook/05-more-left-field.md),
 [6](../notebook/06-number-of-bases.md), [21](../notebook/21-the-covering-conjecture.md),
 [25](../notebook/25-minimality-and-the-sphere.md),
-[27](../notebook/27-loose-bases-and-angles.md) and
-[32](../notebook/32-forcing-a-zero.md).
+[27](../notebook/27-loose-bases-and-angles.md),
+[32](../notebook/32-forcing-a-zero.md) and
+[33](../notebook/33-the-pattern-rule.md).

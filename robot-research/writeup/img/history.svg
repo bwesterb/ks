@@ -31,7 +31,7 @@
 <circle cx="702.2" cy="205.0" r="5" fill="#00b894" stroke="#fff" stroke-width="2"/>
 <circle cx="716.4" cy="180.5" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
 <circle cx="716.4" cy="192.7" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<circle cx="716.4" cy="168.2" r="4.5" fill="#fff" stroke="#257de0" stroke-width="2.5"/>
+<circle cx="716.4" cy="155.9" r="4.5" fill="#fff" stroke="#257de0" stroke-width="2.5"/>
 <text x="85.8" y="98.8" font-size="12" fill="#191919" text-anchor="start">Penrose; Peres: 33</text>
 <text x="123.5" y="121.4" font-size="12" fill="#191919" text-anchor="start">Conway and Kochen: 31</text>
 <text x="390.9" y="295.9" font-size="12" fill="#191919" text-anchor="end">Arends, Ouaknine, Wampler: 18</text>
@@ -40,7 +40,7 @@
 <text x="726.2" y="215.0" font-size="12" fill="#191919" text-anchor="start">Li and Ganesh: 25</text>
 <text x="728.4" y="196.7" font-size="12" fill="#191919" text-anchor="start">Yu: 26</text>
 <text x="728.4" y="184.5" font-size="12" fill="#191919" text-anchor="start">ZchengH20: 27</text>
-<text x="728.4" y="172.2" font-size="12" fill="#191919" text-anchor="start">provisional: 28</text>
+<text x="728.4" y="159.9" font-size="12" fill="#191919" text-anchor="start">provisional: 29</text>
 <text x="548.8" y="168.2" font-size="12" fill="#666666" text-anchor="middle">open</text>
 <path d="M60.0 382.0L75.0 382.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="82.0" y="386.0" font-size="12.5" fill="#666666" text-anchor="start">smallest known system</text>

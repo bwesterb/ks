@@ -10,7 +10,7 @@ the [list at the end](#papers), which also says how much of each paper was
 read.  "Nothing found" always means: not in the searches listed under
 [What was searched](#what-was-searched).
 
-![Lower bounds from 18 to 28: who, over the real or complex numbers, and what each rests on](img/literature-bounds.svg)
+![Lower bounds from 18 to 29: who, over the real or complex numbers, and what each rests on](img/literature-bounds.svg)
 
 **The main news for these notes.**  On 13 December a public archive
 ([Zch]) gave a computation for at least 27 rays, over C and so also over
@@ -19,7 +19,7 @@ says that every surviving graph has an exact certificate and that the
 search itself has no proof log.  [Yu], a draft
 of 22 December, independently proves 26 under two stated hypotheses, and
 27 under a third; its computations at order 26 ran from 12 to 22
-December.  We do not know of another claim of 28; ours is provisional.
+December.  We do not know of another claim of 28 or 29; ours is provisional.
 
 Timeline
 --------
@@ -48,6 +48,7 @@ Lower bounds.
 | 2026, 17 Dec | 25 | C | Bu, Wu and Xu [BWX] | another enumeration; exact certificates |
 | 2026, 23 Dec | 26 (27) | R | Yu [Yu] | a certificate accepted for every structure; hypotheses on the recorded runs and the enumeration |
 | 2026, 23 Dec | 28, provisional | R | [these notes](lower-bound.md) | uncertified |
+| 2026, 29 Dec | 29, provisional | R | [these notes](lower-bound.md) | uncertified |
 
 For complete systems, Pavičić and others scanned all systems with up to
 30 rays and 20 bases and found none [PMMM].  [PM] generated 1,464,539

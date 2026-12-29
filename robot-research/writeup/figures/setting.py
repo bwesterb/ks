@@ -165,12 +165,12 @@ def timeline():
     a.plot(U, ORANGE); a.plot(L, BLUE)
     for q in up[:2]: f.dot(a.p(*q), 5, ORANGE)
     for q in lo + [(2026.8, 26)]: f.dot(a.p(*q), 5, AQUA if q[1] == 25 else BLUE)
-    f.dot(a.p(2026.8, 28), 4.5, '#fff', BLUE, 2.5)
+    f.dot(a.p(2026.8, 29), 4.5, '#fff', BLUE, 2.5)
     T = lambda x, y, t, dx, dy, an='start', **k: f.text(a.X(x) + dx, a.Y(y) + dy, t, 12, k.get('c', INK), an)
     T(1991, 33, 'Penrose; Peres: 33', 8, -8); T(1993, 31, 'Conway and Kochen: 31', 10, -10)
     T(2009, 18, 'Arends, Ouaknine, Wampler: 18', -8, 5, 'end'); T(2014, 21, 'Uijlen and Westerbaan: 21, then 22', -10, 2, 'end')
     T(2022, 23, 'Li, Bright, Ganesh; Kirchweger, Peitl, Szeider: 23, 24', -10, -4, 'end'); T(2026, 25, 'Li and Ganesh: 25', 24, 10); T(2026.8, 26, 'Yu: 26', 12, 4); T(2026.8, 27, 'ZchengH20: 27', 12, 4)
-    T(2026.8, 28, 'provisional: 28', 12, 4); T(2017.4, 28, 'open', 0, 0, 'middle', c=SOFT)
+    T(2026.8, 29, 'provisional: 29', 12, 4); T(2017.4, 28, 'open', 0, 0, 'middle', c=SOFT)
     f.key(60, 386, [('line', ORANGE, 'smallest known system'), ('line', BLUE, 'lower bound'), ('dot', AQUA, 'fully verified by computer'), ('ring', BLUE, 'ours, provisional')], horizontal=True)
     f.save()
 
@@ -182,7 +182,7 @@ def literature():                                                  # literature.
          ('Nov 26', 'Li, Ganesh', 25, 'R', 'certificates checked in Lean', 1), ('13 Dec 26', 'archive of ZchengH20', 27, 'C', 'graphs certified; no log of the search', 1),
          ('17 Dec 26', 'Bu, Wu, Xu', 25, 'C', 'enumeration, exact certificates', 1),
          ('23 Dec 26', 'Yu', 26, 'R', 'certificates; also 27', 1),
-         ('23 Dec 26', 'here', 28, 'R', 'provisional, computed by an AI', 0)]
+         ('29 Dec 26', 'here', 29, 'R', 'provisional, computed by an AI', 0)]
     a = Axes(f, 290, 84, 300, 330, (15, 32), (0, 1)); y = lambda i: 92 + 36 * i
     for v in (20, 25, 30): f.line((a.X(v), 78), (a.X(v), 414), stroke=GRID); f.text(a.X(v), 70, v, 12, SOFT, 'middle')
     f.line((a.X(31), 78), (a.X(31), 414), stroke=ORANGE, sw=2.5); f.text(a.X(31) + 6, 70, '31', 12.5, INK, bold=True)

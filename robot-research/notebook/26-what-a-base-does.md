@@ -15,7 +15,7 @@ Raw work: `~/ks-results/agents/five28`; sets and checks in
 
 | question | answer |
 |----------|--------|
-| a base with only three right angles to the outside, one per ray? | needs at least 28 rays in total; not excluded for 29 and 30 |
+| a base with only three right angles to the outside, one per ray? | needs at least 29 rays in total; not excluded for 29 and 30 |
 | how few rays force a ray to be 1? | 25 known, at least 23 |
 | how many bases does a system really need? | at least 10; Peres needs only 13 of its 16 |
 | the smallest system with every ray in at most two bases? | 55 rays known (was 66) |
@@ -52,8 +52,8 @@ sets that force a value *given* another one, and Uijlen and Westerbaan show
 that a ray that is always 1 needs at least 17.
 
 The lower bounds are our own searches, not proofs by hand.  With 25 + 3 = 28
-such a base needs a system on at least 28 rays, and 29 once order 28 has
-ended without a system.  To exclude it for 30 rays one needs 28 instead of
+such a base needs a system on at least 28 rays, and on at least 29 now that
+order 28 has ended without a system.  To exclude it for 30 rays one needs 28 instead of
 25.  A direct search is estimated at some hundreds of CPU-hours for 29 rays
 and 5,000 to 10,000 for 30: not worth it.  The graph alone can never do it,
 because three candidates of order 28 contain such a base.

@@ -2,7 +2,7 @@
 <title>Order 28 by number of bases</title>
 <rect width="860" height="396" rx="10" fill="#ffffff"/>
 <text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Order 28: what costs time gives hardly any candidates</text>
-<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">Share of each number of bases, with 94% of the parts done; parts over the time limit not included.</text>
+<text x="24.0" y="54.0" font-size="12.5" fill="#666666" text-anchor="start">Share of each number of bases, in the finished run.  19 stands for 19 and more.</text>
 <text x="60.0" y="88.0" font-size="12.5" fill="#666666" text-anchor="middle">bases</text>
 <text x="110.0" y="88.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">structures</text>
 <path d="M110.0 98.0L110.0 376.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -14,34 +14,34 @@
 <text x="119.5" y="179.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
 <rect x="111.0" y="194.0" width="1.5" height="20.0" rx="3" fill="#00b894"/>
 <text x="119.5" y="209.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
-<rect x="111.0" y="224.0" width="4.0" height="20.0" rx="3" fill="#00b894"/>
-<text x="122.0" y="239.0" font-size="12.5" fill="#191919" text-anchor="start">2%</text>
-<rect x="111.0" y="254.0" width="34.8" height="20.0" rx="3" fill="#00b894"/>
-<text x="152.8" y="269.0" font-size="12.5" fill="#191919" text-anchor="start">13%</text>
-<rect x="111.0" y="284.0" width="115.6" height="20.0" rx="3" fill="#00b894"/>
-<text x="233.6" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">44%</text>
-<rect x="111.0" y="314.0" width="93.9" height="20.0" rx="3" fill="#00b894"/>
-<text x="211.9" y="329.0" font-size="12.5" fill="#191919" text-anchor="start">36%</text>
-<rect x="111.0" y="344.0" width="11.4" height="20.0" rx="3" fill="#00b894"/>
-<text x="129.4" y="359.0" font-size="12.5" fill="#191919" text-anchor="start">4%</text>
+<rect x="111.0" y="224.0" width="4.1" height="20.0" rx="3" fill="#00b894"/>
+<text x="122.1" y="239.0" font-size="12.5" fill="#191919" text-anchor="start">2%</text>
+<rect x="111.0" y="254.0" width="35.0" height="20.0" rx="3" fill="#00b894"/>
+<text x="153.0" y="269.0" font-size="12.5" fill="#191919" text-anchor="start">13%</text>
+<rect x="111.0" y="284.0" width="115.8" height="20.0" rx="3" fill="#00b894"/>
+<text x="233.8" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">45%</text>
+<rect x="111.0" y="314.0" width="93.6" height="20.0" rx="3" fill="#00b894"/>
+<text x="211.6" y="329.0" font-size="12.5" fill="#191919" text-anchor="start">36%</text>
+<rect x="111.0" y="344.0" width="11.3" height="20.0" rx="3" fill="#00b894"/>
+<text x="129.3" y="359.0" font-size="12.5" fill="#191919" text-anchor="start">4%</text>
 <text x="360.0" y="88.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">time</text>
 <path d="M360.0 98.0L360.0 376.0" fill="none" stroke="#c2c2c2" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="361.0" y="104.0" width="1.8" height="20.0" rx="3" fill="#257de0"/>
-<text x="369.8" y="119.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
-<rect x="361.0" y="134.0" width="47.8" height="20.0" rx="3" fill="#257de0"/>
-<text x="415.8" y="149.0" font-size="12.5" fill="#191919" text-anchor="start">18%</text>
-<rect x="361.0" y="164.0" width="96.5" height="20.0" rx="3" fill="#257de0"/>
-<text x="464.5" y="179.0" font-size="12.5" fill="#191919" text-anchor="start">37%</text>
-<rect x="361.0" y="194.0" width="48.4" height="20.0" rx="3" fill="#257de0"/>
-<text x="416.4" y="209.0" font-size="12.5" fill="#191919" text-anchor="start">19%</text>
-<rect x="361.0" y="224.0" width="30.1" height="20.0" rx="3" fill="#257de0"/>
-<text x="398.1" y="239.0" font-size="12.5" fill="#191919" text-anchor="start">12%</text>
-<rect x="361.0" y="254.0" width="20.3" height="20.0" rx="3" fill="#257de0"/>
-<text x="388.3" y="269.0" font-size="12.5" fill="#191919" text-anchor="start">8%</text>
-<rect x="361.0" y="284.0" width="11.6" height="20.0" rx="3" fill="#257de0"/>
-<text x="379.6" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">4%</text>
-<rect x="361.0" y="314.0" width="3.3" height="20.0" rx="3" fill="#257de0"/>
-<text x="371.3" y="329.0" font-size="12.5" fill="#191919" text-anchor="start">1%</text>
+<rect x="361.0" y="104.0" width="83.8" height="20.0" rx="3" fill="#257de0"/>
+<text x="451.8" y="119.0" font-size="12.5" fill="#191919" text-anchor="start">32%</text>
+<rect x="361.0" y="134.0" width="84.3" height="20.0" rx="3" fill="#257de0"/>
+<text x="452.3" y="149.0" font-size="12.5" fill="#191919" text-anchor="start">32%</text>
+<rect x="361.0" y="164.0" width="44.3" height="20.0" rx="3" fill="#257de0"/>
+<text x="412.3" y="179.0" font-size="12.5" fill="#191919" text-anchor="start">17%</text>
+<rect x="361.0" y="194.0" width="20.3" height="20.0" rx="3" fill="#257de0"/>
+<text x="388.3" y="209.0" font-size="12.5" fill="#191919" text-anchor="start">8%</text>
+<rect x="361.0" y="224.0" width="12.6" height="20.0" rx="3" fill="#257de0"/>
+<text x="380.6" y="239.0" font-size="12.5" fill="#191919" text-anchor="start">5%</text>
+<rect x="361.0" y="254.0" width="8.5" height="20.0" rx="3" fill="#257de0"/>
+<text x="376.5" y="269.0" font-size="12.5" fill="#191919" text-anchor="start">3%</text>
+<rect x="361.0" y="284.0" width="4.8" height="20.0" rx="3" fill="#257de0"/>
+<text x="372.8" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">2%</text>
+<rect x="361.0" y="314.0" width="1.5" height="20.0" rx="3" fill="#257de0"/>
+<text x="369.5" y="329.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
 <rect x="361.0" y="344.0" width="1.5" height="20.0" rx="3" fill="#257de0"/>
 <text x="369.5" y="359.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
 <text x="610.0" y="88.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">candidates</text>
@@ -55,12 +55,12 @@
 <text x="619.5" y="239.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
 <rect x="611.0" y="254.0" width="1.5" height="20.0" rx="3" fill="#f47230"/>
 <text x="619.5" y="269.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
-<rect x="611.0" y="284.0" width="102.6" height="20.0" rx="3" fill="#f47230"/>
-<text x="720.6" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">39%</text>
-<rect x="611.0" y="314.0" width="155.8" height="20.0" rx="3" fill="#f47230"/>
-<text x="773.8" y="329.0" font-size="12.5" fill="#191919" text-anchor="start">60%</text>
-<rect x="611.0" y="344.0" width="1.6" height="20.0" rx="3" fill="#f47230"/>
-<text x="619.6" y="359.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
+<rect x="611.0" y="284.0" width="112.4" height="20.0" rx="3" fill="#f47230"/>
+<text x="730.4" y="299.0" font-size="12.5" fill="#191919" text-anchor="start">43%</text>
+<rect x="611.0" y="314.0" width="146.3" height="20.0" rx="3" fill="#f47230"/>
+<text x="764.3" y="329.0" font-size="12.5" fill="#191919" text-anchor="start">56%</text>
+<rect x="611.0" y="344.0" width="1.5" height="20.0" rx="3" fill="#f47230"/>
+<text x="619.5" y="359.0" font-size="12.5" fill="#666666" text-anchor="start">under 1%</text>
 <text x="60.0" y="119.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">11</text>
 <text x="60.0" y="149.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">12</text>
 <text x="60.0" y="179.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="600">13</text>

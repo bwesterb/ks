@@ -1,16 +1,23 @@
-Twenty-fourth round (26 and 27 December): the run of order 28
-=============================================================
+Twenty-fourth round (26 to 29 December): the run of order 28
+============================================================
 
 [index](../IDEAS.md) | [previous](23-sharper-rules.md) | [next](25-minimality-and-the-sphere.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
-**The run is not finished, so the bound is still 28.**  Numbers are those
-of 27 December, 20:00, with 94% of the parts done.  If the rest gives
-nothing either, the bound becomes 29, as provisional as 28 is: no
-certificates, and no independent count.  Programs in
-[`experiments/order28-run/`](../experiments/order28-run/README.md); raw
-results in `~/ks-results/order28`.
+**No Kochen-Specker system has 28 rays, so it needs at least 29.**  This is
+as provisional as 28 was: no certificates, and no independent count.  The
+run took from 26 December 21:53 to 29 December 01:19.
+
+| | |
+|---|---|
+| structures | 654,621,513 |
+| candidates | 153,991, all shown not embeddable |
+| CPU-hours | about 2,100 |
+
+Programs in [`experiments/order28-run/`](../experiments/order28-run/README.md),
+candidates in [`data/order28/`](../data/README.md); raw results in
+`~/ks-results/order28`.
 
 1. What made it possible
 -----------------------
@@ -81,54 +88,56 @@ front of a shuffled list, two Macs at the back.
 
 | machine | parts | CPU-hours | candidates |
 |---------|-------|-----------|------------|
-| main machine, 21 workers | 14,583 | 328 | 123,967 |
-| Mac 1, 12 workers | 7,195 | 203 | 9,478 |
-| Mac 2, 12 workers | 6,488 | 202 | 12,726 |
+| main machine | 15,695 | 405 | 131,395 |
+| Mac 1 | 7,589 | 224 | 9,589 |
+| Mac 2 | 6,730 | 227 | 12,993 |
+| all three, 70 parts taken apart ([section 4](#4-the-slow-parts)) | 70 | 1,100 | 14 |
+| tries stopped at the time limit | | 166 | |
 
-The Macs did almost half.  Before it could help, a Mac had to repeat
-finished parts and find the same structures and candidates; after that one
-part in 40 was such a check.  More than 370 checks, no difference.  No part has
-failed for another reason than the time limit.
+Before it could help, a Mac had to repeat finished parts and find the same
+structures and candidates; after that about one part in 40 was such a check.
+392 checks of parts and 307 of cases, no difference.  Eleven tries on a Mac
+were killed half-way and done again.
 
 3. Where the time went, and where the candidates are
 ----------------------------------------------------
 
 ![Shares of structures, time and candidates by number of bases: the time is at 12 to 14 bases, the candidates are at 17 and 18](../writeup/img/run-28.svg)
 
-| bases | structures done | share of the time | candidates |
-|-------|-----------------|-------------------|------------|
-| 10, 11 | 14 | 0.7% | 0 |
-| 12 | 913 | 18% | 0 |
-| 13 | 25,779 | 37% | 0 |
-| 14 | 601,637 | 19% | 2 |
-| 15 | 9,614,926 | 12% | 19 |
-| 16 | 82,779,816 | 8% | 12 |
-| 17 | 274,993,004 | 4% | 45,532 |
-| 18 | 223,274,684 | 1% | 69,174 or more |
-| 19 and more | 27,231,071 | 0.1% | 690 or more |
+| bases | structures | CPU-hours | candidates |
+|-------|------------|-----------|------------|
+| 10 | 3 | 0.1 | 0 |
+| 11 | 46 | 624 | 0 |
+| 12 | 1,007 | 628 | 0 |
+| 13 | 27,468 | 330 | 0 |
+| 14 | 643,198 | 151 | 3 |
+| 15 | 10,217,723 | 94 | 23 |
+| 16 | 88,006,493 | 63 | 16 |
+| 17 | 291,556,837 | 36 | 66,565 |
+| 18 | 235,674,880 | 10 | 86,654 |
+| 19 and more | 28,493,858 | 0.5 | 730 |
+
+(Without the tries that were stopped.)  So the two halves of the problem
+hardly meet: structures with few bases cost the time and give nothing, those
+with 17 and 18 bases give the candidates and are cheap.
 
 The numbers of structures cannot be compared with those of earlier orders:
 this program drops many structures before it counts them.  At order 25 it
 counts 4,014,401 instead of 9,897,405, at order 26 21,092,893 instead of
 61,790,826.
 
-The row for 11 bases leaves out the parts over the time limit, so it is far
-too low.  So the two halves of the problem hardly meet: structures with
-few bases cost the time and give nothing, those with 17 and 18 bases give
-the candidates and are cheap.
-
 4. The slow parts
 -----------------
 
-A part may take two hours.  So far 48 did not make it, about one in 600.
-Nearly always a single structure is to blame.  Among the first 13 that had
-to be cut into cases, **ten have every ray in at most two bases**.
+A part may take two hours.  70 did not make it, one in 430, and they took
+more than half of all the time.  **Nearly all of that, 1,100 hours, went to 66
+structures in which every ray lies in at most two bases.**  The slowest, with
+11 bases, took about 100.
 
 [`split/`](../experiments/order28-run/split/README.md) takes such parts apart.
 First all structures run with a short limit; what is left is divided into
 cases by the partner of one ray, and a case that is still too slow is
-divided again.  One structure with 11 bases took 2 CPU-hours, another more
-than 60 and was then at about three quarters.
+divided again: 53,318 cases in all.
 
 Two flaws showed only during the run.  One program per structure drowned
 in the tens of thousands of easy ones, and the hardest part took every
@@ -150,18 +159,21 @@ counterexample.  Two real systems reach eight exactly, on 37 and 43 rays.
 5. The candidates
 -----------------
 
-There are 146,171 so far, against 514 different ones at order 27.  They
-come in bursts: 563 parts have any, and one part gave 47,402.
+There are 153,991, against 514 different ones at order 27.  They come in
+bursts: about 600 parts have any, and one part gave 47,402.
 
 A graph that contains a graph that is not embeddable is not embeddable
 itself.  The [paper](../../paper/main.tex) uses this, and so did Arends.  Here
-it does nearly all the work: 398 small graphs, each refuted by the sign
-test, rule out 126,347 of the first 146,159.  The two most frequent ones
-account for 52,911.  Another 19,802 were refuted by the sign test
-directly, and 10 pass it but contradict the sine relations.  None is open.
+it does most of the work: 366 small graphs, each refuted by the sign
+test, rule out 132,828.  The two most frequent ones account for 53,295.
+Another 21,153 were refuted by the sign test directly, and 10 pass it but
+contradict the sine relations.  None is open.
 
-**Would it help to give the solver these 398 graphs beforehand?**  On three
-parts:
+**No candidate has two bases that share no ray with another base**: 98,875
+have none, 55,116 have one.  At orders 26 and 27 there were 35 with two or more.
+
+**Would it help to give the solver such graphs beforehand?**  With 398 of
+them, on three parts:
 
 | part | candidates before | after | CPU time before | after |
 |------|-------------------|-------|-----------------|-------|
@@ -175,9 +187,8 @@ So it saves candidates, not time.
 ---------------------------
 
 [Round 23](23-sharper-rules.md) expected 350 to 600 CPU-hours, from 240
-random parts.  So far it is about 930: 733 for the finished parts, about
-100 for parts that were stopped at the limit, and 100 for taking them
-apart.  That is with the hardest ones still to come.
+random parts.  It took about 2,100: 857 for the parts that finished, 1,100
+for those taken apart and 166 for tries stopped at the limit.
 
 The sample was too small for a cost that sits in rare structures.  The
 46 structures with 11 bases are 0.00001% of all, so random parts almost never
@@ -187,14 +198,28 @@ structures without a ray in three bases.**
 7. The check at the end
 -----------------------
 
-The bound is claimed only if all of this holds:
+All of this holds:
 
 1. every part has one valid record, or was taken apart completely.
    `final-all.py` checks this; for split parts it lists the structures
    again and walks through the cases.  It refused all 21 planted errors;
-2. the numbers of structures with 10 to 14 bases are 3, 46, 1007, 27,473 and
-   644,561, as in the lists made separately;
+2. the numbers of structures agree with the lists made separately, up to
+   those the run drops on purpose (below);
 3. every candidate is shown not embeddable.
+
+| bases | separate list | contain a forbidden graph, dropped | run |
+|-------|---------------|------------------------------------|-----|
+| 10 | 3 | 0 | 3 |
+| 11 | 46 | 0 | 46 |
+| 12 | 1,007 | 0 | 1,007 |
+| 13 | 27,473 | 5 | 27,468 |
+| 14 | 644,561 | 1,363 | 643,198 |
+
+The run drops a structure as soon as its bases alone contain a graph of the
+library.  That was not in the plan for this check, so the numbers for 13 and
+14 bases seemed wrong at first.  Each of the 1,368 missing structures was
+looked up with a separate program: every one contains such a graph.  For 15
+bases and more there is no separate list.
 
 What it cannot show is that the solver was right about each structure.
 
@@ -202,15 +227,14 @@ What it cannot show is that the solver was right about each structure.
 --------------------
 
 1. **Structures with every ray in at most two bases.**  They are 3% of
-   those with 13 bases and the main obstacle at 28 and beyond.  Prove
+   those with 13 bases and took half of the time.  Prove
    that a system has a ray in three bases, or the rule of eight for them,
    or find a method made for them.
 2. **Rare hard structures first.**  Cut those with 10 to 13 bases into cases
    from the start and give them to all machines at once.
-3. **A better estimate for order 29** before anyone runs it.  At the usual
-   factor of about 16 per order it is more than 15,000 CPU-hours, many
-   weeks for these three machines.  The slow structures make that
-   uncertain, and probably too low.
+3. **Order 29 with the same program: 26,000 to 60,000 CPU-hours**, one to
+   two and a half months on these three machines.  For order 30 it is 400,000
+   to 2 million.  Test on the slowest structures first.
 4. **Independent checks of 27 and 28**: a second count of the structures
    with 15 bases or more, and the rest of the forbidden graphs in Lean
    (2657 of 7257 are done; 3201 more have a proof by sines that could be

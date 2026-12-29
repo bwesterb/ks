@@ -5,15 +5,15 @@ Work done by Claude (an AI model) since 18 December 2026, steered by
 questions from the repository owner.  The question: how many rays does a
 Kochen-Specker system in R^3 need?  The smallest known has 31 (Conway and
 Kochen); the certified lower bound is 25 (Li and Ganesh).  In December
-2026 others reached 26 and 27 before our 28: see
+2026 others reached 26 and 27 before our 28 and 29: see
 [what is already published](writeup/literature.md).
 
-**Current result: at least 28** (provisional).  Everything here is
+**Current result: at least 29** (provisional).  Everything here is
 computer-assisted and **uncertified** unless a Lean proof is named, and
 most of the code outside `search/` was written by subagents and is not
 reviewed.  Treat it as a lab notebook, not as a paper.
 
-![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 28](writeup/img/history.svg)
+![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 29](writeup/img/history.svg)
 
 Where to start
 --------------
@@ -38,6 +38,7 @@ uncertified; *evidence* = not exhaustive.
 | No system with 25 rays (9,897,405 structures, 37 candidates) | computed | [lower-bound](writeup/lower-bound.md) | `data/order25/` |
 | No system with 26 rays (61,790,826 structures, 1067 candidates) | computed; uses the Lean bound on bases | [lower-bound](writeup/lower-bound.md) | `data/order26/` |
 | No system with 27 rays (425,593,323 structures, 524 candidates) | computed; no independent count | [lower-bound](writeup/lower-bound.md) | `data/order27/`, `experiments/bulk-solver/` |
+| No system with 28 rays (654,621,513 structures, 153,991 candidates) | computed; no independent count; uses rules proved in Lean | [round 24](notebook/24-the-run-of-order-28.md) | `data/order28/`, `experiments/order28-run/` |
 | **Number of bases** (orthogonal triples) | | | |
 | At least 10 | Lean | [bases](writeup/bases.md) | `lean-ten-bases/` |
 | At least 11 | computed, with hand proofs | [bases](writeup/bases.md) | `experiments/eleven-bases/` |

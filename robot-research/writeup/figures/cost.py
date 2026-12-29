@@ -3,15 +3,15 @@ from fig import *
 def cpu():
     f = Fig('cpu-per-order', 860, 420, 'CPU time per order')
     f.text(24, 34, 'CPU time per order (logarithmic scale)', 16, bold=True)
-    a = Axes(f, 80, 80, 520, 270, (21.5, 30.5), (1 / 3600, 1e6), ylog=True)
+    a = Axes(f, 80, 80, 520, 270, (21.5, 30.5), (1 / 3600, 4e6), ylog=True)
     a.ygrid([1 / 3600, 1 / 60, 1, 24, 24 * 365, 24 * 3650], ['1 s', '1 min', '1 h', '1 day', '1 year', '10 years']); a.xticks(range(22, 31)); a.bottom(); a.titles('order', 'one core')
     old = [(22, 17 / 3600), (23, 112 / 3600), (24, 25 / 60), (25, 4), (26, 130), (27, 1400)]
-    new = [(22, 4 / 3600), (23, 22 / 3600)]; ne = [(23, 22 / 3600), (24, 6.5 / 60), (25, 1)]; far = [(28, 2000), (29, 15000), (30, 250000)]
-    a.plot(old, BLUE, 2.2, 5); a.plot(ne, ORANGE, 2, dash='5 4'); a.plot(new, ORANGE, 2.2, 5); a.plot(far, ORANGE, 2, dash='5 4')
+    new = [(22, 4 / 3600), (23, 22 / 3600)]; ne = [(23, 22 / 3600), (24, 6.5 / 60), (25, 1)]; run = (28, 2100); far = [(29, 39500), (30, 9e5)]
+    a.plot(old, BLUE, 2.2, 5); a.plot(ne, ORANGE, 2, dash='5 4'); a.plot(new, ORANGE, 2.2, 5); a.plot([ne[-1], run] + far, ORANGE, 2, dash='5 4'); f.dot(a.p(*run), 5, ORANGE)
     for q in ne[1:] + far: f.dot(a.p(*q), 5, '#fff', ORANGE, 2)
-    f.text(a.X(28) + 12, a.Y(2000) + 14, 'order 28: at least 2000 h', 12)
+    f.text(a.X(28) + 12, a.Y(2100) + 14, 'order 28: 2100 h', 12)
     f.key(630, 110, [('dot', BLUE, 'old program, from logs'), ('dot', ORANGE, 'new solver, measured'), ('ring', ORANGE, 'new solver, estimated')], gap=24, size=12)
-    f.lines(630, 200, ['Every ray costs about 16 times', 'more.  A faster program shifts', 'the line down; nothing tried', 'makes it less steep.', '', 'Orders 29 and 30 leave out the', 'sparse structures, so the true', 'values are higher.'], size=12.5); f.save()
+    f.lines(630, 200, ['Every ray costs about 16 times', 'more.  A faster program shifts', 'the line down; nothing tried', 'makes it less steep.', '', 'Orders 29 and 30 are rough:', '26,000 to 60,000 hours and', '400,000 to 2 million.'], size=12.5); f.save()
 
 def sparse():
     f = Fig('where-time-goes', 860, 370, 'Structures and time by number of bases')
@@ -36,11 +36,11 @@ def order28():
     f.text(40, 206, 'The three orange parts are lower bounds: 29 of the 46 structures with 11 bases hit the limit of one hour.', 12.5, SOFT); f.save()
 
 def run28():
-    # 27 December 2026, 20:00, 94% of the parts; bases: structures, CPU-hours, candidates (from the records of the run)
-    D = {11: (12, 5.0, 0), 12: (913, 135.5, 0), 13: (25779, 273.8, 0), 14: (601637, 137.2, 2), 15: (9614926, 85.4, 19), 16: (82779816, 57.7, 12), 17: (274993004, 33.0, 45532), 18: (223274684, 9.4, 69174), 19: (27106808, .5, 690)}
+    # the finished run, 29 December 2026; bases: structures, CPU-hours, candidates (from its records; without tries stopped at the limit)
+    D = {11: (46, 624, 0), 12: (1007, 628, 0), 13: (27468, 330, 0), 14: (643198, 151, 3), 15: (10217723, 94, 23), 16: (88006493, 63, 16), 17: (291556837, 36, 66565), 18: (235674880, 10, 86654), 19: (28493858, .5, 730)}
     f = Fig('run-28', 860, 396, 'Order 28 by number of bases')
     f.text(24, 34, 'Order 28: what costs time gives hardly any candidates', 16, bold=True)
-    f.text(24, 54, 'Share of each number of bases, with 94% of the parts done; parts over the time limit not included.', 12.5, SOFT)
+    f.text(24, 54, 'Share of each number of bases, in the finished run.  19 stands for 19 and more.', 12.5, SOFT)
     f.text(60, 88, 'bases', 12.5, SOFT, 'middle')
     for k, (t, c) in enumerate((('structures', AQUA), ('time', BLUE), ('candidates', ORANGE))):
         x = 110 + 250 * k; f.text(x, 88, t, 13.5, bold=True); S = sum(v[k] for v in D.values()); f.line((x, 98), (x, 376), stroke=AXIS, sw=1.2)

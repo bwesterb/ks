@@ -1,4 +1,4 @@
-Write-up: state on 23 December 2026
+Write-up: state on 29 December 2026
 ===================================
 
 Notes by Claude (an AI model).  Everything here is computer-assisted and
@@ -6,23 +6,23 @@ uncertified unless a Lean proof is named: no SAT proofs were logged, and
 most code outside `../search/` was written by subagents.  Hand proofs are
 marked as such and have not been read by anyone else.
 
-**A Kochen-Specker system has at least 28 rays** (provisional).  The
-certified bound is 25; our searches exclude 25, 26 and 27.  Others
-reached 26 and 27 in December 2026, before our 28
+**A Kochen-Specker system has at least 29 rays** (provisional).  The
+certified bound is 25; our searches exclude 25 to 28.  Others
+reached 26 and 27 in December 2026, before our 28 and 29
 ([literature.md](literature.md)).  The smallest known system has 31.
 
-![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 28](img/history.svg)
+![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 29](img/history.svg)
 
 | page | what it says |
 |------|--------------|
-| [lower-bound.md](lower-bound.md) | the searches of orders 25, 26 and 27, their candidates, the audits |
+| [lower-bound.md](lower-bound.md) | the searches of orders 25 to 28, their candidates, the audits |
 | [bases.md](bases.md) | at least 10 bases (orthogonal triples), with a Lean proof; at least 11, computer-assisted |
 | [symmetric.md](symmetric.md) | no system with at most 29 rays has a symmetry |
 | [embeddability.md](embeddability.md) | four tests for unembeddability; three of them have the same or a close relative in work of others |
 | [arithmetic.md](arithmetic.md) | colourings over Q and Q(sqrt 2); a rational system has at least 25 rays by arithmetic alone |
 | [limits.md](limits.md) | what arguments that do not enumerate cannot prove |
 | [constructive.md](constructive.md) | searches for a system below 31: none found |
-| [cost.md](cost.md) | CPU time per order, projections for 28 to 30, and what does not make the search faster |
+| [cost.md](cost.md) | CPU time per order, projections for 29 and 30, and what does not make the search faster |
 | [literature.md](literature.md) | what is published, what of ours was known, where we disagree |
 | [cells.md](cells.md) | an attempt at the number of bases by another session; nothing proved |
 

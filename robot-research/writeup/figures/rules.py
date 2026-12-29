@@ -201,16 +201,16 @@ def chip(f, x, y, w, kind, ts, h=None, size=12.5):
     return y + h + 6
 
 def overview():
-    f = Fig('bound-28-rests-on', W, 640, 'What the claim "at least 28 directions" rests on')
-    f.text(24, 34, 'What the claim "at least 28" rests on now', 16, bold=True)
+    f = Fig('bound-29-rests-on', W, 640, 'What the claim "at least 29 directions" rests on')
+    f.text(24, 34, 'What the claim "at least 29" rests on', 16, bold=True)
     x = 24
     for k in ('lean', 'prog', 'hand', 'trust'):
         col, wash, name = KIND[k]; f.rect(x, 50, 14, 14, wash, 3); f.rect(x, 50, 4, 14, col, 1)
         f.text(x + 21, 62, name, 12.5, SOFT); x += 21 + 7.1 * len(name) + 22
     f.rect(24, 80, W - 48, 44, '#ffffff', 8, INK, 1.6)
-    f.text(W / 2, 108, 'A Kochen-Specker system in space has at least 28 directions', 15.5, INK, 'middle', bold=True)
+    f.text(W / 2, 108, 'A Kochen-Specker system in space has at least 29 directions', 15.5, INK, 'middle', bold=True)
     f.arrow((W / 2, 152), (W / 2, 128), stroke=SOFT, sw=1.6)
-    chip(f, 150, 154, W - 300, 'lean', ['Lean: the bound follows from the four statements below'], size=13)
+    chip(f, 150, 154, W - 300, 'hand', ['The bound follows from the four statements below (Lean for 28)'], size=13)
     L, R = 24, 292; RW_ = W - 24 - R
     def row(y, head, sub):
         f.line((24, y - 10), (W - 24, y - 10), stroke=GRID, sw=1)
@@ -218,13 +218,13 @@ def overview():
     y = 212
     row(y, '1  Not fewer than 25', ['Li and Ganesh, 2026'])
     y = chip(f, R, y - 4, RW_, 'prog', ['their certificates pass checkers proved correct in Lean;', 'their runs themselves are trusted']) + 12
-    row(y, '2  The searches missed nothing', ['orders 25, 26, 27: every smallest', 'system would contain a candidate', 'or a forbidden graph;', '10, 62 and 426 million structures'])
+    row(y, '2  The searches missed nothing', ['orders 25 to 28: every smallest', 'system would contain a candidate', 'or a forbidden graph;', '10, 62, 426 and 655 million'])
     y = chip(f, R, y - 4, RW_, 'trust', ['the runs of the program: no proof logs were kept'])
-    y = chip(f, R, y, RW_, 'prog', ['number of structures recounted for orders 25 and 26, not for 27'])
+    y = chip(f, R, y, RW_, 'prog', ['structures recounted for orders 25 and 26, not for 27 and 28'])
     y = chip(f, R, y, RW_, 'hand', ['why the program looks at every possible smallest system'])
-    y = chip(f, R, y, RW_, 'lean', ['the inequality on the number of bases that the search uses']) + 12
-    row(y, '3  Candidates: not embeddable', ['31 + 1067 + 524 = 1622 graphs', 'the searches could not exclude'])
-    y = chip(f, R, y - 4, RW_, 'lean', ['1618 by products of sines, 4 by squared cosines'], h=44) + 12
+    y = chip(f, R, y, RW_, 'lean', ['the inequality on the number of bases; at order 28 also the', 'frame lemma, the triangle rules and the ring test']) + 12
+    row(y, '3  Candidates: not embeddable', ['graphs the searches could not', 'exclude: 1622 up to order 27', 'and 153,991 at order 28'])
+    y = chip(f, R, y - 4, RW_, 'lean', ['the 1622: by products of sines or squared cosines']); y = chip(f, R, y, RW_, 'prog', ['the 153,991: by a forbidden part, the sign test, or sines (10)']) + 12
     row(y, '4  Nor is any forbidden graph', ['7257 graphs the search may not', 'contain; embeddable = can be drawn', 'with directions in space'])
     # proportional bar
     n1, n2, n3 = 845 + 1280, 6412 - 1812, 1812 - 1280; tot = 7257; bw = RW_; bx = R; by = y - 4
@@ -237,7 +237,7 @@ def overview():
     f.text(bx + bw, by + 44, 'sign test only', 12, SOFT, 'end')
     y = by + 82
     f.line((24, y - 10), (W - 24, y - 10), stroke=GRID, sw=1)
-    wtext(f, 24, y + 8, ['The frame lemma, the triangle rules and the ring tests are proved in Lean as well.  They are for the search', 'of order 28 and are not used above.  Row 4: 5132 graphs have no proof in Lean; for 532 of them the only', 'check besides the program that found them is the sign test.'], W - 48, 12, 16, fill=SOFT)
+    wtext(f, 24, y + 8, ['That the program applies the proved rules correctly was reviewed and tested, not proved.', 'Row 4: 5132 graphs have no proof in Lean; for 532 of them the only', 'check besides the program that found them is the sign test.'], W - 48, 12, 16, fill=SOFT)
     f.h = int(y + 56); f.save()
 
 

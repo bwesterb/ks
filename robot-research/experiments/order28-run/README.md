@@ -2,10 +2,10 @@ The run of order 28
 ===================
 
 The solver of [round 23](../../notebook/23-sharper-rules.md) and the
-scripts that divide the work.  Started on 26 December 2026; **not finished,
-so there is no result yet**.  The run writes no certificates.
+scripts that divide the work.  Ran from 26 to 29 December 2026: **no system
+with 28 rays**, see [round 24](../../notebook/24-the-run-of-order-28.md).  The run writes no certificates.
 
-![What the bound of 28 rests on](../../writeup/img/bound-28-rests-on.svg)
+![What the bound of 29 rests on](../../writeup/img/bound-29-rests-on.svg)
 
 | file | what |
 |------|------|
@@ -26,7 +26,8 @@ apart has no record; for those `splitcheck.py` lets the solver list the
 structures again and walks through the cases.  The check cannot see a
 structure that the solver itself misses.  For 10 to 14 bases the number
 of structures can be compared with separate lists: 3, 46, 1007, 27,473
-and 644,561.
+and 644,561, less the 5 and 1,363 with 13 and 14 bases that contain a
+forbidden graph and are dropped.
 
 **Not included:** the library of 7257 graphs that are not embeddable,
 because part of it is the library of Li and Ganesh, which is not copied

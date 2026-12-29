@@ -15,6 +15,7 @@ listed here is refuted, so none is a Kochen-Specker system.
 | `order26/last-candidate-*` | Singular output for the one candidate z3 could not decide |
 | `order27/candidates.g6` | the 524 candidates of order 27 |
 | `order27/candidate-passing-sign-test.g6` | the one of them that the sign test does not refute (Singular and z3 do) |
+| `order28/candidates.g6.gz` | the 153,991 candidates of order 28 |
 | `symmetric/u.28.2.g6`, `symmetric/big30.g6` | open sets of the symmetric search at an intermediate stage: 4193 graphs on 28 vertices (p = 2), 2798 on 30 (p = 3); closed later |
 | `symmetric/open_all.g6`, `symmetric/open_all.res` | the 64 graphs z3 left open, and their refutation by Singular; graph 57 is the near miss of [constructive.md](../writeup/constructive.md) |
 | `symmetric/unemb-z3.txt` | unembeddable graphs from the symmetric search, by z3 |

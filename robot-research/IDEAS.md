@@ -22,7 +22,7 @@ More proposals, ten of them worked out in round 19: [round 18](notebook/18-propo
 
 | what | why it matters | notes |
 |------|----------------|-------|
-| Order 28 by compute | bound 29; running since 26 December 2026, 94% of the parts done after a day; at least 930 CPU-hours | [cost.md](writeup/cost.md), [R24][r24] |
+| Order 29 by compute | bound 30; 26,000 to 60,000 CPU-hours with the program of order 28, which gave bound 29 in about 2,100 | [cost.md](writeup/cost.md), [R24][r24] |
 | Every set on at most 30 rays has a colouring that is not balanced | would give 31; the weakest of five such conjectures; no proof in sight | [R22][r22] |
 | Combine the gains on sparse structures: new solver, rays in many bases first, cubes | they decide when an order finishes; never tested together | [R6][r6], [R7][r7] |
 | Prove that 12 copies of the region {max x_i <= 1/2} do not cover the sphere | at least 13 bases without any search | [bases.md](writeup/bases.md) |
@@ -34,7 +34,7 @@ More proposals, ten of them worked out in round 19: [round 18](notebook/18-propo
 | Use that nearly all pairs of bases are related in that covering problem | fewer parameters; suggested, not tried | [R6][r6] |
 | Symmetric systems on 30 rays, half-turns | no symmetric system below 31; about 400 core-hours | [symmetric.md](writeup/symmetric.md) |
 | Put the bound "at least 11 bases" in Lean | now rests on hand proofs and searches | [bases.md](writeup/bases.md) |
-| Proof logs and checked certificates for the searches | everything up to order 28 is uncertified; a checker for every step now exists, at twice the time | [R20][r20] |
+| Proof logs and checked certificates for the searches | everything from order 25 to 28 is uncertified; a checker for every step now exists, at twice the time | [R20][r20] |
 | "Catalogue theorem minus one edge" as a pruning rule | occurs in 141 of 1610 candidates; untested | [R7][r7] |
 | Five sparse graphs on 18 and 19 rays that pass library and sign test but do not embed numerically | a gap in the three embeddability tests | [R7][r7] |
 | Search for at most 30 rays that contain the 13 rays of Yu and Oh | none up to 29 rays; 30 takes 400 to 900 CPU-hours, twice that with checks; no bound.  Cabello conjectures that a simplest system contains them | [R19][r19], [R20][r20] |
@@ -139,7 +139,7 @@ Arguments without enumeration
 | A theorem of geometry in every system, such as the altitudes | **false**: a system on 39 rays has no altitudes, one on 104 has no pair that follows from the others | [R25][r25] |
 | Moving a system until two rays coincide | not always possible: 36 rays | [R25][r25] |
 | Four colours while the frame turns | a condition for embeddability on the graph alone, too weak as a test; eleven bases can keep every box filled, so boxes give no more than 11 | [R25][r25], [R26][r26] |
-| What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 28 rays; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
+| What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 29 rays, with order 28; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
 | A ring of five bases with six loose ones | no proof: false for graphs, numerically true in space | [R26][r26] |
 | Approximate orthogonality | not practical: rays on a cone are uncolourable at small tolerance | [R8][r8], [arithmetic.md](writeup/arithmetic.md) |
 
@@ -165,7 +165,7 @@ Looking for a smaller system
 The notebook
 ------------
 
-![The twenty-six rounds from 18 to 28 December and the bound over time: 25, 26, 27, 28](writeup/img/rounds.svg)
+![The twenty-six rounds from 18 to 29 December and the bound over time: 25, 26, 27, 28, 29](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -192,7 +192,7 @@ The notebook
 | [R21][r21] | 26 | the covering conjecture and its counterexample; few bases; types; ten proposals |
 | [R22][r22] | 26 | colouring rules after the cover; triangle rules; ring test; faster solver |
 | [R23][r23] | 26 | frame lemma, rules V and B; rules in Lean; the solver made faster and reviewed |
-| [R24][r24] | 26 to 27 | the run of order 28: time, slow structures, candidates, what to follow up |
+| [R24][r24] | 26 to 29 | the run of order 28, bound 29: time, slow structures, candidates, what to follow up |
 | [R25][r25] | 28 | minimality with embeddability: two neighbours outside a base, turning the frame, pentagons, altitudes |
 | [R26][r26] | 28 | what a base does: forced rays, when a base fits, needed bases, every ray in two bases |
 

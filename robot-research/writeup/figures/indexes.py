@@ -38,22 +38,22 @@ def ideas():
     f.h = int(y + 4); f.save()
 
 ROUNDS = [(1, 18, 18, 'first ideas'), (2, 18, 19, 'left field'), (3, 19, 19, 'ten bases, signs'), (4, 19, 19, 'Lean, sharper inequality'), (5, 19, 20, 'more left field'), (6, 20, 21, 'number of bases'), (7, 21, 21, 'reassessment, new solver'),
-          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23'), (18, 25, 25, '35 proposals'), (19, 25, 25, 'ten worked out'), (20, 25, 26, 'Lean, other seeds'), (21, 26, 26, 'covers, types'), (22, 26, 26, 'colouring and triangle rules'), (23, 26, 26, 'sharper rules, faster solver'), (24, 26, 27, 'order 28'), (25, 28, 28, 'minimality and the sphere'), (26, 28, 28, 'what a base does')]
+          (8, 22, 23, 'tolerance'), (9, 22, 22, 'known systems'), (10, 22, 22, 'near misses, cells'), (11, 22, 23, 'review, end of order 27'), (12, 23, 23, 'timing order 28'), (13, 22, 23, 'units'), (14, 25, 25, 'hubs, sparse, bow-ties'), (15, 25, 25, 'flat systems'), (16, 25, 25, 'smallest systems'), (17, 25, 25, 'motions, rule of 23'), (18, 25, 25, '35 proposals'), (19, 25, 25, 'ten worked out'), (20, 25, 26, 'Lean, other seeds'), (21, 26, 26, 'covers, types'), (22, 26, 26, 'colouring and triangle rules'), (23, 26, 26, 'sharper rules, faster solver'), (24, 26, 29, 'order 28'), (25, 28, 28, 'minimality and the sphere'), (26, 28, 28, 'what a base does')]
 def rounds():
     T = re.findall(r'^\| \[R(\d+)\]\[r\d+\] \| (\d+)(?: to (\d+))? \|', open(ROOT + 'IDEAS.md').read(), re.M)
     assert [(int(a), int(b), int(c or b)) for a, b, c in T] == [r[:3] for r in ROUNDS]
     f = Fig('rounds', 860, 520, 'The rounds of the notebook')
     f.h = 698
-    f.text(24, 34, 'The notebook: twenty-six rounds in eleven days', 16, bold=True); X = lambda d: 30 + 73 * (d - 18)
-    for d in range(18, 30): f.line((X(d), 66), (X(d), 640), stroke=GRID)
-    for d in range(18, 29): f.text(X(d) + 40, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
+    f.text(24, 34, 'The notebook: twenty-six rounds in twelve days', 16, bold=True); X = lambda d: 30 + 67 * (d - 18)
+    for d in range(18, 31): f.line((X(d), 66), (X(d), 640), stroke=GRID)
+    for d in range(18, 30): f.text(X(d) + 34, 60, '%d Dec' % d, 12.5, SOFT, 'middle')
     for i, (r, a, b, t) in enumerate(ROUNDS):
         y = 74 + 21.8 * i; f.rect(X(a) + 3, y, X(b + 1) - X(a) - 6, 19, BLUE2, 5); f.text(X(a) + 10, y + 14, 'R%d' % r, 12, bold=True)
         out = b == a; f.text(X(b + 1) + 4 if out else X(a) + 40, y + 14, t, 12, INK) if not (out and a >= 23) else f.text(X(a) - 4, y + 14, t, 12, INK, 'end')
     f.text(24, 670, 'Bound:', 13, bold=True)
-    for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 29, '28', ORANGE)):
+    for a, b, t, c in ((18, 18.95, '25', BLUE2), (18.95, 19.07, '26', '#b4d5fb'), (19.07, 23.70, '27', BLUE3), (23.70, 29.05, '28', ORANGE2), (29.05, 30, '29', ORANGE)):
         f.rect(X(a) + (50 if a == 18 else 0), 654, X(b) - X(a) - (50 if a == 18 else 0), 24, c, 0)
-    for x, t in ((X(18) + 60, '25'), (X(18.95) + 12, '26'), (X(21.4), '27'), (X(26.35), '28')): f.text(x, 671, t, 13, INK, 'middle', bold=True)
+    for x, t in ((X(18) + 60, '25'), (X(18.95) + 12, '26'), (X(21.4), '27'), (X(26.35), '28'), (X(29.5), '29')): f.text(x, 671, t, 13, INK, 'middle', bold=True)
     f.save()
 
 def files():                                                       # data/README.md

@@ -1,9 +1,9 @@
-Orders 25, 26 and 27
-====================
+Orders 25 to 28
+===============
 
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
 
-**A Kochen-Specker system has at least 28 rays** (provisional: computer-
+**A Kochen-Specker system has at least 29 rays** (provisional: computer-
 assisted and uncertified; no SAT proofs were logged).  The certified
 bound is 25; for 26 and 27 by others see
 [literature.md](literature.md#timeline).  Program and method: [../search/](../search/README.md).
@@ -16,6 +16,7 @@ bound is 25; for 26 and 27 by others see
 | 25 | 9,897,405 | 37 (31 up to isomorphism) | 0 | complete |
 | 26 | 61,790,826 | 1067 | 0 | complete; 19 structures use the inequality of [bases.md](bases.md), proved in Lean |
 | 27 | 425,593,323 | 524 | 0 | complete; no independent count |
+| 28 | 654,621,513 (fewer because the program drops many beforehand) | 153,991 | 0 | complete; no independent count |
 
 The numbers of structures at orders 25 and 26 agree with those of an
 independent search over C, published on 13 December
@@ -84,6 +85,23 @@ Different from orders 25 and 26:
 
 ![Candidates of orders 25, 26 and 27 by number of bases: nearly all have 16 to 18](img/candidates-by-bases.svg)
 
+Order 28
+--------
+
+No Kochen-Specker system with 28 rays, so at least 29.  The search ran from
+26 to 29 December 2026 and took about 2,100 CPU-hours.  Of the
+153,991 candidates (`../data/order28/`) 132,828 contain one of 366 small
+graphs that are not embeddable, 21,153 more are refuted by the sign test and
+10 by products of sines.  Report: [round 24](../notebook/24-the-run-of-order-28.md).
+
+Different from the orders before:
+
+ * It rests on the new solver, which was reviewed and tested but not proved
+   correct.  The rules it uses are proved in [Lean](../lean-rules/README.md).
+ * Each candidate has one refutation.
+ * The number of structures agrees with separate lists for 10 to 14 bases;
+   from 15 on there is no second count.
+
 Audit of the search program
 ---------------------------
 
@@ -100,8 +118,8 @@ the 31 graphs of the first run contains a graph of that library.
 Review of the new solver
 ------------------------
 
-No bound rests on the new solver (`../experiments/bulk-solver/`) alone;
-a run of order 28 would.  A second agent
+The bound 28 does not rest on the new solver (`../experiments/bulk-solver/`)
+alone; the bound 29 does.  A second agent
 looked for a bug in it that loses solutions and found none: order 24
 agrees with the old program part by part, about 746,000 models agree with
 CaDiCaL when the library is small or absent, 327 known candidate classes

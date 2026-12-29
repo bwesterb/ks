@@ -120,12 +120,12 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <h3>The same search, four sizes further</h3>
       <p class="text">An AI model continued where Li and Ganesh stopped. It listed all arrangements of triangles with 25, 26, 27 and 28 dots, and looked for lines to add that make them uncolourable. No Kochen–Specker system turned up, so there would have to be at least 29 directions. For 28 it went like this:</p>
       <ol class="chain" aria-label="The search with 28 dots">
-        <li><b>@STRUCTURES@</b>arrangements of triangles</li>
-        <li><b>@CANDIDATES@</b>uncolourable graphs without a known unembeddable part</li>
-        <li><b>@AFTERSIGNS@</b>left after comparing signs</li>
+        <li><b>654,621,513</b>arrangements of triangles</li>
+        <li><b>153,991</b>uncolourable graphs without a known unembeddable part</li>
+        <li><b>10</b>left after comparing signs</li>
         <li><b>0</b>left after multiplying sines</li>
       </ol>
-      <p class="text">That took @DURATION@ on a desktop computer and two laptops.</p>
+      <p class="text">That took just over two days on a desktop computer and two laptops.</p>
       <p class="text">Others got part of the way before this. <a href="#zcheng26">ZchengH20</a> put a search online on 13 December that gives at least 27, even if the directions may have complex coordinates. <a href="#yu26">Yi Yu</a> has a computer proof of at least 26, and also of 27. It relies on the list of cases being complete and on the recorded checks being correct; the paper tests both.</p>
       <p class="text">Going from 25 to 29 took a faster program and five ideas. Not all of them are ours.</p>
       <div class="note">
@@ -141,7 +141,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
           <li><a href="#less"><b>Less than 1 is never 1.</b></a> Published first by <a href="#zcheng26">ZchengH20</a>.</li>
         </ul>
       </div>
-      <p class="text">The last two do not make the search faster. They show that the graphs it leaves over are not embeddable. The factors come from a few dozen timings; the very slowest cases were not among them. The rest of the gain comes from better programming. Before all this we expected 28 dots to take at least 2,400 hours on one processor core. It took @HOURS@.</p>
+      <p class="text">The last two do not make the search faster. They show that the graphs it leaves over are not embeddable. The factors come from a few dozen timings; the very slowest cases were not among them. The rest of the gain comes from better programming. Before all this we expected 28 dots to take at least 2,400 hours on one processor core, without knowing how long the slowest cases would take. It took about 2,100 hours, those included.</p>
 
       <h4 id="four">Four triangles must stay clear <span class="tag">new for 28 dots</span></h4>
       <p class="text">The program adds lines one by one. Every new line says that two directions, the black dots below, are perpendicular. Together with the direction perpendicular to both, they give three planes that cut space into eight corners.</p>
@@ -178,7 +178,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <h4 id="signs">Sharp or blunt is often enough</h4>
       <p class="text">With 27 dots, 514 graphs were left over. Is one of them embeddable? Calculating coordinates is slow. But suppose it is, and make every direction an arrow. Any two arrows then make a sharp, a right or a blunt angle, and the right angles in the graph tie the others together: if these two are sharp, that one has to be blunt.</p>
       <p class="text">So forget the sizes of the angles and let a computer look for a choice of sharp and blunt that fits everywhere. If there is none, the graph is not embeddable. <a href="#zcheng26">ZchengH20</a> did something similar earlier, with complex numbers. This takes about a tenth of a second per graph, and settled all but one of the 514.</p>
-      <p class="text">With 28 dots there were far more, but they look alike. If a small part of a graph is not embeddable, the whole graph is not either. So we looked for small parts that come back in many of the graphs. About @CORES@ of them were enough to settle most.</p>
+      <p class="text">With 28 dots there were far more, but they look alike. If a small part of a graph is not embeddable, the whole graph is not either. So we looked for small parts that come back in many of the graphs. About 370 of them were enough to settle most.</p>
 
       <h4 id="less">Less than 1 is never 1</h4>
       <p class="text">For these leftover graphs there is also a proof you can check with pen and paper. <a href="#zcheng26">ZchengH20</a> published the method first. Take four dots in a row, <i>p</i>, <i>q</i>, <i>r</i> and <i>t</i>, each joined to the next. If they are directions in space, then the angles between them satisfy</p>
@@ -265,7 +265,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
 <tr><td class="n">25</td><td class="n">9,897,405</td><td class="n">31</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order25/candidates.g6">graph6</a></td></tr>
 <tr><td class="n">26</td><td class="n">61,790,826</td><td class="n">1,039</td><td>all by signs</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order26/candidates.g6">graph6</a></td></tr>
 <tr><td class="n">27</td><td class="n">425,593,323</td><td class="n">514</td><td>all but one by signs, that one by exact algebra</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order27/candidates.g6">graph6</a></td></tr>
-<tr><td class="n">28</td><td class="n">@STRUCTURES@</td><td class="n">@CANDIDATES@</td><td>all but @AFTERSIGNS@ by signs, those by multiplying sines</td><td></td></tr>
+<tr><td class="n">28</td><td class="n">654,621,513</td><td class="n">153,991</td><td>all but 10 by signs, those by multiplying sines</td><td><a href="https://github.com/bwesterb/ks/blob/master/robot-research/data/order28/candidates.g6.gz">graph6 (gzip)</a></td></tr>
 </tbody></table></div>
     </div>
   </div>
@@ -324,7 +324,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
     <div class="text">
       <h2>What is left: 29 and 30</h2>
       <p>If the provisional bound holds up, two sizes remain. If it does not, there are six.</p>
-      <p>Each extra direction makes the search about 16 times as long, and no idea so far has changed that. The size 28 took @HOURS@ hours on one processor core, with a much faster program than before. At the same pace 29 takes about two years, and 30 about thirty.</p>
+      <p>Each extra direction makes the search about 16 times as long, and no idea so far has changed that. The size 28 took about 2,100 hours, or three months, on one processor core, with a much faster program than before. We expect 29 to take three to seven years on one core, and 30 fifty to two hundred. With the three computers we used, 29 would take one to two and a half months. More than half of the time for 28 went to a few dozen arrangements in which every dot is in at most two triangles.</p>
       <p>So to get all the way to 31 a new idea is probably needed. Contributions are welcome: <a href="mailto:contact@kochen-specker.info">send an e-mail</a> or see <a href="https://github.com/bwesterb/ks">the repository</a>.</p>
     </div>
     <figure>

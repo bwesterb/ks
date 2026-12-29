@@ -21,9 +21,9 @@ from run logs or, where marked, estimates.
 | 25 | 9,897,405 | 4 h | 1 h (estimate) |
 | 26 | 61,790,826 | 100 h and at least 30 h for the sparse structures | |
 | 27 | 425,593,323 | at most 840 h, and about 560 h for the 83 hardest structures | |
-| 28 | | 6000 to 13,000 h (projected) | 850 h (projected) and at least 1500 h for the sparse structures; **350 to 600 h** with the solver of round 23, see below |
-| 29 | | | 15,000 h (extrapolated), same |
-| 30 | | | 250,000 h (extrapolated, uncertain by a factor of 2 to 5), same |
+| 28 | | 6000 to 13,000 h (projected) | 850 h (projected) and at least 1500 h for the sparse structures; **measured: about 2,100 h** with the solver of round 23, see below |
+| 29 | | | 26,000 to 60,000 h (extrapolated from the run of 28) |
+| 30 | | | 400,000 to 2 million h (extrapolated) |
 
 The hours of order 27 are running time times number of processes, on a
 machine shared with other work.  The factor in structures itself rises:
@@ -44,17 +44,16 @@ structures with every ray in at most two bases, which the first sample
 had missed, were sampled separately: 17 of 20 hit the limit
 ([round 14](../notebook/14-hubs-and-covers.md)).  Order 28 thus takes at
 least about 2400 CPU-hours, perhaps two weeks or more on this machine (12 cores, 24
-threads), with that solver.  The figures for orders 29 and 30 leave out
-the sparse structures and are too low.
+threads), with that solver.
 
 ![The estimated 2400 hours of order 28 by number of bases](img/order-28.svg)
 
 The solver of [round 23](../notebook/23-sharper-rules.md) brings order 28
 down to 350 to 600 CPU-hours: 390 from 240 random parts, more to allow for
 rare slow structures.  That run was started on 26 December 2026
-(`../experiments/order28-run/`).  **It turned out too low**: after a day, with
-94% of the parts done, it had used about 930, and the hardest structures
-were still to come ([round 24](../notebook/24-the-run-of-order-28.md)).
+(`../experiments/order28-run/`).  **It turned out too low**: the
+run took about 2,100, more than half of it for 66 structures in which every
+ray lies in at most two bases ([round 24](../notebook/24-the-run-of-order-28.md)).
 
 ![Shares of structures, time and candidates in the run of order 28, by number of bases](img/run-28.svg)
 

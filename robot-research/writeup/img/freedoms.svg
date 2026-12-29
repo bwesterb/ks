@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Right angles compared with what rigidity needs</title>
+<rect width="900" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Right angles more or fewer than a rigid set needs</text>
+<path d="M90.0 62.0L90.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="90.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">-20</text>
+<path d="M185.0 62.0L185.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">-15</text>
+<path d="M280.0 62.0L280.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="280.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">-10</text>
+<path d="M375.0 62.0L375.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="375.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">-5</text>
+<path d="M470.0 62.0L470.0 262.0" fill="none" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">0</text>
+<path d="M565.0 62.0L565.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">+5</text>
+<path d="M660.0 62.0L660.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">+10</text>
+<path d="M755.0 62.0L755.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="755.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">+15</text>
+<path d="M850.0 62.0L850.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850.0" y="282.0" font-size="12.5" fill="#666666" text-anchor="middle">+20</text>
+<text x="280.0" y="306.0" font-size="13" fill="#666666" text-anchor="middle">too few: can move</text>
+<text x="660.0" y="306.0" font-size="13" fill="#666666" text-anchor="middle">more than needed</text>
+<circle cx="90.0" cy="100.0" r="13" fill="#cce3fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="90.0" y="104.5" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">11</text>
+<circle cx="147.0" cy="100.0" r="13" fill="#cce3fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="147.0" y="104.5" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">12</text>
+<circle cx="204.0" cy="100.0" r="13" fill="#cce3fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="204.0" y="104.5" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">13</text>
+<circle cx="261.0" cy="100.0" r="13" fill="#cce3fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="261.0" y="104.5" font-size="12" fill="#191919" text-anchor="middle" font-weight="600">14</text>
+<text x="287.6" y="96.0" font-size="13" fill="#191919" text-anchor="start">only the bases, 28 rays</text>
+<text x="287.6" y="113.0" font-size="12.5" fill="#666666" text-anchor="start">(number of bases)</text>
+<rect x="519.0" y="142.0" width="130.0" height="26.0" rx="6" fill="#fde0d1" stroke="#f47230" stroke-width="1"/>
+<text x="657.0" y="160.0" font-size="13" fill="#191919" text-anchor="start">candidates of order 28: 3 to 9</text>
+<rect x="633.0" y="202.0" width="228.4" height="26.0" rx="6" fill="#c9f0e7" stroke="#00b894" stroke-width="1"/>
+<text x="745.5" y="220.0" font-size="13" fill="#191919" text-anchor="middle">known systems: 9 to 34</text>
+<path d="M857.6 215.0L884.2 215.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M877.9 212.0L884.2 215.0L877.9 218.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

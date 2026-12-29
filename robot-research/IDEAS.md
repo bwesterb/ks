@@ -150,7 +150,11 @@ Arguments without enumeration
 | No closed ring of bases in a real system | **false**: 39 rays; none in 21,153 known systems, in 94% of the candidates of order 28 | [R29][r29] |
 | Every system has a ray with seven right angles | **false** in general: 136 rays with at most four; open for a system with fewest rays; true for all known ones up to 46 rays | [R29][r29] |
 | Counting loose bases: at least 2 rays - 5 bases | **lemma**: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29] |
+| A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; cases closed if a forced 0 costs 20 rays and two forced 1s cost 25 | [R30][r30] |
+| Loose bases must stop the rest for enough directions | **theorem** for bases through one ray and at most six loose ones: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30] |
+| Eleven bases with three loose ones | open; the graph allows it, none of the 15 graphs found is embeddable | [R30][r30] |
 | Topological Hall theorem | about eight bases at most | [R29][r29] |
+| The field of the coordinates | **theorem**: a second position or arithmetic at 2; no bound | [R30][r30] |
 | A loose base with one outside neighbour per ray | open; needs three rays that are always 1, in four cases; it exists in systems from 33 rays on | [R28][r28] |
 | Exchanging rays in a smallest system | the graph does not show which exchange works; Peres resists four for three | [R27][r27] |
 | Case trees | **at least six leaves** for every system, six for Conway-Kochen; that six leaves need 31 rays is open | [R27][r27] |
@@ -179,7 +183,7 @@ Looking for a smaller system
 The notebook
 ------------
 
-![The twenty-nine rounds from 18 to 29 December and the bound over time: 25, 26, 27, 28, 29](writeup/img/rounds.svg)
+![The thirty rounds from 18 to 29 December and the bound over time: 25, 26, 27, 28, 29](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -212,6 +216,7 @@ The notebook
 | [R27][r27] | 28 to 29 | loose bases, Conway-Kochen as 13 + 18, case trees, angles forced by the colouring |
 | [R28][r28] | 29 | three forced 1s in four cases; three squared cosines round a base; balance and loose bases; a stretched cube |
 | [R29][r29] | 29 | chains between colourings, linked gaps, rings of bases, a ray in many bases as a switch |
+| [R30][r30] | 29 | is a small system rigid; the field of the coordinates; 11 bases with loose ones |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -246,3 +251,4 @@ which draw the two figures on this page.
 [r27]: notebook/27-loose-bases-and-angles.md
 [r28]: notebook/28-three-forced-ones.md
 [r29]: notebook/29-chains-and-switches.md
+[r30]: notebook/30-rigidity-and-loose-bases.md

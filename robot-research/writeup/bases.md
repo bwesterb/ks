@@ -299,7 +299,7 @@ Space enters through three numbers: a base fails for 12.13% of the directions, t
 given neighbour in the circle for at most 5.1%, with two of different rays for at most 2.3%.
 All 39 graphs with 11 bases tried come out between 0.65 and 0.91, Conway-Kochen and Peres at 1.22 and
 1.24.  The rule and slightly weaker numbers are proved in Lean, and with those 37 of the 39 are
-excluded.  The weights are still made per graph; whether every graph without a
+excluded; the other two have a certificate.  The weights are still made per graph; whether every graph without a
 colouring with 11 bases on 29 rays stays below 1 is open, and is a question about graphs only
 ([round 33](../notebook/33-the-pattern-rule.md)).
 

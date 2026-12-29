@@ -9,7 +9,7 @@ Programs and certificates of [round 33](../../notebook/33-the-pattern-rule.md).
 |------|--------------|
 | `three-numbers.py` | the value of a graph with three numbers from space; needs numpy and scipy, up to two minutes per graph |
 | `three-numbers.g6` | the 39 graphs with 11 bases, Conway-Kochen and Peres |
-| `certificates/` | 22 graphs with 11 bases: the weights as fractions and a bound per term |
+| `certificates/` | 39 graphs with 11 bases: the weights as fractions and a bound per term |
 | `check.py` | checks a certificate: the condition on the weights exactly, the areas in padded floating point, rounded to the safe side; needs numpy, about 10 seconds |
 | `sample.py` | compares the certified bounds with random positions |
 | `gen.py`, `lp2.py` | make a certificate: `gen.py FILE.g6 INDEX OUT.json 45 120 720 4 2000`; needs scipy |
@@ -18,4 +18,4 @@ Programs and certificates of [round 33](../../notebook/33-the-pattern-rule.md).
 | `loose-base.py` | whether a loose base is needed to keep its neighbours at 0 |
 
 `f26` and `f27` are candidates found on 26 and 27 rays, with their number in the
-list they came from; `e29_0` to `e29_14` are the graphs of `../rigidity/eleven-29.g6`.
+list they came from; `e29_0` to `e29_14` are the graphs of `../rigidity/eleven-29.g6`, `seven_0` to `seven_16` those of `every-ray-needs-seven.jsonl`.

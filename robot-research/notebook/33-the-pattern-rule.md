@@ -193,7 +193,8 @@ exactly if no random set in the graph keeps within the three numbers.
 | Conway-Kochen; Peres | 1.22; 1.24 | 1.36; 1.36 |
 
 All 39 graphs with 11 bases are excluded with the true numbers, 37 of them with the numbers
-proved in Lean.  The true second and third number are numerical.
+proved in Lean.  The true second and third number are numerical, but for all 39 there are
+certificates with finer weights.
 
 *In Lean:* the rule, the three areas, and 55 graphs that have no rays in space, not even with
 several vertices on one line: 20 with 11 bases on 26 and 27 rays, 5 with 12 bases, and 30 of
@@ -203,8 +204,8 @@ those on 29 rays in the table.  Rebuilt from scratch, only the three standard ax
 *How far it goes.*  In a small sample all four candidates of orders 25 to 27 with 12 to 14 bases were
 excluded, and none of 298 with 16 to 19 bases (by an agent).  It is a tool for few bases.
 
-*Finer weights* look at the angles between the neighbours.  For the first two rows, all 22 graphs, there are certificates:
-0.69 to 0.86, against 1.040 to 1.051 for the best earlier rule on the first seven.  The checker shares no code with the
+*Finer weights* look at the angles between the neighbours.  For all 39 graphs there are certificates:
+0.69 to 0.86 for the first two rows and 0.73 to 0.95 for the third, against 1.040 to 1.051 for the best earlier rule on the first seven.  The checker shares no code with the
 generator; it was read and run again, and random positions stay below the bounds.  With their own
 coordinates Conway-Kochen gives 1.002 and Peres 1.054 in this version.
 

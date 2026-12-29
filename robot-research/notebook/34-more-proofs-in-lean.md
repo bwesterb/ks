@@ -58,7 +58,8 @@ None of them touches the pattern rule or a bound.
    the certificates of the others are computer results.  Where the number is used it is a hypothesis.
  * At least 27 extra right angles: that rests on a computed table.  Lean has 14.
  * The true second and third number of the pattern rule.  With the numbers proved in Lean two of the 17
-   hardest graphs stay open there; a slightly sharper area would close them.
+   hardest graphs stay open there; a slightly sharper area would close them.  Outside Lean both have a
+   certificate, 0.94 and 0.95.
 
 A warning for later work: "a forced 0 needs k bases" can be read for sets of rays with
 all their bases, or for any list of bases.  For k = 7 we have both.  The counting in round 32

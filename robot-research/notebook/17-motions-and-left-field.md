@@ -60,8 +60,9 @@ least 23.
    critical sets have at least 23, and so do 16,800 runs that searched
    for a lower value in four regular sets.
  * Candidates: at most 12, 19, 20 and 22 for orders 25, 26, 27 and 28.
-   Order 28 is a sample of 159 (checked).  The maximum grows, so from
-   order 29 candidates may reach 23.
+   Order 28 is an early sample of 159 (checked).  The full run of order 28,
+   with more tests during the search, left 153,991 candidates with at most 18
+   ([round 29](29-chains-and-switches.md)).
  * Adding the third ray of a pair changes nothing.  For a complete system
    the rule reads **2 bases - rays >= 23**.  The complete systems printed
    by Pavičić and Megill satisfy it, except one that they could not

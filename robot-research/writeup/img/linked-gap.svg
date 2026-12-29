@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A chain from the one mistake to a gap</title>
+<rect width="900" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">From the one wrong right angle to a base that has p in its gap</text>
+<circle cx="220.0" cy="220.0" r="160" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<circle cx="220.0" cy="220.0" r="113.137" fill="#cce3fd" stroke="#257de0" stroke-width="1.5"/>
+<path d="M140.8 353.2L332.1 254.2L137.8 138.2Z" fill="#e7e7e7" stroke="#666666" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107.9 334.2L188.4 187.5" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M188.4 187.5L202.6 376.3" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M202.6 376.3L254.8 194.7" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M254.8 194.7L140.8 353.2" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M247.5 245.5L107.9 334.2" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="220.0" cy="348.5" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="237.4" cy="293.6" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="247.5" cy="245.5" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="258.9" cy="127.5" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="247.5" cy="63.7" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="202.6" cy="376.3" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="254.8" cy="194.7" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="254.8" cy="79.8" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="140.8" cy="353.2" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="107.9" cy="334.2" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="357.2" cy="171.0" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="332.1" cy="254.2" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="299.2" cy="296.6" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="150.6" cy="324.6" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="110.3" cy="294.5" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="64.8" cy="196.8" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="329.7" cy="327.2" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="289.4" cy="345.3" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="172.5" cy="277.7" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="152.8" cy="227.4" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="137.8" cy="138.2" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="152.8" cy="79.0" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="267.5" cy="372.1" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="188.4" cy="187.5" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="185.4" cy="126.9" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="188.4" cy="82.6" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="77.4" cy="291.3" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="376.2" cy="199.4" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="362.6" cy="253.6" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="81.2" cy="256.7" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<circle cx="358.8" cy="298.2" r="3.5" fill="#c2c2c2" stroke="#fff" stroke-width="2"/>
+<text x="226.0" y="214.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">p</text>
+<circle cx="220.0" cy="220.0" r="3" fill="#191919" stroke="#fff" stroke-width="2"/>
+<rect x="430.0" y="81.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
+<text x="452.0" y="92.0" font-size="12.5" fill="#666666" text-anchor="start">less than 45° from p</text>
+<path d="M430.0 110.0L445.0 110.0" fill="none" stroke="#dc3c3d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="452.0" y="114.0" font-size="12.5" fill="#666666" text-anchor="start">the one right angle that goes wrong</text>
+<circle cx="437.0" cy="132.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="452.0" y="136.0" font-size="12.5" fill="#666666" text-anchor="start">coloured 1</text>
+<circle cx="437.0" cy="154.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="452.0" y="158.0" font-size="12.5" fill="#666666" text-anchor="start">coloured 0</text>
+<path d="M430.0 176.0L445.0 176.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="452.0" y="180.0" font-size="12.5" fill="#666666" text-anchor="start">the chain: right angles, 1 and 0 in turn</text>
+<rect x="430.0" y="191.0" width="14.0" height="14.0" rx="3" fill="#e7e7e7"/>
+<text x="452.0" y="202.0" font-size="12.5" fill="#666666" text-anchor="start">the base where it ends: p is in its gap</text>
+<text x="430.0" y="250.0" font-size="13.5" fill="#191919" text-anchor="start">The 1s of the chain lie outside the circle,</text>
+<text x="430.0" y="267.0" font-size="13.5" fill="#191919" text-anchor="start">the 0s inside it.  There is such a chain</text>
+<text x="430.0" y="284.0" font-size="13.5" fill="#191919" text-anchor="start">for every direction p.</text>
+<text x="430.0" y="330.0" font-size="12.5" fill="#666666" text-anchor="start">Conway-Kochen; seen from p.</text>
+</svg>

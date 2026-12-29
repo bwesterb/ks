@@ -89,7 +89,7 @@ Number of bases
 | Covering at threshold 1/2 | 13 numerically, which is also the ceiling; proof by brute force infeasible | [R6][r6] |
 | Best possible colouring rules | no pure rule excludes 14 or more bases | [R4][r4] |
 | Cells and Euler's formula | nothing proved | [R10][r10], [cells.md](writeup/cells.md) |
-| Must a small system have a ray in 3 bases? | probably, up to 30 rays: a matching rule colours every flat set found; no proof; without one 55 rays are enough | [R15][r15], [R25][r25], [R26][r26] |
+| Must a small system have a ray in 3 bases? | probably, up to 30 rays: a matching rule colours every flat set found; no proof; without one 55 rays are enough, and a switch costs 21 rays instead of 9 | [R15][r15], [R25][r25], [R26][r26], [R29][r29] |
 | How many bases are really needed? | at least 10, probably 13; Peres needs 13 of its 16; no help in a search | [R26][r26] |
 | Too few right angles fit between few bases | **false**: more fit than are needed | [R26][r26] |
 | Few rays cannot cover (45-degree rule) | **false**: 17 bases on 28 rays cover, certified | [R21][r21], [bases.md](writeup/bases.md) |
@@ -145,6 +145,12 @@ Arguments without enumeration
 | What a loose base demands of the rest | with one neighbour per ray it needs three rays forced to 1: at least 29 rays, with order 28; when a base fits on three rays is exact; open for 29 and 30 | [R26][r26] |
 | A core of at least 25 rays without the loose bases | **false**: a system on 207 rays has only loose bases; two loose bases on at most 30 rays stay open | [R27][r27] |
 | Adding up the prices of impossible pairs | **does not work**: two tied pairs at 35.3 degrees fit on 24 rays, one needs at least 17 | [R28][r28] |
+| Chains between two colourings, one of them a circle of 45 degrees | **theorem**: only gaps linked to a needed right angle count; proves a loss of 21 to 22% with 11 bases where 25% is needed | [R29][r29] |
+| No gap is more than half free of the others | **false**: 67.6% in a part of Peres's system; on average it is the old covering question | [R29][r29] |
+| No closed ring of bases in a real system | **false**: 39 rays; none in 21,153 known systems, in 94% of the candidates of order 28 | [R29][r29] |
+| Every system has a ray with seven right angles | **false** in general: 136 rays with at most four; open for a system with fewest rays; true for all known ones up to 46 rays | [R29][r29] |
+| Counting loose bases: at least 2 rays - 5 bases | **lemma**: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29] |
+| Topological Hall theorem | about eight bases at most | [R29][r29] |
 | A loose base with one outside neighbour per ray | open; needs three rays that are always 1, in four cases; it exists in systems from 33 rays on | [R28][r28] |
 | Exchanging rays in a smallest system | the graph does not show which exchange works; Peres resists four for three | [R27][r27] |
 | Case trees | **at least six leaves** for every system, six for Conway-Kochen; that six leaves need 31 rays is open | [R27][r27] |
@@ -173,7 +179,7 @@ Looking for a smaller system
 The notebook
 ------------
 
-![The twenty-eight rounds from 18 to 29 December and the bound over time: 25, 26, 27, 28, 29](writeup/img/rounds.svg)
+![The twenty-nine rounds from 18 to 29 December and the bound over time: 25, 26, 27, 28, 29](writeup/img/rounds.svg)
 
 | round | date (December 2026) | subject |
 |-------|------|---------|
@@ -205,6 +211,7 @@ The notebook
 | [R26][r26] | 28 | what a base does: forced rays, when a base fits, needed bases, every ray in two bases |
 | [R27][r27] | 28 to 29 | loose bases, Conway-Kochen as 13 + 18, case trees, angles forced by the colouring |
 | [R28][r28] | 29 | three forced 1s in four cases; three squared cosines round a base; balance and loose bases; a stretched cube |
+| [R29][r29] | 29 | chains between colourings, linked gaps, rings of bases, a ray in many bases as a switch |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -238,3 +245,4 @@ which draw the two figures on this page.
 [r26]: notebook/26-what-a-base-does.md
 [r27]: notebook/27-loose-bases-and-angles.md
 [r28]: notebook/28-three-forced-ones.md
+[r29]: notebook/29-chains-and-switches.md

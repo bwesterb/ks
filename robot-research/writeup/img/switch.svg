@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A ray in four bases as a switch</title>
+<rect width="900" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">A ray v in four bases (triangles): all four pairs do the same</text>
+<text x="150.0" y="72.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">v is 1</text>
+<text x="150.0" y="312.0" font-size="13" fill="#191919" text-anchor="middle">every pair 0 and 0</text>
+<path d="M150.0 185.0L233.8 147.0L188.0 101.2Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="233.8" cy="147.0" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="188.0" cy="101.2" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M150.0 185.0L112.0 101.2L66.2 147.0Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112.0" cy="101.2" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="66.2" cy="147.0" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M150.0 185.0L66.2 223.0L112.0 268.8Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66.2" cy="223.0" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="112.0" cy="268.8" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M150.0 185.0L188.0 268.8L233.8 223.0Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="188.0" cy="268.8" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="233.8" cy="223.0" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="150.0" cy="185.0" r="12" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="445.0" y="72.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">v is 0</text>
+<text x="445.0" y="312.0" font-size="13" fill="#191919" text-anchor="middle">every pair has one 1</text>
+<path d="M445.0 185.0L528.8 147.0L483.0 101.2Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="528.8" cy="147.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="483.0" cy="101.2" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M445.0 185.0L407.0 101.2L361.2 147.0Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="407.0" cy="101.2" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="361.2" cy="147.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M445.0 185.0L361.2 223.0L407.0 268.8Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.2" cy="223.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="407.0" cy="268.8" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M445.0 185.0L483.0 268.8L528.8 223.0Z" fill="#cce3fd" stroke="#9dc8f7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="483.0" cy="268.8" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="528.8" cy="223.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="445.0" cy="185.0" r="12" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="740.0" y="72.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">without v</text>
+<text x="740.0" y="312.0" font-size="13" fill="#dc3c3d" text-anchor="middle">always mixed: no value for v fits</text>
+<path d="M740.0 185.0L823.8 147.0L778.0 101.2Z" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="823.8" cy="147.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="778.0" cy="101.2" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M740.0 185.0L702.0 101.2L656.2 147.0Z" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="702.0" cy="101.2" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="656.2" cy="147.0" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M740.0 185.0L656.2 223.0L702.0 268.8Z" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="656.2" cy="223.0" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="702.0" cy="268.8" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M740.0 185.0L778.0 268.8L823.8 223.0Z" fill="#f4f4f4" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="778.0" cy="268.8" r="9" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="823.8" cy="223.0" r="9" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="740.0" cy="185.0" r="12" fill="#fff" stroke="#191919" stroke-width="2"/>
+<text x="740.0" y="190.0" font-size="14" fill="#dc3c3d" text-anchor="middle" font-weight="600">?</text>
+</svg>

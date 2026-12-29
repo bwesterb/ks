@@ -1,7 +1,7 @@
 Twenty-eighth round (29 December): three forced 1s, and a rule for every base
 ============================================================================
 
-[index](../IDEAS.md) | [previous](27-loose-bases-and-angles.md)
+[index](../IDEAS.md) | [previous](27-loose-bases-and-angles.md) | [next](29-chains-and-switches.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
@@ -11,7 +11,7 @@ reasoned backwards, one step at a time.  The question is still open, but on
 the way we found a short rule that holds for every base and excludes every
 candidate we tried.
 Raw work: `~/ks-results/agents/five28` (`main/deg1`, `main/three1`, `AB`),
-`~/ks-results/agents/punch` `three-rule` and `two-pairs`.
+`~/ks-results/agents/punch`, `three-rule` and `two-pairs`.
 
 | question | answer |
 |----------|--------|

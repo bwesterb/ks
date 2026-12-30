@@ -30,6 +30,7 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 * [012, blocked directions](nine-bases/012-blocked-span.md) gives a necessary spanning condition for partial selections, conditional on the computational 20-ray bound.
 * [025, weighted circles](cap-cover/025-affine-cap-test.md) rules out a 45° cap covering by six gaps, or by seven of which five are touched. This proves the seven-base bound independently of the 20-ray computation.
 * [025b, seven gaps cannot cover a 45° cap](cap-cover/025b-seven-cannot-cover.md) proves **at least eight bases are needed to force a zero** over the reals by comparing azimuths on two circles. See the [finite Lean handoff](cap-cover/lean-handoff.md).
+* [027, eight contexts](seven-bases/027-eight-contexts.md) gives the same lower bound over **ℝ and ℂ**. The search uses the 15-ray classification in 028 and 57 small families of contexts.
 * [025c, angular separation](cap-cover/025c-angular-separation.md) gives quantitative bounds when one through seven bases miss two rays.
 * [025d, smaller certificate](cap-cover/025d-shorter-certificate.md) reproves 025b with fewer cells and both C++ and Python verifiers.
 
@@ -57,6 +58,7 @@ These notes count all orthogonal triples, including any triples a partial search
 * [024c, pointed rigidity](single-centre/024c-conway-kochen-rigidity.md) identifies the system as Conway–Kochen 31 if there are at most 31 rays in that case.
 * [024d, five untouched bases](single-centre/024d-five-untouched.md) proves that **every ray leaves at least five bases untouched on at most 30 rays**, without a multiplicity assumption.
 * [024e, rigidity at any multiplicity](single-centre/024e-rigidity-any-multiplicity.md) proves that **a ray with just four untouched bases characterizes Conway–Kochen 31** among uncolourable systems of order at most 31. Existence of such a ray in an arbitrary 31-ray system remains open.
+* [024 review, four untouched through 32](rigidity-audit/024-review.md) extends the conclusion to **arbitrary planes and listed constraints on at most 32 rays**. The entire Conway–Kochen system must occur, with all its constraints. Peres 33 shows sharpness.
 
 ## Flat base structures
 
@@ -73,6 +75,13 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [026e, remaining centre degrees](flat-winners/026e-centres.md) restricts the degree profiles at 34 through 36.
 * [026f, strict projection order](flat-winners/026f-no-36.md) excludes 36. Of 3,529 completions in the last step, 363 lack a colouring and all 363 violate the strict order.
 * [026g, no four disjoint bow-ties](flat-winners/026g-no-four-bowties.md) excludes the remaining values 34 and 35. Each of the 115 last graphs is excluded both by a parity test on signs and by squared-cosine intervals.
+* [031, endpoint capacities](flat-continuation/031-endpoint-capacities.md) gives **E ≤ 39** on every 11-base flat pattern on 29 rays. The bound is 38 on line 6 and on lines 4 and 5 without an extra pair between shared rays.
+
+## Search at 29 and 30 rays
+
+* [032, flat search costs](flat-cost/032-flat-search-cost.md) compares the incidence census, initial colouring clauses and limited solver runs. The 12- and 13-base flat families shrink from 479 to 246 patterns while the number of literal occurrences grows by 9.4%.
+* [029, compatible covers](lower-extras/029-open-pairs.md) rejects 3,185 of 7,506 sampled partial graphs by testing which remaining pairs can jointly block their colourings. The note includes a solver hook and paired measurements.
+* [029b, unequal degrees](lower-extras/029b-unequal-bases.md) improves the lower bound of 013 on 419 of the 479 patterns and 201 of the 246. The proof uses the sum of absolute degree differences along the edges of the graph of bases.
 
 ## Squared cosines
 

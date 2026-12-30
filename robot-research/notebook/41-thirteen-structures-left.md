@@ -157,6 +157,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 039 | program run | proved: `OverlapIslands/`, with a certificate of its own; two sector counts for 12 and 13 bases one lower than in the text |
 | 040 | no program; the matrix inequality tested on random positions | proved: `Turns/`, without its last display |
 | 041 | no program; the leftover cases recounted | proved: `SharedDegree/`, with `TenRequired/` for 30 and 31 rays |
+| 041b | no program; the count of rays recomputed | proved: `OneException/`; on at most 29 rays a ray may be in three bases |
 | 042 | program run | proved: `ThreeBowTies/`, with weaker estimates than the text needs |
 | 042b | program run; the exceptional position recomputed | proved: `RigidCorner/`; the forms BG and CG break down at h = r = 1/√3, where a new base appears |
 

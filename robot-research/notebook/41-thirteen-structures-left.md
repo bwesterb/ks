@@ -1,7 +1,7 @@
 Forty-first round (30 December): thirteen structures left
 =========================================================
 
-[index](../IDEAS.md) | [previous](40-one-group.md)
+[index](../IDEAS.md) | [previous](40-one-group.md) | [next](42-nine-structures-left.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

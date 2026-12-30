@@ -11,8 +11,8 @@ def comps(T):
     for t in T:
         hit = [c for c in C if any(set(t) & set(u) for u in c)]; new = [t] + [u for c in hit for u in c]; C = [c for c in C if c not in hit] + [new]
     return C
-def eighteen():
-    f = Fig('eighteen-structures', 940, 640, 'Eleven bases on 29 rays: 18 structures, 13 open'); f.text(24, 34, 'Eleven bases on 29 rays: 18 ways to share rays; 5 are excluded, 13 are open', 16, bold=True)
+def eighteen(name='eighteen-structures', WHY=WHY):
+    k = len(WHY); f = Fig(name, 940, 640, 'Eleven bases on 29 rays: 18 structures, %d open' % (18 - k)); f.text(24, 34, 'Eleven bases on 29 rays: 18 ways to share rays; %d are excluded, %d are open' % (k, 18 - k), 16, bold=True)
     f.key(24, 60, [('dot', BLUE, 'a base')]); f.dot((110, 56), 4.5, ORANGE); f.text(120, 60, 'a ray in two or more bases', 12.5, SOFT); f.rect(300, 50, 11, 11, '#d8dde3', 2); f.text(317, 60, 'a loose base', 12.5, SOFT)
     for i, s in enumerate(S18):
         T = [tuple(map(int, t.split(','))) for t in s.split()]; x, y = 24 + 150 * (i % 6), 78 + 184 * (i // 6); out = i in WHY; r = {}
@@ -33,7 +33,7 @@ def eighteen():
         L = 11 - len(T)
         for k in range(L): f.rect(x + 12 + 15 * k, y + 136, 11, 11, '#d8dde3', 2)
         f.text(x + 130, y + 166, 'excluded: ' + WHY[i] if out else 'open', 12, RED if out else BLUE, 'end', bold=not out)
-    assert len(S18) == 18 and len(WHY) == 5; f.save()
+    assert len(S18) == 18; f.save()
 
 def quarter_turns():
     f = Fig('quarter-turns', 930, 430, 'Only four positions for a loose base'); f.text(24, 34, 'A loose base that meets all three pairs of leaves of v: four positions, quarter turns of each other', 16, bold=True)

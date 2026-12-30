@@ -158,7 +158,7 @@ Arguments without enumeration
 | Counting loose bases: at least 2 rays - 5 bases | **lemma**, in Lean, with an exact formula: 11 bases on 29 rays need three loose bases, on 30 rays five | [R29][r29], [R31][r31] |
 | A small system is rigid by count | open up to 30 rays; true for all candidates and known systems, false for graphs; **no two large blocks** (computer): a rigid set of at most 16 rays forces nothing; other cases closed if search results hold | [R30][r30] |
 | Loose bases must stop the rest for enough directions | **theorem**, in Lean, for bases through one ray and at most six others: 1 of the structures with 11 bases on 29 rays; five more under a condition | [R30][r30], [R31][r31] |
-| Eleven bases with three loose ones | open; between 32 (in Lean) and 38 extra right angles; the graph allows it, none of the graphs found is embeddable | [R30][r30], [R32][r32], [R35][r35], [R41][r41] |
+| Eleven bases with three loose ones | **excluded** on 29 rays: four bow-ties and three loose bases always have a colouring, with a search (math-model 026g) and by averages without one (043c, Lean in progress); before that 31, then 32 to 38 extra right angles | [R30][r30], [R32][r32], [R35][r35], [R41][r41], [R42][r42] |
 | Cutting a system at a ray | **theorem**: the bases that miss a ray force it to 0, so they cover a cap of 45 degrees; nine bases can; if eight cannot, no ray of 11 bases lies in three | [R32][r32] |
 | How many rays a forced 0 needs | **20**, exactly (computer; the four hardest graphs in Lean) | [R32][r32], [R34][r34] |
 | Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open; some graphs with 16 and 17 bases cannot be excluded this way | [R33][r33], [R34][r34], [R35][r35] |
@@ -167,10 +167,12 @@ Arguments without enumeration
 | A formula for the right angles outside the bases | **theorem**, in Lean: 3T + E ≥ n + 33; in the search 11 bases go about 50 times faster, 12 and 13 do not | [R37][r37] |
 | Near and far: three halves | **lemma**, in Lean, whole numbers only: excludes all 232 graphs with 11 bases on 29 rays, not some others with 10 and 11; for all graphs open | [R38][r38] |
 | Bases untouched by a ray | **lemma**, in Lean (rule 1' of round 22): a ray in at most two bases leaves at least five; if ten bases with five untouched never force a 0, and fewer than ten never do, 12 bases need 36 rays | [R38][r38] |
-| Two rays in three bases each: loose bases can only be quarter turns of each other | **theorems** by hand (math-model 019, 023, 023b): with 11 bases on 29 rays at most one ray lies in three bases and none in more; 13 of 18 structures are open | [R41][r41] |
+| Two rays in three bases each: loose bases can only be quarter turns of each other | **theorems** by hand (math-model 019, 023, 023b): with 11 bases on 29 rays at most one ray lies in three bases and none in more; 9 of 18 structures are open | [R41][r41], [R42][r42] |
 | Counting extra right angles at both ends | **theorem** by hand (021): with every ray in at most two bases at most 40, 39, 38, 36 for 11 to 14 bases on 29 rays | [R41][r41] |
 | Two choices per base: an odd walk of right angles | **theorem** by hand (003, 009), proved in Lean: a sum of 11 least squared cosines is at least 0.0563; what it excludes is being measured | [R41][r41] |
 | Which flat structures fit in space | **classified** up to 13 shared rays (022): four bad pieces; all but one of 479 with 12 and 13 bases on 29 rays fit, so this alone excludes nothing | [R41][r41] |
+| At least twelve rays off any three planes at right angles | **theorem** with a computation (math-model 047), for every system; best possible; the right angles at a base add up to at most n − 9 | [R42][r42] |
+| Pairs of joined bases, by two averages | **theorem** by hand (045, 045b), proved in Lean: at least 35 pairs with at most 13 bases on 29 rays; saves nothing in the search | [R42][r42] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; **no bound**, also not with lower bounds on angles | [R33][r33], [R38][r38] |
@@ -253,6 +255,7 @@ The notebook
 | [R39][r39] | 30 | rings of five: three linear rules exclude all graphs at hand, but one was built that passes; they see three colours |
 | [R40][r40] | 30 | one group for space and colours |
 | [R41][r41] | 30 | thirteen structures left: at most one ray in three bases, 32 to 38 extra right angles, quarter turns |
+| [R42][r42] | 30 | nine structures left; twelve rays off three planes; joined bases; rings of six |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -299,3 +302,4 @@ which draw the two figures on this page.
 [r39]: notebook/39-rings-of-five.md
 [r40]: notebook/40-one-group.md
 [r41]: notebook/41-thirteen-structures-left.md
+[r42]: notebook/42-nine-structures-left.md

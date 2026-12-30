@@ -1,4 +1,4 @@
-"""Figures for the notes of 30 December, evening."""
+"""Figures for notebook/42: nine structures left"""
 import math
 from fig import *
 
@@ -24,4 +24,75 @@ def five_and_nine():
     f.lines(630, 180, ['Take x out of play and choose', 'something else in the five.', 'Nine bases are left, but the', 'argument handles only seven.'], size=13.5, dy=20)
     f.lines(630, 285, ['Repair: each group still has', 'two orange directions. Four', 'right angles between two and', 'two can’t happen in space.'], size=13.5, dy=20, bold=True); f.save()
 
-ALL = [five_and_nine]
+def nine_left():
+    import round41
+    flat = {'0,1,2 0,3,4 5,6,7 5,8,9 10,11,12 10,13,14 1,15,16': '042c', '0,1,2 0,3,4 5,6,7 5,8,9 10,11,12 10,13,14 15,16,17 15,18,19': '043c'}
+    W = dict(round41.WHY)
+    for i, s in enumerate(round41.S18):
+        T = [tuple(t.split(',')) for t in s.split()]; r = {}
+        for t in T:
+            for v in t: r[v] = r.get(v, 0) + 1
+        if s in flat: W[i] = flat[s]
+        # 024: one ray in three bases, and it shares no base with a ray in two bases
+        if i not in W and 3 in r.values() and all(sum(r[v] > 1 for v in t) == 1 for t in T if any(r[v] == 3 for v in t)): W[i] = '024'
+    assert len(W) == 9, W; round41.eighteen('nine-left', W)
+
+def twelve_interior():
+    X = system('ck31'); f = Fig('twelve-interior', 900, 450, 'Conway-Kochen: twelve directions off the three planes')
+    f.text(24, 34, 'Three planes at right angles, and the 31 directions of Conway and Kochen', 16, bold=True)
+    Q = Cube(f, 235, 250, 175); Q.draw(grid=())
+    for a, b in (((1, -1, 0), (1, 1, 0)), ((1, 0, -1), (1, 0, 1)), ((-1, 1, 0), (1, 1, 0)), ((0, 1, -1), (0, 1, 1)), ((-1, 0, 1), (1, 0, 1)), ((0, -1, 1), (0, 1, 1))): f.line(Q.xy(a), Q.xy(b), BLUE, 3)
+    k = [0, 0, 0]
+    for v in X:
+        z = sum(abs(x) < 1e-9 for x in v); k[z] += 1
+        if z: f.dot(Q.at(v), 6 if z == 1 else 9, BLUE)
+    for v in X:
+        if all(abs(x) > 1e-9 for x in v): f.dot(Q.at(v), 8, ORANGE)
+    assert k == [12, 16, 3], k
+    f.key(480, 95, [('line', BLUE, 'where the three planes cut the cube'), ('dot', BLUE, 'on a plane: 3 axes and 16 others'), ('dot', ORANGE, 'off all three planes: 12')], gap=26, size=13.5)
+    f.lines(480, 205, ['A direction is drawn as the point where its', 'line leaves the cube.'], size=13.5, dy=20, fill=SOFT)
+    f.lines(480, 270, ['Turn the three planes any way you like, in', 'any system: at least 12 are off them.'], size=14.5, dy=22, bold=True); f.save()
+
+def ring_of_six():
+    f = Fig('ring-of-six', 920, 400, 'A ring of six bases'); f.text(24, 34, 'Six bases in a ring: not every pair of neighbours can be turned by 45 degrees', 16, bold=True)
+    c = (165, 215); at = lambda r, i: (c[0] + r * math.sin(pi * i / 3), c[1] - r * math.cos(pi * i / 3))
+    for i in range(6): f.poly([at(82, i), at(82, i + 1), at(125, i + .5)], close=True, fill=BLUE2, stroke=BLUE, sw=1.6)
+    for i in range(6): f.dot(at(125, i + .5), 5, BLUE); f.dot(at(82, i), 8, ORANGE)
+    f.lines(165, 372, ['a triangle is a base, orange: in two bases'], size=13, fill=SOFT, anchor='middle')
+    f.text(615, 76, 'Two neighbours, seen along the direction they share', 14, INK, 'middle', bold=True)
+    tot = 0
+    for j, (a, n, t) in enumerate(((45, 0, 'best for one pair'), (36.76, 4, 'four times in the ring'), (28.20, 2, 'twice in the ring'))):
+        x, y = 420 + 195 * j, 185; F = math.cos(2 * a * pi / 180) ** 2; tot += n * F
+        for k in range(2):
+            for col, b in ((BLUE, 0), (AQUA, a)):
+                w = (b + 90 * k) * pi / 180; d = (68 * math.cos(w), 68 * math.sin(w)); f.line((x - d[0], y - d[1]), (x + d[0], y + d[1]), col, 3)
+        f.dot((x, y), 7, ORANGE); f.text(x, 285, 'turned by %s°' % ('45' if a == 45 else '%.1f' % a), 14, INK, 'middle', bold=True)
+        f.text(x, 306, 'price %.2f' % F, 14, RED if F > .01 else INK, 'middle', bold=True); f.text(x, 326, t, 12.5, SOFT, 'middle')
+    assert abs(tot - .9343) < 2e-3, tot
+    f.text(615, 366, 'cheapest ring: 4 × 0.08 + 2 × 0.31 = 0.93 (proved: at least 0.92)', 14.5, INK, 'middle', bold=True); f.save()
+
+def two_close():
+    import random
+    R = random.Random(5); g = lambda: unit([R.gauss(0, 1) for _ in range(3)]); t = 42 * pi / 180
+    h, q = unit((.95, .1, .62)), None
+    e = unit(cross(h, (0, 0, 1))); q = tuple(math.cos(t) * a + math.sin(t) * b for a, b in zip(h, e))
+    f = Fig('two-close', 900, 440, 'Two directions at most 45 degrees apart'); f.text(24, 34, 'Two directions at most 45° apart, both 1, and four separate bases', 16, bold=True)
+    S = Sphere(f, 225, 240, 165, look=unit(tuple(a + b for a, b in zip(h, q)))); S.base()
+    flip = lambda v: v if S.z(v) >= 0 else tuple(-x for x in v)
+    # each base gets a right angle to h or to q, so that something is forbidden
+    B = []
+    while len(B) < 4:
+        k = len(B); p = (h, q)[k % 2]; a = unit(cross(p, g())); b = unit(cross(a, g())); T = [flip(v) for v in (a, b, cross(a, b))]
+        if min(S.z(v) for v in T) > .16 and all(math.acos(min(1, abs(dot(u, v)))) > .2 for u in T for V in B + [[h, q]] for v in V): B.append(T)
+    from itertools import product
+    ok = lambda c: all(abs(dot(u, v)) > .06 for i, u in enumerate(c) for v in c[:i])
+    C = max((c for c in product(*B) if ok(c + (h, q))), key=lambda c: min(abs(dot(u, v)) for i, u in enumerate(c + (h, q)) for v in (c + (h, q))[:i]))
+    for p in (h, q): S.circle(p, pi / 2, stroke=RED, sw=1.8, dash='6 5')
+    for T, c in zip(B, C):
+        for i in range(3): S.arc(T[i], T[i - 1], stroke=BLUE, sw=1.5)
+        for v in T: f.dot(S.xy(v), 8 if v is c else 5, AQUA if v is c else '#fff', AQUA if v is c else BLUE, 1.6)
+    for p in (h, q): f.dot(S.xy(p), 10, ORANGE)
+    f.key(470, 100, [('dot', ORANGE, 'the two directions, both 1 (here 42° apart)'), ('dash', RED, 'at a right angle to one of them: must be 0'), ('line', BLUE, 'four bases'), ('dot', AQUA, 'the 1 chosen in each base')], gap=26, size=13.5)
+    f.lines(470, 230, ['With at most 45° between the two, this always', 'works: in every base one can be chosen so', 'that no two 1s are at a right angle.'], size=14.5, dy=22, bold=True); f.save()
+
+ALL = [nine_left, twelve_interior, ring_of_six, two_close, five_and_nine]

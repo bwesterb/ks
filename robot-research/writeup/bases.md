@@ -342,10 +342,10 @@ bow-ties need 31, by a certified computation ([round 37](../notebook/37-squeezin
 
 ![The most blame possible against the number of extra right angles: by hand it passes 100% at 29, by computation at 31](img/extra-31.svg)
 
-**What is left for 11 bases on 29 rays** ([round 41](../notebook/41-thirteen-structures-left.md), from notes by a second AI model in [math-model/](../math-model/README.md)).
-At most one ray lies in three bases and none in more, so 13 of the 18 ways to share the rays are open.  Three loose bases and four bow-ties need at least 32 extra right angles (in Lean) and allow at most 38.
+**What is left for 11 bases on 29 rays** (rounds [41](../notebook/41-thirteen-structures-left.md) and [42](../notebook/42-nine-structures-left.md), from notes by a second AI model in [math-model/](../math-model/README.md)).
+At most one ray lies in three bases and none in more, and nine of the 18 ways to share the rays are open.  Three loose bases and four bow-ties always have a colouring.  The open structures without a ray in three bases have 31 to 36 extra right angles.
 
-![The 18 ways for 11 bases to share 29 rays; five are excluded](img/eighteen-structures.svg)
+![The 18 ways for 11 bases to share 29 rays; nine are excluded](img/nine-left.svg)
 
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
@@ -357,8 +357,9 @@ History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/0
 [33](../notebook/33-the-pattern-rule.md),
 [34](../notebook/34-more-proofs-in-lean.md),
 [35](../notebook/35-taking-over.md),
-[36](../notebook/36-the-cap-rule.md), [37](../notebook/37-squeezing.md) and
-[41](../notebook/41-thirteen-structures-left.md).
+[36](../notebook/36-the-cap-rule.md), [37](../notebook/37-squeezing.md),
+[41](../notebook/41-thirteen-structures-left.md) and
+[42](../notebook/42-nine-structures-left.md).
 
 For 12 bases there is a condition ([round 38](../notebook/38-all-angles-at-once.md)).  If fewer than ten bases never force a 0, and ten bases that leave five untouched
 never do, then a system with 12 bases has 36 rays.  Ten bases can force a 0, on as few as 25 rays; the four known examples leave four untouched.

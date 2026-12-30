@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A ring of six bases</title>
+<rect width="920" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Six bases in a ring: not every pair of neighbours can be turned by 45 degrees</text>
+<path d="M165.0 133.0L236.0 174.0L227.5 106.7Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236.0 174.0L236.0 256.0L290.0 215.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236.0 256.0L165.0 297.0L227.5 323.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165.0 297.0L94.0 256.0L102.5 323.3Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94.0 256.0L94.0 174.0L40.0 215.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M94.0 174.0L165.0 133.0L102.5 106.7Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="227.5" cy="106.7" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="165.0" cy="133.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="290.0" cy="215.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="236.0" cy="174.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="227.5" cy="323.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="236.0" cy="256.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="102.5" cy="323.3" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="165.0" cy="297.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="40.0" cy="215.0" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="94.0" cy="256.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="102.5" cy="106.7" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="94.0" cy="174.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="165.0" y="372.0" font-size="13" fill="#666666" text-anchor="middle">a triangle is a base, orange: in two bases</text>
+<text x="615.0" y="76.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Two neighbours, seen along the direction they share</text>
+<path d="M352.0 185.0L488.0 185.0" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M371.9 136.9L468.1 233.1" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420.0 117.0L420.0 253.0" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M468.1 136.9L371.9 233.1" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="420.0" cy="185.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="420.0" y="285.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">turned by 45°</text>
+<text x="420.0" y="306.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">price 0.00</text>
+<text x="420.0" y="326.0" font-size="12.5" fill="#666666" text-anchor="middle">best for one pair</text>
+<path d="M547.0 185.0L683.0 185.0" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560.5 144.3L669.5 225.7" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.0 117.0L615.0 253.0" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M655.7 130.5L574.3 239.5" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="615.0" cy="185.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="615.0" y="285.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">turned by 36.8°</text>
+<text x="615.0" y="306.0" font-size="14" fill="#dc3c3d" text-anchor="middle" font-weight="600">price 0.08</text>
+<text x="615.0" y="326.0" font-size="12.5" fill="#666666" text-anchor="middle">four times in the ring</text>
+<path d="M742.0 185.0L878.0 185.0" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M750.1 152.9L869.9 217.1" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M810.0 117.0L810.0 253.0" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M842.1 125.1L777.9 244.9" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="810.0" cy="185.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="810.0" y="285.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">turned by 28.2°</text>
+<text x="810.0" y="306.0" font-size="14" fill="#dc3c3d" text-anchor="middle" font-weight="600">price 0.31</text>
+<text x="810.0" y="326.0" font-size="12.5" fill="#666666" text-anchor="middle">twice in the ring</text>
+<text x="615.0" y="366.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="600">cheapest ring: 4 × 0.08 + 2 × 0.31 = 0.93 (proved: at least 0.92)</text>
+</svg>

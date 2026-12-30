@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Conway-Kochen: twelve directions off the three planes</title>
+<rect width="900" height="450" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Three planes at right angles, and the 31 directions of Conway and Kochen</text>
+<path d="M83.4 337.5L235.0 425.0L235.0 250.0L83.4 162.5Z" fill="#f3f6fa" stroke="#c2c2c2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386.6 337.5L235.0 425.0L235.0 250.0L386.6 162.5Z" fill="#eef1f5" stroke="#c2c2c2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.0 75.0L83.4 162.5L235.0 250.0L386.6 162.5Z" fill="#fbfbfb" stroke="#c2c2c2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83.4 250.0L235.0 337.5" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159.2 381.2L159.2 206.2" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386.6 250.0L235.0 337.5" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M310.8 381.2L310.8 206.2" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M310.8 118.8L159.2 206.2" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159.2 118.8L310.8 206.2" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235.0" cy="162.5" r="9" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="197.1" cy="140.6" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="310.8" cy="381.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="310.8" cy="293.8" r="9" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="310.8" cy="206.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="272.9" cy="184.4" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="310.8" cy="337.5" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="310.8" cy="250.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="83.4" cy="250.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="272.9" cy="140.6" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="159.2" cy="381.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="159.2" cy="293.8" r="9" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="159.2" cy="206.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="197.1" cy="184.4" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="235.0" cy="337.5" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="272.9" cy="315.6" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="121.3" cy="271.9" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="159.2" cy="337.5" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="159.2" cy="250.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="310.8" cy="162.5" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="83.4" cy="337.5" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="83.4" cy="162.5" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="159.2" cy="162.5" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="235.0" cy="118.8" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="235.0" cy="425.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="235.0" cy="250.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="235.0" cy="206.2" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="272.9" cy="359.4" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="272.9" cy="271.9" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="121.3" cy="315.6" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="121.3" cy="228.1" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M480.0 91.0L495.0 91.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502.0" y="95.0" font-size="13.5" fill="#666666" text-anchor="start">where the three planes cut the cube</text>
+<circle cx="487.0" cy="117.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="502.0" y="121.0" font-size="13.5" fill="#666666" text-anchor="start">on a plane: 3 axes and 16 others</text>
+<circle cx="487.0" cy="143.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="502.0" y="147.0" font-size="13.5" fill="#666666" text-anchor="start">off all three planes: 12</text>
+<text x="480.0" y="205.0" font-size="13.5" fill="#666666" text-anchor="start">A direction is drawn as the point where its</text>
+<text x="480.0" y="225.0" font-size="13.5" fill="#666666" text-anchor="start">line leaves the cube.</text>
+<text x="480.0" y="270.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">Turn the three planes any way you like, in</text>
+<text x="480.0" y="292.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">any system: at least 12 are off them.</text>
+</svg>

@@ -9,6 +9,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 ## Generating a system from a small subset
 
 * [033, frame forest](frame-skeleton/033-frame-forest.md) discards all the non-axis rays in the three coordinate planes of any base. The remaining rays have a forest of labelled pairs. One root determines each tree over either ℝ or ℂ. A colouring test eliminates the discarded rays exactly.
+* [047, twelve interior rays](interior/047-twelve-interior-rays.md) proves that **at least twelve rays lie off the union of the three coordinate planes in every orthonormal frame**. Conway–Kochen attains twelve. In particular every base has sum of degrees at most n−9. The proof enumerates only graphs on the interiors and checks exact inequalities between log ratios.
 * [033b, few starting rays](frame-skeleton/033b-few-starting-rays.md) combines the forest with a spherical average. For a ray-critical flat real system with 11 to 13 bases, **nine rays beyond the frame suffice at 29, ten at 30**. The instructions use no extra pairs between interior rays.
 * [034, seven starting rays](skeleton-general/034-seven-starting-rays.md) allows all orthogonalities in the instructions. **Any base and at most seven other rays** generate every ray of a ray-critical real KS system of order at most 30. There is no flatness hypothesis.
 * [034b, six starting rays](skeleton-general/034b-six-starting-rays.md) sharpens this to **six** by choosing when to supply a new ray and using small square-free graphs to bound what each step can complete.

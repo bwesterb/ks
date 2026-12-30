@@ -214,4 +214,33 @@ The graph with 12 rays of round 39 lives in the looser world too: weights on its
 
 **Next.**  Look for more linear rules of this kind: true for every three-colouring and in space, false in the looser world.
 
-Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, and the examples of section 9.  The numbers of section 7 come from the same program and from GAP.  The proofs of theorems 1 to 3 are by hand, and an agent went through them; nobody else has read that of theorem 4 yet.
+10. The whole group at once
+---------------------------
+
+Can the group give a bound when all of it is used together?  We tried two objects; an agent worked them out.  The answer is no, with a reason.
+
+**All sign choices form a code.**  Write down for each base which of its four sign patterns a sign choice gives, with 0 for the bad one +, +, +.  The words form an additive code over four letters, and
+
+> a graph has no colouring exactly when every word of its code has a 0.
+
+But the code knows only the graph.  There are graphs without a ring of four and without a colouring on 20 rays with 10 bases.  So no argument from the code and the ban on rings of four alone gets past those numbers, while at least 11 bases are proved with geometry.
+
+**One formula, 1 in space and 0 for signs.**  For a base take e = (1 + h_a + h_b + h_c)/4.  In space e = 0; for signs e = 1 if the base is bad and 0 if not.  Multiply 1 − e over all bases: in space the result is 1, and for a system it is 0 under every sign choice.
+It looks as if this ties space to colourings, but it does not:
+
+> **Theorem 5.**  For a system, space and the signs are independent: for any 3 × 3 matrix and any 2^d numbers there is a combination of group elements with that matrix in space and those numbers under the sign choices.
+
+*Proof.*  The map to space is irreducible, also over the complex numbers, because its image is dense (theorem 4).  The sign choices are different maps of dimension 1.  Irreducible maps that differ from each other are independent in this way (Burnside, Frobenius and Schur).  ∎
+
+So a formula with "1 in space, 0 for signs" exists for every such group, and sets with a colouring can have one too.  For 13 rays with coordinates 0, 1 and −1, which have a colouring, a program found all 9 + 512 numbers free.
+
+| route | how far |
+|---|---|
+| signs only | 10 bases or 20 rays |
+| space only, not asking that rays differ | excludes no graph with a three-colouring |
+| both, in a linear formula | independent |
+| choose a point of the sphere and *round*: the nearest ray gets 1 | ties the two together; the source of [the cap rule](36-the-cap-rule.md) and of [taking over](35-taking-over.md) |
+
+The last one is not linear, and that is why it can work.  So the global object to use is the sphere with all its points, not the group.
+
+Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, and the examples of section 9.  The numbers of section 7 come from the same program and from GAP.  The proofs of theorems 1 to 3 are by hand, and an agent went through them; nobody else has read those of theorems 4 and 5 yet.

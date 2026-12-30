@@ -83,11 +83,10 @@ Measured by an agent:
  * Taking away right angles one by one, the test first passes exactly when a three-colouring appears in 13 of 16 runs.
  * "Real implies three colours" is false: there are real sets with 11 bases on 23 rays that have no three-colouring.  All 20 known real sets with 11 bases on 29 rays have one.
 
-So the question for a proof changes from "why does a graph without a colouring not fit" to:
+So we first asked for a proof: why does a graph with 11 bases and no *three-colouring* break one of the three linear rules?
 
-> Why does a graph with 11 bases and no three-colouring break one of three linear rules?
-
-The number of rays must play a part, because of the sets on 23 rays.
+**That is not true, also not on 29 rays.**  A solver found a graph with 29 rays, three loose bases and four bow-ties, no ring of four and no three-colouring, that satisfies the three rules
+(`experiments/ring-of-five/no-three-colours.g6`; checked with a second program, the rules in floating point).  It does have a colouring with 0 and 1.  So a proof must use that there is no colouring with **0 and 1**.
 
 It also explains why the test is weak on small pieces.  Most graphs in our library of small unembeddable graphs have a three-colouring: of 7177 only 81 are excluded, and of the 933 minimal ones none.
 
@@ -95,7 +94,8 @@ It also explains why the test is weak on small pieces.  Most graphs in our libra
 -------
 
  1. A graph that satisfies the three rules, has no colouring and obeys our older rules; or a proof for 11 bases.  If all c(v,·) for one ray v are 0 or 1, they are a colouring.  When can a solution be rounded to that?
- 2. Three loose bases and four bow-ties: one question for a solver.
+ 2. Three loose bases and four bow-ties: one question for a solver.  *Tried by an agent, not decided.*  In three runs of about 20 minutes every graph the solver proposed was excluded, but the end did not come nearer; its guess is one to hundreds of CPU days.
+    For two loose bases and four bow-ties (10 bases, 26 rays) it did end: every graph without a colouring and without a ring of four is excluded by the three rules alone.  That raises no bound, as at least 11 bases are needed anyway.  Its proof files were not checked by us.
  3. In the search?  Round 2 tried the two older rules there and found no early gain.
 
 Programs: [`experiments/ring-of-five/`](../experiments/ring-of-five/README.md); Lean: `Linear/` in [`lean-structure/`](../lean-structure/README.md).

@@ -14,5 +14,6 @@ Graphs to try: `../interval-test/*.g6`, about a minute.  For the candidates on 2
 | file | what |
 |---|---|
 | `order25.jsonl.gz`, `order26.jsonl.gz`, `order27.jsonl.gz` | one line per candidate: the graph and its certificate, a list of [rule, rays, multiplier] |
+| `no-three-colours.g6` | a graph with 29 rays and 11 bases that has no three-colouring and satisfies the three rules; it has a colouring with 0 and 1 |
 
 Rules: `R` v and a base (sum 1), `E` v and a right angle (at most 1), `P` a ring of five (at most 2).

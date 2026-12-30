@@ -54,6 +54,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [051b, the side forcing zero](connectivity/051b-twenty-three-on-one-side.md) shows that after deleting a ray and all its neighbours, at most **6, 7, 8** rays can be outside the largest remaining component on 29, 30, 31 rays respectively. Every remaining component contains a triangle.
 * [051c, two specified zeros](connectivity/051c-sharp-two-zeros.md) proves **exactly 20 real rays** are needed to prevent two specified rays from both being zero. The example on 20 has type {10,01,11}, with absolute inner product 2/11 between the unit boundary rays.
 * [051d, one exceptional pair](connectivity/051d-one-exceptional-pair.md) proves that a ray-critical KS system through 31 has **one connected component of at least 18 rays after deleting any closed neighbourhood**. For a state forced to zero with at most 17 active rays, at most one nonorthogonal pair in its perpendicular plane can forbid 00.
+* [051e, integer forced zeros](connectivity/051e-integer-forced-zero.md) proves that a forced zero on 20 rays is unique up to rotation and relabelling. Its field has an irrational squared cosine. **Exactly 21 integer rays** are needed to force zero, with coordinates of magnitude at most five in the example.
 
 ## Forcing a zero
 
@@ -73,6 +74,7 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 * [027, eight contexts](seven-bases/027-eight-contexts.md) gives the same lower bound over **ℝ and ℂ**. The search uses the 15-ray classification in 028 and 57 small families of contexts.
 * [027b, eight contexts in contact](zero-arcs/027b-eight-contexts.md) and [027c, nine required](zero-arcs/027c-nine-required.md) prove **at least nine bases are needed to force a real ray to zero**. Hence r ≤ T−9 at every ray, and every uncolourable list of eleven required bases is flat. The finite work is an angular certificate followed by four small sign tests.
 * [027d, eight with a margin](zero-arcs/027d-positive-margin.md) gives an independent selection on any eight bases using only rays of squared height greater than 1/3200 at any pole. Thus **each closed cap of radius one degree misses at least nine required bases**.
+* [027e, propagating height bounds](zero-arcs/027e-propagating-margins.md) shows that two rays missing at most seven required triples together are more than **20°** apart in an uncolourable family. It gives the corresponding bounds through six and an elementary independent-selection lemma for four triples.
 * [025c, angular separation](cap-cover/025c-angular-separation.md) gives quantitative bounds when one through seven bases miss two rays.
 * [025d, smaller certificate](cap-cover/025d-shorter-certificate.md) reproves 025b with fewer cells and both C++ and Python verifiers.
 

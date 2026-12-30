@@ -46,6 +46,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 
 ## Spherical bounds
 
+* [036, ten required bases always have a colouring](frame-average/036-ten-bases-always-colour.md) gives **at least eleven required bases** even if other geometric bases only impose pair constraints. The proof combines angular gaps with Legendre polynomials of degrees 4, 10, 14 and 26 and a short integer certificate. It needs no graph enumeration.
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
 * [002, cap bound](cap-bound/002-sharp-cap-bound.md) gives the analytic optimum for two specified neighbours of different rays of a missed base.
 * [038, sharp island area](islands/038-sharp-island-area.md) solves the three-blocker problem and its equal-count generalization. Eleven bases require **at least 33 islands and at least 23 occupied sectors**. A second island in a sector adds at most 0.501 percentage points to the one-island bound.

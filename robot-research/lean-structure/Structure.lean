@@ -63,6 +63,26 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwelveInterior.Arrange
+import TwelveInterior.Certificates
+import TwelveInterior.Chain
+import TwelveInterior.Clauses
+import TwelveInterior.Consequences
+import TwelveInterior.Criterion
+import TwelveInterior.Examples
+import TwelveInterior.Facts
+import TwelveInterior.Main
+import TwelveInterior.Rup
+import TwelveInterior.Search1334
+import TwelveInterior.Search2225
+import TwelveInterior.Search2234
+import TwelveInterior.Search2333
+import TwelveInterior.Search2333a
+import TwelveInterior.Search2333b
+import TwelveInterior.SearchSmall
+import TwelveInterior.Solve
+import TwelveInterior.Sound
+import TwelveInterior.Statement
 import HighMultiplicity.Branch
 import HighMultiplicity.Candidates
 import HighMultiplicity.Check
@@ -2676,4 +2696,15 @@ section
 #print axioms HighMultiplicity.joint_paid_inequality
 #print axioms HighMultiplicity.joint_sharper_inequality
 #print axioms HighMultiplicity.Examples.uncolourable_needed_two
+end
+
+section
+open TwelveInterior
+#print axioms search
+#print axioms main_general
+#print axioms main_twelve
+#print axioms main_degree_base
+#print axioms main_degree_pair
+#print axioms Examples.sharp
+#print axioms Examples.needs_uncolourable
 end

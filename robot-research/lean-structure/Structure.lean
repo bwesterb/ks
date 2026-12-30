@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AtMost37.Blocks
+import AtMost37.Counting
+import AtMost37.Examples
+import AtMost37.Linear
+import AtMost37.Local
+import AtMost37.Main
+import AtMost37.RowB
+import AtMost37.Rows
+import AtMost37.Statement
 import FifteenActive.Colouring
 import FifteenActive.Contexts
 import FifteenActive.Coords
@@ -1056,4 +1065,16 @@ open FifteenActive
 #print axioms not_atLeast_16
 #print axioms extra_needed
 #print axioms ck_control
+end
+
+section
+open AtMost37
+#print axioms layoutTheorem
+#print axioms untouchedTheorem
+#print axioms atMost37Theorem
+#print axioms atMost37Smallest
+#print axioms with_two
+#print axioms without_two
+#print axioms Examples.can_be_met
+#print axioms Examples.pair_needed
 end

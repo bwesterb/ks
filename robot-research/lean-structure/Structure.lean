@@ -63,6 +63,88 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeExtraEnds.Avoid
+import ThreeExtraEnds.Choice
+import ThreeExtraEnds.Core
+import ThreeExtraEnds.Examples
+import ThreeExtraEnds.Five
+import ThreeExtraEnds.Fives
+import ThreeExtraEnds.Fives2
+import ThreeExtraEnds.Fives3
+import ThreeExtraEnds.Graph
+import ThreeExtraEnds.Lists
+import ThreeExtraEnds.Loose
+import ThreeExtraEnds.Main
+import ThreeExtraEnds.Narrow
+import ThreeExtraEnds.OneRay
+import ThreeExtraEnds.Pentagon
+import ThreeExtraEnds.Reduce
+import ThreeExtraEnds.RowA
+import ThreeExtraEnds.RowACheck1
+import ThreeExtraEnds.RowAData
+import ThreeExtraEnds.RowB
+import ThreeExtraEnds.RowBCheck1
+import ThreeExtraEnds.RowBCheck2
+import ThreeExtraEnds.RowBCheck3
+import ThreeExtraEnds.RowBCheck4
+import ThreeExtraEnds.RowBCheck5
+import ThreeExtraEnds.RowBCheck6
+import ThreeExtraEnds.RowBData
+import ThreeExtraEnds.RowC
+import ThreeExtraEnds.RowCCheck1
+import ThreeExtraEnds.RowCData
+import ThreeExtraEnds.RowD
+import ThreeExtraEnds.RowDCheck1
+import ThreeExtraEnds.RowDData
+import ThreeExtraEnds.RowE0
+import ThreeExtraEnds.RowE0Check1
+import ThreeExtraEnds.RowE0Data
+import ThreeExtraEnds.RowE1
+import ThreeExtraEnds.RowE1Check1
+import ThreeExtraEnds.RowE1Data
+import ThreeExtraEnds.RowE2
+import ThreeExtraEnds.RowE2Check1
+import ThreeExtraEnds.RowE2Data
+import ThreeExtraEnds.RowF
+import ThreeExtraEnds.RowFCheck1
+import ThreeExtraEnds.RowFData
+import ThreeExtraEnds.RowG0
+import ThreeExtraEnds.RowG0Check1
+import ThreeExtraEnds.RowG0Check2
+import ThreeExtraEnds.RowG0Check3
+import ThreeExtraEnds.RowG0Data
+import ThreeExtraEnds.RowG1
+import ThreeExtraEnds.RowG1Check1
+import ThreeExtraEnds.RowG1Check2
+import ThreeExtraEnds.RowG1Check3
+import ThreeExtraEnds.RowG1Check4
+import ThreeExtraEnds.RowG1Data
+import ThreeExtraEnds.RowG2
+import ThreeExtraEnds.RowG2Check1
+import ThreeExtraEnds.RowG2Check2
+import ThreeExtraEnds.RowG2Check3
+import ThreeExtraEnds.RowG2Check4
+import ThreeExtraEnds.RowG2Check5
+import ThreeExtraEnds.RowG2Check6
+import ThreeExtraEnds.RowG2Data
+import ThreeExtraEnds.RowH
+import ThreeExtraEnds.RowHCheck1
+import ThreeExtraEnds.RowHData
+import ThreeExtraEnds.RowK
+import ThreeExtraEnds.RowKCheck1
+import ThreeExtraEnds.RowKData
+import ThreeExtraEnds.RowT
+import ThreeExtraEnds.RowTCheck1
+import ThreeExtraEnds.RowTData
+import ThreeExtraEnds.RowUse
+import ThreeExtraEnds.Rows
+import ThreeExtraEnds.Same
+import ThreeExtraEnds.Statement
+import ThreeExtraEnds.Tight
+import ThreeExtraEnds.TightA
+import ThreeExtraEnds.TightB
+import ThreeExtraEnds.TightBase
+import ThreeExtraEnds.TightC
 import OddCycleMean.Approx
 import OddCycleMean.Basis
 import OddCycleMean.Cert
@@ -2886,4 +2968,19 @@ section
 #print axioms OddCycleMean.Examples.sharp
 #print axioms OddCycleMean.Examples.ck
 #print axioms OddCycleMean.Examples.rejects
+end
+
+section
+#print axioms ThreeExtraEnds.oneRay
+#print axioms ThreeExtraEnds.Min.S_empty
+#print axioms ThreeExtraEnds.Loose.split_fives
+#print axioms ThreeExtraEnds.Loose.same_fives
+#print axioms ThreeExtraEnds.Loose.same_two
+#print axioms ThreeExtraEnds.soleBoundary_of
+#print axioms ThreeExtraEnds.no_min
+#print axioms ThreeExtraEnds.twoRays_of
+#print axioms ThreeExtraEnds.threeEnds_of
+#print axioms ThreeExtraEnds.textForm_of
+#print axioms ThreeExtraEnds.Examples.ck_ends
+#print axioms ThreeExtraEnds.Examples.needs_uncolourable
 end

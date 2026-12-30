@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharedDegree.Examples
+import SharedDegree.Fit
+import SharedDegree.FiveFive
+import SharedDegree.General
+import SharedDegree.Main
+import SharedDegree.Matching
+import SharedDegree.Parts
+import SharedDegree.Reduction
+import SharedDegree.Statement
 import SevenCaps.Cells
 import SevenCaps.Chart
 import SevenCaps.Checker
@@ -1426,4 +1435,25 @@ section
 #print axioms SevenCaps.Examples.refuses
 #print axioms SevenCaps.Examples.no_skip
 #print axioms SevenCaps.Examples.bases_needed
+end
+
+section
+open SharedDegree
+#print axioms decomposition
+#print axioms swap
+#print axioms reduction
+#print axioms colourable_iff
+#print axioms shared_five_29
+#print axioms shared_five
+#print axioms shared_five_loose
+#print axioms text_29
+#print axioms text_31
+#print axioms system_29
+#print axioms system_31
+#print axioms graph_form
+#print axioms extra_or_ten
+#print axioms Examples.met
+#print axioms Examples.needs_uncolourable
+#print axioms Examples.needs_only
+#print axioms Examples.odd_needed
 end

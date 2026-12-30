@@ -28,6 +28,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [041d, five loose bases](matching/041d-five-loose-bases.md) finishes the independent-exposed case on at most 30 rays. There is also a short hand proof that two prescribed rays with squared overlap at least 1/2 extend over any four disjoint bases avoiding them.
 * [041e, two extra ends](matching/041e-two-extra-ends.md) proves **M ≥ 2 for every flat uncolourable list on at most 30 rays**. Here M counts ends of extra perpendicular pairs on shared rays. The two ends could be at the same ray.
 * [041f, two exceptional shared rays](matching/041f-two-exceptional-edges.md) and [041g, one exceptional shared ray](matching/041g-one-exceptional-edge.md) exclude both ways for M = 2 to come from contacts with private rays. Thus **M ≥ 3 unless there is just one extra pair involving shared rays, joining two of them**. These bounds concern flat uncolourable lists on at most 30 rays.
+* [041h, two shared rays in one extra pair](matching/041h-shared-pair.md) rules out that last exception. **M ≥ 3 for every flat uncolourable list on at most 30 rays**. The finite part enumerates connected graphs on bases with two specified edges required in every perfect matching.
 
 ## Rays remaining after choosing a state
 

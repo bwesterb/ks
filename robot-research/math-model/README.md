@@ -19,6 +19,8 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 
 The general conjecture remains open. Ten bases suffice by [round 38](../notebook/38-all-angles-at-once.md). If ten are necessary then in an eleven-base KS system every ray belongs to at most one base, requiring at least 33 rays.
 
+The [flat incidence lists](flat-data/README.md) give stable line numbers and an independent checker for the 486 flat patterns with 11 to 13 bases on 29 rays.
+
 ## Spherical bounds
 
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
@@ -29,6 +31,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 * [017, suppression in a bow-tie](flat-eleven/017-bowtie-wings.md) raises the required number of extra pairs to 33 for three specific degree profiles.
 * [019, fourfold rays](four-bases/019-no-four.md) excludes a ray in at least four bases when eleven required bases cover at least 29 rays.
 * [020, two disjoint threefold stars](threefold/020-two-stars.md) gives three possible edge-count profiles and a minimum of 36 extra pairs for that eleven-base structure on 29 rays.
+* [023, quarter-turns](incidences/023-two-stars-impossible.md) rules out all three profiles left in 020. Two threefold rays in such a system would have to share a base.
 
 ## Squared cosines
 

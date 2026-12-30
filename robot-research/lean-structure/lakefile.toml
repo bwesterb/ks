@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts", "WeightedWinners", "FrameForest", "EndpointCaps", "SharedMate", "NoFourTies", "SixStarts", "Islands", "FiveStarts", "SevenCaps", "SharedDegree", "Turns", "OverlapIslands"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts", "WeightedWinners", "FrameForest", "EndpointCaps", "SharedMate", "NoFourTies", "SixStarts", "Islands", "FiveStarts", "SevenCaps", "SharedDegree", "Turns", "OverlapIslands", "CentreDegrees"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -217,3 +217,7 @@ globs = ["Turns.+"]
 [[lean_lib]]
 name = "OverlapIslands"
 globs = ["OverlapIslands.+"]
+
+[[lean_lib]]
+name = "CentreDegrees"
+globs = ["CentreDegrees.+"]

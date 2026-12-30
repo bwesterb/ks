@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CentreDegrees.Bounds
+import CentreDegrees.Count
+import CentreDegrees.Data
+import CentreDegrees.Ends
+import CentreDegrees.Examples
+import CentreDegrees.First
+import CentreDegrees.Lines
+import CentreDegrees.Main
+import CentreDegrees.Plan
+import CentreDegrees.Price
+import CentreDegrees.Quarter
+import CentreDegrees.Rules
+import CentreDegrees.Second
+import CentreDegrees.SingleNum
+import CentreDegrees.Slack
+import CentreDegrees.Statement
+import CentreDegrees.Two
 import OverlapIslands.Area
 import OverlapIslands.Cert10
 import OverlapIslands.Cert11
@@ -1516,4 +1533,15 @@ section
 #print axioms OverlapIslands.blocker2
 #print axioms OverlapIslands.occupied_charge
 #print axioms OverlapIslands.otherRows
+end
+
+section
+#print axioms CentreDegrees.firstCount
+#print axioms CentreDegrees.secondStep
+#print axioms CentreDegrees.rowRules
+#print axioms CentreDegrees.programRows
+#print axioms CentreDegrees.centreTable
+#print axioms CentreDegrees.holdsForSystems
+#print axioms CentreDegrees.alwaysColouring
+#print axioms CentreDegrees.notThreeLoose
 end

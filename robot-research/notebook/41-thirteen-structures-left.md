@@ -145,7 +145,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 030, 030b | programs run; closure, colourings and four finite facts of 030b recomputed | proved if the enumerations are right: `SeventeenActive/` |
 | 024 | programs run; reduction read | proved: `SharedMate/` |
 | 026, 026d | programs run | proved: `WeightedWinners/` |
-| 026g | programs run; sign equations tested on real systems with 33 and 49 rays | proved from a finite statement that is stronger than what the programs check: `NoFourTies/` |
+| 026e, 026g | programs run; sign equations tested on real systems with 33 and 49 rays | proved if the search is right: `NoFourTies/`, `CentreDegrees/` |
 | 029b, 031 | programs run; table of 029b and its constant for three blockers recomputed | bounds proved: `EndpointCaps/` |
 | 033, 033b | program run; forest, flip formula and counts tested with own code on six critical systems | proved: `FrameForest/` |
 | 034 | program run; repeated closure tested with own code on five critical systems with 31 to 39 rays, from every base | proved: `SevenStarts/` |

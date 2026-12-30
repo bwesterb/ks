@@ -63,6 +63,25 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EqualProducts.Check
+import EqualProducts.Colour
+import EqualProducts.Core
+import EqualProducts.Corollaries
+import EqualProducts.Examples
+import EqualProducts.Facts
+import EqualProducts.Finite
+import EqualProducts.Geometry
+import EqualProducts.Grid
+import EqualProducts.Main
+import EqualProducts.Meets
+import EqualProducts.Minimal
+import EqualProducts.Search
+import EqualProducts.Sound
+import EqualProducts.Statement
+import EqualProducts.Symm
+import EqualProducts.Tables
+import EqualProducts.TwoEleven
+import EqualProducts.Vec
 import ThreeOnAPlane.Certs
 import ThreeOnAPlane.Classify
 import ThreeOnAPlane.Cores
@@ -2818,4 +2837,20 @@ section
 #print axioms ThreeOnAPlane.Examples.graphB_type
 #print axioms ThreeOnAPlane.Examples.met
 #print axioms ThreeOnAPlane.irredundant_iff
+end
+
+section
+open EqualProducts
+#print axioms contains_ck
+#print axioms at_least_31
+#print axioms exactly_31
+#print axioms three_different
+#print axioms twoEqual_of_gamma
+#print axioms unequal_sum
+#print axioms powers_of_two
+#print axioms cyclic_totally_real
+#print axioms two_and_eleven
+#print axioms ck_meets
+#print axioms frame_matters
+#print axioms bound_32_sharp
 end

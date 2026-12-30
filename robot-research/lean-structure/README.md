@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last sixty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last sixty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -109,6 +109,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwelveInterior/` | in every Kochen-Specker system, for any three axes at right angles, **at least twelve rays** are not at a right angle to any of the axes.  So the three rays of a base have at most n − 9 right angles together.  No hypothesis left; the search is done by the solver that comes with Lean, and the kernel checks every step ([047](../math-model/interior/047-twelve-interior-rays.md)) |
 | `SixCycles/` | 14 bases, every ray in at most two bases, no ray can be left out: at least **14 extra right angles** on 29 rays and **16** on 30.  With 29 rays and four or more loose bases, the other ten bases are joined in one of **four ways**.  No hypothesis left; no such system is known ([046c](../math-model/winner-backup/046c-six-cycle-savings.md)) |
 | `ThreeOnAPlane/` | when can a system demand "at least one of these rays in a plane is 1", with nothing superfluous in the demand?  With at most 20 rays only for two, three or four rays in the plane, and that takes **20, 20 and 19 rays**; for three rays the angles need √5.  Forcing a ray to 0 takes 21 rays with whole coordinates.  The examples have no hypothesis; the lower bounds hold if the searches with 15, 16 and 17 rays are right ([053](../math-model/plane-types/053-coplanar-clauses.md), [051e](../math-model/connectivity/051e-integer-forced-zero.md)) |
+| `EqualProducts/` | choose three axes at right angles.  If for every two rays off the coordinate planes and at a right angle two of the three products of their coordinates have the same size, then a Kochen-Specker system has **at least 31 rays**; with 31 it is the one of Conway and Kochen, and with 32 it contains it.  The 33 rays of Peres show that 32 cannot become 33.  No hypothesis left ([050](../math-model/powers/050-powers-of-two.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

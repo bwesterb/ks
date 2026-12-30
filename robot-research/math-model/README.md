@@ -12,6 +12,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [033b, few starting rays](frame-skeleton/033b-few-starting-rays.md) combines the forest with a spherical average. For a ray-critical flat real system with 11 to 13 bases, **nine rays beyond the frame suffice at 29, ten at 30**. The instructions use no extra pairs between interior rays.
 * [034, seven starting rays](skeleton-general/034-seven-starting-rays.md) allows all orthogonalities in the instructions. **Any base and at most seven other rays** generate every ray of a ray-critical real KS system of order at most 30. There is no flatness hypothesis.
 * [034b, six starting rays](skeleton-general/034b-six-starting-rays.md) sharpens this to **six** by choosing when to supply a new ray and using small square-free graphs to bound what each step can complete.
+* [034c, nonflat frames](skeleton-general/034c-nonflat-frames.md) removes flatness from 033b. In the 11–13 base range some frame needs at most nine or ten other rays even if no extra pairs between interior rays are available.
 * [035, one starting ray](one-generator/035-reconstructing-from-one-ray.md) shows that a graph generated from a base and one more ray has only real placements up to a unitary transformation. Includes a 13-ray rigidity certificate inside Conway–Kochen 31 and a census. In every saved order-28 candidate, **any base and at most two other rays suffice**.
 
 ## Rays remaining after choosing a state
@@ -20,6 +21,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [028b, independent search and rigidity](active-audit/028b-context-search-and-rigidity.md) gives a second enumeration starting with the contexts and a hand proof that the 15 active rays, common state and eleven contexts are unique up to unitary transformation. The classifier has no external dependencies.
 * [030, seventeen nonorthogonal companions](active-extension/030-seventeen-nonorthogonal.md) strengthens the degree bound to **Δ ≤ n − 18** over ℝ and ℂ. A search on 16 active rays leaves one graph, and a single choice of seven rays extends to a colouring of every possible placement.
 * [030b, extending the fifteen](active-extension/030b-extending-the-fifteen.md) proves **deg(v) ≤ n − 21** if the system contains the 15-ray proof at v. It uses a 53-ray closure and cases on up to four additional active rays outside it.
+* [030c, eighteen nonorthogonal companions](active-extension/030c-eighteen-nonorthogonal.md) gives **Δ ≤ n − 19** for every KS system over ℝ or ℂ. All 57 residual cases with 17 active rays and the seven extensions of 030 admit a colouring with the chosen state zero.
 
 ## Forcing a zero
 

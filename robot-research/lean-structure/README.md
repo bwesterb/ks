@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last thirty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last thirty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -79,6 +79,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OverlapIslands/` | with eleven bases there are at least 34 islands, and on at most 29 rays exactly one base fails on more than 69.3% of the sphere, in at least 29 sectors; also numbers for 10, 12 and 13 bases ([039](../math-model/islands/039-harmonic-overlap.md)) |
 | `CentreDegrees/` | four bow-ties and three loose bases: which degrees the four shared rays can have ([026e](../math-model/flat-winners/026e-centres.md)); and that this arrangement is impossible if the finite search of [026g](../math-model/flat-winners/026g-no-four-bowties.md) is right, assuming exactly what its programs check |
 | `TenRequired/` | **at most ten bases always have a colouring**, in which every direction of space gets a value, so a Kochen-Specker system has at least eleven bases; no hypothesis, no search, any number of rays ([036](../math-model/frame-average/036-ten-bases-always-colour.md)); `Plug` completes `SharedDegree/` for 30 and 31 rays |
+| `RigidCorner/` | three bow-ties joined as tightly as possible: with three extra right angles between each two the fifteen rays are unique, with r³ + r = 1; the forms with one free angle when one of them is missing ([042b](../math-model/three-bowties/042b-rigid-corner.md), with one exceptional position added) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

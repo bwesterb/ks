@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RigidCorner.Boxes
+import RigidCorner.Cost
+import RigidCorner.Enclose
+import RigidCorner.Examples
+import RigidCorner.Exists
+import RigidCorner.Labels
+import RigidCorner.Main
+import RigidCorner.Normal
+import RigidCorner.Numbers
+import RigidCorner.Statement
+import RigidCorner.Table
 import TenRequired.Angles
 import TenRequired.Check
 import TenRequired.Contact
@@ -1582,4 +1593,22 @@ section
 #print axioms TenRequired.Examples.seventeen_fails
 #print axioms TenRequired.Examples.ck_meets
 #print axioms TenRequired.Examples.not_base_fails
+end
+
+section
+open RigidCorner
+#print axioms arrow_excludes
+#print axioms two_forms
+#print axioms three_rigid
+#print axioms three_unique
+#print axioms rigid_exists
+#print axioms forms_occur
+#print axioms cost_bound
+#print axioms endCost_centre
+#print axioms exception
+#print axioms hypotheses_met
+#print axioms occurs_BC
+#print axioms occurs_BG
+#print axioms occurs_AG
+#print axioms extra_needed
 end

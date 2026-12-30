@@ -152,6 +152,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 034b, 035 | programs run; the census of 035 repeated with own code on 700 of the candidates with 28 rays | proved: `SixStarts/` |
 | 034e, 034d (36 rays) | programs run; tables and the last inequality recomputed, the needed starts of the 36 rays recomputed | proved: `FiveStarts/` |
 | 038 | program run; areas recomputed by integration and by sampling, counts recomputed | proved: `Islands/` |
+| 039 | program run | proved: `OverlapIslands/`, with a certificate of its own; two sector counts for 12 and 13 bases one lower than in the text |
 | 040 | no program; the matrix inequality tested on random positions | proved: `Turns/`, without its last display |
 | 041 | no program; the leftover cases recounted | proved for at most 29 rays: `SharedDegree/`; 30 and 31 rays with 036 as a hypothesis |
 

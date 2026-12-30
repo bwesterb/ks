@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OverlapIslands.Area
+import OverlapIslands.Cert10
+import OverlapIslands.Cert11
+import OverlapIslands.Cert12
+import OverlapIslands.Cert13
+import OverlapIslands.Energy
+import OverlapIslands.Examples
+import OverlapIslands.Helpers
+import OverlapIslands.Legendre
+import OverlapIslands.Lens
+import OverlapIslands.Main
+import OverlapIslands.Moments
+import OverlapIslands.Poly
+import OverlapIslands.Sectors
+import OverlapIslands.Spread
+import OverlapIslands.Statement
 import Turns.Examples
 import Turns.Main
 import Turns.Matrix
@@ -1486,4 +1502,18 @@ open Turns
 #print axioms nine_equality
 #print axioms once_needed
 #print axioms not_orth_needed
+end
+
+section
+#print axioms OverlapIslands.areaEleven
+#print axioms OverlapIslands.islandsEleven
+#print axioms OverlapIslands.sectorsEleven
+#print axioms OverlapIslands.elevenKS
+#print axioms OverlapIslands.tight
+#print axioms OverlapIslands.legendre_psd
+#print axioms OverlapIslands.lens_ge
+#print axioms OverlapIslands.spread
+#print axioms OverlapIslands.blocker2
+#print axioms OverlapIslands.occupied_charge
+#print axioms OverlapIslands.otherRows
 end

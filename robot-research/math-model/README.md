@@ -87,7 +87,7 @@ For **exactly eleven geometric bases covering 29 rays**, at most **nine of the o
 * [021, matching the ends of extra pairs](transversals/021-matching-extra-ends.md) gives upper bounds on E for complete flat systems. With 29 rays the bounds are 40, 39, 38 and 36 for 11 to 14 bases respectively. For four bow-ties and three loose bases, 011 and 021 together give **32 ≤ E ≤ 38**.
 * [022, flat realizations](loose/022-flat-realizations.md) classifies the geometry of the required triples alone through 13 shared rays. Four forbidden subgraphs suffice. All but one of the 479 patterns with 12 or 13 bases on 29 rays admit placements with no additional orthogonal pairs. A KS exclusion in these cases must also use the extra orthogonalities or their consequences.
 
-The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three loose bases **is impossible**, counting all bases. The exclusion is computer-assisted.
+The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three loose bases **is impossible**, counting all bases. There are now two proofs. The original 026 series uses a graph search. [043c](winner-promotion/043c-four-bowties-colour.md) gives a direct averaging proof with numerical angle bounds.
 
 * [026, weighted comparisons](flat-winners/026-weighted-conflicts.md) raises the minimum to 33.
 * [026b, endpoint counts](flat-winners/026b-no-38.md) excludes 38.
@@ -110,6 +110,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [043b, four bow-ties need 37](winner-promotion/043b-four-bowties-need-37.md) proves **E ≥ 37** on line 7 by averaging. Together with 031f this replaces all searches at E ≤ 36 on this pattern.
 * [031g, at most 35 on line 6](flat-continuation/031g-line-six-at-most-35.md) excludes E = 36 by adding the angular degree budget to 031c. Together with 040c this leaves just 35.
 * [042c, marking private comparisons](three-bowties/042c-marked-comparisons.md) proves **E ≥ 37, 36, 35** on lines 7, 6, 5 respectively. Alongside 031g this **excludes line 6**. For three centres on 30 rays the bounds are **36** with disjoint bow-ties and **35** with one adjacent pair of centres.
+* [043c, four bow-ties always colour](winner-promotion/043c-four-bowties-colour.md) excludes line 7 without enumerating graphs or degree profiles. A single angular estimate with promoted centres and a count of the high-degree endpoints give incompatible requirements on E and the number of extra centre pairs.
 
 ## Search at 29 and 30 rays
 

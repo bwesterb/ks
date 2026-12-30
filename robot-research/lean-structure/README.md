@@ -41,6 +41,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `CapRule/` | the cap rule: one inequality for every ray; two exact numbers; the 31 candidates on 25 rays have no rays in space |
 | `Mates/` | two neighbours at a right angle make the polygon larger; 3T + E ≥ n + 33, so at least 29 extra right angles for three loose bases and four bow-ties |
 | `Interval/` | squared cosines: the sum over a base, four in a row, at most 1/9 and 1/5 after two and three forced moves; a checker for three halves, and with it 217 graphs with 11 bases on 29 rays that are not embeddable; a second proof of rule 1' (five untouched bases) |
+| `Linear/` | rings of five: a linear rule for squared cosines, a checker for sums of linear rules, and with it all 494 graphs of round 38 are not embeddable |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

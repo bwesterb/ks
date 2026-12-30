@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>A ring of five right angles</title>
+<rect width="900" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">In a ring of five right angles, the five other numbers add up to at most 2</text>
+<path d="M190.0 90.0L263.5 316.1" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M308.9 176.4L116.5 316.1" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M263.5 316.1L71.1 176.4" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M116.5 316.1L190.0 90.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M71.1 176.4L308.9 176.4" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M190.0 90.0L308.9 176.4" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M308.9 176.4L263.5 316.1" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M263.5 316.1L116.5 316.1" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116.5 316.1L71.1 176.4" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71.1 176.4L190.0 90.0" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190.0" cy="90.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="190.0" y="70.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">0</text>
+<circle cx="308.9" cy="176.4" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="332.7" y="173.6" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<circle cx="263.5" cy="316.1" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="278.2" y="341.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">2</text>
+<circle cx="116.5" cy="316.1" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="101.8" y="341.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">3</text>
+<circle cx="71.1" cy="176.4" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="47.3" y="173.6" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">4</text>
+<path d="M380.0 81.0L395.0 81.0" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402.0" y="85.0" font-size="12.5" fill="#666666" text-anchor="start">right angle: the squared cosine c is 0</text>
+<path d="M380.0 103.0L395.0 103.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="402.0" y="107.0" font-size="12.5" fill="#666666" text-anchor="start">the five other pairs</text>
+<text x="380.0" y="160.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">c02 + c13 + c24 + c30 + c41  =  2 - c30 (1 - c24 - c41)</text>
+<text x="380.0" y="195.0" font-size="13.5" fill="#191919" text-anchor="start">c24 and c41 belong to ray 4 and the right angle 1, 2,</text>
+<text x="380.0" y="215.0" font-size="13.5" fill="#191919" text-anchor="start">so together they are at most 1.  The sum is at most 2.</text>
+<text x="380.0" y="262.0" font-size="13" fill="#666666" text-anchor="start">Without this rule, 1/2 for each of the five would be allowed:</text>
+<text x="380.0" y="282.0" font-size="13" fill="#666666" text-anchor="start">2.5 in total.  In space the sum lies between 1.91 and 2.</text>
+<text x="380.0" y="302.0" font-size="13" fill="#666666" text-anchor="start">Three colours (c = 1 for equal colours) always give exactly 2.</text>
+</svg>

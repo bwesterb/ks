@@ -110,6 +110,7 @@ Embeddability
 | Three squares round a base: rays perpendicular to a, to b and to c have squared cosines that add up to at most 1 | **works**: with the sums over bases it excludes all 1622 candidates of orders 25 to 27, exact certificates; no known system | [R28][r28], [embeddability.md](writeup/embeddability.md) |
 | An interval for every angle, with the exact equation for four in a row | **works** on all 494 graphs tried, with 10 to 18 bases, and on no real system; floating point; whether it excludes every graph up to 30 rays is open | [R38][r38] |
 | One case distinction, near or far, without bounds from colourings | **works** on all 232 graphs with 11 bases and 236 of 262 others, no real system; why is open | [R38][r38] |
+| Rings of five: a linear rule for squared cosines | **works** on all 494 graphs of round 38 and all 155,613 candidates on 25 to 28 rays, with whole-number certificates, and on no real system; rule and checker in Lean; cannot exclude a graph with a three-colouring; for all graphs open | [R39][r39] |
 
 Restricted theorems
 -------------------
@@ -241,6 +242,7 @@ The notebook
 | [R36][r36] | 30 | the cap rule: one inequality for every ray |
 | [R37][r37] | 30 | squeezing 11 bases: a formula, 31 extra right angles, the search |
 | [R38][r38] | 30 | all angles at once: the interval test, three halves, false statements, ten bases on 25 rays |
+| [R39][r39] | 30 | rings of five: three linear rules exclude every graph tried; they see three colours |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -284,3 +286,4 @@ which draw the two figures on this page.
 [r36]: notebook/36-the-cap-rule.md
 [r37]: notebook/37-squeezing.md
 [r38]: notebook/38-all-angles-at-once.md
+[r39]: notebook/39-rings-of-five.md

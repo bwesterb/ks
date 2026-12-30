@@ -48,6 +48,19 @@ import Interval.Untouched
 import Interval.Forced
 import Interval.Examples
 import Interval.Crit
+import Linear.Built0
+import Linear.CapPasses0
+import Linear.CapPasses1
+import Linear.CapPasses2
+import Linear.CapPasses3
+import Linear.Controls
+import Linear.Eleven0
+import Linear.Eleven1
+import Linear.Eleven2
+import Linear.Eleven3
+import Linear.Eleven4
+import Linear.Least0
+import Linear.Order280
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -463,3 +476,10 @@ end
 #print axioms Interval.ck_passes
 #print axioms Interval.Crit.no0
 #print axioms Interval.Crit.no216
+
+#print axioms Linear.ring5
+#print axioms Linear.linearSound
+#print axioms Linear.linearSoundEmb
+#print axioms Linear.ck_passes
+#print axioms Linear.Eleven0.no0
+#print axioms Linear.Least0.no0

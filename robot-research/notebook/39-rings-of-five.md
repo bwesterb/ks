@@ -1,0 +1,99 @@
+Thirty-ninth round (30 December): rings of five
+===============================================
+
+[index](../IDEAS.md) | [previous](38-all-angles-at-once.md)
+
+Lab notes as written at the time; paths are relative to `robot-research/`.
+
+Round 38 ended with a test that excludes every graph we tried, but needs angle bounds from colourings, products and floating point.  Here is one that needs none of these: linear equations and whole numbers.
+It is not a proof for all graphs, and the bound stays 29.  Raw work: `~/ks-results/agents/{interval/FIELDS,ring5}`.
+
+| question | answer |
+|----------|--------|
+| is there a simpler test than the intervals? | **yes**: base sums, right angles, and one linear rule for every ring of five |
+| what does it exclude? | all 494 graphs of round 38 and all 155,613 candidates on 25 to 28 rays, each with a certificate in whole numbers; none of 50 real systems |
+| is it proved? | the rule and the checker in Lean, with all 494 graphs of round 38 |
+| what does it see? | not colourings with 0 and 1, but colourings with **three colours** |
+| does it exclude every graph with few bases? | open |
+
+1. One rule for a ring of five
+------------------------------
+
+Write c(v,w) for the squared cosine of the angle between two rays.  Two linear rules are old: with a base the three values of a ray add up to 1, with a right angle the two values add up to at most 1.
+The third is about five rays, each at a right angle to the next, the last to the first.
+
+![A ring of five right angles; the five other pairs have squared cosines that add up to at most 2](../writeup/img/ring-sum.svg)
+
+> **Rings of five.**  In a ring of five right angles the squared cosines of the five other pairs add up to at most 2.
+
+*Proof.*  Number the ring 0 to 4 and write c02 for the value of rays 0 and 2, and so on.  Use the equation for four in a row ([round 38](38-all-angles-at-once.md), section 1) twice:
+
+ * rays 2, 3, 4, 0 give c02 = (1 − c24)(1 − c30);
+ * rays 3, 4, 0, 1 give c13 = (1 − c30)(1 − c41).
+
+So c02 + c13 = (1 − c30)(2 − c24 − c41), and the sum of all five is 2 − c30 (1 − c24 − c41).  Rays 1 and 2 are at a right angle, so c24 + c41 ≤ 1.  ∎
+
+It is also at least (15 − 5√5)/2 = 1.9098, with equality for the regular ring; for the test that adds nothing.
+The idea came from Gauss's star with five right angles, the *pentagramma mirificum*.  We did not find this sum in the literature we opened.
+
+2. The test
+-----------
+
+A graph is excluded if no numbers c between 0 and 1 satisfy the three rules.  Then some whole-number multiples of the rules add up to a contradiction: that is the certificate.
+
+![Bars: how many graphs the two older rules exclude, and that all are excluded with rings of five](../writeup/img/five-ring-test.svg)
+
+| candidates on | graphs | excluded | certificate without a ring |
+|---|---|---|---|
+| 25 rays | 31 | **31** | 12 |
+| 26 rays | 1067 | **1067** | 351 |
+| 27 rays | 524 | **524** | 111 |
+| 28 rays | 153,991 | **153,991** | 66,939 |
+
+The ring does only the last part of the work.  The two older rules alone exclude about 99 of every 100 candidates (3796 of 3850 tried on 28 rays).  Several older additions to them also excluded everything tried on 25 to 28 rays: the bound 1/9, or
+[three squares round a base](28-three-forced-ones.md).  What is new is that all graphs of round 38 fall as well, without any bound from colourings.
+
+All 155,613 certificates were checked with a second program.  For 25 to 27 rays they are in `experiments/ring-of-five/`; those for 28 take 71 MB and can be made again.
+So the candidates of order 28 are now excluded in two ways: by signs and sines, and by adding squared cosines.
+
+**In Lean** (`Linear/` in `lean-structure/`): the rule, the checker, and a theorem for each of the 494 graphs, and that no certificate at all excludes Conway-Kochen.
+
+3. It sees three colours
+------------------------
+
+Give every ray one of three colours, different at right angles, and let c = 1 for equal colours and 0 for others.
+
+ * A base has all three colours, so one of its rays has the colour of v: the sum is 1.
+ * Two rays at a right angle do not both have the colour of v: at most 1.
+ * A ring of five uses its colours two, two and one times: exactly two equal pairs.
+
+> **A graph with a colouring in three colours satisfies all three rules**, and also every other rule of round 38.  So none of these tests can exclude it.
+
+Each colour alone is then a colouring with one 1 per base, so uncolourable graphs have no three-colouring.  But the converse fails, and there the test still works.
+
+![A graph with 12 rays and 6 bases](../writeup/img/twelve-rays.svg)
+
+This is the smallest graph the test excludes, among graphs without a ring of four; it is the only one with 12 rays (by an agent, exhaustive search).  It has a colouring with 0 and 1 but none with three colours.
+
+Measured by an agent:
+
+ * In 735 graphs made from an uncolourable one with 11 bases by taking away one right angle, all have a colouring with 0 and 1, and all are still excluded.
+ * Taking away right angles one by one, the test first passes exactly when a three-colouring appears in 13 of 16 runs.
+ * "Real implies three colours" is false: there are real sets with 11 bases on 23 rays that have no three-colouring.  All 20 known real sets with 11 bases on 29 rays have one.
+
+So the question for a proof changes from "why does a graph without a colouring not fit" to:
+
+> Why does a graph with 11 bases and no three-colouring break one of three linear rules?
+
+The number of rays must play a part, because of the sets on 23 rays.
+
+It also explains why the test is weak on small pieces.  Most graphs in our library of small unembeddable graphs have a three-colouring: of 7177 only 81 are excluded, and of the 933 minimal ones none.
+
+4. Next
+-------
+
+ 1. A graph that satisfies the three rules, has no colouring and obeys our older rules; or a proof for 11 bases.  If all c(v,·) for one ray v are 0 or 1, they are a colouring.  When can a solution be rounded to that?
+ 2. Three loose bases and four bow-ties: one question for a solver.
+ 3. In the search?  Round 2 tried the two older rules there and found no early gain.
+
+Programs: [`experiments/ring-of-five/`](../experiments/ring-of-five/README.md); Lean: `Linear/` in [`lean-structure/`](../lean-structure/README.md).

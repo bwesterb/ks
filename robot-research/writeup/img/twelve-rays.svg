@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The smallest graph this test excludes</title>
+<rect width="860" height="440" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The smallest graph this test excludes: 12 rays, 6 bases</text>
+<path d="M165.7 373.4L82.8 318.1L121.2 226.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165.7 373.4L255.3 342.7L321.9 410.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320.3 65.0L231.0 109.1L380.8 144.2Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212.8 202.0L231.0 109.1L121.2 226.1Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427.2 297.8L420.8 397.3L321.9 410.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427.2 297.8L355.9 235.6L380.8 144.2Z" fill="#cce3fd" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320.3 65.0L255.3 342.7" fill="none" stroke="#00b894" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212.8 202.0L420.8 397.3" fill="none" stroke="#00b894" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82.8 318.1L355.9 235.6" fill="none" stroke="#00b894" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165.7" cy="373.4" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="320.3" cy="65.0" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="212.8" cy="202.0" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="427.2" cy="297.8" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="82.8" cy="318.1" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="255.3" cy="342.7" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="231.0" cy="109.1" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="420.8" cy="397.3" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="355.9" cy="235.6" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="121.2" cy="226.1" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="321.9" cy="410.0" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<circle cx="380.8" cy="144.2" r="8" fill="#191919" stroke="#fff" stroke-width="1.5"/>
+<rect x="520.0" y="99.0" width="14.0" height="14.0" rx="3" fill="#cce3fd"/>
+<text x="542.0" y="110.0" font-size="12.5" fill="#666666" text-anchor="start">a base: three rays, all at right angles</text>
+<path d="M520.0 128.0L535.0 128.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="542.0" y="132.0" font-size="12.5" fill="#666666" text-anchor="start">a right angle outside the bases</text>
+<text x="520.0" y="190.0" font-size="13.5" fill="#191919" text-anchor="start">It has a colouring with 0 and 1, but none with</text>
+<text x="520.0" y="211.0" font-size="13.5" fill="#191919" text-anchor="start">three colours.  Its certificate: 15 base sums and</text>
+<text x="520.0" y="232.0" font-size="13.5" fill="#191919" text-anchor="start">4 rings of five, with multipliers 1 and 2.</text>
+<text x="520.0" y="280.0" font-size="13.5" fill="#666666" text-anchor="start">Without a ring of four there is none with fewer</text>
+<text x="520.0" y="301.0" font-size="13.5" fill="#666666" text-anchor="start">rays, and no other with 12.</text>
+</svg>

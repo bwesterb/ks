@@ -1,7 +1,7 @@
 Thirty-eighth round (30 December): all angles at once
 =====================================================
 
-[index](../IDEAS.md) | [previous](37-squeezing.md)
+[index](../IDEAS.md) | [previous](37-squeezing.md) | [next](39-rings-of-five.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
@@ -146,6 +146,7 @@ Both conditions are open.  The evidence for the second is four examples.
 8. Next
 -------
 
+ 0. (Later the same day) A much simpler test excludes the same graphs: [round 39](39-rings-of-five.md).
  1. An adversary for the interval test: a graph without a colouring that passes it, or a short list of small contradictions that every graph contains.
  2. A proof for 11 bases with three halves and four in a row.
  3. Why does one split suffice, and for which pair?  An adversary that obeys our older rules.  (The equation of section 1, the bounds 1/9 and 1/5 and the soundness of three halves are now in Lean, with certificates for 217 of the 232 graphs with 11 bases.)

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>What the ring of five adds</title>
+<rect width="900" height="350" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Rings of five exclude every graph that the two older linear rules leave</text>
+<text x="24.0" y="90.0" font-size="13.5" fill="#191919" text-anchor="start">11 bases, 29 rays</text>
+<rect x="290.0" y="70.0" width="420.0" height="30.0" rx="4" fill="#f3f3f3"/>
+<rect x="290.0" y="70.0" width="420.0" height="30.0" rx="4" fill="#fde0d1"/>
+<rect x="290.0" y="70.0" width="378.4" height="30.0" rx="4" fill="#9dc8f7"/>
+<text x="724.0" y="90.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">209, then 232 of 232</text>
+<text x="24.0" y="136.0" font-size="13.5" fill="#191919" text-anchor="start">made to survive another test</text>
+<rect x="290.0" y="116.0" width="420.0" height="30.0" rx="4" fill="#f3f3f3"/>
+<rect x="290.0" y="116.0" width="420.0" height="30.0" rx="4" fill="#fde0d1"/>
+<rect x="290.0" y="116.0" width="265.3" height="30.0" rx="4" fill="#9dc8f7"/>
+<text x="724.0" y="136.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">12, then 19 of 19</text>
+<text x="24.0" y="182.0" font-size="13.5" fill="#191919" text-anchor="start">16 to 18 bases, 26 and 27 rays</text>
+<rect x="290.0" y="162.0" width="420.0" height="30.0" rx="4" fill="#f3f3f3"/>
+<rect x="290.0" y="162.0" width="420.0" height="30.0" rx="4" fill="#fde0d1"/>
+<rect x="290.0" y="162.0" width="375.9" height="30.0" rx="4" fill="#9dc8f7"/>
+<text x="724.0" y="182.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">179, then 200 of 200</text>
+<text x="24.0" y="228.0" font-size="13.5" fill="#191919" text-anchor="start">order 28, hardest for linear rules</text>
+<rect x="290.0" y="208.0" width="420.0" height="30.0" rx="4" fill="#f3f3f3"/>
+<rect x="290.0" y="208.0" width="420.0" height="30.0" rx="4" fill="#fde0d1"/>
+<text x="724.0" y="228.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">0, then 43 of 43</text>
+<text x="24.0" y="274.0" font-size="13.5" fill="#191919" text-anchor="start">real systems (must survive)</text>
+<rect x="290.0" y="254.0" width="420.0" height="30.0" rx="4" fill="#f3f3f3"/>
+<text x="724.0" y="274.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">none of 50</text>
+<rect x="290.0" y="312.0" width="16.0" height="14.0" rx="2" fill="#9dc8f7"/>
+<text x="312.0" y="324.0" font-size="13" fill="#191919" text-anchor="start">base sums and right angles</text>
+<rect x="500.0" y="312.0" width="16.0" height="14.0" rx="2" fill="#fde0d1"/>
+<text x="522.0" y="324.0" font-size="13" fill="#191919" text-anchor="start">with rings of five</text>
+</svg>

@@ -56,6 +56,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [051d, one exceptional pair](connectivity/051d-one-exceptional-pair.md) proves that a ray-critical KS system through 31 has **one connected component of at least 18 rays after deleting any closed neighbourhood**. For a state forced to zero with at most 17 active rays, at most one nonorthogonal pair in its perpendicular plane can forbid 00.
 * [051e, integer forced zeros](connectivity/051e-integer-forced-zero.md) proves that a forced zero on 20 rays is unique up to rotation and relabelling. Its field has an irrational squared cosine. **Exactly 21 integer rays** are needed to force zero, with coordinates of magnitude at most five in the example.
 * [053, coplanar types](plane-types/053-coplanar-clauses.md) proves that a genuinely three-ray requirement to choose at least one of three coplanar rays takes **20 rays, uniquely, with field ℚ(√5)**. All seven nonzero patterns occur and every pair type is unrestricted. A four-ray requirement first occurs at 19. Through 20 each plane has at most one irredundant requirement of this form, counting all sizes.
+* [053b, five coplanar rays](plane-types/053b-five-coplanar-rays.md) proves that a five-ray requirement first occurs at **21 rays, uniquely, with field ℚ(√13)**. It determines the previously unresolved geometry of the 16-active-ray obstruction in 030. At least k+17 rays are needed for k ≥ 6.
 
 ## Forcing a zero
 

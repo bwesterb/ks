@@ -14,6 +14,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [034b, six starting rays](skeleton-general/034b-six-starting-rays.md) sharpens this to **six** by choosing when to supply a new ray and using small square-free graphs to bound what each step can complete.
 * [034c, nonflat frames](skeleton-general/034c-nonflat-frames.md) removes flatness from 033b. In the 11–13 base range some frame needs at most nine or ten other rays even if no extra pairs between interior rays are available.
 * [034d, forts and counterexamples](skeleton-general/034d-forts-and-counterexamples.md) gives real ray-critical examples needing three extra rays from every base at order 44, six at order 60, and unboundedly many in a recursive family. The two-start question at 29 and 30 remains open.
+* [034e, five starting rays](skeleton-general/034e-five-starts-through-twelve-bases.md) improves six to **five beyond every base** through 12 bases on at most 30 rays. Choosing the largest available gain limits how many edges can occur later.
 * [035, one starting ray](one-generator/035-reconstructing-from-one-ray.md) shows that a graph generated from a base and one more ray has only real placements up to a unitary transformation. Includes a 13-ray rigidity certificate inside Conway–Kochen 31 and a census. In every saved order-28 candidate, **any base and at most two other rays suffice**.
 
 ## Rays remaining after choosing a state

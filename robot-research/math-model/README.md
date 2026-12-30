@@ -104,6 +104,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [042b, a rigid corner](three-bowties/042b-rigid-corner.md) classifies a dense configuration on three bow-ties. Nine extra pairs in the indicated arrangement determine all 15 rays up to isometry and relabelling via the positive root of r³+r = 1.
 * [040b, turns and the fourth harmonic](turn-count/040b-turns-and-the-fourth-harmonic.md) proves **E ≥ 34** on line 6 and for three disjoint bow-ties on 30 rays. It also gives **E ≥ 33** on line 5 and for three centres with one adjacent pair on 30 rays. The proof averages over directions and pairs of bases, with local estimates on at most five angles.
 * [043, promoting the centres](winner-promotion/043-promoting-the-centres.md) gives **E ≥ 35 on line 7 without graph enumeration**. The weight deciding which ray wins a base differs from the weight deciding which end of a conflict to charge.
+* [040c, tangents and turns](turn-count/040c-tangent-turns.md) raises all five bounds of 040b by pricing the tangents of the angles to the nearest mates. On 29 rays **E ≥ 36, 35, 34** for lines 7, 6, 5 respectively. On 30 rays **E ≥ 35, 34** for three disjoint bow-ties and three centres with one adjacent pair respectively. Thus line 6 has only 35 and 36 left.
 
 ## Search at 29 and 30 rays
 

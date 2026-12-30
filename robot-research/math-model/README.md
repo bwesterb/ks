@@ -46,6 +46,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
 * [002, cap bound](cap-bound/002-sharp-cap-bound.md) gives the analytic optimum for two specified neighbours of different rays of a missed base.
+* [038, sharp island area](islands/038-sharp-island-area.md) solves the three-blocker problem and its equal-count generalization. Eleven bases require **at least 33 islands and at least 23 occupied sectors**. A second island in a sector adds at most 0.501 percentage points to the one-island bound.
 * [011, shared winners](twelve-bases/011-bowtie-bound.md) proves that eleven bases consisting of disjoint bow-ties and loose bases require at least 32 extra orthogonal pairs. In the case of four bow-ties and three loose bases, round 37 had 31.
 * [013, flat systems](flat/013-flat-pair-budget.md) gives a linear inequality on extra pairs and shared rays and proves the rule of 23 for certain 12-base configurations.
 * [015, winner stability](stability/015-winner-stability.md) proves that eleven uncolourable bases require 32 rays if each incidence has at most two counting neighbours.

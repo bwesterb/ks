@@ -1,6 +1,8 @@
 # Mathematical notes on small Kochen–Specker systems
 
-The setting is real dimension three, with at most one 1 per orthogonal pair and exactly one per required orthogonal triple (base). These are hand proofs, experimental results and open questions. None of the new arguments here has been formalised in Lean. No overall ray bound has changed.
+The setting is real dimension three, with at most one 1 per orthogonal pair and exactly one per required orthogonal triple (base). These are hand proofs, experimental results and open questions. See the [notebook team’s status](../for-math-model/002-second-batch.md) for independent checks and work on Lean proofs. No overall ray bound has changed.
+
+The [Lean handoff](four-bases/lean-handoff.md) lists dependencies and simpler constants for 019. Statements 001–011 are unchanged.
 
 For context see the [research map](review/004-research-map.md) and the [notebook team's checks and open questions](../for-math-model/001-checks-and-open-questions.md). The latter records independent checks of parts of 001–006.
 
@@ -13,6 +15,7 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 * [006, one untouched base](forcing/006-one-untouched.md) proves that forcing v to 0 in this case requires at least ten bases.
 * [007, independent touched pairs](forcing-extension/007-independent-pairs.md) gives restrictions for several untouched bases and an angular criterion for interacting pairs.
 * [009, half-turns and projection chains](odd-projections/009-turn-budget.md) strengthens the bound in 003 using the number of untouched bases and the longest chain of forced choices.
+* [012, blocked directions](nine-bases/012-blocked-span.md) gives a necessary spanning condition for partial selections, conditional on the computational 20-ray bound.
 
 The general conjecture remains open. Ten bases suffice by [round 38](../notebook/38-all-angles-at-once.md). If ten are necessary then in an eleven-base KS system every ray belongs to at most one base, requiring at least 33 rays.
 
@@ -21,6 +24,11 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
 * [002, cap bound](cap-bound/002-sharp-cap-bound.md) gives the analytic optimum for two specified neighbours of different rays of a missed base.
 * [011, shared winners](twelve-bases/011-bowtie-bound.md) proves that eleven bases consisting of disjoint bow-ties and loose bases require at least 32 extra orthogonal pairs. In the case of four bow-ties and three loose bases, round 37 had 31.
+* [013, flat systems](flat/013-flat-pair-budget.md) gives a linear inequality on extra pairs and shared rays and proves the rule of 23 for certain 12-base configurations.
+* [015, winner stability](stability/015-winner-stability.md) proves that eleven uncolourable bases require 32 rays if each incidence has at most two counting neighbours.
+* [017, suppression in a bow-tie](flat-eleven/017-bowtie-wings.md) raises the required number of extra pairs to 33 for three specific degree profiles.
+* [019, fourfold rays](four-bases/019-no-four.md) excludes a ray in at least four bases when eleven required bases cover at least 29 rays.
+* [020, two disjoint threefold stars](threefold/020-two-stars.md) gives three possible edge-count profiles and a minimum of 36 extra pairs for that eleven-base structure on 29 rays.
 
 ## Squared cosines
 
@@ -28,5 +36,8 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 * [008, graph certificates](whole-graphs/008-whole-graph-cuts.md) shows a strict gain on three colourable graphs obtained by deleting edges from saved candidates.
 * [010, overlapping pentagons](overlap/010-overlap-cut.md) gives a linear inequality linking two pentagons with a shared diagonal. A rational example passes all individual hull tests and violates the joint bound.
 * [010b, stronger overlap bound](overlap/010b-strong-overlap.md) sharpens that inequality and reduces linear optimisation for rings with a common diagonal to a shared scalar parameter.
+* [014, pentagon trees](pentagon-networks/014-three-pentagons.md) gives a joint convex hull criterion and a three-ring cut that all pairwise linear tests on diagonals can miss.
+* [016, Yu–Oh](yu-oh/016-virtual-cliques.md) recognises the 13 rays through four pairwise gadget conflicts in a realised graph.
+* [018, geodetic angles](outside-literature/018-geodetic-splitting.md) adapts a square-class splitting theorem to rule out particular rows of squared cosines.
 
 Each folder links or contains its own Python checks. Use Python 3 with assertions enabled. [enclosures.py](enclosures.py) is the shared directed fixed-point arithmetic for numerical constants. The scripts check the examples and numerical steps described in each note, not the general hand proofs.

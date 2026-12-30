@@ -63,6 +63,39 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TangentTurns.Bridge
+import TangentTurns.Checker
+import TangentTurns.Costs
+import TangentTurns.Count
+import TangentTurns.Examples
+import TangentTurns.Giant
+import TangentTurns.Local
+import TangentTurns.Main
+import TangentTurns.Matrix
+import TangentTurns.Poly
+import TangentTurns.Prog
+import TangentTurns.Run1
+import TangentTurns.Run10
+import TangentTurns.Run11
+import TangentTurns.Run12
+import TangentTurns.Run2
+import TangentTurns.Run3
+import TangentTurns.Run4
+import TangentTurns.Run5
+import TangentTurns.Run6
+import TangentTurns.Run7
+import TangentTurns.Run8
+import TangentTurns.Run9
+import TangentTurns.Runs
+import TangentTurns.Sound
+import TangentTurns.Statement
+import TangentTurns.Table
+import TangentTurns.TanTab
+import TangentTurns.TanTables
+import TangentTurns.Tangent
+import TangentTurns.Tasks
+import TangentTurns.Total
+import TangentTurns.Turn
 import OneCut.Examples
 import OneCut.Graph
 import OneCut.Main
@@ -2465,4 +2498,21 @@ section
 #print axioms OneCut.Examples.not_oneZeroNeeds_11
 #print axioms OneCut.Examples.not_zeroZeroNeeds_32
 #print axioms OneCut.Examples.noSquare_needed
+end
+
+section
+open TangentTurns
+#print axioms matrixBound
+#print axioms matrixBound_sharp
+#print axioms inequality_two_t
+#print axioms localEstimates
+#print axioms total_raw
+#print axioms total_count
+#print axioms extraPairs
+#print axioms matrix_at_one
+#print axioms matrix_needs_orth
+#print axioms penalty_tan
+#print axioms product_inequality
+#print axioms checker_refuses
+#print axioms half_refused
 end

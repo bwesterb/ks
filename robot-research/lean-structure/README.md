@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-six folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-seven folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -101,6 +101,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `EighteenActive/` | under the hypotheses `Enumeration`, `OnlyOne16` and a list of 57 graphs with 17 rays: a system has at least 18 rays not at a right angle to any given direction (nor on it), so every ray of a system on n rays has at most n − 19 right angles ([030c](../math-model/active-extension/030c-eighteen-nonorthogonal.md), [034c](../math-model/skeleton-general/034c-nonflat-frames.md)).  The last step needs tables of 34 MB that [a script](EighteenActive/tables/README.md) makes; then `lake build WithTables` |
 | `ForcedOne/` | a graph in which some ray is always 1 has **at least 23 rays**, if the enumerations with 15, 16 and 17 rays are right; 21 with only the first, 22 with the first two ([037b](../math-model/prescribed/037b-forced-one.md)) |
 | `OneCut/` | in a system where no ray can be left out: through 41 rays it stays connected when a ray is deleted, and through **31 rays** also when one more right angle is deleted, if a forced 0 needs 20 rays and a forced 1 needs 23.  For a smallest system the first part needs no hypothesis ([051](../math-model/connectivity/051-cuts-and-types.md)) |
+| `TangentTurns/` | 11 bases, no ray in three of them, and no shared ray with two shared mates: at least **36, 35 or 34** extra right angles on 29 rays if 0, 1 or 2 bases contain two shared rays, and 35 or 34 on 30 rays if 0 or 1 do.  No hypothesis left ([040c](../math-model/turn-count/040c-tangent-turns.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

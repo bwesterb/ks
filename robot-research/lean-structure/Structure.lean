@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoZeros.Examples
+import TwoZeros.Lower
+import TwoZeros.Main
+import TwoZeros.Statement
+import TwoZeros.TwentyRays
+import TwoZeros.Unique
 import LocalAngles.Attach
 import LocalAngles.Cycle
 import LocalAngles.Edge
@@ -2602,4 +2608,33 @@ open LocalAngles
 #print axioms Examples.eight_conjugate
 #print axioms Examples.critical_not_local
 #print axioms Examples.ck_generates
+end
+
+section
+#print axioms TwoZeros.colouring_iff
+#print axioms TwoZeros.colouring_count
+#print axioms TwoZeros.twenty_rays
+#print axioms TwoZeros.twenty_forbids
+#print axioms TwoZeros.twenty_type
+#print axioms TwoZeros.twenty_cos
+#print axioms TwoZeros.twenty_pairs
+#print axioms TwoZeros.twenty_bases
+#print axioms TwoZeros.twenty_needed
+#print axioms TwoZeros.with_perpendicular
+#print axioms TwoZeros.not_zeroZeroNeeds_21
+#print axioms TwoZeros.known_of_fifteen
+#print axioms TwoZeros.IsTwenty.zero_zero
+#print axioms TwoZeros.three_clash
+#print axioms TwoZeros.noTwoThirds17_of
+#print axioms TwoZeros.zeroZeroNeeds_of_check
+#print axioms TwoZeros.zeroZeroNeeds_twenty
+#print axioms TwoZeros.exactly_twenty
+#print axioms TwoZeros.both_zero
+#print axioms TwoZeros.sublist
+#print axioms TwoZeros.forced_twenty_unique
+#print axioms TwoZeros.Examples.pair_needed
+#print axioms TwoZeros.Examples.extra_contact
+#print axioms TwoZeros.Examples.known_isTwenty
+#print axioms TwoZeros.Examples.known_forced
+#print axioms TwoZeros.Examples.not_zeroNeeds_21
 end

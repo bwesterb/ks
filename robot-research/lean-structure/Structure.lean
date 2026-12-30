@@ -63,6 +63,25 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import HighMultiplicity.Branch
+import HighMultiplicity.Candidates
+import HighMultiplicity.Check
+import HighMultiplicity.Circle
+import HighMultiplicity.Examples
+import HighMultiplicity.Forks
+import HighMultiplicity.Joint
+import HighMultiplicity.Last
+import HighMultiplicity.Main
+import HighMultiplicity.Mates
+import HighMultiplicity.Numbers
+import HighMultiplicity.Paid
+import HighMultiplicity.Paths
+import HighMultiplicity.Raw
+import HighMultiplicity.Rows
+import HighMultiplicity.Sat
+import HighMultiplicity.Statement
+import HighMultiplicity.Table
+import HighMultiplicity.Transfer
 import TwoZeros.Examples
 import TwoZeros.Lower
 import TwoZeros.Main
@@ -2637,4 +2656,24 @@ section
 #print axioms TwoZeros.Examples.known_isTwenty
 #print axioms TwoZeros.Examples.known_forced
 #print axioms TwoZeros.Examples.not_zeroNeeds_21
+end
+
+section
+#print axioms HighMultiplicity.raw_inequality
+#print axioms HighMultiplicity.paid_inequality
+#print axioms HighMultiplicity.sharper_inequality
+#print axioms HighMultiplicity.mates_theorem
+#print axioms HighMultiplicity.path_theorem
+#print axioms HighMultiplicity.six_bases
+#print axioms HighMultiplicity.universal_bound
+#print axioms HighMultiplicity.high_table
+#print axioms HighMultiplicity.high_table_critical
+#print axioms HighMultiplicity.more_rows
+#print axioms HighMultiplicity.Examples.critical_met
+#print axioms HighMultiplicity.Examples.uncolourable_needed
+#print axioms HighMultiplicity.branching_charge
+#print axioms HighMultiplicity.joint_raw_inequality
+#print axioms HighMultiplicity.joint_paid_inequality
+#print axioms HighMultiplicity.joint_sharper_inequality
+#print axioms HighMultiplicity.Examples.uncolourable_needed_two
 end

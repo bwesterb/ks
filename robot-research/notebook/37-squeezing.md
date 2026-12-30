@@ -96,11 +96,12 @@ take-over theorem with the table, for any graph.  Solved cases of the run of ord
 | bases | cases | time compared with the run |
 |---|---|---|
 | 11 | 14 | 2% (± 0.8%) |
-| 12 | 6 | 89% (8 longer cases were still running) |
-| 13, hard cases | 5 | 91%; without the test 71% |
-| 13, random structures | 50 | 20% slower than without |
+| 12 | 14 | 108% (± 18%); one stopped after 1,500 s |
+| 13, hard cases | 16 | 116% (± 9%), one stopped after 700 s; without the test 81% (± 5%) |
+| 13, random structures, 28 rays | 50 | 20% slower than without |
+| 13, random structures, 29 rays | 40 | same as without; 14 stopped after 300 s |
 
-The cases rerun without the test also take only about three quarters of the recorded time, so 12 and 13 bases gain nothing.  A first try with short cases gave 70% for 12 bases; that did not hold for
+So 12 bases gain nothing we can see and 13 bases lose: the test belongs in the search for 11 bases only.  A first try with short cases gave 70% for 12 bases; that did not hold for
 long ones.  The bow-tie bounds add nothing visible.
 
 Of the 18 slowest structures with 11 bases six now finish within a minute, one of them in 0.2 seconds instead of 1.5 hours.

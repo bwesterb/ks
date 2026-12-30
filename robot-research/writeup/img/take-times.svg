@@ -39,11 +39,30 @@
 <circle cx="434.7" cy="138.1" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
 <circle cx="444.6" cy="130.4" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
 <circle cx="396.3" cy="102.2" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="488.1" cy="82.0" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="375.6" cy="168.5" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="448.9" cy="80.2" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="374.4" cy="132.3" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="498.7" cy="101.4" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="325.6" cy="139.5" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="293.4" cy="147.7" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
+<circle cx="338.2" cy="135.3" r="6" fill="#f47230" stroke="#fff" stroke-width="1.2"/>
 <circle cx="156.3" cy="198.6" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
 <circle cx="374.8" cy="132.5" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
 <circle cx="454.6" cy="105.7" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
 <circle cx="451.6" cy="108.0" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
 <circle cx="211.9" cy="169.4" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="409.6" cy="109.4" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="267.7" cy="154.4" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="388.1" cy="102.3" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="231.0" cy="176.6" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="409.6" cy="117.3" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="256.8" cy="154.0" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="177.4" cy="178.4" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="453.5" cy="113.0" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="242.1" cy="152.1" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="179.8" cy="180.5" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
+<circle cx="244.7" cy="152.9" r="6" fill="#00b894" stroke="#fff" stroke-width="1.2"/>
 <text x="360.0" y="414.0" font-size="13" fill="#666666" text-anchor="middle">time in the run of order 28</text>
 <text x="30.0" y="215.0" font-size="13" fill="#666666" text-anchor="middle" transform="rotate(-90 30.0 215.0)">time with the test</text>
 <circle cx="662.0" cy="96.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>

@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharedOnce.Cand
+import SharedOnce.Colour
+import SharedOnce.Core
+import SharedOnce.Count
+import SharedOnce.Examples
+import SharedOnce.Main
+import SharedOnce.Mean
+import SharedOnce.Paths
+import SharedOnce.Statement
+import SharedOnce.Ten
+import SharedOnce.Types
+import SharedOnce.Win
 import PromotedCentres.Angular
 import PromotedCentres.AngularOne
 import PromotedCentres.Arch
@@ -2069,4 +2081,25 @@ section
 #print axioms PromotedCentres.Examples.rule_needs_uncolourable
 #print axioms PromotedCentres.Examples.rule_needs_rivals
 #print axioms PromotedCentres.Examples.thirtyFive_not_excluded
+end
+
+section
+#print axioms SharedOnce.charge
+#print axioms SharedOnce.identity
+#print axioms SharedOnce.winner
+#print axioms SharedOnce.winner_position
+#print axioms SharedOnce.candidate
+#print axioms SharedOnce.candidateSharper
+#print axioms SharedOnce.four
+#print axioms SharedOnce.five_cycles
+#print axioms SharedOnce.fourRings
+#print axioms SharedOnce.thirtySix
+#print axioms SharedOnce.thirtyFiveGeneral
+#print axioms SharedOnce.thirtyFive
+#print axioms SharedOnce.systemsThirtyFive
+#print axioms SharedOnce.Examples.charge_met
+#print axioms SharedOnce.Examples.odd_needed
+#print axioms SharedOnce.Examples.winner_met
+#print axioms SharedOnce.Examples.thirtySix_uncolourable_needed
+#print axioms SharedOnce.Examples.thirtyFive_uncolourable_needed
 end

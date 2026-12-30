@@ -144,7 +144,7 @@ We ran the programs of all notes in this table and got the numbers in the texts.
 | 041f, 041g | safe positions tested on all graphs with 5 to 11 bases; the long case distinction **not** read completely | in progress |
 | 041h | the first counts repeated with own code for groups of 6 to 12 bases | not yet |
 | 043c | all combinations recounted: nine left over, each breaks a rule | in progress |
-| 045c | both thresholds recomputed | in progress |
+| 045c | both thresholds recomputed | proved: `SharedOnce/` |
 | 046, 046b | constants and the table of cases recomputed | 046 in progress |
 | 046c | the last shapes on 29 rays enumerated with own code: the same four | not yet |
 | 047, 047b | known systems, see section 2 | 047 in progress |

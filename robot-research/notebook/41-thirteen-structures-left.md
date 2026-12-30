@@ -167,6 +167,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 044 | programs run; 23,200 random orders on 232 uncolourable graphs, no exception | proved: `TwoWinners/`, without its last section |
 | 045 | program run; both rules tested at 20,000 directions on the systems with 31 and 33 rays | proved: `TwoAverages/` |
 | 045b | program run; worst rings searched numerically: 1.11% of the sphere and 17.6° at most | proved: `OddCycles/`, with a slightly better constant |
+| 045c | program run; both thresholds recomputed | proved: `SharedOnce/`, without the search tables of its last section |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.
 

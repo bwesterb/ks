@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last forty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last forty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -90,6 +90,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OddCycles/` | **at least 35 pairs of disjoint bases are joined by a right angle** for T bases on n rays with 3T − n at most 10, also with odd cycles: all systems with at most 13 bases on at least 29 rays; the directions that keep an odd ring of rays above 1/√3 lie within 19.48° of each other ([045b](../math-model/threshold/045b-odd-cycles.md)) |
 | `TwoExtraEnds/` | a list of bases without a colouring on at most 30 rays has **two different right angles outside the bases that end at shared rays**; so a system on at most 30 rays has two shared rays of degree at least five, or one of degree at least six ([041e](../math-model/matching/041e-two-extra-ends.md); by a shorter route, which also covers a case the text leaves out: components of five and nine bases) |
 | `PromotedCentres/` | four disjoint bow-ties and three loose bases on 29 rays without a colouring have **at least 35 right angles in no base**, by averages and without a list of graphs ([043](../math-model/winner-promotion/043-promoting-the-centres.md)) |
+| `SharedOnce/` | flat lists without a colouring: **at least 35 joined pairs of bases** with 3T − n at most 13 on at most 31 rays, so for flat systems with at most 14 bases on 29 to 31 rays; at least 36 if no ring has an odd number of bases, on at most 30 rays ([045c](../math-model/threshold/045c-counting-shared-rays-once.md), sections 1 to 5) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

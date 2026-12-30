@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SinksCandidates.Angle
+import SinksCandidates.Data
+import SinksCandidates.Examples
+import SinksCandidates.General
+import SinksCandidates.Main
+import SinksCandidates.Mirror
+import SinksCandidates.Moore
+import SinksCandidates.Odd
+import SinksCandidates.Save
+import SinksCandidates.Sink
+import SinksCandidates.Statement
+import SinksCandidates.Sums
+import SinksCandidates.Table
 import OneGenerator.Colouring
 import OneGenerator.Examples
 import OneGenerator.Fields
@@ -2240,4 +2253,24 @@ section
 #print axioms OneGenerator.Examples.golden_orthogonal
 #print axioms OneGenerator.Examples.third_colourable
 #print axioms OneGenerator.Examples.two_three
+end
+
+section
+open SinksCandidates
+#print axioms main_orientation
+#print axioms main_joint
+#print axioms main_one
+#print axioms main_search
+#print axioms main_few
+#print axioms main_eight
+#print axioms main_mirror
+#print axioms main_table
+#print axioms main_critical
+#print axioms more_rows
+#print axioms Examples.orientation_met
+#print axioms Examples.arrows_needed
+#print axioms Examples.orientation_uncolourable_needed
+#print axioms Examples.one_uncolourable_needed
+#print axioms Examples.moore_sharp
+#print axioms Examples.eight_exists
 end

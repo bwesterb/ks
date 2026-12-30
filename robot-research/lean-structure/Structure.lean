@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneCut.Examples
+import OneCut.Graph
+import OneCut.Main
+import OneCut.Rotate
+import OneCut.Sides
+import OneCut.Small
+import OneCut.Statement
 import ForcedOne.Avoid
 import ForcedOne.Closers
 import ForcedOne.Closing
@@ -2434,4 +2441,28 @@ section
 #print axioms ForcedOne.oneNeeds_23_of_searches
 #print axioms ForcedOne.not_oneNeeds_32
 #print axioms ForcedOne.fivePairs_needs_noSquare
+end
+
+section
+#print axioms OneCut.choose_one_zero
+#print axioms OneCut.oneZeroNeeds_ten
+#print axioms OneCut.zeroZeroNeeds_of
+#print axioms OneCut.Sides.cut_types
+#print axioms OneCut.Sides.base_types
+#print axioms OneCut.Sides.apart_types
+#print axioms OneCut.connected_41
+#print axioms OneCut.connected_31
+#print axioms OneCut.cycle_31
+#print axioms OneCut.no_base_bridge_38
+#print axioms OneCut.bridge_32
+#print axioms OneCut.from_three_searches
+#print axioms OneCut.from_two_searches
+#print axioms OneCut.from_one_search
+#print axioms OneCut.collapse
+#print axioms OneCut.smallest_connected
+#print axioms OneCut.Examples.exists_critical
+#print axioms OneCut.Examples.critical_needed
+#print axioms OneCut.Examples.not_oneZeroNeeds_11
+#print axioms OneCut.Examples.not_zeroZeroNeeds_32
+#print axioms OneCut.Examples.noSquare_needed
 end

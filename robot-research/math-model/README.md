@@ -21,6 +21,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 ## Choosing one ray for a group of bases
 
 * [041, matching shared rays](matching/041-shared-rays.md) proves that **on at most 31 rays an uncolourable list must have a shared ray of degree at least five**. If all shared rays have degree four, a matching reduces each of certain odd components to a single choice. This works with arbitrary degrees on private rays.
+* [041b, one exceptional ray](matching/041b-one-exceptional-ray.md) proves that a flat family on at most 30 rays with a bipartite graph of bases needs **two shared rays of degree at least five**. A matching for each of the two values at an exceptional ray, together with a difference of frame sums, gives a stronger result for inclusion-minimal lists.
 
 ## Rays remaining after choosing a state
 

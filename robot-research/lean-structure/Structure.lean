@@ -63,6 +63,130 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveUntouched.Board
+import FiveUntouched.Box
+import FiveUntouched.BoxB
+import FiveUntouched.Cert0
+import FiveUntouched.Cert0H
+import FiveUntouched.Cert0H_0
+import FiveUntouched.Cert0_0
+import FiveUntouched.Cert0_1
+import FiveUntouched.Cert0_10
+import FiveUntouched.Cert0_11
+import FiveUntouched.Cert0_12
+import FiveUntouched.Cert0_2
+import FiveUntouched.Cert0_3
+import FiveUntouched.Cert0_4
+import FiveUntouched.Cert0_5
+import FiveUntouched.Cert0_6
+import FiveUntouched.Cert0_7
+import FiveUntouched.Cert0_8
+import FiveUntouched.Cert0_9
+import FiveUntouched.Cert1
+import FiveUntouched.Cert1H
+import FiveUntouched.Cert1H_0
+import FiveUntouched.Cert1_0
+import FiveUntouched.Cert1_1
+import FiveUntouched.Cert1_10
+import FiveUntouched.Cert1_11
+import FiveUntouched.Cert1_12
+import FiveUntouched.Cert1_2
+import FiveUntouched.Cert1_3
+import FiveUntouched.Cert1_4
+import FiveUntouched.Cert1_5
+import FiveUntouched.Cert1_6
+import FiveUntouched.Cert1_7
+import FiveUntouched.Cert1_8
+import FiveUntouched.Cert1_9
+import FiveUntouched.Cert2
+import FiveUntouched.Cert2H
+import FiveUntouched.Cert2H_0
+import FiveUntouched.Cert2_0
+import FiveUntouched.Cert2_1
+import FiveUntouched.Cert2_10
+import FiveUntouched.Cert2_11
+import FiveUntouched.Cert2_12
+import FiveUntouched.Cert2_13
+import FiveUntouched.Cert2_14
+import FiveUntouched.Cert2_15
+import FiveUntouched.Cert2_16
+import FiveUntouched.Cert2_17
+import FiveUntouched.Cert2_18
+import FiveUntouched.Cert2_19
+import FiveUntouched.Cert2_2
+import FiveUntouched.Cert2_20
+import FiveUntouched.Cert2_21
+import FiveUntouched.Cert2_22
+import FiveUntouched.Cert2_23
+import FiveUntouched.Cert2_24
+import FiveUntouched.Cert2_25
+import FiveUntouched.Cert2_3
+import FiveUntouched.Cert2_4
+import FiveUntouched.Cert2_5
+import FiveUntouched.Cert2_6
+import FiveUntouched.Cert2_7
+import FiveUntouched.Cert2_8
+import FiveUntouched.Cert2_9
+import FiveUntouched.Cert3
+import FiveUntouched.Cert3H
+import FiveUntouched.Cert3H_0
+import FiveUntouched.Cert3H_1
+import FiveUntouched.Cert3H_2
+import FiveUntouched.Cert3H_3
+import FiveUntouched.Cert3H_4
+import FiveUntouched.Cert3H_5
+import FiveUntouched.Cert3H_6
+import FiveUntouched.Cert3H_7
+import FiveUntouched.Cert3H_8
+import FiveUntouched.Cert3_0
+import FiveUntouched.Cert3_1
+import FiveUntouched.Cert3_10
+import FiveUntouched.Cert3_11
+import FiveUntouched.Cert3_2
+import FiveUntouched.Cert3_3
+import FiveUntouched.Cert3_4
+import FiveUntouched.Cert3_5
+import FiveUntouched.Cert3_6
+import FiveUntouched.Cert3_7
+import FiveUntouched.Cert3_8
+import FiveUntouched.Cert3_9
+import FiveUntouched.Cert4
+import FiveUntouched.Cert4H
+import FiveUntouched.Cert4H_0
+import FiveUntouched.Cert4_0
+import FiveUntouched.Cert4_1
+import FiveUntouched.Cert4_2
+import FiveUntouched.Cert4_3
+import FiveUntouched.Cert4_4
+import FiveUntouched.Cert4_5
+import FiveUntouched.Chain
+import FiveUntouched.Check
+import FiveUntouched.Choose
+import FiveUntouched.Complete
+import FiveUntouched.Core
+import FiveUntouched.Count
+import FiveUntouched.Examples
+import FiveUntouched.Extra
+import FiveUntouched.Flat
+import FiveUntouched.Info
+import FiveUntouched.LeafB
+import FiveUntouched.Main
+import FiveUntouched.Metric
+import FiveUntouched.Numbers
+import FiveUntouched.Orbit
+import FiveUntouched.ProofA
+import FiveUntouched.ProofB
+import FiveUntouched.Reduce
+import FiveUntouched.Reduce1
+import FiveUntouched.Statement
+import FiveUntouched.Sweep
+import FiveUntouched.TwoShared
+import FiveUntouched.Values
+import FiveUntouched.Words0
+import FiveUntouched.Words1
+import FiveUntouched.Words2
+import FiveUntouched.Words3
+import FiveUntouched.Words4
 import RigidCorner.Boxes
 import RigidCorner.Cost
 import RigidCorner.Enclose
@@ -1611,4 +1735,13 @@ open RigidCorner
 #print axioms occurs_BG
 #print axioms occurs_AG
 #print axioms extra_needed
+end
+
+section
+#print axioms FiveUntouched.single_orbit
+#print axioms FiveUntouched.two_shared
+#print axioms FiveUntouched.fiveUntouched_three
+#print axioms FiveUntouched.fiveUntouched30
+#print axioms FiveUntouched.Examples.not_31
+#print axioms FiveUntouched.Examples.ck_sharp
 end

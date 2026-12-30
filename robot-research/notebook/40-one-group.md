@@ -7,7 +7,7 @@ Lab notes as written at the time; paths are relative to `robot-research/`.
 
 The question was whether one object could hold all information at once: every placement in space and every colouring.  There is one.  A *placement* gives every ray of the graph a line in space, so that all right angles of the graph are right angles.
 To each graph belongs a group, and placements and colourings are the ways to send that group somewhere.
-This page explains it with proofs.  It is a new way to look for us, not a new result: an agent found nothing it proves about systems that we could not prove before (section 7).
+This page explains it with proofs.  It is a new way to look for us, not a new result: an agent found nothing it proves about systems that we could not prove before (section 8).
 
 1. In short
 -----------
@@ -129,7 +129,57 @@ That is a rule we had, in another form, in [embeddability](../writeup/embeddabil
 So for every prime p the rule "+1 if p divides |v|² an even number of times, −1 if odd" is a map from the group to ±1.  It is a colouring if no base is even three times.
 In mathematics this is the *spinor norm*.  Our colouring by odd and even coordinates ([arithmetic](../writeup/arithmetic.md)) may be a relative of it; we have not worked that out.
 
-7. What it proves
+7. The group of a system
+------------------------
+
+Here G is the group of a Kochen-Specker system and H its image: the rotations of space that the half turns of the real rays generate.
+
+> **Theorem 4.**  H is dense: every rotation of space is as close as one likes to an element of H.
+
+*Proof.*  Take all limits of elements of H; this is a closed group of rotations.  Such a group is finite, or it keeps one axis fixed, or it is the whole rotation group.
+In the first two cases the axes of its half turns have a colouring, and then so has the graph:
+
+ * *One fixed axis z.*  The half turns are about z and about horizontal axes.  Three horizontal axes are never a base, so every base contains z.  Colour z with 1 and the rest with 0.
+ * *Finite.*  The group is cyclic, dihedral, or the rotations of a tetrahedron, a cube or an icosahedron.  The first two keep an axis fixed.  A tetrahedron has 3 half turns, one base.  A cube has 9 and an icosahedron 15; both sets have a colouring with three colours (checked).  ∎
+
+So a system never fits inside a small symmetry group.  What follows:
+
+| property | the image H | the abstract group G |
+|---|---|---|
+| size | infinite; contains two elements without any relation (a theorem of Tits) | the same |
+| centre | trivial: what commutes with H commutes with all rotations | inside the kernel of the map to H; not known to be trivial |
+| normal subgroups | none that is finite, commutative or solvable, except the trivial one | the kernel is one |
+| largest commutative quotient | a product of groups of two elements | exactly d of them, d ≥ n − T |
+| commutator subgroup | dense too | index 2^d |
+| irreducible characters | one in every odd dimension 1, 3, 5, …, from the rotation group | at least these; those of dimension 1 are the 2^d sign choices |
+
+The normal subgroups of H: the limits of one form a closed normal subgroup of all rotations, and only two exist, the trivial one and everything.
+
+**Minimal systems.**
+
+ * *A right angle outside the bases that is needed:* some sign choice is bad there and nowhere else.  It is the colouring without that right angle, with both rays 1.
+ * *A base that is needed:* not so.  The colouring without the base may have three 0s there.  The signs then multiply to −1, and it is no map of G, only of the group without the rule of that base.
+
+| | Conway-Kochen | Peres |
+|---|---|---|
+| sign choices with exactly one bad base | 88 | 448 |
+| right angles outside bases that are the only bad place for some choice | 20 of 20 | 24 of 24 |
+| bases of which that is true | 4 of 17 | 4 of 16 |
+| bases whose removal gives a colouring | 17 of 17 | 16 of 16 |
+| half turns that differ in the commutative quotient | 31 of 31 | 33 of 33 |
+| order of the next quotient (class 2) | 2^68 | 2^113 |
+| order of H modulo 7 | 336 | 336 |
+| pairs of rays whose product has infinite order | 350 of 465 | 348 of 528 |
+
+**G is larger than H.**  Take a ray v and rays a, b, c perpendicular to it.  In space h_a h_b and h_a h_c are turns about v, so they commute.  In G they need not:
+in both systems they do not commute in the class-2 quotient, at all 27 rays with three or more bases (added ones included).
+
+![Three rays perpendicular to v: their products are turns about v and commute in space, but not in the group](../writeup/img/one-axis.svg)
+
+So space has a law that the group misses: *all turns about one axis commute*.  With that law added for every ray one gets a smaller group G′, and every placement is still a map of it.
+Whether two rays are forced to coincide in G′ for some graph, which would exclude it, is being tested.
+
+8. What it proves
 -----------------
 
 An agent worked on the open questions.  The three theorems hold, but nothing follows about systems with few bases or at most 30 rays that we could not prove before.
@@ -143,7 +193,7 @@ An agent worked on the open questions.  The three theorems hold, but nothing fol
 
 For the cube (9 half turns) and the icosahedron (15) we checked the three colours ourselves.
 
-8. A looser world, and what uses three dimensions
+9. A looser world, and what uses three dimensions
 -------------------------------------------------
 
 One thing did come out.  Give every ray *two of six* colours, with no colour in common at a right angle, and let c be half the number of common colours.
@@ -164,4 +214,4 @@ The graph with 12 rays of round 39 lives in the looser world too: weights on its
 
 **Next.**  Look for more linear rules of this kind: true for every three-colouring and in space, false in the looser world.
 
-Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, and the examples of section 8.  The proofs of the three theorems are by hand; the agent went through them.
+Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, and the examples of section 9.  The numbers of section 7 come from the same program and from GAP.  The proofs of theorems 1 to 3 are by hand, and an agent went through them; nobody else has read that of theorem 4 yet.

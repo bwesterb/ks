@@ -50,4 +50,16 @@ def looser_world():
     f.lines(370, 170, ['Five other pairs, 1/2 each: 2.5 in total.', 'In space it is at most 2.'], size=15, dy=24, bold=True)
     f.lines(370, 232, ['So the ring of five is a rule about three dimensions.', 'The two older rules are not.'], size=13.5, dy=20, fill=SOFT); f.save()
 
-ALL = [one_group, half_turns, bad_bases, looser_world]
+def one_axis():
+    f = Fig('one-axis', 900, 350, 'All turns about one axis commute'); f.text(24, 34, 'A law of space that the group does not know: turns about one axis commute', 16, bold=True)
+    S = Sphere(f, 190, 200, 125, look=(1, .35, .6)); S.base(); S.circle((0, 0, 1), pi / 2, stroke=AXIS, sw=1.4); v = S.xy((0, 0, 1)); f.line((190, 200), v, BLUE, 2.5); f.dot(v, 8, BLUE); f.text(v[0], v[1] - 14, 'v', 16, BLUE, 'middle', bold=True)
+    A = [math.radians(x) for x in (-48, 2, 58)]; Q = [(math.cos(t), math.sin(t), 0) for t in A]
+    for q, t in zip(Q, 'abc'): x = S.xy(q); f.line((190, 200), x, INK, 1.6); f.dot(x, 7, INK); f.text(x[0] + (x[0] - 190) * .14, x[1] + 22, t, 16, INK, 'middle', bold=True)
+    for (i, j), rad, c in (((0, 1), .52, ORANGE), ((0, 2), .74, AQUA)):
+        P = [S.xy((rad * math.cos(t), rad * math.sin(t), 0)) for t in [A[i] + (A[j] - A[i]) * k / 30 for k in range(31)]]; f.poly(P[:-2], stroke=c, sw=2.5); f.arrow(P[-4], P[-1], c, 2.5)
+    f.lines(390, 95, ['a, b and c are perpendicular to v.'], size=14.5, bold=True)
+    f.key(390, 128, [('line', ORANGE, 'a · b: a turn about v by twice the angle between a and b'), ('line', AQUA, 'a · c: a turn about v by twice the angle between a and c')])
+    f.lines(390, 200, ['In space: first one, then the other, or the other way', 'round: the same.'], size=14, dy=20)
+    f.lines(390, 258, ['In the group of Conway-Kochen or Peres: not the same.', 'So that group is larger than what space shows.'], size=14, dy=20); f.save()
+
+ALL = [one_group, half_turns, bad_bases, looser_world, one_axis]

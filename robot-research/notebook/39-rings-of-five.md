@@ -14,7 +14,7 @@ It is not a proof for all graphs, and the bound stays 29.  Raw work: `~/ks-resul
 | what does it exclude? | all 494 graphs of round 38, 49 more that pass the interval test, and all 155,613 candidates on 25 to 28 rays, each with a certificate in whole numbers; none of 50 real systems |
 | is it proved? | the rule and the checker in Lean, with all 494 graphs of round 38 |
 | what does it see? | not colourings with 0 and 1, but colourings with **three colours** |
-| does it exclude every graph with few bases? | open |
+| does it exclude every graph with few bases? | **no**: a graph with 11 bases on 29 rays passes ([section 4](#4-a-graph-that-passes-and-the-repair)); two small additions exclude it |
 
 1. One rule for a ring of five
 ------------------------------
@@ -33,7 +33,7 @@ The third is about five rays, each at a right angle to the next, the last to the
 
 So c02 + c13 = (1 − c30)(2 − c24 − c41), and the sum of all five is 2 − c30 (1 − c24 − c41).  Rays 1 and 2 are at a right angle, so c24 + c41 ≤ 1.  ∎
 
-It is also at least (15 − 5√5)/2 = 1.9098, with equality for the regular ring; for the test that adds nothing.
+It is also at least (15 − 5√5)/2 = 1.9098, with equality for the regular ring.  We first wrote that this adds nothing to the test; that was wrong, see section 4.
 The idea came from Gauss's star with five right angles, the *pentagramma mirificum*.  We did not find this sum in the literature we opened.
 
 2. The test
@@ -90,10 +90,30 @@ So we first asked for a proof: why does a graph with 11 bases and no *three-colo
 
 It also explains why the test is weak on small pieces.  Most graphs in our library of small unembeddable graphs have a three-colouring: of 7177 only 81 are excluded, and of the 933 minimal ones none.
 
-4. Next
+4. A graph that passes, and the repair
+--------------------------------------
+
+An agent looked for a graph that breaks the test.  Random search found none and suggested that there is none.  Then it asked a solver directly for a graph *with a solution* in the values 0, ½ and 1, and had one after 86 seconds:
+
+ * 29 rays, three loose bases and four bow-ties, 30 extra right angles, no ring of four, no colouring, and by the agent's check all older rules obeyed;
+ * the three rules hold exactly.
+
+It is `counterexample.g6` in [`experiments/ring-of-five/`](../experiments/ring-of-five/README.md), with the solution; graph and solution were checked with a second program.  It is not a Kochen-Specker system, because either of these additions excludes it:
+
+| addition | why it holds in space |
+|---|---|
+| a ring of five adds up to at least 1.9098 | above; in the counterexample some ring has only 1 |
+| four in a row p, a, b, q: c(p,q) + c(p,b) + c(a,q) ≥ 1 | c(p,q) = (1 − c(p,b))(1 − c(a,q)) is at least 1 − c(p,b) − c(a,q) |
+
+The solution folds the graph: many different rays get c = 1, as if they were the same.  The folded picture has rings of four, which the three rules do not see; the second addition does.
+
+What was excluded stays excluded: the certificates and the Lean proofs above are not touched.  But "no graph we know passes" was weak evidence, until somebody searched for a solution instead of for a graph.
+The repaired test has not been broken, after a short attack only.
+
+5. Next
 -------
 
- 1. A graph that satisfies the three rules, has no colouring and obeys our older rules; or a proof for 11 bases.  If all c(v,·) for one ray v are 0 or 1, they are a colouring.  When can a solution be rounded to that?
+ 1. A graph that passes the repaired test, or a proof for 11 bases.  If all c(v,·) for one ray v are 0 or 1, they are a colouring.  When can a solution be rounded to that?
  2. Three loose bases and four bow-ties: one question for a solver.  *Tried by an agent, not decided.*  In three runs of about 20 minutes every graph the solver proposed was excluded, but the end did not come nearer; its guess is one to hundreds of CPU days.
     For two loose bases and four bow-ties (10 bases, 26 rays) it did end: every graph without a colouring and without a ring of four is excluded by the three rules alone.  That raises no bound, as at least 11 bases are needed anyway.  Its proof files were not checked by us.
  3. In the search?  Round 2 tried the two older rules there and found no early gain.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The same graph in space and folded</title>
+<rect width="900" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">One graph, two kinds of placement, and no way from one to the other</text>
+<circle cx="200.0" cy="215.0" r="125" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="200.0" y="72.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">in space: 12 different rays</text>
+<path d="M200.0 215.0L148.7 266.1" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0 215.0L314.0 238.0" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0 215.0L200.0 103.3" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236.2 193.3L280.6 152.3" fill="none" stroke="#f47230" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M104.6 166.7L83.1 234.9" fill="none" stroke="#00b894" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M236.2 322.3L163.7 330.1" fill="none" stroke="#8e5bd0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="148.7" cy="266.1" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="314.0" cy="238.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="200.0" cy="103.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="280.6" cy="152.3" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="119.4" cy="119.7" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="163.7" cy="172.1" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="163.7" cy="330.1" r="6.5" fill="#8e5bd0" stroke="#fff" stroke-width="2"/>
+<circle cx="244.3" cy="267.4" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="83.1" cy="234.9" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="236.2" cy="193.3" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="104.6" cy="166.7" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="236.2" cy="322.3" r="6.5" fill="#8e5bd0" stroke="#fff" stroke-width="2"/>
+<circle cx="560.0" cy="215.0" r="125" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="560.0" y="72.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">folded: three lines</text>
+<path d="M560.0 215.0L508.7 266.1" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="486.2" cy="266.1" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="501.2" cy="266.1" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="516.2" cy="266.1" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="531.2" cy="266.1" r="6.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<path d="M560.0 215.0L674.0 238.0" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="651.5" cy="238.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="666.5" cy="238.0" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="681.5" cy="238.0" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="696.5" cy="238.0" r="6.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M560.0 215.0L560.0 103.3" fill="none" stroke="#c2c2c2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="537.5" cy="103.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="552.5" cy="103.3" r="6.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="567.5" cy="103.3" r="6.5" fill="#8e5bd0" stroke="#fff" stroke-width="2"/>
+<circle cx="582.5" cy="103.3" r="6.5" fill="#8e5bd0" stroke="#fff" stroke-width="2"/>
+<text x="710.0" y="150.0" font-size="13.5" fill="#191919" text-anchor="start">Each coloured pair is</text>
+<text x="710.0" y="170.0" font-size="13.5" fill="#191919" text-anchor="start">35 degrees apart in space</text>
+<text x="710.0" y="190.0" font-size="13.5" fill="#191919" text-anchor="start">(seen up to sign)</text>
+<text x="710.0" y="210.0" font-size="13.5" fill="#191919" text-anchor="start">and coincides when folded.</text>
+<text x="710.0" y="255.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">Neither placement</text>
+<text x="710.0" y="275.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">can move.</text>
+</svg>

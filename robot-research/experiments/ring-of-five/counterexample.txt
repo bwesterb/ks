@@ -1,0 +1,8 @@
+COUNTEREXAMPLE to test L as written (ROW, EDGE, RING5 with sum <= 2).   Found by w/half.py (cadical), checked by w/verify_pass.py and here.
+g6: \{c?WLC@H?_@?B?AAHK?A?@C?OWA?_??d???@??GOODo?O??GI@?_?P_?GC?GG?@G?@?[
+rays 29, bases 11 (3 loose + 4 bow-ties), extra right angles 30, no ring of four, no 010-colouring, obeys all older rules, not 3-colourable.
+bases: 0,1,2 0,3,4 5,6,7 5,8,9 10,11,12 10,13,14 15,16,17 15,18,19 20,21,22 23,24,25 26,27,28
+extra right angles: 0-15 0-23 1-8 1-20 2-10 2-28 3-14 4-6 4-22 5-21 5-27 6-25 7-14 7-18 8-24 9-10 9-17 10-22 11-16 11-27 12-23 13-15 13-26 14-24 16-24 17-28 18-22 19-25 20-26 25-28
+solution: c = 1/2 for all pairs not listed; c = 0 for right angles and for these 108 pairs: 0-5 0-12 0-13 0-21 0-27 1-4 1-7 1-11 1-14 1-16 1-18 1-24 1-26 2-3 2-6 2-9 2-17 2-19 2-22 2-25 3-7 3-8 3-11 3-16 3-18 3-20 3-24 3-26 4-9 4-10 4-17 4-19 4-25 4-28 5-12 5-13 5-15 5-23 6-8 6-10 6-17 6-19 6-22 6-28 7-9 7-11 7-16 7-20 7-24 7-26 8-11 8-14 8-16 8-18 8-20 8-26 9-19 9-22 9-25 9-28 10-17 10-19 10-25 10-26 10-27 11-13 11-18 11-20 11-24 11-28 12-14 12-15 12-21 12-26 12-28 13-21 13-23 13-28 14-16 14-18 14-20 14-27 14-28 15-20 15-22 15-23 15-27 16-19 16-21 16-22 16-26 17-18 17-20 17-21 17-25 18-21 18-24 18-26 19-20 19-21 19-28 20-24 21-23 21-27 22-25 22-28 23-27 24-26
+          c = 1 for these 18 pairs: 1-3 2-4 6-9 7-8 10-28 11-14 11-26 12-13 12-27 13-27 14-26 15-21 16-18 16-20 17-19 17-22 18-20 19-22
+checked in whole numbers: ROW for all 29 x 11, EDGE for all rays and right angles, RING5 for all 55 rings of five: True

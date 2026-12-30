@@ -267,6 +267,7 @@ In a ring of five right angles the squared cosines of the five other pairs add u
 Added to the linear program of section 2, without its cuts and with nothing about colourings:
 
  * Refutes all 155,613 candidates of orders 25 to 28 and all 494 + 49 graphs of section 7.  Certificates in whole numbers: `../experiments/ring-of-five/`.
+ * Not all graphs: one with 11 bases on 29 rays and no colouring passes.  Two more linear rules exclude it: the ring adds up to at least 1.9098, and c(p,q) + c(p,b) + c(a,q) ≥ 1 for four in a row p, a, b, q.
    The rule and the checker are proved in [Lean](../lean-structure/README.md), with those 494 graphs.
  * Refutes none of 50 known systems.
  * Cannot refute a graph with a colouring in three colours, so almost no library graph.

@@ -243,4 +243,26 @@ So a formula with "1 in space, 0 for signs" exists for every such group, and set
 
 The last one is not linear, and that is why it can work.  So the global object to use is the sphere with all its points, not the group.
 
-Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, and the examples of section 9.  The numbers of section 7 come from the same program and from GAP.  The proofs of theorems 1 to 3 are by hand, and an agent went through them; nobody else has read those of theorems 4 and 5 yet.
+11. Folded and real placements
+------------------------------
+
+A three-colouring puts all rays on three lines.  Can one turn from there to a placement with all rays different?
+
+**Turning a piece.**  Take two colours and a connected piece of the rays with those colours.  Turn the piece about the third line, by any angle: all right angles stay.
+A right angle inside the piece turns as a whole, and a neighbour outside has the third colour, so it lies on the axis.  A turn by 90 degrees is a Kempe swap.  These turns are all the small motions there are, one for each piece (checked on 250 graphs, and by an agent on 13,444 colourings).
+
+**What stops it.**  Turns about different axes disturb each other.  Follow a ring in two colours while unfolding: the third coordinates of its rays draw a path with horizontal and vertical steps, and this path must enclose area zero (by an agent).
+For a ring of four the path is a rectangle, so one side is zero: two rays coincide.  That is our oldest rule.
+
+**It works one way only.**  If a graph unfolds, one has a placement.  If not, nothing follows:
+
+![Twelve rays in space, and the same graph folded onto three lines; three pairs of rays coincide when folded and are 35 degrees apart in space](../writeup/img/folded-real.svg)
+
+These are the 13 rays of Yu and Oh without (−1, 1, 1).  In space nothing can move.  The graph has two three-colourings, and folded in either way nothing can move.  In both, the same three pairs of rays coincide, while in space they are 35.26 degrees apart.  So the two kinds of placement are not connected.
+
+**For a system it does not even start.**  Leave out one right angle of a graph without a colouring: there is still no three-colouring.
+A three-colouring has three colourings with 0 and 1 in it, one for each colour, and each must go wrong somewhere.  One wrong right angle spoils at most two colours: one occurs twice, another may be missing.  So at least two right angles go wrong.
+
+This gives a small averaging rule.  Take three random perpendicular axes and give each ray the colour of the nearest one.  A right angle goes wrong with chance 0.0502 (numerical), and at least two do, so **a system has at least 40 right angles**.  Conway-Kochen has 71; our other rules are stronger.
+
+Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, the examples of section 9, and the twelve rays and the chance of section 11.  The numbers of section 7 come from the same program and from GAP.  The proofs of theorems 1 to 3 are by hand, and an agent went through them; nobody else has read those of theorems 4 and 5 yet.

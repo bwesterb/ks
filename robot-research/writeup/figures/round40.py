@@ -62,4 +62,36 @@ def one_axis():
     f.lines(390, 200, ['In space: first one, then the other, or the other way', 'round: the same.'], size=14, dy=20)
     f.lines(390, 258, ['In the group of Conway-Kochen or Peres: not the same.', 'So that group is larger than what space shows.'], size=14, dy=20); f.save()
 
-ALL = [one_group, half_turns, bad_bases, looser_world, one_axis]
+def folded_real():
+    V = [(1,0,0),(0,1,0),(0,0,1),(0,1,1),(0,1,-1),(1,0,1),(1,0,-1),(1,1,0),(1,-1,0),(1,1,1),(1,-1,1),(1,1,-1)]
+    E = [(i, j) for i in range(12) for j in range(i) if sum(a * b for a, b in zip(V[i], V[j])) == 0]; c = {0: 0, 1: 1, 2: 2}
+    def go(i):
+        if i == 12: return True
+        for k in range(3):
+            if all(c.get(a if b == i else b) != k for a, b in E if i in (a, b)):
+                c[i] = k
+                if go(i + 1): return True
+                del c[i]
+        return False
+    assert go(3)
+    pairs = ((9, 3), (10, 8), (11, 6)); H = (ORANGE, AQUA, '#8e5bd0'); hue = {v: H[k] for k, p in enumerate(pairs) for v in p}; assert all(c[a] == c[b] for a, b in pairs)
+    f = Fig('folded-real', 900, 400, 'The same graph in space and folded'); f.text(24, 34, 'One graph, two kinds of placement, and no way from one to the other', 16, bold=True)
+    for x0, real in ((200, 1), (560, 0)):
+        S = Sphere(f, x0, 215, 125, look=(1, .45, .55)); S.base(); f.text(x0, 72, 'in space: 12 different rays' if real else 'folded: three lines', 14, INK, 'middle', bold=True)
+        for k in range(3):
+            a = S.xy([float(i == k) for i in range(3)]); f.line((x0, 215), a, AXIS, 1.6)
+            if not real:
+                L = [v for v in range(12) if c[v] == k]
+                for i, v in enumerate(L): f.dot((a[0] + (i - (len(L) - 1) / 2) * 15, a[1]), 6.5, hue.get(v, INK))
+        if real:
+            Q = {}
+            for v, x in enumerate(V):
+                r = math.sqrt(sum(t * t for t in x)); u = [t / r for t in x]
+                if u[0] + .45 * u[1] + .55 * u[2] < 0: u = [-t for t in u]
+                Q[v] = S.xy(u)
+            for (a, b), h in zip(pairs, H): f.line(Q[a], Q[b], h, 1.5, dash='4 4')
+            for v in Q: f.dot(Q[v], 6.5, hue.get(v, INK))
+    f.lines(710, 150, ['Each coloured pair is', '35 degrees apart in space', '(seen up to sign)', 'and coincides when folded.'], size=13.5, dy=20)
+    f.lines(710, 255, ['Neither placement', 'can move.'], size=13.5, dy=20, bold=True); f.save()
+
+ALL = [one_group, half_turns, bad_bases, looser_world, one_axis, folded_real]

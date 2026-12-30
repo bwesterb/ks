@@ -113,4 +113,17 @@ def shared_by_bases():
         f.rect(215 + 145 * j, 284, 18, 18, C[k]); f.text(240 + 145 * j, 298, t, 13.5)
     f.save()
 
-ALL = [nine_left, twelve_interior, ring_of_six, two_close, five_and_nine, shared_by_bases]
+def tables_and_lean():
+    """How the tables of EighteenActive are made and checked."""
+    f = Fig('tables-and-lean', 900, 250, 'The tables are made by a program and checked by Lean')
+    f.text(24, 34, 'The program looks for the steps; Lean checks every one of them', 16, bold=True)
+    B = [('cases.json', ['57 graphs,', '20 KB'], PALE), ('make-tables.sh', ['searches the steps,', 'about 20 minutes'], ORANGE2), ('twelve tables', ['1.1 million steps,', '34 MB'], PALE), ('Lean', ['checks each step,', 'about 9 minutes'], BLUE2)]
+    for i, (t, l, c) in enumerate(B):
+        x = 24 + 222 * i; f.rect(x, 65, 180, 96, c, 8); f.text(x + 90, 95, t, 15, INK, 'middle', bold=True)
+        f.lines(x + 90, 120, l, size=13.5, dy=20, anchor='middle')
+        if i: f.line((x - 38, 113), (x - 8, 113), INK, 2); f.poly([(x - 14, 107), (x - 6, 113), (x - 14, 119)], stroke=INK, sw=2)
+    f.text(336, 192, 'need not be trusted', 13.5, ORANGE, 'middle', bold=True); f.text(780, 192, 'is all you have to trust here', 13.5, BLUE, 'middle', bold=True)
+    f.text(24, 228, 'A wrong table makes Lean stop with an error. That the 57 graphs are all there are is a separate assumption.', 13.5)
+    f.save()
+
+ALL = [nine_left, twelve_interior, ring_of_six, two_close, five_and_nine, shared_by_bases, tables_and_lean]

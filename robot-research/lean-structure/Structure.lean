@@ -63,6 +63,41 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ForcedOne.Avoid
+import ForcedOne.Closers
+import ForcedOne.Closing
+import ForcedOne.Degree
+import ForcedOne.Examples
+import ForcedOne.Extend
+import ForcedOne.Main
+import ForcedOne.Pairs
+import ForcedOne.PairsCheck1
+import ForcedOne.PairsCheck2
+import ForcedOne.PairsCheck3
+import ForcedOne.PairsCheck4
+import ForcedOne.PairsCheck5
+import ForcedOne.PairsCheck6
+import ForcedOne.PairsCheck7
+import ForcedOne.PairsCheck8
+import ForcedOne.PairsData
+import ForcedOne.PairsMain
+import ForcedOne.Planar
+import ForcedOne.Prescribe
+import ForcedOne.Seventeen
+import ForcedOne.Statement
+import ForcedOne.Vectors
+import EighteenActive.Average
+import EighteenActive.Cert
+import EighteenActive.Examples
+import EighteenActive.Extension
+import EighteenActive.Graphs
+import EighteenActive.Main
+import EighteenActive.MainFew
+import EighteenActive.Nine
+import EighteenActive.Nonflat
+import EighteenActive.OneMore
+import EighteenActive.Statement
+import EighteenActive.Witness
 import FiveLoose.Binary
 import FiveLoose.Build
 import FiveLoose.Chain
@@ -2358,4 +2393,45 @@ open FiveLoose
 #print axioms two_choices
 #print axioms noTight_of
 #print axioms FiveLoose.Examples.not_pick_fifth
+end
+
+section
+open EighteenActive
+#print axioms Selection.colouring
+#print axioms no_selection
+#print axioms one_more_colouring
+#print axioms never_second_plus_one
+#print axioms selectionAt17_of
+#print axioms eighteen_active
+#print axioms degree_add_19_le
+#print axioms degree_add_19_le_of_list
+#print axioms second_graph_selection
+#print axioms pairs_ff
+#print axioms sixty_seven
+#print axioms nonflat_frame
+#print axioms nonflat_few
+#print axioms few_any
+#print axioms few_smallest
+#print axioms run_sound
+#print axioms selection_of
+#print axioms inequality
+end
+
+section
+#print axioms ForcedOne.closing_direction
+#print axioms ForcedOne.closers
+#print axioms ForcedOne.fivePairs
+#print axioms ForcedOne.avoid
+#print axioms ForcedOne.zero_at
+#print axioms ForcedOne.one_at_perp
+#print axioms ForcedOne.eighteen_of_one
+#print axioms ForcedOne.degree_add_18_of_one
+#print axioms ForcedOne.degree_add_19_of_one
+#print axioms ForcedOne.oneNeeds_21
+#print axioms ForcedOne.oneNeeds_22
+#print axioms ForcedOne.oneNeeds_23
+#print axioms ForcedOne.prescribedAt17_of
+#print axioms ForcedOne.oneNeeds_23_of_searches
+#print axioms ForcedOne.not_oneNeeds_32
+#print axioms ForcedOne.fivePairs_needs_noSquare
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-three folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -98,6 +98,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SinksCandidates/` | smallest systems with no ray in more than two bases: **at least 24, 19, 13 right angles in no base** for 12, 13, 14 bases on 29 rays, and 26, 21, 15 on 30 rays ([046b](../math-model/winner-backup/046b-sinks-and-candidates.md), without the pattern table of its section 4) |
 | `TurnsHarmonic/` | eleven bases, no ray in more than two of them, every shared ray joined to at most one other shared ray: **at least 34, 34, 33 right angles in no base** on 29 rays if 0, 1, 2 bases have two shared rays ([040b](../math-model/turn-count/040b-turns-and-the-fourth-harmonic.md)) |
 | `FiveLoose/` | two rays at most 45° apart can both be 1 together with a colouring of any four separate bases without them (60° for three bases); an uncolourable list on at most 30 rays without a ring of an odd number of bases has **two shared rays with at least five right angles each** ([041c](../math-model/matching/041c-simultaneous-omissions.md), [041d](../math-model/matching/041d-five-loose-bases.md)); two cases are search trees checked in the kernel, about 14 minutes |
+| `EighteenActive/` | under the hypotheses `Enumeration`, `OnlyOne16` and a list of 57 graphs with 17 rays: a system has at least 18 rays not at a right angle to any given direction (nor on it), so every ray of a system on n rays has at most n − 19 right angles ([030c](../math-model/active-extension/030c-eighteen-nonorthogonal.md), [034c](../math-model/skeleton-general/034c-nonflat-frames.md)).  The last step needs tables of 34 MB that [a script](EighteenActive/tables/README.md) makes; then `lake build WithTables` |
+| `ForcedOne/` | a graph in which some ray is always 1 has **at least 23 rays**, if the enumerations with 15, 16 and 17 rays are right; 21 with only the first, 22 with the first two ([037b](../math-model/prescribed/037b-forced-one.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -117,6 +119,8 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
  * The same with 16 rays: one graph, if no ray can be left out.  The hypothesis `OnlyOne16` in `SeventeenActive/`.  The
    author has two programs for it; we ran the first.  Together the two hypotheses give that a forced 0 needs 20 rays, which
    `ThreeLoose/` and `Partial/` assume.
+ * The same with 17 rays: 57 graphs.  The hypothesis `Search17` in `EighteenActive/`, and `PrescribedAt17` in `ForcedOne/`
+   for a ray with a prescribed value.
  * That every graph of this shape with at most 37 right angles in no base has a colouring, a strict cycle or a sign
    contradiction: the hypothesis `FiniteCheck` in `NoFourTies/`.  It says more than the author's programs check: they
    also use bounds from areas on the sphere to skip graphs.  So this hypothesis is open.

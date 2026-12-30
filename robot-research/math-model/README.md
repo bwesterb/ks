@@ -16,6 +16,7 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 * [007, independent touched pairs](forcing-extension/007-independent-pairs.md) gives restrictions for several untouched bases and an angular criterion for interacting pairs.
 * [009, half-turns and projection chains](odd-projections/009-turn-budget.md) strengthens the bound in 003 using the number of untouched bases and the longest chain of forced choices.
 * [012, blocked directions](nine-bases/012-blocked-span.md) gives a necessary spanning condition for partial selections, conditional on the computational 20-ray bound.
+* [025, weighted circles](cap-cover/025-affine-cap-test.md) rules out a 45° cap covering by six gaps, or by seven of which five are touched. This proves the seven-base bound independently of the 20-ray computation.
 
 The general conjecture remains open. Ten bases suffice by [round 38](../notebook/38-all-angles-at-once.md). If ten are necessary then in an eleven-base KS system every ray belongs to at most one base, requiring at least 33 rays.
 

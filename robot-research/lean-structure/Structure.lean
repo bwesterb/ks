@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CosineField.Controls
+import CosineField.Core
+import CosineField.Degree
+import CosineField.Examples
+import CosineField.Frames
+import CosineField.General
+import CosineField.Main
+import CosineField.Statement
+import CosineField.Units
 import ReflectedRepairs.Azimuth
 import ReflectedRepairs.Bad
 import ReflectedRepairs.Centre
@@ -2139,4 +2148,32 @@ section
 #print axioms ReflectedRepairs.Examples.critical_needed
 #print axioms ReflectedRepairs.Examples.pattern_29_13
 #print axioms ReflectedRepairs.Examples.pattern_29_14
+end
+
+section
+open CosineField
+#print axioms coordField_eq
+#print axioms quotient_mem
+#print axioms ratio_sq
+#print axioms degree
+#print axioms cosField_le
+#print axioms exists_interior
+#print axioms interior_pair
+#print axioms coordField_eq_outside
+#print axioms scaled
+#print axioms scale_exists
+#print axioms closed_walk_mem
+#print axioms diagonal_form
+#print axioms exists_minimalList
+#print axioms MinimalList.disjoint_base
+#print axioms gamma_sum_one
+#print axioms MinimalList.one_add_sq
+#print axioms MinimalList.ratio_not_unit
+#print axioms congruent
+#print axioms rational_of_rigid
+#print axioms Examples.ck_sharp
+#print axioms Examples.uncolourable_needed
+#print axioms Examples.ck_frame
+#print axioms Examples.congruent_needs
+#print axioms Examples.axes_rigid
 end

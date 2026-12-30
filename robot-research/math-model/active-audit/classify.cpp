@@ -13,6 +13,7 @@
 #include <map>
 #include <numeric>
 #include <set>
+#include <string>
 #include <tuple>
 #include <utility>
 #include <vector>
@@ -21,7 +22,8 @@ using std::array;
 using std::vector;
 using std::pair;
 using Mask = unsigned;
-using Graph = array<Mask,15>;
+constexpr int active_limit = 17;
+using Graph = array<Mask,active_limit>;
 constexpr Mask bit(int i) { return 1u << i; }
 int first(Mask s) { assert(s); return std::countr_zero(s); }
 int size_of(Mask s) { return std::popcount(s); }
@@ -33,7 +35,7 @@ struct Stats {
 // Geometry. Each entry q[j] bounds either p(x,y) (even index) or
 // 1-p(x,y) (odd index) from above, in units of 1/M.
 struct Bounds {
-    static constexpr int M = 16384, max_n = 23;
+    static constexpr int M = 16384, max_n = active_limit + active_limit/2 + 1;
     using Box = array<int,max_n*(max_n-1)>;
     int count = 0;
     Box initial{};
@@ -139,8 +141,8 @@ struct Bounds {
     }
 };
 
-// Outside the chosen contexts, there are at most C(15,2) candidate edges.
-using Set = std::bitset<105>;
+constexpr int edge_limit = active_limit*(active_limit-1)/2;
+using Set = std::bitset<edge_limit>;
 
 struct Cover {
     Graph g;
@@ -148,7 +150,7 @@ struct Cover {
     Stats& stats;
     vector<Mask> contexts;
     vector<pair<int,int>> edge;
-    Set var[15][15];
+    Set var[active_limit][active_limit];
     vector<Set> rows;
     vector<vector<pair<int,int>>> permutations;
 
@@ -199,7 +201,7 @@ struct Cover {
     void symmetries() {
         for (int i=0; i<n; ++i) for (int j=0; j<i; ++j) {
             if ((i<2*k)!=(j<2*k)) continue;
-            int p[15];
+            int p[active_limit];
             std::iota(p,p+n,0);
             std::swap(p[i],p[j]);
             if (i<2*k && (i^1)!=j) std::swap(p[i^1],p[j^1]);
@@ -282,7 +284,7 @@ struct Cover {
         ++stats.nodes;
         if (!acyclic() || !ordered(free,chosen)) return;
         Set unique, options;
-        size_t least=106;
+        size_t least=edge_limit+1;
         for (const Set& row : rows) {
             Set used=row & chosen;
             if (used.any()) {
@@ -396,7 +398,7 @@ struct Generate {
         if (std::all_of(g.begin(),g.begin()+n,[](Mask x){return x!=0;}))
             Cover(g,n,k,stats);
         // Add any triangle whose three pairwise distances are all at least four.
-        Mask far[15];
+        Mask far[active_limit];
         for (int i=0; i<n; ++i) {
             Mask z=bit(i);
             for (int d=0; d<3; ++d) z |= neighbours(g,z);
@@ -416,12 +418,21 @@ struct Generate {
     }
 };
 
-int main() {
+int main(int argc, char** argv) {
+    // Default run is 028b. For later notes one order can be run separately,
+    // optionally restricting the inclusive range of numbers of pairs.
+    assert(argc==1 || argc==2 || argc==4);
+    int lo=argc>1 ? std::stoi(argv[1]) : 3;
+    int hi=argc>1 ? lo : 15;
+    assert(3<=lo && hi<=active_limit);
     std::cout << "n bare nodes covers tests survivors\n";
     uint64_t survivors=0;
-    for (int n=3; n<=15; ++n) {
+    for (int n=lo; n<=hi; ++n) {
         Stats stats;
-        for (int k=0; k<=n/2; ++k) {
+        int from=argc==4 ? std::stoi(argv[2]) : 0;
+        int to=argc==4 ? std::stoi(argv[3]) : n/2;
+        assert(0<=from && from<=to && to<=n/2);
+        for (int k=from; k<=to; ++k) {
             Graph initial{};
             for (int i=0; i<2*k; ++i) initial[i]=bit(i^1);
             Generate{n,k,stats,{}}.visit(initial);
@@ -430,5 +441,5 @@ int main() {
                   << stats.covers << ' ' << stats.tests << ' ' << stats.left << '\n';
         survivors+=stats.left;
     }
-    assert(survivors==1);
+    if (argc==1) assert(survivors==1);
 }

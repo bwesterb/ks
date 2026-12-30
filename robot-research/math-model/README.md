@@ -10,6 +10,8 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 
 * [028, fifteen active rays](active-rays/028-fifteen-active-rays.md) proves **g₃ = 15** over both ℝ and ℂ by enumeration. The equality case can always be coloured with the state assigned zero, even with arbitrary rays in its perpendicular plane. Every KS set therefore has **Δ ≤ n − 17**.
 * [028b, independent search and rigidity](active-audit/028b-context-search-and-rigidity.md) gives a second enumeration starting with the contexts and a hand proof that the 15 active rays, common state and eleven contexts are unique up to unitary transformation. The classifier has no external dependencies.
+* [030, seventeen nonorthogonal companions](active-extension/030-seventeen-nonorthogonal.md) strengthens the degree bound to **Δ ≤ n − 18** over ℝ and ℂ. A search on 16 active rays leaves one graph, and a single choice of seven rays extends to a colouring of every possible placement.
+* [030b, extending the fifteen](active-extension/030b-extending-the-fifteen.md) proves **deg(v) ≤ n − 21** if the system contains the 15-ray proof at v. It uses a 53-ray closure and cases on up to four additional active rays outside it.
 
 ## Forcing a zero
 

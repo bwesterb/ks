@@ -32,6 +32,7 @@ The [flat incidence lists](flat-data/README.md) give stable line numbers and an 
 * [019, fourfold rays](four-bases/019-no-four.md) excludes a ray in at least four bases when eleven required bases cover at least 29 rays.
 * [020, two disjoint threefold stars](threefold/020-two-stars.md) gives three possible edge-count profiles and a minimum of 36 extra pairs for that eleven-base structure on 29 rays.
 * [023, quarter-turns](incidences/023-two-stars-impossible.md) rules out all three profiles left in 020. Two threefold rays in such a system would have to share a base.
+* [023b, joined stars](incidences/023b-joined-stars-impossible.md) rules out the common-base case. Together with 019 and 023, eleven required bases covering at least 29 rays in an uncolourable family have **at most one threefold ray and no ray of higher multiplicity**.
 
 ## Squared cosines
 

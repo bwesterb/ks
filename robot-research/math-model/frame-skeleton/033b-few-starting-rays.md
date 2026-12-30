@@ -6,9 +6,10 @@ bases. Count all orthogonalities. Some base B gives a coordinate
 frame in which **at most n−20 further rays generate the entire set
 by common perpendiculars**. These rays can all be taken interior,
 with no zero coordinates. Up to rotation this leaves at most 18 or
-20 real parameters respectively. The reconstruction instructions need
-only the bases and the neighbours of the three axes. They do not use
-extra pairs between interior rays.
+20 real parameters respectively. To reconstruct the interior rays we
+need only the bases and the neighbours of the three axes. Recovering a
+discarded plane ray may also use one of its interior neighbours. No
+step uses extra pairs between interior rays.
 
 This covers the flat cases central to the
 [search cost discussion](../../for-math-model/004-flat-structures.md).

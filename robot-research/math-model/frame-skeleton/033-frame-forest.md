@@ -162,4 +162,9 @@ This identity holds for any chosen erasure sequence. No count of
 independent equations or generic degrees of freedom is being assumed.
 The remaining rays are obtained explicitly by common perpendiculars.
 The list of bases and the neighbours of the axes suffice to specify
-all these steps. The colouring test still uses all orthogonalities.
+all the steps reconstructing interior rays. For a discarded plane ray
+not yet constructed, specify one incident interior ray as in the
+first section, or enumerate the at most 3r possible plane rays and
+select the ones present. No extra pair between two interior rays is
+needed for reconstruction. The colouring test still uses all
+orthogonalities.

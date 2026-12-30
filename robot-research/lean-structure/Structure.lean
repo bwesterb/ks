@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OddCycleMean.Approx
+import OddCycleMean.Basis
+import OddCycleMean.Cert
+import OddCycleMean.Check
+import OddCycleMean.Data
+import OddCycleMean.Edges
+import OddCycleMean.Eval
+import OddCycleMean.Examples
+import OddCycleMean.Grid
+import OddCycleMean.Main
+import OddCycleMean.Small
+import OddCycleMean.Sphere
+import OddCycleMean.Statement
 import EqualProducts.Check
 import EqualProducts.Colour
 import EqualProducts.Core
@@ -2853,4 +2866,24 @@ open EqualProducts
 #print axioms ck_meets
 #print axioms frame_matters
 #print axioms bound_32_sharp
+end
+
+section
+#print axioms OddCycleMean.odd_cycle_mean
+#print axioms OddCycleMean.holeMean_basis
+#print axioms OddCycleMean.basis_mean
+#print axioms OddCycleMean.all_positions
+#print axioms OddCycleMean.near
+#print axioms OddCycleMean.same_label
+#print axioms OddCycleMean.of_positions
+#print axioms OddCycleMean.check1
+#print axioms OddCycleMean.check2
+#print axioms OddCycleMean.sixteen
+#print axioms OddCycleMean.ks_sixteen
+#print axioms OddCycleMean.ks_flat_eight
+#print axioms OddCycleMean.ks_sixteen_spg
+#print axioms OddCycleMean.Examples.even_fails
+#print axioms OddCycleMean.Examples.sharp
+#print axioms OddCycleMean.Examples.ck
+#print axioms OddCycleMean.Examples.rejects
 end

@@ -99,10 +99,10 @@ def complete(interior):
     return frozenset(rays)
 
 
-def colourable(rays):
+def colourable(rays, orthogonal=perpendicular):
     adj = {x: set() for x in rays}
     for x, y in combinations(rays, 2):
-        if perpendicular(x, y):
+        if orthogonal(x, y):
             adj[x].add(y)
             adj[y].add(x)
     bases = [{x, y, z} for x in rays for y in adj[x] if y < x

@@ -63,6 +63,65 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import JoinedStars.Charge
+import JoinedStars.Common
+import JoinedStars.Count
+import JoinedStars.Examples
+import JoinedStars.Heights
+import JoinedStars.Leaf
+import JoinedStars.Main
+import JoinedStars.Rows
+import JoinedStars.Saturate
+import JoinedStars.Single
+import JoinedStars.Statement
+import TwoStarsOut.Centres
+import TwoStarsOut.Examples
+import TwoStarsOut.General
+import TwoStarsOut.Joined
+import TwoStarsOut.Loss
+import TwoStarsOut.Main
+import TwoStarsOut.Orbit
+import TwoStarsOut.Pattern
+import TwoStarsOut.Rows
+import TwoStarsOut.Statement
+import BowtieWings.Centre
+import BowtieWings.Examples
+import BowtieWings.Gap
+import BowtieWings.General
+import BowtieWings.Main
+import BowtieWings.Nums
+import BowtieWings.Pair
+import BowtieWings.Pen
+import BowtieWings.Quarter
+import BowtieWings.Select
+import BowtieWings.Simplex
+import BowtieWings.Statement
+import TwoStars.Count
+import TwoStars.Main
+import TwoStars.Numbers
+import TwoStars.Stars
+import TwoStars.Statement
+import FlatFits.Bad
+import FlatFits.Check
+import FlatFits.CheckLists
+import FlatFits.Classify
+import FlatFits.Cores
+import FlatFits.Eight
+import FlatFits.ExampleData
+import FlatFits.Examples
+import FlatFits.Generic
+import FlatFits.Lines
+import FlatFits.Lists
+import FlatFits.Loose
+import FlatFits.Main
+import FlatFits.Obstructions
+import FlatFits.Placed
+import FlatFits.Positions
+import FlatFits.Prune
+import FlatFits.Runs
+import FlatFits.Statement
+import FlatFits.System
+import FlatFits.Table
 import CapCircles.Checker
 import CapCircles.Circle
 import CapCircles.Cosine
@@ -900,4 +959,71 @@ open CapCircles in
 #print axioms CapCircles.Examples.near_zero
 #print axioms CapCircles.Examples.near_one
 #print axioms CapCircles.Examples.wrong_line
+end
+
+section
+#print axioms FlatFits.main_graph
+#print axioms FlatFits.main_system
+#print axioms FlatFits.main_table
+#print axioms FlatFits.main_sharp
+#print axioms FlatFits.main_four
+#print axioms FlatFits.main_lists
+#print axioms FlatFits.main_cores
+#print axioms FlatFits.main_98
+#print axioms FlatFits.main_classification
+#print axioms FlatFits.bad14_29
+#print axioms FlatFits.bad14_30
+#print axioms FlatFits.flat_needed
+#print axioms FlatFits.different_needed
+#print axioms FlatFits.minimal
+#print axioms FlatFits.edges_sq_le
+end
+
+section
+#print axioms TwoStars.twoStars
+#print axioms TwoStars.corollary
+#print axioms TwoStars.savings
+#print axioms TwoStars.not_six
+end
+
+section
+#print axioms BowtieWings.selectionTheorem
+#print axioms BowtieWings.jointBound
+#print axioms BowtieWings.thirtyThree
+#print axioms BowtieWings.thirtyThreeKS
+#print axioms BowtieWings.simplex_share
+#print axioms BowtieWings.linear
+#print axioms BowtieWings.thirtyThree_general
+#print axioms BowtieWings.two_each
+#print axioms BowtieWings.gap_ge
+#print axioms BowtieWings.Examples.stars_need
+#print axioms BowtieWings.Examples.wings_need
+end
+
+section
+#print axioms TwoStarsOut.orbitLemma
+#print axioms TwoStarsOut.atMostFour
+#print axioms TwoStarsOut.full
+#print axioms TwoStarsOut.main
+#print axioms TwoStarsOut.no_two_stars
+#print axioms TwoStarsOut.noTriangle
+#print axioms TwoStarsOut.jointHeights
+#print axioms TwoStarsOut.Examples.structure_exists
+#print axioms TwoStarsOut.Examples.four_attained
+#print axioms TwoStarsOut.Examples.joint_exists
+end
+
+section
+#print axioms JoinedStars.joinedStars
+#print axioms JoinedStars.commonSaturation
+#print axioms JoinedStars.singleTheorem
+#print axioms JoinedStars.rows
+#print axioms JoinedStars.elimination
+#print axioms JoinedStars.at_most_one_threefold
+#print axioms JoinedStars.Examples.structure_exists
+#print axioms JoinedStars.Examples.more_bases
+#print axioms JoinedStars.Examples.rows_occur
+#print axioms JoinedStars.table
+#print axioms JoinedStars.finish
+#print axioms JoinedStars.Conf.low_save
 end

@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -133,3 +133,23 @@ globs = ["EndPrices.+"]
 [[lean_lib]]
 name = "CapCircles"
 globs = ["CapCircles.+"]
+
+[[lean_lib]]
+name = "FlatFits"
+globs = ["FlatFits.+"]
+
+[[lean_lib]]
+name = "TwoStars"
+globs = ["TwoStars.+"]
+
+[[lean_lib]]
+name = "BowtieWings"
+globs = ["BowtieWings.+"]
+
+[[lean_lib]]
+name = "TwoStarsOut"
+globs = ["TwoStarsOut.+"]
+
+[[lean_lib]]
+name = "JoinedStars"
+globs = ["JoinedStars.+"]

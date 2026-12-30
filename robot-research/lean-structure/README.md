@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last eleven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last sixteen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -56,6 +56,11 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `Independent/` | touched bases without right angles between their free rays: with at most two untouched bases no 0 is forced; the sharp number in the cap rule; no ring of five extra right angles if there are 11 bases and every ray has at most two neighbours that count ([007](../math-model/forcing-extension/007-independent-pairs.md), [002](../math-model/cap-bound/002-sharp-cap-bound.md), [001](../math-model/pentagon-loss/001-pentagon-loss.md)) |
 | `EndPrices/` | every ray in at most two bases: at most 40, 39, 38, 36 extra right angles for 11 to 14 bases on 29 rays, and 44, 43, 42, 40 on 30 rays; three loose bases and four bow-ties: 32 to 38 ([021](../math-model/transversals/021-matching-extra-ends.md)) |
 | `CapCircles/` | six bases never force a 0; if seven do, at least three of them are untouched; so a ray lies in at most T − 7 of T bases, without the hypothesis about 20 rays ([025](../math-model/cap-cover/025-affine-cap-test.md)) |
+| `FlatFits/` | which flat arrangements fit in space: four small patterns of bases do not; of the 486 listed arrangements of 11 to 13 bases on 29 rays all but one fit; at most four loose bases with 13 bases on 29 rays ([022](../math-model/loose/022-flat-realizations.md)) |
+| `TwoStars/` | 11 bases on 29 rays, two rays in three bases each and in none together: at least 36 extra right angles, and only three cases remain ([020](../math-model/threefold/020-two-stars.md)) |
+| `TwoStarsOut/` | those three cases are impossible: such a system always has a colouring ([023](../math-model/incidences/023-two-stars-impossible.md)) |
+| `JoinedStars/` | the same if a base contains both rays; so in 11 bases on at least 29 rays without a colouring **at most one ray lies in three bases, and none in more** ([023b](../math-model/incidences/023b-joined-stars-impossible.md)) |
+| `BowtieWings/` | 11 bases in bow-ties and loose bases, with r ≥ 2 shared rays that have at most two extra neighbours and none with more than four: at least 29 + 2r extra right angles ([017](../math-model/flat-eleven/017-bowtie-wings.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -67,6 +72,8 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
  * The certified computation of 31 extra right angles ([`../experiments/bow-ties/`](../experiments/bow-ties/README.md)); `SharedWinner/` proves 32 without it.
  * The interval test of round 38 as a whole: only its ingredients for at most three forced moves are here.
  * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/` and in one part of `Partial/`.
+ * That 98 cores are all cores with at most 13 shared rays: a hypothesis of the full classification in `FlatFits/`.
+   Counted twice outside Lean, by the author and by us with nauty's `geng`: the same 98.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.
 

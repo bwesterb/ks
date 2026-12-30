@@ -29,8 +29,8 @@ A system with 29 rays needs at least 11 bases.  With exactly 11 there are only 1
 |---|---|
 | a ray in five bases | [round 31](31-hand-proofs-in-lean.md), Lean |
 | a ray in four bases (two structures) | [019](../math-model/four-bases/019-no-four.md), Lean |
-| two rays in three bases, no common base | [020](../math-model/threefold/020-two-stars.md) and [023](../math-model/incidences/023-two-stars-impossible.md), by hand |
-| two rays in three bases, one common base | [023b](../math-model/incidences/023b-joined-stars-impossible.md), by hand |
+| two rays in three bases, no common base | [020](../math-model/threefold/020-two-stars.md) and [023](../math-model/incidences/023-two-stars-impossible.md), by hand and in Lean |
+| two rays in three bases, one common base | [023b](../math-model/incidences/023b-joined-stars-impossible.md), by hand and in Lean |
 
 > **Together:** if 11 bases on at least 29 rays have no colouring, then at most one ray lies in three of them, and none in more.
 
@@ -136,7 +136,9 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 007, 002, 001 (the loss of a ring) | formulas and integrals recomputed | proved: `Independent/`, with a slightly weaker number for the loss |
 | 021 | table and counts recomputed on 4803 graphs | proved: `EndPrices/` |
 | 025 (six bases never force a 0) | both bounds recomputed on 200,000 points | proved: `CapCircles/`, without the computed bound of 20 rays |
-| 017, 020, 022, 023, 023b | see [our notes](../for-math-model/); 023 and 023b read step by step without finding a gap | being written |
+| 017, 020 | totals of 020 recomputed | proved: `BowtieWings/`, `TwoStars/` |
+| 022 | formulas recomputed; the 98 cores counted again with nauty | proved: `FlatFits/`; the full classification if those 98 are all, which is counted twice outside Lean |
+| 023, 023b | read step by step, constants recomputed | proved: `TwoStarsOut/`, `JoinedStars/` |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.
 

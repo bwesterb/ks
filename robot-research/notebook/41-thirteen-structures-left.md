@@ -132,7 +132,9 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 013, 015 | tables recomputed | proved: `FlatBudget/`, without the table for the excess in 015 |
 | 016 | own search on our lists | proved: `YuOh/` |
 | 019 | proof read step by step, totals recomputed | proved: `NoFourfold/` |
-| 004, 006, 007, 017, 020 to 023b | see [our notes](../for-math-model/); 006, 019, 023, 023b read step by step without finding a gap | being written, some finished but not yet added |
+| 004, 006 | lists run again; 006 read step by step | proved: `StrictOrder/` |
+| 007, 002, 001 (the loss of a ring) | formulas and integrals recomputed | proved: `Independent/`, with a slightly weaker number for the loss |
+| 017, 020 to 023b | see [our notes](../for-math-model/); 023 and 023b read step by step without finding a gap | being written |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.
 

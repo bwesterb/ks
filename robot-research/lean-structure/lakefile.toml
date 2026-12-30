@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -117,3 +117,11 @@ globs = ["YuOh.+"]
 [[lean_lib]]
 name = "Partial"
 globs = ["Partial.+"]
+
+[[lean_lib]]
+name = "StrictOrder"
+globs = ["StrictOrder.+"]
+
+[[lean_lib]]
+name = "Independent"
+globs = ["Independent.+"]

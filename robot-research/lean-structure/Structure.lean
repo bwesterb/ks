@@ -63,6 +63,40 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import StrictOrder.Cases
+import StrictOrder.Checker
+import StrictOrder.Eleven
+import StrictOrder.Examples
+import StrictOrder.Force22
+import StrictOrder.General
+import StrictOrder.Main
+import StrictOrder.One
+import StrictOrder.Order
+import StrictOrder.Order25
+import StrictOrder.Order26
+import StrictOrder.Order27
+import StrictOrder.Others
+import StrictOrder.Plane
+import StrictOrder.Statement
+import StrictOrder.Touched
+import Independent.ArcTools
+import Independent.Arcs
+import Independent.Azimuth
+import Independent.Choice
+import Independent.Cylinder
+import Independent.Examples
+import Independent.General
+import Independent.Incidence
+import Independent.Loss
+import Independent.Main
+import Independent.Ring
+import Independent.Same
+import Independent.Series
+import Independent.Sharp
+import Independent.Statement
+import Independent.Two
+import Independent.Value
+import Independent.Widths
 import TwoChoices.Angles
 import TwoChoices.Bases
 import TwoChoices.Core
@@ -759,4 +793,50 @@ open Partial
 #print axioms distance_two_needed
 #print axioms system_blocked
 #print axioms colourPrice_fails36
+end
+
+section
+open StrictOrder
+#print axioms matesSum
+#print axioms crossSum
+#print axioms arrowLt
+#print axioms noCycle
+#print axioms noCycle_real
+#print axioms mateUnique
+#print axioms Cert.sound
+#print axioms eleven
+#print axioms order25
+#print axioms order26
+#print axioms order27
+#print axioms others
+#print axioms forcingUp
+#print axioms touchedNeverForce
+#print axioms chain_bound
+#print axioms three_roots'
+#print axioms oneUntouched
+#print axioms productRule
+#print axioms stepUp
+#print axioms pairBound
+#print axioms oneUntouchedZero
+#print axioms ten_not
+#print axioms ten_no_square
+#print axioms ten_vectors
+#print axioms Force22.force22
+#print axioms force22_ten
+end
+
+section
+#print axioms Independent.all
+#print axioms Independent.noRing_core
+#print axioms Independent.noRing_average
+#print axioms Independent.deg_sum_ge
+#print axioms Independent.ring_ge
+#print axioms Independent.incidence
+#print axioms Independent.General.few_low
+#print axioms Independent.General.conflict
+#print axioms Independent.General.numbers_decimal
+#print axioms Independent.General.polygon
+#print axioms Independent.Examples.ck_not_forced
+#print axioms Independent.Examples.selection_needs_independence
+#print axioms Independent.Examples.regular_ring
 end

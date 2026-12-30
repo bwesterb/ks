@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CapCircles.Checker
+import CapCircles.Circle
+import CapCircles.Cosine
+import CapCircles.Cover
+import CapCircles.Examples
+import CapCircles.GeneralTable
+import CapCircles.Main
+import CapCircles.Statement
+import CapCircles.TouchedTable
 import EndPrices.Count
 import EndPrices.Examples
 import EndPrices.General
@@ -869,4 +878,26 @@ open EndPrices
 #print axioms Examples.with_rule
 #print axioms Examples.without_rule
 #print axioms Examples.general_36
+end
+
+section
+open CapCircles in
+#print axioms general_bound
+#print axioms CapCircles.touched_bound
+#print axioms CapCircles.weight_ge
+#print axioms CapCircles.weight_loss
+#print axioms CapCircles.seven_of_cover
+#print axioms CapCircles.loss_of_cover
+#print axioms CapCircles.five_smallest
+#print axioms CapCircles.fifth_smallest
+#print axioms CapCircles.touched_count
+#print axioms CapCircles.three_untouched_of_cover
+#print axioms CapCircles.basePrice_seven
+#print axioms CapCircles.three_untouched
+#print axioms CapCircles.through_le
+#print axioms CapCircles.system_three_untouched
+#print axioms CapCircles.Examples.cover22
+#print axioms CapCircles.Examples.near_zero
+#print axioms CapCircles.Examples.near_one
+#print axioms CapCircles.Examples.wrong_line
 end

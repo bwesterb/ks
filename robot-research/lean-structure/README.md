@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last ten folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last eleven folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -55,6 +55,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `StrictOrder/` | squared cosines with one ray grow along arrows, so a closed walk of arrows makes a graph not embeddable, over ℝ and ℂ: 227 of the 232 graphs with 11 bases; bases that force a 0 with at most one of them untouched are at least ten ([004](../math-model/review/004-research-map.md), [006](../math-model/forcing/006-one-untouched.md)) |
 | `Independent/` | touched bases without right angles between their free rays: with at most two untouched bases no 0 is forced; the sharp number in the cap rule; no ring of five extra right angles if there are 11 bases and every ray has at most two neighbours that count ([007](../math-model/forcing-extension/007-independent-pairs.md), [002](../math-model/cap-bound/002-sharp-cap-bound.md), [001](../math-model/pentagon-loss/001-pentagon-loss.md)) |
 | `EndPrices/` | every ray in at most two bases: at most 40, 39, 38, 36 extra right angles for 11 to 14 bases on 29 rays, and 44, 43, 42, 40 on 30 rays; three loose bases and four bow-ties: 32 to 38 ([021](../math-model/transversals/021-matching-extra-ends.md)) |
+| `CapCircles/` | six bases never force a 0; if seven do, at least three of them are untouched; so a ray lies in at most T − 7 of T bases, without the hypothesis about 20 rays ([025](../math-model/cap-cover/025-affine-cap-test.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

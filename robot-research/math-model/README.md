@@ -13,6 +13,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [034, seven starting rays](skeleton-general/034-seven-starting-rays.md) allows all orthogonalities in the instructions. **Any base and at most seven other rays** generate every ray of a ray-critical real KS system of order at most 30. There is no flatness hypothesis.
 * [034b, six starting rays](skeleton-general/034b-six-starting-rays.md) sharpens this to **six** by choosing when to supply a new ray and using small square-free graphs to bound what each step can complete.
 * [034c, nonflat frames](skeleton-general/034c-nonflat-frames.md) removes flatness from 033b. In the 11–13 base range some frame needs at most nine or ten other rays even if no extra pairs between interior rays are available.
+* [034d, forts and counterexamples](skeleton-general/034d-forts-and-counterexamples.md) gives real ray-critical examples needing three extra rays from every base at order 44, six at order 60, and unboundedly many in a recursive family. The two-start question at 29 and 30 remains open.
 * [035, one starting ray](one-generator/035-reconstructing-from-one-ray.md) shows that a graph generated from a base and one more ray has only real placements up to a unitary transformation. Includes a 13-ray rigidity certificate inside Conway–Kochen 31 and a census. In every saved order-28 candidate, **any base and at most two other rays suffice**.
 
 ## Rays remaining after choosing a state
@@ -83,6 +84,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [031, endpoint capacities](flat-continuation/031-endpoint-capacities.md) gives **E ≤ 39** on every 11-base flat pattern on 29 rays. The bound is 38 on line 6 and on lines 4 and 5 without an extra pair between shared rays.
 * [031b, adjacent centres](flat-continuation/031b-adjacent-centres.md) raises the minimum for line 6 to **E ≥ 32** using weighted comparisons, strict cycles and signs.
 * [031c, bases and ends](flat-continuation/031c-bases-and-ends.md) sharpens the upper bound to **E ≤ 37** on every 11-base flat pattern on 29 rays by assigning the degrees before searching for the pairs.
+* [031d, triangles of bases](flat-continuation/031d-contact-triangles.md) charges angular losses around five- and six-cycles. On line 6 each disjoint set of qualifying six-cycles raises the lower bound on E from 32 by its size.
 
 ## Search at 29 and 30 rays
 

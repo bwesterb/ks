@@ -30,7 +30,7 @@ def three_halves():
 GROUPS = (('11 bases,', '29 rays', 232), ('made to survive', 'another test', 19), ('16 to 18 bases,', '26 and 27 rays', 200), ('order 28, satisfy', 'the linear equations', 43), ('real systems', '(must survive)', 50))
 TESTS = (('one ray, one base', (232, 11, 26, 29, 0)), ('linear equations with 1/9', (232, 19, 200, 0, 0)), ('three halves', (232, 16, 60, 14, 0)), ('intervals, 2 moves', (232, 18, 43, 0, 0)), ('intervals, 5 moves', (232, 19, 200, 43, 0)), ('one split, no bounds', (232, 19, 189, 28, 0)))
 def which_test():
-    f = Fig('which-test', 900, 440, 'Which test excludes which graphs'); f.text(24, 34, 'Intervals with all bounds exclude every graph; one split comes close without them', 16, bold=True)
+    f = Fig('which-test', 900, 440, 'Which test excludes which graphs'); f.text(24, 34, 'Intervals with all bounds exclude all graphs we had; one split comes close without them', 16, bold=True)
     X = lambda j: 230 + 131 * j; Y = lambda i: 116 + 50 * i
     for j, (a, b, n) in enumerate(GROUPS): f.text(X(j) + 62, 66, a, 12.5, INK, 'middle'); f.text(X(j) + 62, 82, b, 12.5, INK, 'middle'); f.text(X(j) + 62, 100, '%d graphs' % n, 12, SOFT, 'middle')
     for i, (t, r) in enumerate(TESTS):

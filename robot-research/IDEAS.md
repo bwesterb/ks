@@ -108,9 +108,9 @@ Embeddability
 | Ring test: the order of the rays round one ray | **works**: 1621 of 1622 candidates in 0.05 ms each, all 1622 with two linked rings | [R22][r22] |
 | Angles forced by the colouring, with squared cosines | **works**: excludes all 1622 candidates of orders 25 to 27 from hand-proved ingredients, exact certificates; no known system | [R27][r27], [embeddability.md](writeup/embeddability.md) |
 | Three squares round a base: rays perpendicular to a, to b and to c have squared cosines that add up to at most 1 | **works**: with the sums over bases it excludes all 1622 candidates of orders 25 to 27, exact certificates; no known system | [R28][r28], [embeddability.md](writeup/embeddability.md) |
-| An interval for every angle, with the exact equation for four in a row | **works** on all 494 graphs tried, with 10 to 18 bases, and on no real system; floating point; whether it excludes every graph up to 30 rays is open | [R38][r38] |
+| An interval for every angle, with the exact equation for four in a row | **works** on all 494 graphs tried, with 10 to 18 bases, and on no real system; floating point.  **Not all**: 49 graphs with 17 and 18 bases on 29 and 30 rays pass; open for 11 to 16 bases | [R38][r38] |
 | One case distinction, near or far, without bounds from colourings | **works** on all 232 graphs with 11 bases and 236 of 262 others, no real system; why is open | [R38][r38] |
-| Rings of five: a linear rule for squared cosines | **works** on all 494 graphs of round 38 and all 155,613 candidates on 25 to 28 rays, with whole-number certificates, and on no real system; rule and checker in Lean; cannot exclude a graph with a three-colouring; for all graphs open | [R39][r39] |
+| Rings of five: a linear rule for squared cosines | **works** on all 494 graphs of round 38, the 49 that pass the interval test, and all 155,613 candidates on 25 to 28 rays, with whole-number certificates, and on no real system; rule and checker in Lean; cannot exclude a graph with a three-colouring; for all graphs open | [R39][r39] |
 
 Restricted theorems
 -------------------

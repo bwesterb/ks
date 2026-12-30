@@ -6,15 +6,15 @@ Thirty-eighth round (30 December): all angles at once
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
 We looked for a statement that is true for every graph with few bases, and that would exclude 29 or 30 rays.  Quick searches for counterexamples ended several candidates.
-One test survived everything so far.  Nothing here is a proof for all graphs, and the bound stays 29.
-(Added later the same day: section 3, one case distinction; a correction on graphs that break our older rules; a second program for the angles.)
+One test, with intervals for all angles, excluded everything we had.  Graphs made against it do pass (section 1).  Nothing here is a proof for all graphs, and the bound stays 29.
+(Added later the same day: section 3, one case distinction; a correction on graphs that break our older rules; a second program for the angles.  And: graphs with 17 and 18 bases that pass the interval test.)
 Raw work: `~/ks-results/agents/{cap2,ten,waste,short}`.
 
 | question | answer |
 |----------|--------|
 | does one ray against one base always give a contradiction? | **no**: a graph with 11 bases on 29 rays, and easier ones with 12 and 13 bases or 30 rays |
 | do the linear equations for all squared cosines? | **no**: exact solution for a graph with 11 bases on 27 rays |
-| do all equations, with an interval for every angle? | no counterexample: excludes all 494 graphs tried, and none of 50 real systems (floating point) |
+| do all equations, with an interval for every angle? | **no**: it excludes 494 graphs and none of 50 real systems, but 49 graphs with 17 and 18 bases on 29 and 30 rays pass; with 11 to 16 bases none is known |
 | can we do without bounds from colourings? | nearly: with **one case distinction** all 251 graphs of two collections, 217 of 243 others, no real system |
 | is there a reason without numbers? | often: "three halves"; it fails for some graphs with 10 and 11 bases |
 | can few bases force a 0 on few rays? | ten bases do it on 25 rays (exact); fewer than ten not found |
@@ -37,7 +37,20 @@ With three moves it is 1/5; for four and five moves the angles are at least 56.0
 
 ![The interval test with five moves excludes all graphs in four collections and no real system; the other tests let some through](../writeup/img/which-test.svg)
 
-The second collection was made to survive other tests: the cap rule, or one ray against one base.  Nobody has yet made graphs against the interval test itself; that is the next step.
+The second collection was made to survive other tests: the cap rule, or one ray against one base.
+
+**Graphs made against the interval test** (added later the same day).  An agent built graphs step by step so that no interval becomes empty.  With 17 and 18 bases on 29 and 30 rays it found 49.  We checked them with our own programs:
+
+| check | graphs |
+|---|---|
+| no colouring, no ring of four, rules 1 and 2 of [round 22](22-colouring-rules.md) hold | 49 of 49 |
+| excluded by the interval test with five moves | **0** |
+| excluded by three halves | 23 |
+| excluded by one split (section 3) | 39 |
+| excluded by [rings of five](39-rings-of-five.md) | **49**, with certificates in whole numbers |
+
+So none is embeddable, but the interval test does not see it.  Without a bound from colourings its equations can never empty an interval, and these graphs have few pairs with such a bound.
+With 11 to 16 bases about a million graphs were tried and none passed; for 11 and 12 bases the bound 1/5 decides (by the agent).
 
 As a test in the search it comes too late: round 27 found that angles say little before a graph is nearly complete.  Its use would be in a proof.
 
@@ -147,7 +160,7 @@ Both conditions are open.  The evidence for the second is four examples.
 -------
 
  0. (Later the same day) A much simpler test excludes the same graphs: [round 39](39-rings-of-five.md).
- 1. An adversary for the interval test: a graph without a colouring that passes it, or a short list of small contradictions that every graph contains.
+ 1. Graphs that pass the interval test: found, with 17 and 18 bases (section 1).  Open for 11 to 16 bases.
  2. A proof for 11 bases with three halves and four in a row.
  3. Why does one split suffice, and for which pair?  An adversary that obeys our older rules.  (The equation of section 1, the bounds 1/9 and 1/5 and the soundness of three halves are now in Lean, with certificates for 217 of the 232 graphs with 11 bases.)
  4. Ten bases with five untouched ones: find one, or prove there is none.

@@ -11,7 +11,7 @@ It is not a proof for all graphs, and the bound stays 29.  Raw work: `~/ks-resul
 | question | answer |
 |----------|--------|
 | is there a simpler test than the intervals? | **yes**: base sums, right angles, and one linear rule for every ring of five |
-| what does it exclude? | all 494 graphs of round 38 and all 155,613 candidates on 25 to 28 rays, each with a certificate in whole numbers; none of 50 real systems |
+| what does it exclude? | all 494 graphs of round 38, 49 more that pass the interval test, and all 155,613 candidates on 25 to 28 rays, each with a certificate in whole numbers; none of 50 real systems |
 | is it proved? | the rule and the checker in Lean, with all 494 graphs of round 38 |
 | what does it see? | not colourings with 0 and 1, but colourings with **three colours** |
 | does it exclude every graph with few bases? | open |

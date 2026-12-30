@@ -255,7 +255,7 @@ with this equation, the sums over bases, and the bounds for pairs whose colourin
  * Refutes all 494 graphs tried, on 26 to 30 rays with 10 to 18 bases.  43 of them satisfy the linear program of section 5.
  * Refutes none of 50 known systems.
  * Floating point, no certificates; the bounds for four and five moves come from one program.
- * Too late for the search, but a candidate for a proof: no graph is known that it does not refute.
+ * Too late for the search.  49 uncolourable graphs with 17 and 18 bases on 29 and 30 rays pass; section 8 refutes them.
 
 8. Rings of five
 ----------------
@@ -266,7 +266,7 @@ In a ring of five right angles the squared cosines of the five other pairs add u
 
 Added to the linear program of section 2, without its cuts and with nothing about colourings:
 
- * Refutes all 155,613 candidates of orders 25 to 28 and all 494 graphs of section 7.  Certificates in whole numbers: `../experiments/ring-of-five/`.
+ * Refutes all 155,613 candidates of orders 25 to 28 and all 494 + 49 graphs of section 7.  Certificates in whole numbers: `../experiments/ring-of-five/`.
    The rule and the checker are proved in [Lean](../lean-structure/README.md), with those 494 graphs.
  * Refutes none of 50 known systems.
  * Cannot refute a graph with a colouring in three colours, so almost no library graph.

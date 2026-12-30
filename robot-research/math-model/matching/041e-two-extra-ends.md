@@ -253,13 +253,17 @@ We first try to avoid x on D.
 * With only singleton components there are at most eight.
   Prescribe an alternative to x in its base and apply 025b
   to the other bases.
-* With two nontrivial components they have orders five and
-  five with at most one singleton, or five and seven with none.
-  If x belongs to a nontrivial component, fix a different boundary
-  choice there and apply 025b to the other bases. If x belongs
-  to a singleton, choose one of its alternatives. Each five-cycle
+* With two nontrivial components and no singleton the orders
+  allowed by the table are five and five, five and seven, or
+  [five and nine](../../for-math-model/007-two-small-gaps.md).
+  Discard x. At least two options remain on each boundary.
+  If all cross pairs were perpendicular we would have a four-cycle.
+  With a singleton there must be just one, and two five-cycles.
+  If x belongs to a five-cycle, fix a different boundary choice
+  there and apply 025b to the other six bases. If x belongs
+  to the singleton, choose one of its alternatives. Each five-cycle
   has at least three surviving options, so compatible choices
-  exist by the four-cycle exclusion.
+  exist by the same four-cycle argument.
 * With one nontrivial component F and s singletons, s ≤ 5.
   If x belongs to F and F has another boundary option, prescribe
   it and apply 025b to the other bases.

@@ -110,6 +110,16 @@ Put T = t² and S = s². In all four cases t,s are positive.
 * **AG.** Again r²+hr = L. Substituting in A gives
   T+S = r³/h−h² and TS = r², determining T,S up to exchange.
 
+There is a [puncture in BG](../../for-math-model/007-two-small-gaps.md)
+and, by exchange, CG. Exclude **h = r = 1/√3**. Indeed in BG
+s/t = r²/h. The condition s = ht is equivalent to r = h,
+and then 3h² = 1. At that value y is perpendicular to P, so
+y,a,P is a base and ya ceases to be extra. The other forbidden
+condition hs = t would require r² = 1. In BC the equality t = s
+rules out both conditions. In AG either condition would give
+r(1+h²) = r³−h³, impossible since 0 < r < 1. The cost estimate
+below also holds at the omitted parameter.
+
 For BCG the first two rows force r² = h. The remaining equation
 is r⁴+r³+r² = 1, or (r+1)(r³+r−1) = 0. The positive solution is
 unique. Conversely take this root, h = r² and t = s = √r. The

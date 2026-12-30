@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoAverages.Charge
+import TwoAverages.Count
+import TwoAverages.Data
+import TwoAverages.Examples
+import TwoAverages.Gaps
+import TwoAverages.Height
+import TwoAverages.Local
+import TwoAverages.Main
+import TwoAverages.Represent
+import TwoAverages.Shape
+import TwoAverages.Statement
+import TwoAverages.Table
 import FourStarts.Charge
 import FourStarts.Check
 import FourStarts.Count
@@ -1934,4 +1946,24 @@ open FourStarts
 #print axioms four_smallest
 #print axioms critical_needed
 #print axioms critical_met
+end
+
+section
+open TwoAverages
+#print axioms representatives
+#print axioms charge
+#print axioms localBound
+#print axioms contact_inequality
+#print axioms thirtyFive
+#print axioms elevenBases
+#print axioms disjointBases
+#print axioms elevenKS
+#print axioms Examples.noChoice_met
+#print axioms Examples.met_contacts
+#print axioms Examples.cycles_matter
+#print axioms Examples.ck_oddCycle
+#print axioms Examples.uncolourable_needed
+#print axioms Examples.charge_sharp
+#print axioms Examples.charge_needed
+#print axioms Examples.local_met
 end

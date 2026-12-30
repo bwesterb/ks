@@ -61,6 +61,8 @@ import Linear.Eleven3
 import Linear.Eleven4
 import Linear.Least0
 import Linear.Order280
+import SharedWinner.Examples
+import SharedWinner.Main
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -483,3 +485,24 @@ end
 #print axioms Linear.ck_passes
 #print axioms Linear.Eleven0.no0
 #print axioms Linear.Least0.no0
+
+#print axioms SharedWinner.selection_point
+#print axioms SharedWinner.selectionTheorem
+#print axioms SharedWinner.good_three
+#print axioms SharedWinner.loss_three
+#print axioms SharedWinner.loss_le
+#print axioms SharedWinner.shareTheorem
+#print axioms SharedWinner.count_graph
+#print axioms SharedWinner.countTheorem
+#print axioms SharedWinner.thirtyTwo
+#print axioms SharedWinner.thirtyTwoPieces
+#print axioms SharedWinner.thirtyTwoSmallest
+#print axioms SharedWinner.twelve
+#print axioms SharedWinner.accountingTheorem
+#print axioms SharedWinner.accounting_sharp
+#print axioms SharedWinner.exists_flat
+#print axioms SharedWinner.uncolourable_needed
+#print axioms SharedWinner.shared_one
+#print axioms SharedWinner.shared_two
+#print axioms SharedWinner.shared_four
+#print axioms SharedWinner.private_two

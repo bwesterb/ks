@@ -42,6 +42,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `Mates/` | two neighbours at a right angle make the polygon larger; 3T + E ≥ n + 33, so at least 29 extra right angles for three loose bases and four bow-ties |
 | `Interval/` | squared cosines: the sum over a base, four in a row, at most 1/9 and 1/5 after two and three forced moves; a checker for three halves, and with it 217 graphs with 11 bases on 29 rays that are not embeddable; a second proof of rule 1' (five untouched bases) |
 | `Linear/` | rings of five: a linear rule for squared cosines, a checker for sums of linear rules, and with it all 494 graphs of round 38 are not embeddable |
+| `SharedWinner/` | at least 32 extra right angles for 11 bases in bow-ties and loose bases; for any number of bases, 1 ≤ 0.0132312 E + 0.05362104 T with E extra right angles and T bases ([math-model 011](../math-model/twelve-bases/011-bowtie-bound.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -50,7 +51,7 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
 
  * That the lists of candidates are complete, so no bound on the number of rays.
  * The computed table with the largest share per base.  `Mates/` proves one as good if every ray has at least two neighbours that count, weaker for one.
- * 31 extra right angles: that is a certified computation ([`../experiments/bow-ties/`](../experiments/bow-ties/README.md)).
+ * The certified computation of 31 extra right angles ([`../experiments/bow-ties/`](../experiments/bow-ties/README.md)); `SharedWinner/` proves 32 without it.
  * The interval test of round 38 as a whole: only its ingredients for at most three forced moves are here.
  * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/`.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in

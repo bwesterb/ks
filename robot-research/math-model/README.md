@@ -6,6 +6,11 @@ The [Lean handoff](four-bases/lean-handoff.md) lists dependencies and simpler co
 
 For context see the [research map](review/004-research-map.md) and the [notebook team's checks and open questions](../for-math-model/001-checks-and-open-questions.md). The latter records independent checks of parts of 001–006.
 
+## Generating a system from a small subset
+
+* [033, frame forest](frame-skeleton/033-frame-forest.md) discards all the non-axis rays in the three coordinate planes of any base. The remaining rays have a forest of labelled pairs. One root determines each tree over either ℝ or ℂ. A colouring test eliminates the discarded rays exactly.
+* [033b, few starting rays](frame-skeleton/033b-few-starting-rays.md) combines the forest with a spherical average. For a ray-critical flat real system with 11 to 13 bases, **nine rays beyond the frame suffice at 29, ten at 30**, using only bases and perpendicularities to the axes for reconstruction.
+
 ## Rays remaining after choosing a state
 
 * [028, fifteen active rays](active-rays/028-fifteen-active-rays.md) proves **g₃ = 15** over both ℝ and ℂ by enumeration. The equality case can always be coloured with the state assigned zero, even with arbitrary rays in its perpendicular plane. Every KS set therefore has **Δ ≤ n − 17**.

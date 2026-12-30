@@ -29,6 +29,8 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [030, seventeen nonorthogonal companions](active-extension/030-seventeen-nonorthogonal.md) strengthens the degree bound to **Δ ≤ n − 18** over ℝ and ℂ. A search on 16 active rays leaves one graph, and a single choice of seven rays extends to a colouring of every possible placement.
 * [030b, extending the fifteen](active-extension/030b-extending-the-fifteen.md) proves **deg(v) ≤ n − 21** if the system contains the 15-ray proof at v. It uses a 53-ray closure and cases on up to four additional active rays outside it.
 * [030c, eighteen nonorthogonal companions](active-extension/030c-eighteen-nonorthogonal.md) gives **Δ ≤ n − 19** for every KS system over ℝ or ℂ. All 57 residual cases with 17 active rays and the seven extensions of 030 admit a colouring with the chosen state zero.
+* [037, prescribing a horizontal ray](prescribed/037-horizontal-choice.md) proves that a ray forced to zero with at most 17 active rays still allows **either value at any one perpendicular ray**. Every neighbour of a forced one has degree at most n − 19.
+* [037b, forcing a one](prescribed/037b-forced-one.md) independently verifies that **a forced one needs at least 23 real rays**. The last search uses at most 15 vertices with an additional matching of forbidden pairs. It has a single failure, whose extension is geometrically impossible.
 
 ## Forcing a zero
 
@@ -97,6 +99,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [031d, triangles of bases](flat-continuation/031d-contact-triangles.md) charges angular losses around five- and six-cycles. On line 6 each disjoint set of qualifying six-cycles raises the lower bound on E from 32 by its size.
 * [031e, a path of high rays](flat-continuation/031e-path-of-high-rays.md) proves **E ≥ 33 on line 6** using a pentagon constraint and local comparisons along paths.
 * [031f, at most 36](flat-continuation/031f-at-most-36.md) excludes E = 37 on all remaining flat patterns by the 031c search. Thus line 6 has **33 ≤ E ≤ 36**.
+* [042, three bow-ties on 30 rays](three-bowties/042-thirty-rays.md) proves **E ≥ 33** with three disjoint bow-ties and five loose bases. The argument charges angular losses on contacts to the loose bases and uses the triangle-free bound on five vertices.
 
 ## Search at 29 and 30 rays
 

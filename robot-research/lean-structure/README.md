@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last forty-nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last fifty folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -94,6 +94,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ReflectedRepairs/` | a loser may choose again with the direction mirrored: a sharper average for flat lists without a colouring, and for critical ones; for two graphs of 13 and 14 bases on 29 rays it gives at least 24 and 19 right angles in no base ([046](../math-model/winner-backup/046-reflected-repairs.md); the rest of its table is not included) |
 | `CosineField/` | in **any base of any real KS system** all coordinate ratios lie in the field of squared cosines with two square roots added; the squared cosines fix the system up to rotation and reflection ([049b](../math-model/fields/049b-the-field-of-squared-cosines.md), sections 1 to 4 and the last paragraph of 5) |
 | `CriticalFields/` | KS systems in which no ray can be left out: their fields of squared cosines are **exactly the finitely generated real fields**, one graph on 50 rays serves every real number field, and the system of 36 rays moves with the same 79 right angles ([049c](../math-model/fields/049c-arbitrary-fields-and-a-motion.md)) |
+| `OneGenerator/` | all coordinates 0 or ± powers of one number t: there is a finite KS system **exactly when tᵃ + tᵇ = 1 with a, b both even or both odd**; in a totally real field only the powers of 2 and √2 remain ([049](../math-model/fields/049-one-multiplicative-generator.md), without the two ways of recognising such systems) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

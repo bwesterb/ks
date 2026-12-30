@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneGenerator.Colouring
+import OneGenerator.Examples
+import OneGenerator.Fields
+import OneGenerator.Main
+import OneGenerator.Statement
+import OneGenerator.Sufficient
+import OneGenerator.Trinomial
 import CriticalFields.Degrees
 import CriticalFields.Examples
 import CriticalFields.Graphs
@@ -2209,4 +2216,28 @@ open CriticalFields
 #print axioms Examples.six_needed
 #print axioms Examples.start_field
 #print axioms Examples.mixed_field
+end
+
+section
+#print axioms OneGenerator.finite_ks_iff
+#print axioms OneGenerator.finite_ks_interior_iff
+#print axioms OneGenerator.colouring
+#print axioms OneGenerator.side_bases
+#print axioms OneGenerator.allRays_isKS
+#print axioms OneGenerator.Col.false
+#print axioms OneGenerator.irreducible_rat
+#print axioms OneGenerator.pair_unique
+#print axioms OneGenerator.two_or_sqrt_two
+#print axioms OneGenerator.two_or_sqrt_two'
+#print axioms OneGenerator.half_or_sqrt_half
+#print axioms OneGenerator.interior_half_or_sqrt_half
+#print axioms OneGenerator.coordField_eq_closure
+#print axioms OneGenerator.sameParity_of_gamma
+#print axioms OneGenerator.Examples.exists_gamma
+#print axioms OneGenerator.Examples.two_occurs
+#print axioms OneGenerator.Examples.sqrt_two_occurs
+#print axioms OneGenerator.Examples.golden_colourable
+#print axioms OneGenerator.Examples.golden_orthogonal
+#print axioms OneGenerator.Examples.third_colourable
+#print axioms OneGenerator.Examples.two_three
 end

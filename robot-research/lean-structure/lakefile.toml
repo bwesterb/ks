@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts", "WeightedWinners", "FrameForest", "EndpointCaps", "SharedMate", "NoFourTies"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -169,3 +169,23 @@ globs = ["SeventeenActive.+"]
 [[lean_lib]]
 name = "SevenStarts"
 globs = ["SevenStarts.+"]
+
+[[lean_lib]]
+name = "WeightedWinners"
+globs = ["WeightedWinners.+"]
+
+[[lean_lib]]
+name = "FrameForest"
+globs = ["FrameForest.+"]
+
+[[lean_lib]]
+name = "EndpointCaps"
+globs = ["EndpointCaps.+"]
+
+[[lean_lib]]
+name = "SharedMate"
+globs = ["SharedMate.+"]
+
+[[lean_lib]]
+name = "NoFourTies"
+globs = ["NoFourTies.+"]

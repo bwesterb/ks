@@ -63,6 +63,74 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NoFourTies.Certificate
+import NoFourTies.Examples
+import NoFourTies.Main
+import NoFourTies.Sign
+import NoFourTies.Statement
+import SharedMate.Abstract
+import SharedMate.Arc
+import SharedMate.Cells
+import SharedMate.Certs
+import SharedMate.Charge
+import SharedMate.Estimate
+import SharedMate.Examples
+import SharedMate.Finite
+import SharedMate.Gaps
+import SharedMate.General
+import SharedMate.Graph
+import SharedMate.Leaf
+import SharedMate.Main
+import SharedMate.Pattern
+import SharedMate.Rows
+import SharedMate.Statement
+import EndpointCaps.Arcs
+import EndpointCaps.Centres
+import EndpointCaps.Certificate
+import EndpointCaps.Count
+import EndpointCaps.Examples
+import EndpointCaps.Lines
+import EndpointCaps.Main
+import EndpointCaps.MainA
+import EndpointCaps.Rows
+import EndpointCaps.Statement
+import EndpointCaps.Three
+import EndpointCaps.Unequal
+import FrameForest.Average
+import FrameForest.Counts
+import FrameForest.Eleven
+import FrameForest.Examples
+import FrameForest.Few
+import FrameForest.Forest
+import FrameForest.Link
+import FrameForest.Main
+import FrameForest.Space
+import FrameForest.Sparse
+import FrameForest.Statement
+import FrameForest.Test
+import WeightedWinners.Angle
+import WeightedWinners.Angular
+import WeightedWinners.Check
+import WeightedWinners.Count
+import WeightedWinners.Data
+import WeightedWinners.Examples
+import WeightedWinners.Final
+import WeightedWinners.General
+import WeightedWinners.Graph
+import WeightedWinners.Grid
+import WeightedWinners.Local
+import WeightedWinners.Main
+import WeightedWinners.PairGeo
+import WeightedWinners.Pairs
+import WeightedWinners.Price
+import WeightedWinners.Rows
+import WeightedWinners.Select
+import WeightedWinners.Single
+import WeightedWinners.SingleNum
+import WeightedWinners.Statement
+import WeightedWinners.Sums
+import WeightedWinners.Turn
+import WeightedWinners.Wave
 import SevenStarts.Blocks
 import SevenStarts.Charge
 import SevenStarts.Closure
@@ -1135,4 +1203,101 @@ open SevenStarts
 #print axioms k4_sharp
 #print axioms three_needed
 #print axioms critical_needed
+end
+
+section
+open WeightedWinners
+#print axioms selectionTheorem
+#print axioms angularTheorem
+#print axioms thirtyThreeGraph
+#print axioms thirtyThree
+#print axioms thirtyFourGraph
+#print axioms thirtyFour
+#print axioms thirtyFourSmallest
+#print axioms fiveBowTies
+#print axioms share_pair_strong
+#print axioms hit_single
+#print axioms pair_gain
+#print axioms edge_rel
+#print axioms selection_any
+#print axioms two_bow_ties
+#print axioms Examples.weights_one
+#print axioms Examples.selection_needs_uncolourable
+#print axioms Examples.margins
+#print axioms Examples.phi_three_sharp
+#print axioms Examples.phi_base_sharp
+#print axioms Examples.edge_rel_restricts
+end
+
+section
+#print axioms FrameForest.main_forest
+#print axioms FrameForest.main_forest_general
+#print axioms FrameForest.main_forest_complex
+#print axioms FrameForest.main_reconstruct
+#print axioms FrameForest.main_counts
+#print axioms FrameForest.main_peeling
+#print axioms FrameForest.main_test
+#print axioms FrameForest.uncolourable_iff
+#print axioms FrameForest.main_inequality
+#print axioms FrameForest.main_few
+#print axioms FrameForest.main_few_smallest
+#print axioms FrameForest.flip_unit
+#print axioms FrameForest.markov
+#print axioms FrameForest.vieta
+#print axioms FrameForest.gen_of_reachable
+#print axioms FrameForest.Gen.determined
+#print axioms FrameForest.different_lines_needed
+#print axioms FrameForest.needed_needed
+end
+
+section
+#print axioms EndpointCaps.profile_theorem
+#print axioms EndpointCaps.cap_theorem
+#print axioms EndpointCaps.lineSix_theorem
+#print axioms EndpointCaps.lineFourFive_theorem
+#print axioms EndpointCaps.cap_lines
+#print axioms EndpointCaps.cap_graph
+#print axioms EndpointCaps.cert
+#print axioms EndpointCaps.arcs
+#print axioms EndpointCaps.ls_mate
+#print axioms EndpointCaps.cost_pair
+#print axioms EndpointCaps.unequal_theorem
+#print axioms EndpointCaps.unequal_embedding
+#print axioms EndpointCaps.unequal_examples
+#print axioms EndpointCaps.two_imbalance
+#print axioms EndpointCaps.Examples.facts_met
+#print axioms EndpointCaps.Examples.pair_needed
+#print axioms EndpointCaps.Examples.unequal_met
+#print axioms EndpointCaps.Examples.unequal_uncolourable_needed
+end
+
+section
+#print axioms SharedMate.sharedMate
+#print axioms SharedMate.wingEstimate
+#print axioms SharedMate.three_wings
+#print axioms SharedMate.isolated_not_three
+#print axioms SharedMate.arc_le
+#print axioms SharedMate.gap_small
+#print axioms SharedMate.total_lt
+#print axioms SharedMate.Conf.total
+#print axioms SharedMate.apart
+#print axioms SharedMate.mate_or_joined
+#print axioms SharedMate.joined
+#print axioms SharedMate.sharedMate_of
+#print axioms SharedMate.Examples.eleven_apart
+#print axioms SharedMate.Examples.eleven_joined
+#print axioms SharedMate.Examples.colouring_needed
+#print axioms SharedMate.Examples.colouring_needed_joined
+end
+
+section
+#print axioms NoFourTies.signTest
+#print axioms NoFourTies.alwaysColouring_of
+#print axioms NoFourTies.alwaysColouring
+#print axioms NoFourTies.alwaysColouring34
+#print axioms NoFourTies.notThreeLoose
+#print axioms NoFourTies.Eqn.contradiction_of_check
+#print axioms NoFourTies.Examples.sign_needed
+#print axioms NoFourTies.alwaysColouring_on
+#print axioms NoFourTies.alwaysColouring_of_crowded
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last twenty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last twenty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -65,6 +65,11 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `AtMost37/` | three loose bases and four bow-ties: at most 37 extra right angles, by counting alone ([026b](../math-model/flat-winners/026b-no-38.md)) |
 | `SeventeenActive/` | a system containing that example with 15 rays has at least five more rays not at a right angle to the direction; if the enumerations with 15 and 16 rays are right, every ray of a system on n rays has at most n − 18 right angles, and a forced 0 needs 20 rays ([030](../math-model/active-extension/030-seventeen-nonorthogonal.md), [030b](../math-model/active-extension/030b-extending-the-fifteen.md)) |
 | `SevenStarts/` | in a ray-critical system on at most 30 rays, any base and at most seven further rays, none with a zero coordinate in that base, give all rays by repeated common perpendiculars ([034](../math-model/skeleton-general/034-seven-starting-rays.md)) |
+| `SharedMate/` | on 29 rays with eleven bases and no colouring, a ray in three bases has a mate that lies in exactly two ([024](../math-model/single-centre/024-isolated-threefold.md)) |
+| `WeightedWinners/` | four bow-ties and three loose bases have at least 34 right angles in no base; also five bow-ties and one loose base ([026](../math-model/flat-winners/026-weighted-conflicts.md), [026d](../math-model/flat-winners/026d-no-33.md)) |
+| `EndpointCaps/` | on 29 rays with eleven bases, no ray in three, at most 39 right angles in no base, and at most 38 for some structures; a lower bound when the bases have different numbers of shared rays ([031](../math-model/flat-continuation/031-endpoint-capacities.md), [029b](../math-model/lower-extras/029b-unequal-bases.md)) |
+| `FrameForest/` | with any base as axes, the side pairs of the other rays form a forest; a colouring test without the rays in the coordinate planes; at most n − 20 starting rays for some base, if no ray is in three ([033](../math-model/frame-skeleton/033-frame-forest.md), [033b](../math-model/frame-skeleton/033b-few-starting-rays.md)) |
+| `NoFourTies/` | the sign test for any graph; four bow-ties and three loose bases always have a colouring, if a finite statement about graphs is right ([026g](../math-model/flat-winners/026g-no-four-bowties.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -84,6 +89,9 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
  * The same with 16 rays: one graph, if no ray can be left out.  The hypothesis `OnlyOne16` in `SeventeenActive/`.  The
    author has two programs for it; we ran the first.  Together the two hypotheses give that a forced 0 needs 20 rays, which
    `ThreeLoose/` and `Partial/` assume.
+ * That every graph of this shape with at most 37 right angles in no base has a colouring, a strict cycle or a sign
+   contradiction: the hypothesis `FiniteCheck` in `NoFourTies/`.  It says more than the author's programs check: they
+   also use bounds from areas on the sphere to skip graphs.  So this hypothesis is open.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.
 

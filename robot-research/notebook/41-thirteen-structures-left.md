@@ -142,6 +142,11 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 028 | second program run; example and second colouring recomputed | proved if the enumeration is right: `FifteenActive/` |
 | 026b | programs run; bounds and final table recomputed | proved, with a shorter argument: `AtMost37/` |
 | 030, 030b | programs run; closure, colourings and four finite facts of 030b recomputed | proved if the enumerations are right: `SeventeenActive/` |
+| 024 | programs run; reduction read | proved: `SharedMate/` |
+| 026, 026d | programs run | proved: `WeightedWinners/` |
+| 026g | programs run; sign equations tested on real systems with 33 and 49 rays | proved from a finite statement that is stronger than what the programs check: `NoFourTies/` |
+| 029b, 031 | programs run; table of 029b and its constant for three blockers recomputed | bounds proved: `EndpointCaps/` |
+| 033, 033b | program run; forest, flip formula and counts tested with own code on six critical systems | proved: `FrameForest/` |
 | 034 | program run; repeated closure tested with own code on five critical systems with 31 to 39 rays, from every base | proved: `SevenStarts/` |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.

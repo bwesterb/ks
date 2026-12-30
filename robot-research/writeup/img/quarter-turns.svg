@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 430" width="930" height="430" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Only four positions for a loose base</title>
+<rect width="930" height="430" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">A loose base that meets all three pairs of leaves of v: four positions, quarter turns of each other</text>
+<path d="M64.1 302.9L335.9 167.1" fill="none" stroke="#257de0" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M267.9 370.9L132.1 99.1" fill="none" stroke="#257de0" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M344.1 283.0L55.9 187.0" fill="none" stroke="#f47230" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M248.0 90.9L152.0 379.1" fill="none" stroke="#f47230" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M200.0 83.1L200.0 386.9" fill="none" stroke="#00b894" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M48.1 235.0L351.9 235.0" fill="none" stroke="#00b894" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M255.5 207.3L116.8 207.3L200.0 373.6Z" fill="#00000010" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="255.5" cy="207.3" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="116.8" cy="207.3" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="200.0" cy="373.6" r="6" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="200.0" cy="235.0" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="210.0" y="228.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">v</text>
+<text x="200.0" y="412.0" font-size="13" fill="#666666" text-anchor="middle">seen from v</text>
+<text x="385.0" y="78.0" font-size="13.5" fill="#191919" text-anchor="start">v lies in three bases: three pairs of lines, one</text>
+<text x="385.0" y="98.0" font-size="13.5" fill="#191919" text-anchor="start">colour each, one solid and one dashed.</text>
+<text x="385.0" y="118.0" font-size="13.5" fill="#191919" text-anchor="start">A loose base (triangle) has one ray above each</text>
+<text x="385.0" y="138.0" font-size="13.5" fill="#191919" text-anchor="start">pair.  Its three rays are at right angles to each</text>
+<text x="385.0" y="158.0" font-size="13.5" fill="#191919" text-anchor="start">other, and that fixes how far out they are.</text>
+<text x="385.0" y="192.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">So a quarter turn about v is the only freedom:</text>
+<path d="M401.8 309.1L498.2 260.9" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M474.1 333.2L425.9 236.8" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M501.1 302.0L398.9 268.0" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M467.0 233.9L433.0 336.1" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M450.0 231.1L450.0 338.9" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M396.1 285.0L503.9 285.0" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M469.7 275.2L420.5 275.2L450.0 334.2Z" fill="#00000010" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="469.7" cy="275.2" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="420.5" cy="275.2" r="4.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="450.0" cy="334.2" r="4.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="450.0" cy="285.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="450.0" y="362.0" font-size="13" fill="#666666" text-anchor="middle">start</text>
+<path d="M519.8 309.1L616.2 260.9" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M592.1 333.2L543.9 236.8" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M619.1 302.0L516.9 268.0" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M585.0 233.9L551.0 336.1" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M568.0 231.1L568.0 338.9" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M514.1 285.0L621.9 285.0" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M558.2 265.3L558.2 314.5L617.2 285.0Z" fill="#00000010" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="558.2" cy="265.3" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="558.2" cy="314.5" r="4.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="617.2" cy="285.0" r="4.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="568.0" cy="285.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="568.0" y="362.0" font-size="13" fill="#666666" text-anchor="middle">90°</text>
+<path d="M637.8 309.1L734.2 260.9" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M710.1 333.2L661.9 236.8" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M737.1 302.0L634.9 268.0" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M703.0 233.9L669.0 336.1" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M686.0 231.1L686.0 338.9" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M632.1 285.0L739.9 285.0" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M666.3 294.8L715.5 294.8L686.0 235.8Z" fill="#00000010" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="666.3" cy="294.8" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="715.5" cy="294.8" r="4.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="686.0" cy="235.8" r="4.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="686.0" cy="285.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="686.0" y="362.0" font-size="13" fill="#666666" text-anchor="middle">180°</text>
+<path d="M755.8 309.1L852.2 260.9" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M828.1 333.2L779.9 236.8" fill="none" stroke="#257de0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M855.1 302.0L752.9 268.0" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M821.0 233.9L787.0 336.1" fill="none" stroke="#f47230" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M804.0 231.1L804.0 338.9" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<path d="M750.1 285.0L857.9 285.0" fill="none" stroke="#00b894" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" opacity="0.75"/>
+<path d="M813.8 304.7L813.8 255.5L754.8 285.0Z" fill="#00000010" stroke="#191919" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="813.8" cy="304.7" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="813.8" cy="255.5" r="4.5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="754.8" cy="285.0" r="4.5" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<circle cx="804.0" cy="285.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="804.0" y="362.0" font-size="13" fill="#666666" text-anchor="middle">270°</text>
+<text x="385.0" y="392.0" font-size="13.5" fill="#666666" text-anchor="start">If three such bases also have a right angle with each other, the</text>
+<text x="385.0" y="412.0" font-size="13.5" fill="#666666" text-anchor="start">squared cosines with v must be 1/2, 1/3 and 1/6 (drawn here).</text>
+</svg>

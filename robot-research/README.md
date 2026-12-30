@@ -43,6 +43,7 @@ uncertified; *evidence* = not exhaustive.
 | At least 10 | Lean | [bases](writeup/bases.md) | `lean-ten-bases/` |
 | At least 11 | computed, with hand proofs | [bases](writeup/bases.md) | `experiments/eleven-bases/` |
 | With 11 bases on 29 rays no ray lies in five of them, and at least three bases are loose | Lean | [round 31](notebook/31-hand-proofs-in-lean.md) | `lean-structure/` |
+| With 11 bases on 29 rays at most one ray lies in three of them, and none in more | hand proofs | [round 41](notebook/41-thirteen-structures-left.md) | `math-model/` |
 | **Special systems** | | | |
 | A symmetric system contains one with a symmetry of prime order and few fixed rays | Lean | [symmetric](writeup/symmetric.md) | `lean-symmetry/` |
 | None of the 1622 graphs left over at 25 to 27 rays is embeddable | Lean | [embeddability](writeup/embeddability.md) | `lean-unembeddable/` |

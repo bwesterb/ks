@@ -7,7 +7,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).
+[round 38](../notebook/38-all-angles-at-once.md).  The last seven folders of the table are theorems of a second AI model
+([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
 
@@ -22,6 +23,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 ![`Mates/`: the polygon of a ray is larger if two neighbours are at a right angle](../writeup/img/two-mates.svg)
 
 ![`Interval/`: twelve steps show that ray 0 is near ray 5](../writeup/img/near-far.svg)
+
+![`YuOh/`: four rays with six short conflicts are the diagonals of a cube](../writeup/img/four-conflicts.svg)
 
 | folder | what is proved |
 |--------|----------------|
@@ -43,6 +46,12 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `Interval/` | squared cosines: the sum over a base, four in a row, at most 1/9 and 1/5 after two and three forced moves; a checker for three halves, and with it 217 graphs with 11 bases on 29 rays that are not embeddable; a second proof of rule 1' (five untouched bases) |
 | `Linear/` | rings of five: a linear rule for squared cosines, a checker for sums of linear rules, and with it all 494 graphs of round 38 are not embeddable |
 | `SharedWinner/` | at least 32 extra right angles for 11 bases in bow-ties and loose bases; for any number of bases, 1 ≤ 0.0132312 E + 0.05362104 T with E extra right angles and T bases ([math-model 011](../math-model/twelve-bases/011-bowtie-bound.md)) |
+| `TwoChoices/` | two choices per base: with 11 bases and no colouring the least squared cosines with any direction add up to more than 0.0563; a budget of angles for a forced 0 ([003](../math-model/odd-walks/003-two-choices.md), [009](../math-model/odd-projections/009-turn-budget.md)) |
+| `Pentagon/` | which five squared cosines a ring of five can have, and all linear rules for them; two rings with a common pair; three graphs that pass the older rules are not embeddable ([001](../math-model/pentagon-loss/001-pentagon-loss.md), [005](../math-model/pentagon-cuts/005-pentagon-convex-hull.md), [008](../math-model/whole-graphs/008-whole-graph-cuts.md), [010b](../math-model/overlap/010b-strong-overlap.md)) |
+| `NoFourfold/` | no ray in four of 11 bases on at least 29 rays ([019](../math-model/four-bases/019-no-four.md)) |
+| `FlatBudget/` | every ray in at most two bases: 311048 E + 231628 W + 158840 w ≥ 10⁷; 11 bases in which every ray has at most two neighbours that count need 32 rays ([013](../math-model/flat/013-flat-pair-budget.md), [015](../math-model/stability/015-winner-stability.md)) |
+| `YuOh/` | four rays, pairwise at a right angle or kept apart by six further rays, are the diagonals of a cube, with the nine other rays of Yu and Oh; a test on four rays, and with it 218 of the 232 graphs with 11 bases are not embeddable ([016](../math-model/yu-oh/016-virtual-cliques.md)) |
+| `Partial/` | three linked rings of five; which directions a partial choice blocks, if a forced 0 needs 20 rays; a test with square classes ([014](../math-model/pentagon-networks/014-three-pentagons.md), [012](../math-model/nine-bases/012-blocked-span.md), [018](../math-model/outside-literature/018-geodetic-splitting.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -53,7 +62,7 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
  * The computed table with the largest share per base.  `Mates/` proves one as good if every ray has at least two neighbours that count, weaker for one.
  * The certified computation of 31 extra right angles ([`../experiments/bow-ties/`](../experiments/bow-ties/README.md)); `SharedWinner/` proves 32 without it.
  * The interval test of round 38 as a whole: only its ingredients for at most three forced moves are here.
- * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/`.
+ * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/` and in one part of `Partial/`.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.
 

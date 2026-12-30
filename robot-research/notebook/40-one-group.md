@@ -1,7 +1,7 @@
 Fortieth round (30 December): one group for space and colours
 =============================================================
 
-[index](../IDEAS.md) | [previous](39-rings-of-five.md)
+[index](../IDEAS.md) | [previous](39-rings-of-five.md) | [next](41-thirteen-structures-left.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

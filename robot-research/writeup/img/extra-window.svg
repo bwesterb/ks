@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How many extra right angles are possible</title>
+<rect width="900" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Three loose bases and four bow-ties: how many extra right angles are possible?</text>
+<path d="M290.5 62.0L290.5 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290.5" y="280.0" font-size="12.5" fill="#666666" text-anchor="middle">15</text>
+<path d="M358.0 62.0L358.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="358.0" y="280.0" font-size="12.5" fill="#666666" text-anchor="middle">20</text>
+<path d="M425.5 62.0L425.5 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="425.5" y="280.0" font-size="12.5" fill="#666666" text-anchor="middle">25</text>
+<path d="M493.0 62.0L493.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="493.0" y="280.0" font-size="12.5" fill="#666666" text-anchor="middle">30</text>
+<path d="M560.5 62.0L560.5 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.5" y="280.0" font-size="12.5" fill="#666666" text-anchor="middle">35</text>
+<path d="M628.0 62.0L628.0 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="628.0" y="280.0" font-size="12.5" fill="#666666" text-anchor="middle">40</text>
+<path d="M695.5 62.0L695.5 262.0" fill="none" stroke="#e7e7e7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="695.5" y="280.0" font-size="12.5" fill="#666666" text-anchor="middle">45</text>
+<text x="24.0" y="86.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">round 32</text>
+<text x="96.0" y="86.0" font-size="12.5" fill="#666666" text-anchor="start">graph rules</text>
+<rect x="271.0" y="70.0" width="403.5" height="24.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1.4"/>
+<text x="279.0" y="87.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">14</text>
+<text x="668.5" y="87.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">43</text>
+<text x="24.0" y="124.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">round 37</text>
+<text x="96.0" y="124.0" font-size="12.5" fill="#666666" text-anchor="start"></text>
+<text x="96.0" y="124.0" font-size="12.5" fill="#666666" text-anchor="start">neighbours at 90°</text>
+<rect x="473.5" y="108.0" width="201.0" height="24.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1.4"/>
+<text x="481.5" y="125.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">29</text>
+<text x="668.5" y="125.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">43</text>
+<text x="24.0" y="162.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">round 37</text>
+<text x="96.0" y="162.0" font-size="12.5" fill="#666666" text-anchor="start">certified computation</text>
+<rect x="500.5" y="146.0" width="174.0" height="24.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1.4"/>
+<text x="508.5" y="163.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">31</text>
+<text x="668.5" y="163.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">43</text>
+<text x="24.0" y="200.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">011</text>
+<text x="96.0" y="200.0" font-size="12.5" fill="#666666" text-anchor="start">shared winners, in Lean</text>
+<rect x="514.0" y="184.0" width="160.5" height="24.0" rx="5" fill="#cce3fd" stroke="#257de0" stroke-width="1.4"/>
+<text x="522.0" y="201.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">32</text>
+<text x="668.5" y="201.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">43</text>
+<text x="24.0" y="238.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">021</text>
+<text x="96.0" y="238.0" font-size="12.5" fill="#666666" text-anchor="start">counting at both ends</text>
+<rect x="514.0" y="222.0" width="93.0" height="24.0" rx="5" fill="#fde0d1" stroke="#f47230" stroke-width="1.4"/>
+<text x="522.0" y="239.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">32</text>
+<text x="601.0" y="239.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">38</text>
+<text x="466.0" y="306.0" font-size="13" fill="#191919" text-anchor="middle">extra right angles (in no base)</text>
+<text x="700.0" y="200.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">Not empty yet:</text>
+<text x="700.0" y="220.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">32 to 38 is open.</text>
+</svg>

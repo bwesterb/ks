@@ -63,6 +63,76 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoChoices.Angles
+import TwoChoices.Bases
+import TwoChoices.Core
+import TwoChoices.Estimate
+import TwoChoices.Examples
+import TwoChoices.General
+import TwoChoices.Main
+import TwoChoices.Statement
+import TwoChoices.Table
+import TwoChoices.Turn
+import TwoChoices.TurnCore
+import TwoChoices.Walk
+import Pentagon.Checker
+import Pentagon.CheckerSound
+import Pentagon.Examples
+import Pentagon.General
+import Pentagon.Graphs
+import Pentagon.Hull
+import Pentagon.Main
+import Pentagon.OldCheck
+import Pentagon.Overlap
+import Pentagon.Ring
+import Pentagon.Sign
+import Pentagon.Statement
+import Pentagon.Tuple
+import NoFourfold.Circle
+import NoFourfold.Count
+import NoFourfold.Examples
+import NoFourfold.General
+import NoFourfold.Main
+import NoFourfold.Numbers
+import NoFourfold.Select
+import NoFourfold.Statement
+import FlatBudget.Budget
+import FlatBudget.Control
+import FlatBudget.Cover
+import FlatBudget.Examples
+import FlatBudget.General
+import FlatBudget.Main
+import FlatBudget.Match
+import FlatBudget.Pair
+import FlatBudget.Share
+import FlatBudget.Stability
+import FlatBudget.Statement
+import YuOh.Check
+import YuOh.Cube
+import YuOh.Eleven
+import YuOh.ElevenFour
+import YuOh.Every
+import YuOh.Examples
+import YuOh.Further
+import YuOh.General
+import YuOh.Inner
+import YuOh.Main
+import YuOh.Moment
+import YuOh.Order28
+import YuOh.Statement
+import Partial.Average
+import Partial.Blocked
+import Partial.Classes
+import Partial.Controls
+import Partial.Examples
+import Partial.Graph
+import Partial.Main
+import Partial.Moment
+import Partial.Selection
+import Partial.Sharper
+import Partial.Splitting
+import Partial.Statement
+import Partial.TenList
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -506,3 +576,187 @@ end
 #print axioms SharedWinner.shared_two
 #print axioms SharedWinner.shared_four
 #print axioms SharedWinner.private_two
+
+#print axioms TwoChoices.oddWalk
+#print axioms TwoChoices.oddWalk_turn
+#print axioms TwoChoices.two_choices
+#print axioms TwoChoices.two_choices_least
+#print axioms TwoChoices.two_le_card
+#print axioms TwoChoices.two_choices_linear
+#print axioms TwoChoices.not_half_row
+#print axioms TwoChoices.forced_zero
+#print axioms TwoChoices.forced_zero_least
+#print axioms TwoChoices.ks_frame_bound
+#print axioms TwoChoices.eleven
+#print axioms TwoChoices.frameBound_pos
+#print axioms TwoChoices.frameBound_le_half
+#print axioms TwoChoices.linear
+#print axioms TwoChoices.frame_bound
+#print axioms TwoChoices.frame_bound_forced
+#print axioms TwoChoices.half_le
+#print axioms TwoChoices.frame_bound_dim
+#print axioms TwoChoices.linear_dim
+#print axioms TwoChoices.forced_dim
+#print axioms TwoChoices.turn_core
+#print axioms TwoChoices.turn_budget_T
+#print axioms TwoChoices.turn_budget
+#print axioms TwoChoices.turn_budget_all
+#print axioms TwoChoices.arrow_increases
+#print axioms TwoChoices.paths_finite
+#print axioms TwoChoices.paths_one
+#print axioms TwoChoices.table_bound
+#print axioms TwoChoices.table_bound_T
+#print axioms TwoChoices.nine_four
+#print axioms TwoChoices.omitted_rays
+#print axioms TwoChoices.one_untouched
+#print axioms TwoChoices.IsShortest.clause_le_two
+#print axioms TwoChoices.complete_or_contradiction
+#print axioms TwoChoices.sum_turn_le
+#print axioms TwoChoices.Examples.oddWalk_sharp
+#print axioms TwoChoices.Examples.even_fails
+#print axioms TwoChoices.Examples.ck_frame
+#print axioms TwoChoices.Examples.ck_forced
+#print axioms TwoChoices.Examples.colourable_fails
+
+#print axioms Pentagon.fourInARow
+#print axioms Pentagon.product
+#print axioms Pentagon.defectLe
+#print axioms Pentagon.defectEq
+#print axioms Pentagon.tangentH
+#print axioms Pentagon.twoTangents
+#print axioms Pentagon.leastSum
+#print axioms Pentagon.param
+#print axioms Pentagon.tangent
+#print axioms Pentagon.tangent2
+#print axioms Pentagon.hullTheorem
+#print axioms Pentagon.hullFolded
+#print axioms Pentagon.hullPoly
+#print axioms Pentagon.hullOpen
+#print axioms Pentagon.separation
+#print axioms Pentagon.overlap
+#print axioms Pentagon.strongOverlap
+#print axioms Pentagon.strongOverlapAll
+#print axioms Pentagon.strongOverlapSharp
+#print axioms Pentagon.checkSound
+#print axioms Pentagon.not_embeddable
+#print axioms Pentagon.angle38_no
+#print axioms Pentagon.order28_09_no
+#print axioms Pentagon.order28_33_no
+#print axioms Pentagon.angle38_not_embeddable
+#print axioms Pentagon.order28_09_not_embeddable
+#print axioms Pentagon.order28_33_not_embeddable
+#print axioms Pentagon.angle38_old
+#print axioms Pentagon.order28_09_old
+#print axioms Pentagon.order28_33_old
+#print axioms Pentagon.folded_eq
+#print axioms Pentagon.IsRingK.tup
+#print axioms Pentagon.IsRingK.mem_folded
+#print axioms Pentagon.strongOverlapK
+#print axioms Pentagon.hull_complex
+#print axioms Pentagon.sum_le_two
+#print axioms Pentagon.dimension_four
+#print axioms Pentagon.rings_exist
+#print axioms Pentagon.hull_is_stronger
+#print axioms Pentagon.overlap_is_new
+#print axioms Pentagon.closure_needed
+#print axioms Pentagon.refused
+#print axioms Pentagon.ck_passes
+
+section
+open NoFourfold
+#print axioms selection
+#print axioms selection_ae
+#print axioms bounds
+#print axioms F_eq
+#print axioms charging
+#print axioms star_out
+#print axioms private_bound
+#print axioms no_fourfold_graph
+#print axioms no_fourfold
+#print axioms one_star
+#print axioms ks_charging
+#print axioms Examples.colourable
+#print axioms Examples.more_bases
+#print axioms Examples.charging36
+end
+
+section
+open FlatBudget
+#print axioms budget_theorem
+#print axioms table_theorem
+#print axioms stability_theorem
+#print axioms both_win
+#print axioms both_win_eq
+#print axioms matching
+#print axioms ks_budget
+#print axioms ks_stability
+#print axioms rule23
+#print axioms eleven_29
+#print axioms three_counting
+#print axioms disjoint_33
+#print axioms ks_copies_33
+#print axioms Examples.budget_met
+#print axioms Examples.budget_uncolourable_needed
+#print axioms Examples.matching_met
+#print axioms Examples.stability_uncolourable_needed
+end
+
+section
+open YuOh
+#print axioms gadgetBound
+#print axioms gadgetNotOrth
+#print axioms gadgetEqual
+#print axioms gadgetUnique
+#print axioms fourShort
+#print axioms noOrthogonalPair
+#print axioms bijection
+#print axioms edgeDisjoint
+#print axioms noOutside
+#print axioms fiveShort
+#print axioms fiveEqual
+#print axioms fiveNinths
+#print axioms notThreeMoves
+#print axioms moment
+#print axioms simplex
+#print axioms forcedProduct
+#print axioms forcedBound
+#print axioms sound
+#print axioms soundEmb
+#print axioms cube_four
+#print axioms cube_not_excluded
+#print axioms cube_equality
+#print axioms coinciding
+#print axioms five_ninths_needs
+#print axioms allEleven
+#print axioms allElevenFour
+#print axioms allOrder28
+end
+
+section
+open Partial
+#print axioms Main.moment
+#print axioms Main.three_rings
+#print axioms Main.three_rings_5
+#print axioms Main.moment_4
+#print axioms Main.three_rings_family
+#print axioms Main.three_rings_all
+#print axioms Main.colour_price
+#print axioms Main.selection_exists
+#print axioms Main.three_blocked
+#print axioms Main.three_hit
+#print axioms Main.list_012
+#print axioms Main.splitting
+#print axioms Main.row_test
+#print axioms Main.base_class
+#print axioms Main.graph_test
+#print axioms Main.field_propagation
+#print axioms class_root
+#print axioms direction_price
+#print axioms pairsNotEnough
+#print axioms coefficientBound
+#print axioms bad_row
+#print axioms good_row
+#print axioms distance_two_needed
+#print axioms system_blocked
+#print axioms colourPrice_fails36
+end

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Eight bases that do not fit in space</title>
+<rect width="920" height="420" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Eight bases that do not fit in space, whatever else is in the graph</text>
+<path d="M110.0 215.0L205.0 95.0L205.0 165.0Z" fill="#cce3fd" stroke="#cce3fd" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110.0 215.0L205.0 265.0L205.0 335.0Z" fill="#cce3fd" stroke="#cce3fd" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410.0 215.0L315.0 95.0L315.0 165.0Z" fill="#fde0d1" stroke="#fde0d1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410.0 215.0L315.0 265.0L315.0 335.0Z" fill="#fde0d1" stroke="#fde0d1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205.0 95.0L315.0 95.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205.0 165.0L315.0 265.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205.0 265.0L315.0 165.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205.0 335.0L315.0 335.0" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="205.0" cy="95.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="205.0" cy="165.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="205.0" cy="265.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="205.0" cy="335.0" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="315.0" cy="95.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="315.0" cy="165.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="315.0" cy="265.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="315.0" cy="335.0" r="8" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="110.0" cy="215.0" r="10" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="410.0" cy="215.0" r="10" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="88.0" y="220.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">v</text>
+<text x="424.0" y="220.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">w</text>
+<path d="M40.0 381.0L55.0 381.0" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62.0" y="385.0" font-size="12.5" fill="#666666" text-anchor="start">right angle, here part of a base with one more ray (not drawn)</text>
+<text x="480.0" y="80.0" font-size="13.5" fill="#191919" text-anchor="start">Measure each leaf by the tangent of its angle</text>
+<text x="480.0" y="100.0" font-size="13.5" fill="#191919" text-anchor="start">with the common normal of v and w.</text>
+<text x="480.0" y="135.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">inside a base:   x  →  −1/x</text>
+<text x="480.0" y="161.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">green line:         x  →  −λ/x,   λ > 1</text>
+<text x="480.0" y="205.0" font-size="13.5" fill="#191919" text-anchor="start">One step of each kind: x  →  λx.  The ring has</text>
+<text x="480.0" y="225.0" font-size="13.5" fill="#191919" text-anchor="start">four of each.  Go round once:</text>
+<text x="480.0" y="260.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">x  →  λ⁴ x,   but it must be x again.</text>
+<text x="480.0" y="300.0" font-size="13.5" fill="#191919" text-anchor="start">Not possible, as λ is more than 1.</text>
+</svg>

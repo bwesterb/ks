@@ -63,6 +63,27 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ReflectedRepairs.Azimuth
+import ReflectedRepairs.Bad
+import ReflectedRepairs.Centre
+import ReflectedRepairs.CheckB
+import ReflectedRepairs.CheckC
+import ReflectedRepairs.Count
+import ReflectedRepairs.Cover
+import ReflectedRepairs.Data
+import ReflectedRepairs.Data2
+import ReflectedRepairs.Data3
+import ReflectedRepairs.Estimates
+import ReflectedRepairs.Examples
+import ReflectedRepairs.Interp
+import ReflectedRepairs.Main
+import ReflectedRepairs.Pack
+import ReflectedRepairs.Pay
+import ReflectedRepairs.Reflect
+import ReflectedRepairs.Replace
+import ReflectedRepairs.Statement
+import ReflectedRepairs.Table
+import ReflectedRepairs.Tables
 import SharedOnce.Cand
 import SharedOnce.Colour
 import SharedOnce.Core
@@ -2102,4 +2123,20 @@ section
 #print axioms SharedOnce.Examples.winner_met
 #print axioms SharedOnce.Examples.thirtySix_uncolourable_needed
 #print axioms SharedOnce.Examples.thirtyFive_uncolourable_needed
+end
+
+section
+#print axioms ReflectedRepairs.replacement_theorem
+#print axioms ReflectedRepairs.local_theorem
+#print axioms ReflectedRepairs.main_theorem
+#print axioms ReflectedRepairs.critical_theorem
+#print axioms ReflectedRepairs.two_centre_bounds
+#print axioms ReflectedRepairs.reflection_estimates
+#print axioms ReflectedRepairs.main_embedding
+#print axioms ReflectedRepairs.Examples.hypotheses_met
+#print axioms ReflectedRepairs.Examples.critical_met
+#print axioms ReflectedRepairs.Examples.uncolourable_needed
+#print axioms ReflectedRepairs.Examples.critical_needed
+#print axioms ReflectedRepairs.Examples.pattern_29_13
+#print axioms ReflectedRepairs.Examples.pattern_29_14
 end

@@ -30,6 +30,7 @@ run elsewhere as they are.
 | `forcing-a-zero/` | how many rays and bases a forced 0 needs, with certificates; extra right angles of 11 bases with three loose ones | [round 32](../notebook/32-forcing-a-zero.md) |
 | `bow-ties/` | certificate that three loose bases and four bow-ties need 31 extra right angles | [round 37](../notebook/37-squeezing.md) |
 | `take-over-search/` | the take-over test for the solver: about 50 times faster with 11 bases | [round 37](../notebook/37-squeezing.md) |
+| `interval-test/` | an interval for every angle, three halves, and the graphs they were tried on | [round 38](../notebook/38-all-angles-at-once.md) |
 | `pattern-rule/` | weights for the bases that fail, three numbers from space that exclude 39 graphs with 11 bases, with certificates; colourings with one mistake | [round 33](../notebook/33-the-pattern-rule.md) |
 | `minimal/` | properties of smallest systems: moving a system until rays coincide (`flex3.py`), checks of the rotation proof and of the pairs that are needed, the 22 and the 20 rays that force a 0 (`f0-22.txt`, `check20.py`); motions without coincidence (`loop.py`, `walk.py`), the 13 rays (`contains13.py`), the rule of 23 (`rule23.py`) | [round 16](../notebook/16-minimal-systems.md), [round 17](../notebook/17-motions-and-left-field.md) |
 | `hub-base/kbhc.diff` | patch on `bulk-solver/kbH.cpp`: only structures with a hub base; unreviewed | [round 14](../notebook/14-hubs-and-covers.md) |

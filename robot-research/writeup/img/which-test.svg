@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Which test excludes which graphs</title>
+<rect width="900" height="390" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Only the intervals exclude every graph, and no real system</text>
+<text x="292.0" y="66.0" font-size="12.5" fill="#191919" text-anchor="middle">11 bases,</text>
+<text x="292.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">29 rays</text>
+<text x="292.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle">232 graphs</text>
+<text x="423.0" y="66.0" font-size="12.5" fill="#191919" text-anchor="middle">made to survive</text>
+<text x="423.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">another test</text>
+<text x="423.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle">19 graphs</text>
+<text x="554.0" y="66.0" font-size="12.5" fill="#191919" text-anchor="middle">16 to 18 bases,</text>
+<text x="554.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">26 and 27 rays</text>
+<text x="554.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle">200 graphs</text>
+<text x="685.0" y="66.0" font-size="12.5" fill="#191919" text-anchor="middle">order 28, satisfy</text>
+<text x="685.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">the linear equations</text>
+<text x="685.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle">43 graphs</text>
+<text x="816.0" y="66.0" font-size="12.5" fill="#191919" text-anchor="middle">real systems</text>
+<text x="816.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">(must survive)</text>
+<text x="816.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle">50 graphs</text>
+<text x="24.0" y="144.0" font-size="13.5" fill="#191919" text-anchor="start">one ray, one base</text>
+<rect x="230.0" y="116.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="230.0" y="116.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="292.0" y="144.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="361.0" y="116.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="361.0" y="116.0" width="72.4" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="423.0" y="144.0" font-size="14" fill="#191919" text-anchor="middle">11</text>
+<rect x="492.0" y="116.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="492.0" y="116.0" width="16.2" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="554.0" y="144.0" font-size="14" fill="#191919" text-anchor="middle">26</text>
+<rect x="623.0" y="116.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="623.0" y="116.0" width="84.3" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="685.0" y="144.0" font-size="14" fill="#191919" text-anchor="middle">29</text>
+<rect x="754.0" y="116.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="816.0" y="144.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+<text x="24.0" y="194.0" font-size="13.5" fill="#191919" text-anchor="start">linear equations with 1/9</text>
+<rect x="230.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="230.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="292.0" y="194.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="361.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="361.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="423.0" y="194.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="492.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="492.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="554.0" y="194.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="623.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="685.0" y="194.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+<rect x="754.0" y="166.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="816.0" y="194.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+<text x="24.0" y="244.0" font-size="13.5" fill="#191919" text-anchor="start">three halves</text>
+<rect x="230.0" y="216.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="230.0" y="216.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="292.0" y="244.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="361.0" y="216.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="361.0" y="216.0" width="105.3" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="423.0" y="244.0" font-size="14" fill="#191919" text-anchor="middle">16</text>
+<rect x="492.0" y="216.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="492.0" y="216.0" width="37.5" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="554.0" y="244.0" font-size="14" fill="#191919" text-anchor="middle">60</text>
+<rect x="623.0" y="216.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="623.0" y="216.0" width="40.7" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="685.0" y="244.0" font-size="14" fill="#191919" text-anchor="middle">14</text>
+<rect x="754.0" y="216.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="816.0" y="244.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+<text x="24.0" y="294.0" font-size="13.5" fill="#191919" text-anchor="start">intervals, 2 moves</text>
+<rect x="230.0" y="266.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="230.0" y="266.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="292.0" y="294.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="361.0" y="266.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="361.0" y="266.0" width="118.4" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="423.0" y="294.0" font-size="14" fill="#191919" text-anchor="middle">18</text>
+<rect x="492.0" y="266.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="492.0" y="266.0" width="26.9" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="554.0" y="294.0" font-size="14" fill="#191919" text-anchor="middle">43</text>
+<rect x="623.0" y="266.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="685.0" y="294.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+<rect x="754.0" y="266.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="816.0" y="294.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+<text x="24.0" y="344.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="600">intervals, 5 moves</text>
+<rect x="230.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="230.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="292.0" y="344.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="361.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="361.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="423.0" y="344.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="492.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="492.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="554.0" y="344.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="623.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="623.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="685.0" y="344.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="754.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="816.0" y="344.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+</svg>

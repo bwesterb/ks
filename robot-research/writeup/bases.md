@@ -351,3 +351,6 @@ History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/0
 [34](../notebook/34-more-proofs-in-lean.md),
 [35](../notebook/35-taking-over.md),
 [36](../notebook/36-the-cap-rule.md) and [37](../notebook/37-squeezing.md).
+
+For 12 bases there is a condition ([round 38](../notebook/38-all-angles-at-once.md)).  If fewer than ten bases never force a 0, and ten bases that leave five untouched
+never do, then a system with 12 bases has 36 rays.  Ten bases can force a 0, on as few as 25 rays; the four known examples leave four untouched.

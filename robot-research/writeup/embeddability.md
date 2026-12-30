@@ -1,5 +1,5 @@
-Six tests for unembeddability
-=============================
+Seven tests for unembeddability
+===============================
 
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
 
@@ -243,3 +243,16 @@ Added to the linear program of section 2, with nothing about colourings:
  * Refutes none of 240 known systems.
  * No use inside the search: it acts too late.
  * Not found in the [literature](literature.md#embeddability).
+
+7. An interval for every angle
+------------------------------
+
+For four rays in a row, p - a - b - q, each perpendicular to the next, c(p,q) = (1 - c(p,b)) (1 - c(a,q)) for the squared cosines.  Give every c an interval and shrink it
+with this equation, the sums over bases, and the bounds for pairs whose colouring v = w = 1 is refuted in at most five forced moves ([round 38](../notebook/38-all-angles-at-once.md)).
+
+![Four directions in a row: two angles fix the third](img/row-of-four.svg)
+
+ * Refutes all 494 graphs tried, on 26 to 30 rays with 10 to 18 bases.  43 of them satisfy the linear program of section 5.
+ * Refutes none of 50 known systems.
+ * Floating point, no certificates; the bounds for four and five moves come from one program.
+ * Too late for the search, but a candidate for a proof: no graph is known that it does not refute.

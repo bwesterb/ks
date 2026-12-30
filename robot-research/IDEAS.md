@@ -108,6 +108,7 @@ Embeddability
 | Ring test: the order of the rays round one ray | **works**: 1621 of 1622 candidates in 0.05 ms each, all 1622 with two linked rings | [R22][r22] |
 | Angles forced by the colouring, with squared cosines | **works**: excludes all 1622 candidates of orders 25 to 27 from hand-proved ingredients, exact certificates; no known system | [R27][r27], [embeddability.md](writeup/embeddability.md) |
 | Three squares round a base: rays perpendicular to a, to b and to c have squared cosines that add up to at most 1 | **works**: with the sums over bases it excludes all 1622 candidates of orders 25 to 27, exact certificates; no known system | [R28][r28], [embeddability.md](writeup/embeddability.md) |
+| An interval for every angle, with the exact equation for four in a row | **works** on all 494 graphs tried, with 10 to 18 bases, and on no real system; floating point; whether it excludes every graph up to 30 rays is open | [R38][r38] |
 
 Restricted theorems
 -------------------
@@ -157,11 +158,14 @@ Arguments without enumeration
 | How many rays a forced 0 needs | **20**, exactly (computer; the four hardest graphs in Lean) | [R32][r32], [R34][r34] |
 | Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open; some graphs with 16 and 17 bases cannot be excluded this way | [R33][r33], [R34][r34], [R35][r35] |
 | Taking over the 1 from a ray of the same base | **theorem** for all graphs, in Lean; at least 29 extra right angles for 11 bases with three loose ones; nearly sharp in real systems; the largest share per base by a formula, exact for two neighbours per ray | [R35][r35] |
-| The cap rule: one inequality for every ray | **theorem**, in Lean; excludes all 31 candidates on 25 rays and most on 26 and 27; for all graphs with 11 bases open, the hardest found is 5% below the line | [R36][r36] |
+| The cap rule: one inequality for every ray | **theorem**, in Lean; excludes all 31 candidates on 25 rays and most on 26 and 27; for all graphs with 11 bases open, the hardest found is 5% below the line; some graphs with 12, 13 and 16 bases pass | [R36][r36], [R38][r38] |
 | A formula for the right angles outside the bases | **theorem**, in Lean: 3T + E ≥ n + 33; in the search 11 bases go about 50 times faster, 12 and 13 do not | [R37][r37] |
+| Near and far: three halves | **lemma**, whole numbers only: excludes all 232 graphs with 11 bases on 29 rays, not some others with 10 and 11; for all graphs open | [R38][r38] |
+| Bases untouched by a ray | **lemma**, by hand: a ray in at most two bases leaves at least five; if ten bases with five untouched never force a 0, and fewer than ten never do, 12 bases need 36 rays | [R38][r38] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
-| Regions of the sphere where one base fails | convex, touch in points at most; alone **no bound** | [R33][r33] |
+| Regions of the sphere where one base fails | convex, touch in points at most; **no bound**, also not with lower bounds on angles | [R33][r33], [R38][r38] |
+| One ray against one base, by short contradictions | **false**: a graph with 11 bases on 29 rays where the least sum is 1.049 | [R38][r38] |
 | Greedy table with larger neighbourhoods, local averages | **no gain**, by hand: only rings of five could change it | [R32][r32] |
 | Stresses | Conway-Kochen has exactly one position (exact); no bound | [R32][r32] |
 | Topological Hall theorem | about eight bases at most | [R29][r29] |
@@ -235,6 +239,7 @@ The notebook
 | [R35][r35] | 29 | taking over the 1: a rule for all graphs; limits of the pattern rule |
 | [R36][r36] | 30 | the cap rule: one inequality for every ray |
 | [R37][r37] | 30 | squeezing 11 bases: a formula, 31 extra right angles, the search |
+| [R38][r38] | 30 | all angles at once: the interval test, three halves, false statements, ten bases on 25 rays |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -277,3 +282,4 @@ which draw the two figures on this page.
 [r35]: notebook/35-taking-over.md
 [r36]: notebook/36-the-cap-rule.md
 [r37]: notebook/37-squeezing.md
+[r38]: notebook/38-all-angles-at-once.md

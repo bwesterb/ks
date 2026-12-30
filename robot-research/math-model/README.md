@@ -101,6 +101,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [031f, at most 36](flat-continuation/031f-at-most-36.md) excludes E = 37 on all remaining flat patterns by the 031c search. Thus line 6 has **33 ≤ E ≤ 36**.
 * [042, three bow-ties on 30 rays](three-bowties/042-thirty-rays.md) proves **E ≥ 33** with three disjoint bow-ties and five loose bases. The argument charges angular losses on contacts to the loose bases and uses the triangle-free bound on five vertices.
 * [040b, turns and the fourth harmonic](turn-count/040b-turns-and-the-fourth-harmonic.md) proves **E ≥ 34** on line 6 and for three disjoint bow-ties on 30 rays. It also gives **E ≥ 33** on line 5 and for three centres with one adjacent pair on 30 rays. The proof averages over directions and pairs of bases, with local estimates on at most five angles.
+* [043, promoting the centres](winner-promotion/043-promoting-the-centres.md) gives **E ≥ 35 on line 7 without graph enumeration**. The weight deciding which ray wins a base differs from the weight deciding which end of a conflict to charge.
 
 ## Search at 29 and 30 rays
 

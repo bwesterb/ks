@@ -10,7 +10,11 @@
 #include <vector>
 
 using namespace std;
-constexpr int Limit = 11;
+#ifndef KS_INTERIORS
+#define KS_INTERIORS 11
+#endif
+constexpr int Limit = KS_INTERIORS;
+static_assert(2<=Limit && Limit<=16);
 using Mask = unsigned;
 using Matrix = array<Mask,Limit>;
 int n;
@@ -95,6 +99,46 @@ struct Pattern {
         return true;
     }
 
+#if KS_INTERIORS > 11
+    // Any subset of automorphisms suffices for this optional speedup.
+    using Map = array<int,Limit>;
+    vector<Map> automorphisms;
+    void enumerate(int x,Mask available,Map& image){
+        if(automorphisms.size()>=4096)return;
+        if(x==n){
+            automorphisms.push_back(image);
+            return;
+        }
+        for(Mask u=available;u;u&=u-1){
+            int y=countr_zero(u);
+            if(popcount(adjacent[x])!=popcount(adjacent[y]))continue;
+            bool ok=true;
+            for(int z=0;z<x;++z)
+                if(bool(adjacent[x]&bit(z))!=bool(adjacent[y]&bit(image[z])))ok=false;
+            if(ok){
+                image[x]=y;
+                enumerate(x+1,available^bit(y),image);
+            }
+        }
+    }
+
+    bool first(){
+        if(automorphisms.empty()){
+            Map image{};
+            enumerate(0,bit(n)-1,image);
+        }
+        for(const auto& f:automorphisms){
+            int rank[4]={-1,-1,-1,-1}, next=0;
+            for(int x=0;x<n;++x){
+                int& c=rank[colour[f[x]]];
+                if(c==-1)c=next++;
+                if(c<colour[x])return false;
+                if(c>colour[x])break;
+            }
+        }
+        return true;
+    }
+#endif
     void solve();
     void assign(int x,int largest){
         if(x==n){
@@ -115,23 +159,45 @@ struct Pattern {
     }
 };
 
-// At most 55 unordered pairs. Type 0 means perpendicular.
+// Type 0 means perpendicular.
 // Type i>0 means equality of the signed log v_i.
+#if KS_INTERIORS > 11
+using Word = __uint128_t;
+inline int popcount(Word w){
+    return std::popcount(uint64_t(w))+std::popcount(uint64_t(w>>64));
+}
+inline int countr_zero(Word w){
+    return uint64_t(w) ? std::countr_zero(uint64_t(w)) : 64+std::countr_zero(uint64_t(w>>64));
+}
+string decimal(Word w){
+    string s;
+    do{
+        s.push_back(char('0'+w%10));
+        w/=10;
+    }while(w);
+    reverse(s.begin(),s.end());
+    return s;
+}
+#else
 using Word = uint64_t;
+Word decimal(Word w){return w;}
+#endif
+constexpr int Bits = 8*sizeof(Word);
+static_assert(Limit*(Limit-1)/2<=Bits);
 struct Relation {int type,x,y;};
-Relation lookup[256];
+Relation lookup[4*Bits];
 int index_of(int i,int x,int y){
     if(x<y)swap(x,y);
     assert(x!=y);
-    return 64*i+x*(x-1)/2+y;
+    return Bits*i+x*(x-1)/2+y;
 }
 struct Set {
     Word w[4]{};
     bool empty()const{return !(w[0]|w[1]|w[2]|w[3]);}
     int size()const{return popcount(w[0])+popcount(w[1])+popcount(w[2])+popcount(w[3]);}
-    bool has(int e)const{return (w[e/64]>>(e%64))&1;}
-    void add(int e){w[e/64]|=Word(1)<<(e%64);}
-    void drop(int e){w[e/64]&=~(Word(1)<<(e%64));}
+    bool has(int e)const{return (w[e/Bits]>>(e%Bits))&1;}
+    void add(int e){w[e/Bits]|=Word(1)<<(e%Bits);}
+    void drop(int e){w[e/Bits]&=~(Word(1)<<(e%Bits));}
     bool subset(Set other)const{
         for(int i=0;i<4;++i)if(w[i]&~other.w[i])return false;
         return true;
@@ -144,7 +210,7 @@ struct Set {
         for(int i=0;i<4;++i)if(w[i]){
             int k=countr_zero(w[i]);
             w[i]&=w[i]-1;
-            return 64*i+k;
+            return Bits*i+k;
         }
         assert(false);
         return -1;
@@ -296,7 +362,7 @@ bool build_rows(const Pattern& p,const State& root){
 void search(const Pattern& p, State state){
     ++totals[n].nodes;
     Set best;
-    int count=257;
+    int count=4*Bits+1;
     for(const Set& r:rows){
         if(!(r&state.used).empty())continue;
         Set options=r&state.free;
@@ -319,7 +385,7 @@ void search(const Pattern& p, State state){
         ++totals[n].leaves;
         cout<<p.code<<" ";
         for(int x=0;x<n;++x)cout<<p.colour[x];
-        for(Word v:state.used.w)cout<<" "<<v;
+        for(Word v:state.used.w)cout<<" "<<decimal(v);
         cout<<'\n';
         return;
     }
@@ -333,6 +399,9 @@ void search(const Pattern& p, State state){
 
 void Pattern::solve(){
     ++totals[n].octants;
+#if KS_INTERIORS > 11
+    if(!first())return;
+#endif
     State root;
     if(!root.init(*this))return;
     ++totals[n].orders;

@@ -10,9 +10,14 @@
 #include <vector>
 
 namespace cosine {
+#ifdef KS_WIDE_INTERVALS
+using Mask = std::uint64_t;
+constexpr int Max = 55;
+#else
 using Mask = std::uint32_t;
-constexpr Mask bit(int i) { return Mask(1) << i; }
 constexpr int Max = 31;
+#endif
+constexpr Mask bit(int i) { return Mask(1) << i; }
 constexpr int Vars = Max * (Max - 1) / 2;
 constexpr int One = 1 << 23;
 using Wide = std::int64_t;
@@ -147,7 +152,7 @@ public:
                         pairs.push_back({number(u,x), number(u,y)});
                 }
                 for (Mask t = shared & (bit(y)-1); t; t &= t-1) {
-                    int z = __builtin_ctz(t);
+                    int z = __builtin_ctzll(t);
                     for (int u = 0; u < n; ++u) if (u != x && u != y && u != z)
                         sums.push_back({number(u,x), number(u,y), number(u,z)});
                 }
@@ -155,7 +160,7 @@ public:
                 // having a chord to a middle vertex only weakens the test.
                 for (Mask a = g[x] & ~g[y] & ~bit(y); a; a &= a-1)
                     for (Mask d = g[y] & ~g[x] & ~bit(x); d; d &= d-1) {
-                        int p = __builtin_ctz(a), q = __builtin_ctz(d);
+                        int p = __builtin_ctzll(a), q = __builtin_ctzll(d);
                         products.push_back({number(p,y),number(x,q),number(p,q)});
                     }
             }

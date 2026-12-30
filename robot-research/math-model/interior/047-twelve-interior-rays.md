@@ -259,3 +259,6 @@ This proves the lower bound on interiors subject to the finite
 checks. At equality the coordinate frame of Conway–Kochen already
 has 19 rays on the planes. The theorem leaves open how few plane
 rays could suffice with twelve interiors.
+
+**Update.** [047b](047b-twelve-forces-conway-kochen-or-peres.md)
+classifies equality and gives a minimum of 19 rays on the planes.

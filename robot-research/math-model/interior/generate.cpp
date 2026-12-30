@@ -9,7 +9,10 @@
 
 using namespace std;
 using Mask = unsigned;
-constexpr int Limit = 11;
+#ifndef KS_INTERIORS
+#define KS_INTERIORS 11
+#endif
+constexpr int Limit = KS_INTERIORS;
 using Graph = array<Mask, Limit>;
 using Partition = vector<Mask>;
 int n;
@@ -105,7 +108,7 @@ int main(){
                 canonical(h,{bit(n)-1},key);
                 if(!seen.insert(key).second)continue;
                 next.push_back(h);
-                if(s){
+                if(s && (Limit <= 11 || n == Limit)){
                     cout<<key<<'\n';
                     ++covered;
                 }

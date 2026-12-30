@@ -1,4 +1,4 @@
-// Complete a flat eleven-base incidence type at a specified E. See 031c.
+// Complete a flat eleven-base incidence type at a specified E. See 031c and 031g.
 #include <algorithm>
 #include <array>
 #include <bitset>
@@ -23,6 +23,24 @@ Mask starts[4]; // first slot of each group, indexed by group size
 vector<array<int,4>> symmetries;
 long long placements=0, prefixes=0, profiles=0, nodes=0;
 long long cycles=0, coloured=0, signs=0;
+
+// Optionally cap private deficits using the 031b charge budget on line 6.
+bool charges=false;
+int deficit, min_deficit[n+1];
+constexpr int A=155524, B=26240, D=A-B, unit=10000000;
+int cost(int i) {
+    constexpr int ordinary[2][5]={
+        {0,234938,454320,540480,622096},
+        {155524,371660,530500,622096,0}
+    };
+    if (q[i]) {
+        if (z[i]==0 && m[i]==2) return q[i]==1 ? 460200 : 469875;
+        if (z[i]==0 && m[i]==3) return 562925;
+        if (z[i]==1 && m[i]==1) return 382500;
+        if (z[i]==1 && m[i]==2) return 546500;
+    }
+    return ordinary[z[i]][m[i]];
+}
 
 void initialise(int line) {
     string row;
@@ -147,6 +165,12 @@ Mask equiv[n], at_most_two, at_most_three, at_most_four;
 int need[n];
 void fit(State &s,Mask live,Mask unused,int low_pairs,int spare_two,int depth) {
     ++nodes;
+#ifdef REPORT
+    if (nodes%500000000==0)
+        cerr<<nodes<<" nodes, "<<profiles<<" profiles, "<<prefixes<<" prefixes, "
+            <<placements<<" placements, "<<cycles<<" cycles, "<<coloured<<" coloured, "
+            <<signs<<" signs\n";
+#endif
     if (!live) { complete(); return; }
     if (!low_pairs) drop(s,live&at_most_three,live&at_most_three);
     if (!spare_two) drop(s,live&at_most_two,live&at_most_four);
@@ -266,7 +290,8 @@ void prepare_suffix() {
         }
     }
 }
-void degrees_private(int x,int w,int b,int spare_two) {
+void degrees_private(int x,int w,int b,int spare_two,int d) {
+    if (d<min_deficit[x]) return;
     if (b<0 || w<minimum[x] || w>maximum[x] || suffix[x][w][b]+spare_two<0) return;
     if (x==n) { start_fit(b,spare_two); return; }
     int cap=hi[x];
@@ -283,7 +308,7 @@ void degrees_private(int x,int w,int b,int spare_two) {
         int v=t+q[x]+z[x], ends=t-q[x];
         m[x]=t; k[x]=v; need[x]=ends;
         if (last[loc[x]]==x && !base_bound(loc[x])) continue;
-        degrees_private(x+1,w-t,b-ends*(v>=4),spare_two+ends*((v<=2)-(v==5)));
+        degrees_private(x+1,w-t,b-ends*(v>=4),spare_two+ends*((v<=2)-(v==5)),d-max(0,2-t));
     }
 }
 
@@ -325,6 +350,8 @@ void solve() {
         hi[x]=min(hi[x],q[x]+contacts(options));
         if (z[x]+q[x]+hi[x]==5 && !can_cover(x,options)) --hi[x];
         if (hi[x]<q[x]) return;
+        min_deficit[x]=min_deficit[x+1]+max(0,2-hi[x]);
+        if (min_deficit[x]>deficit) return;
         minimum[x]=minimum[x+1]+q[x];
         maximum[x]=maximum[x+1]+hi[x];
         int best=-100;
@@ -336,7 +363,7 @@ void solve() {
     if (cycle_root()>=0) { ++cycles; return; }
     ++prefixes;
     prepare_suffix();
-    degrees_private(4,total,pairs_needed,0);
+    degrees_private(4,total,pairs_needed,0,deficit);
 }
 
 // Lexicographic order of identical groups, scanning by centre then slot.
@@ -379,6 +406,15 @@ void degrees_centres(int i) {
         if (m[p[j]]>m[j]) break;
     }
     for (int x=0;x<4;x++) LOOP(y,G[x]&C&~bg[x]) if (k[x]+k[y]>7) return;
+    deficit=50;
+    if (charges) {
+        int W=0;
+        for (int x=0;x<4;x++) W+=cost(x);
+        int extra=2*E-50-m[0]-m[1]-m[2]-m[3];
+        int budget=W+50*A+extra*B-unit;
+        if (budget<max(-extra,0)*D) return;
+        deficit=budget/D;
+    }
     assign(0,m[0]-q[0],4);
 }
 void centre_pairs(int i,int j) {
@@ -394,8 +430,9 @@ void centre_pairs(int i,int j) {
     }
 }
 int main(int argc,char **argv) {
-    if (argc!=3 || atoi(argv[1])<1 || atoi(argv[1])>7 || (E=atoi(argv[2]))<30 || E>39) {
-        cerr<<"Usage: upper line E < ../flat-data/flat11.txt\n";
+    if (argc==4 && atoi(argv[1])==6 && string(argv[3])=="charges") charges=true;
+    if (argc!=3+int(charges) || atoi(argv[1])<1 || atoi(argv[1])>7 || (E=atoi(argv[2]))<30 || E>39) {
+        cerr<<"Usage: upper line E [charges] < ../flat-data/flat11.txt\n";
         return 2;
     }
     initialise(atoi(argv[1]));

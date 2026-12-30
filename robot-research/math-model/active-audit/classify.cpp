@@ -22,7 +22,11 @@ using std::array;
 using std::vector;
 using std::pair;
 using Mask = unsigned;
+#ifdef KS_ENUM18
+constexpr int active_limit = 18;
+#else
 constexpr int active_limit = 17;
+#endif
 using Graph = array<Mask,active_limit>;
 constexpr Mask bit(int i) { return 1u << i; }
 int first(Mask s) { assert(s); return std::countr_zero(s); }

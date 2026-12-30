@@ -18,29 +18,29 @@ def adjacent(g, x, y):
     return bool(g[x] >> y & 1)
 
 
-def read(logs):
+def read(logs, size=A):
     counts = [0]*5
     graphs = []
     for path in logs:
         lines = Path(path).read_text().splitlines()
         assert lines.pop(0) == 'n bare nodes covers tests survivors'
         n, *row = map(int, lines.pop().split())
-        assert n == A and len(row) == len(counts) and row[-1] == len(lines)
+        assert n == size and len(row) == len(counts) and row[-1] == len(lines)
         counts = [x+y for x, y in zip(counts, row)]
         for line in lines:
             tag, n, k, *masks = line.split()
-            assert tag == 'SURVIVOR' and int(n) == A == len(masks)
+            assert tag == 'SURVIVOR' and int(n) == size == len(masks)
             graphs.append(sixteen.augment(list(map(int, masks)), int(k)))
     print('input counts', counts)
     return counts, graphs
 
 
-def relabel(g):
+def relabel(g, size=A):
     """Use degree refinement for grouping. The key is a full adjacency matrix."""
     I = range(len(g))
     neighbours = [[j for j in I if adjacent(g, i, j)] for i in I]
     # Keep actives, formal normals and the final state in separate cells.
-    colour = [int(i >= A)+int(i == len(g)-1) for i in I]
+    colour = [int(i >= size)+int(i == len(g)-1) for i in I]
     while True:
         t = [(colour[i], tuple(sorted(colour[j] for j in neighbours[i]))) for i in I]
         index = {x:i for i, x in enumerate(sorted(set(t)))}
@@ -49,7 +49,7 @@ def relabel(g):
             break
         colour = refined
     order = sorted(I, key=colour.__getitem__)
-    assert set(order[:A]) == set(ACTIVE) and order[-1] == len(g)-1
+    assert set(order[:size]) == set(range(size)) and order[-1] == len(g)-1
     return tuple(sum(1 << i for i, x in enumerate(order) if adjacent(g, x, y))
                  for y in order)
 
@@ -79,16 +79,17 @@ def old_extensions():
 
 class Extension:
     """Find one choice valid for all possible placements of a graph."""
-    def __init__(self, g, exe):
+    def __init__(self, g, exe, size=A):
+        self.active = range(size)
         self.g = g
         self.v = len(g)-1
         self.exe = exe
-        self.triples = [t for t in combinations(ACTIVE, 3)
+        self.triples = [t for t in combinations(self.active, 3)
                         if all(adjacent(g, x, y) for x, y in combinations(t, 2))]
         self.h = {}
         self.matched = set()
-        for h in range(A, self.v):
-            p = tuple(x for x in ACTIVE if adjacent(g, h, x))
+        for h in range(size, self.v):
+            p = tuple(x for x in self.active if adjacent(g, h, x))
             assert len(p) == 2 and adjacent(g, *p) and adjacent(g, self.v, h)
             assert self.matched.isdisjoint(p)
             self.matched.update(p)
@@ -128,7 +129,7 @@ class Extension:
 
     def possible_pairs(self, depth):
         # A span-v pair forms no active triangle. The pairs are a matching.
-        free = [x for x in ACTIVE if x not in self.matched]
+        free = [x for x in self.active if x not in self.matched]
         candidates = {p:self.query(p) for p in combinations(free, 2)
                       if not any(set(p) <= set(t) for t in self.triples)}
         return self.known + sorted(self.test(candidates, depth))

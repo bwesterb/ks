@@ -15,6 +15,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [034c, nonflat frames](skeleton-general/034c-nonflat-frames.md) removes flatness from 033b. In the 11–13 base range some frame needs at most nine or ten other rays even if no extra pairs between interior rays are available.
 * [034d, forts and counterexamples](skeleton-general/034d-forts-and-counterexamples.md) gives real ray-critical examples needing three extra rays from every base at order 44, six at order 60, and unboundedly many in a recursive family. The two-start question at 29 and 30 remains open.
 * [034e, five starting rays](skeleton-general/034e-five-starts-through-twelve-bases.md) improves six to **five beyond every base** through 12 bases on at most 30 rays. Choosing the largest available gain limits how many edges can occur later.
+* [034f, four starting rays](skeleton-general/034f-four-starts-at-eleven-bases.md) reduces this to **four beyond every base** at 11 bases on 29 or 30 rays, by keeping track of vertices still needing a base.
 * [035, one starting ray](one-generator/035-reconstructing-from-one-ray.md) shows that a graph generated from a base and one more ray has only real placements up to a unitary transformation. Includes a 13-ray rigidity certificate inside Conway–Kochen 31 and a census. In every saved order-28 candidate, **any base and at most two other rays suffice**.
 
 ## Rays remaining after choosing a state
@@ -48,6 +49,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
 * [002, cap bound](cap-bound/002-sharp-cap-bound.md) gives the analytic optimum for two specified neighbours of different rays of a missed base.
 * [038, sharp island area](islands/038-sharp-island-area.md) solves the three-blocker problem and its equal-count generalization. Eleven bases require **at least 33 islands and at least 23 occupied sectors**. A second island in a sector adds at most 0.501 percentage points to the one-island bound.
+* [039, harmonic overlap](islands/039-harmonic-overlap.md) uses variance and the concentration of high failure counts. Eleven bases on 29 rays require **at least 34 islands, 29 occupied sectors and over 69.33% of the sphere in islands**.
 * [011, shared winners](twelve-bases/011-bowtie-bound.md) proves that eleven bases consisting of disjoint bow-ties and loose bases require at least 32 extra orthogonal pairs. In the case of four bow-ties and three loose bases, round 37 had 31.
 * [013, flat systems](flat/013-flat-pair-budget.md) gives a linear inequality on extra pairs and shared rays and proves the rule of 23 for certain 12-base configurations.
 * [015, winner stability](stability/015-winner-stability.md) proves that eleven uncolourable bases require 32 rays if each incidence has at most two counting neighbours.
@@ -87,6 +89,8 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [031b, adjacent centres](flat-continuation/031b-adjacent-centres.md) raises the minimum for line 6 to **E ≥ 32** using weighted comparisons, strict cycles and signs.
 * [031c, bases and ends](flat-continuation/031c-bases-and-ends.md) sharpens the upper bound to **E ≤ 37** on every 11-base flat pattern on 29 rays by assigning the degrees before searching for the pairs.
 * [031d, triangles of bases](flat-continuation/031d-contact-triangles.md) charges angular losses around five- and six-cycles. On line 6 each disjoint set of qualifying six-cycles raises the lower bound on E from 32 by its size.
+* [031e, a path of high rays](flat-continuation/031e-path-of-high-rays.md) proves **E ≥ 33 on line 6** using a pentagon constraint and local comparisons along paths.
+* [031f, at most 36](flat-continuation/031f-at-most-36.md) excludes E = 37 on all remaining flat patterns by the 031c search. Thus line 6 has **33 ≤ E ≤ 36**.
 
 ## Search at 29 and 30 rays
 

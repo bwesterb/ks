@@ -22,6 +22,7 @@ def centre_budget():
     z = [1, 1, 0, 0]
     pairs = list(combinations(C, 2))[1:]  # omit 01, already in a base
     best, rows = 0, 0
+    rows32 = []
     for bits in product(range(2), repeat=len(pairs)):
         cc = {p for p, use in zip(pairs, bits) if use}
         edges = cc | {(0, 1)}
@@ -53,8 +54,11 @@ def centre_budget():
             if not cc and min(k) >= 3 and max(k) == 4:
                 d = max(d, 1)
             best = max(best, v-(A-B)*d)
+            if v >= (A-B)*d:
+                rows32.append((m, tuple(k), tuple(sorted(cc)), v, d, v//(A-B)))
     print('centre rows', rows, 'upper at 32', best)
     assert best == 50436
+    return rows32
 
 
 # Angles are absent from these boxes. Use the absolute inner products

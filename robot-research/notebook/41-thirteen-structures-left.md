@@ -163,6 +163,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 041e | program run; the lemma on avoided edges tested on 175 graphs | proved: `TwoExtraEnds/`, without the program; the text leaves out components of five and nine bases, the proof covers them |
 | 042 | program run | proved: `ThreeBowTies/`, with weaker estimates than the text needs |
 | 042b | program run; the exceptional position recomputed | proved: `RigidCorner/`; the forms BG and CG break down at h = r = 1/√3, where a new base appears |
+| 043 | programs run | proved: `PromotedCentres/`, with areas from its own tables; one constant slightly weaker than in the text |
 | 044 | programs run; 23,200 random orders on 232 uncolourable graphs, no exception | proved: `TwoWinners/`, without its last section |
 | 045 | program run; both rules tested at 20,000 directions on the systems with 31 and 33 rays | proved: `TwoAverages/` |
 | 045b | program run; worst rings searched numerically: 1.11% of the sphere and 17.6° at most | proved: `OddCycles/`, with a slightly better constant |

@@ -63,6 +63,41 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PromotedCentres.Angular
+import PromotedCentres.AngularOne
+import PromotedCentres.Arch
+import PromotedCentres.Check
+import PromotedCentres.Chunk
+import PromotedCentres.Cos
+import PromotedCentres.Cost
+import PromotedCentres.Examples
+import PromotedCentres.Gain
+import PromotedCentres.General
+import PromotedCentres.Main
+import PromotedCentres.Net
+import PromotedCentres.Net1536
+import PromotedCentres.Net256
+import PromotedCentres.Net768
+import PromotedCentres.Net96
+import PromotedCentres.One
+import PromotedCentres.Pair768
+import PromotedCentres.Pole
+import PromotedCentres.Row
+import PromotedCentres.Rows256
+import PromotedCentres.Rows256a
+import PromotedCentres.Rows256b
+import PromotedCentres.Rows256c
+import PromotedCentres.Rows256d
+import PromotedCentres.Rows256e
+import PromotedCentres.Rows96
+import PromotedCentres.Select
+import PromotedCentres.SingleC
+import PromotedCentres.SingleL
+import PromotedCentres.SingleW
+import PromotedCentres.Statement
+import PromotedCentres.Table
+import PromotedCentres.Three
+import PromotedCentres.Total
 import TwoExtraEnds.Cover
 import TwoExtraEnds.Examples
 import TwoExtraEnds.Factor
@@ -2018,4 +2053,20 @@ section
 #print axioms TwoExtraEnds.Examples.ring_unsafe
 #print axioms TwoExtraEnds.Examples.degree_needed
 #print axioms TwoExtraEnds.Examples.critical_needed
+end
+
+section
+#print axioms PromotedCentres.winnerRule
+#print axioms PromotedCentres.winnerSum
+#print axioms PromotedCentres.projection
+#print axioms PromotedCentres.angular
+#print axioms PromotedCentres.thirtyFiveGraph
+#print axioms PromotedCentres.thirtyFive
+#print axioms PromotedCentres.thirtyFiveSmallest
+#print axioms PromotedCentres.winnerSum_extra
+#print axioms PromotedCentres.bounds_sum
+#print axioms PromotedCentres.Examples.rule_applies
+#print axioms PromotedCentres.Examples.rule_needs_uncolourable
+#print axioms PromotedCentres.Examples.rule_needs_rivals
+#print axioms PromotedCentres.Examples.thirtyFive_not_excluded
 end

@@ -138,7 +138,8 @@ We ran the programs of all notes in this table and got the numbers in the texts.
 | notes | our own check | Lean ([`lean-structure/`](../lean-structure/README.md)) |
 |---|---|---|
 | 031g | the whole search repeated | not yet |
-| 040b, 040c, 040d, 042c, 043 | | in progress; 040d not yet |
+| 040b, 040c, 040d, 042c | | in progress; 040d not yet |
+| 043 | | proved: `PromotedCentres/` |
 | 041c, 041d | bounds sampled; all 15,625 cases of one step of the lemma in section 5 | in progress |
 | 041f, 041g | safe positions tested on all graphs with 5 to 11 bases; the long case distinction **not** read completely | in progress |
 | 041h | the first counts repeated with own code for groups of 6 to 12 bases | not yet |

@@ -63,6 +63,26 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveLoose.Binary
+import FiveLoose.Build
+import FiveLoose.Chain
+import FiveLoose.Cond
+import FiveLoose.Examples
+import FiveLoose.Five1
+import FiveLoose.Five2
+import FiveLoose.Five3
+import FiveLoose.Four1
+import FiveLoose.Groups
+import FiveLoose.Hand
+import FiveLoose.Labels
+import FiveLoose.Main
+import FiveLoose.Partner
+import FiveLoose.Reduce
+import FiveLoose.Refute
+import FiveLoose.Search
+import FiveLoose.Statement
+import FiveLoose.Struct
+import FiveLoose.Tree1
 import TurnsHarmonic.Angles
 import TurnsHarmonic.Bridge
 import TurnsHarmonic.Checker
@@ -2325,4 +2345,17 @@ open TurnsHarmonic
 #print axioms joint_needs_orth
 #print axioms centre_empty_sharp
 #print axioms checker_refuses
+end
+
+section
+open FiveLoose
+#print axioms noTight
+#print axioms oddCycle30
+#print axioms twoExtraOrCycle30
+#print axioms twoExtra30
+#print axioms pick_three
+#print axioms pick_four
+#print axioms two_choices
+#print axioms noTight_of
+#print axioms FiveLoose.Examples.not_pick_fifth
 end

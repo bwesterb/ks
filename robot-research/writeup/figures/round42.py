@@ -95,4 +95,22 @@ def two_close():
     f.key(470, 100, [('dot', ORANGE, 'the two directions, both 1 (here 42° apart)'), ('dash', RED, 'at a right angle to one of them: must be 0'), ('line', BLUE, 'four bases'), ('dot', AQUA, 'the 1 chosen in each base')], gap=26, size=13.5)
     f.lines(470, 230, ['With at most 45° between the two, this always', 'works: in every base one can be chosen so', 'that no two 1s are at a right angle.'], size=14.5, dy=22, bold=True); f.save()
 
-ALL = [nine_left, twelve_interior, ring_of_six, two_close, five_and_nine]
+
+def shared_by_bases():
+    """Order 29: arrangements of bases by the largest number of bases at one direction."""
+    D = {11: {2: 7, 3: 8, 4: 2, 5: 1}, 12: {2: 53, 3: 176, 4: 83, 5: 36}, 13: {2: 426, 3: 4698, 4: 2927, 5: 1337}, 14: {2: 3480, 3: 135749, 4: 102539, 5: 38762}}
+    TOTAL = {11: 18, 12: 348, 13: 9388, 14: 280530}
+    f = Fig('shared-by-bases', 900, 330, 'How many bases share a direction, by number of bases')
+    f.text(24, 34, 'Most bases that share one direction, in all arrangements on 29 directions', 16, bold=True)
+    C = {2: ORANGE, 3: '#9db8d9', 4: '#5f86b8', 5: BLUE}; x0, w = 215, 560
+    for i, (m, d) in enumerate(D.items()):
+        assert sum(d.values()) == TOTAL[m]; y = 65 + 52 * i; x = x0
+        f.text(24, y + 23, '%d bases' % m, 14.5, bold=True); f.text(200, y + 23, format(TOTAL[m], ','), 13.5, INK, 'end')
+        for k, v in d.items():
+            b = w * v / TOTAL[m]; f.rect(x, y, max(b - 1.5, 1.5), 34, C[k]); x += b
+        f.text(x0 + w + 12, y + 23, ('%.1f%%' if m > 12 else '%.0f%%') % (100 * d[2] / TOTAL[m]), 14.5, ORANGE, bold=True)
+    for j, (k, t) in enumerate(((2, 'two: flat'), (3, 'three'), (4, 'four'), (5, 'five or more'))):
+        f.rect(215 + 145 * j, 284, 18, 18, C[k]); f.text(240 + 145 * j, 298, t, 13.5)
+    f.save()
+
+ALL = [nine_left, twelve_interior, ring_of_six, two_close, five_and_nine, shared_by_bases]

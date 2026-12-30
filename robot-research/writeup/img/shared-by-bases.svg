@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>How many bases share a direction, by number of bases</title>
+<rect width="900" height="330" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Most bases that share one direction, in all arrangements on 29 directions</text>
+<text x="24.0" y="88.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">11 bases</text>
+<text x="200.0" y="88.0" font-size="13.5" fill="#191919" text-anchor="end">18</text>
+<rect x="215.0" y="65.0" width="216.3" height="34.0" rx="0" fill="#f47230"/>
+<rect x="432.8" y="65.0" width="247.4" height="34.0" rx="0" fill="#9db8d9"/>
+<rect x="681.7" y="65.0" width="60.7" height="34.0" rx="0" fill="#5f86b8"/>
+<rect x="743.9" y="65.0" width="29.6" height="34.0" rx="0" fill="#257de0"/>
+<text x="787.0" y="88.0" font-size="14.5" fill="#f47230" text-anchor="start" font-weight="600">39%</text>
+<text x="24.0" y="140.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">12 bases</text>
+<text x="200.0" y="140.0" font-size="13.5" fill="#191919" text-anchor="end">348</text>
+<rect x="215.0" y="117.0" width="83.8" height="34.0" rx="0" fill="#f47230"/>
+<rect x="300.3" y="117.0" width="281.7" height="34.0" rx="0" fill="#9db8d9"/>
+<rect x="583.5" y="117.0" width="132.1" height="34.0" rx="0" fill="#5f86b8"/>
+<rect x="717.1" y="117.0" width="56.4" height="34.0" rx="0" fill="#257de0"/>
+<text x="787.0" y="140.0" font-size="14.5" fill="#f47230" text-anchor="start" font-weight="600">15%</text>
+<text x="24.0" y="192.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">13 bases</text>
+<text x="200.0" y="192.0" font-size="13.5" fill="#191919" text-anchor="end">9,388</text>
+<rect x="215.0" y="169.0" width="23.9" height="34.0" rx="0" fill="#f47230"/>
+<rect x="240.4" y="169.0" width="278.7" height="34.0" rx="0" fill="#9db8d9"/>
+<rect x="520.6" y="169.0" width="173.1" height="34.0" rx="0" fill="#5f86b8"/>
+<rect x="695.2" y="169.0" width="78.3" height="34.0" rx="0" fill="#257de0"/>
+<text x="787.0" y="192.0" font-size="14.5" fill="#f47230" text-anchor="start" font-weight="600">4.5%</text>
+<text x="24.0" y="244.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">14 bases</text>
+<text x="200.0" y="244.0" font-size="13.5" fill="#191919" text-anchor="end">280,530</text>
+<rect x="215.0" y="221.0" width="5.4" height="34.0" rx="0" fill="#f47230"/>
+<rect x="221.9" y="221.0" width="269.5" height="34.0" rx="0" fill="#9db8d9"/>
+<rect x="492.9" y="221.0" width="203.2" height="34.0" rx="0" fill="#5f86b8"/>
+<rect x="697.6" y="221.0" width="75.9" height="34.0" rx="0" fill="#257de0"/>
+<text x="787.0" y="244.0" font-size="14.5" fill="#f47230" text-anchor="start" font-weight="600">1.2%</text>
+<rect x="215.0" y="284.0" width="18.0" height="18.0" rx="0" fill="#f47230"/>
+<text x="240.0" y="298.0" font-size="13.5" fill="#191919" text-anchor="start">two: flat</text>
+<rect x="360.0" y="284.0" width="18.0" height="18.0" rx="0" fill="#9db8d9"/>
+<text x="385.0" y="298.0" font-size="13.5" fill="#191919" text-anchor="start">three</text>
+<rect x="505.0" y="284.0" width="18.0" height="18.0" rx="0" fill="#5f86b8"/>
+<text x="530.0" y="298.0" font-size="13.5" fill="#191919" text-anchor="start">four</text>
+<rect x="650.0" y="284.0" width="18.0" height="18.0" rx="0" fill="#257de0"/>
+<text x="675.0" y="298.0" font-size="13.5" fill="#191919" text-anchor="start">five or more</text>
+</svg>

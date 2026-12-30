@@ -8,7 +8,7 @@ import sys, time
 from itertools import combinations
 import numpy as np
 from scipy.optimize import linprog
-G, K, H, C = .121321, .05072, .0226, .2928932      # H: numerical, the largest found is .0224
+G, K, H, C = .121321, .05072, .0226, .2928932      # H: certified table (notebook 37), the largest found is .0224
 
 def g6(s):
     d = [ord(z) - 63 for z in s]; n = d[0]; b = [(x >> i) & 1 for x in d[1:] for i in range(5, -1, -1)]; A = [set() for _ in range(n)]; i = 0

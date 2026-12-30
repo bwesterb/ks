@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -77,3 +77,7 @@ globs = ["Polygon.+"]
 [[lean_lib]]
 name = "CapRule"
 globs = ["CapRule.+"]
+
+[[lean_lib]]
+name = "Mates"
+globs = ["Mates.+"]

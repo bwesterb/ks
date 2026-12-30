@@ -2,11 +2,11 @@ Lean proofs about the structure of a system
 ===========================================
 
 Lean 4 / Mathlib proofs, written by an AI model, of theorems that were first
-proved by hand in [rounds 20 to 36](../IDEAS.md#the-notebook).  What was learned:
+proved by hand in [rounds 20 to 37](../IDEAS.md#the-notebook).  What was learned:
 [round 31](../notebook/31-hand-proofs-in-lean.md),
 [round 34](../notebook/34-more-proofs-in-lean.md),
-[round 35](../notebook/35-taking-over.md) and
-[round 36](../notebook/36-the-cap-rule.md).
+[round 35](../notebook/35-taking-over.md),
+[round 36](../notebook/36-the-cap-rule.md) and [round 37](../notebook/37-squeezing.md).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
 
@@ -17,6 +17,8 @@ proved by hand in [rounds 20 to 36](../IDEAS.md#the-notebook).  What was learned
 ![`Polygon/`: three polygons round the rays of a base leave little room for a failure](../writeup/img/blame-polygons.svg)
 
 ![`CapRule/`: the circle of a ray must be covered by the regions where a base fails](../writeup/img/cap-rule.svg)
+
+![`Mates/`: the polygon of a ray is larger if two neighbours are at a right angle](../writeup/img/two-mates.svg)
 
 | folder | what is proved |
 |--------|----------------|
@@ -34,6 +36,7 @@ proved by hand in [rounds 20 to 36](../IDEAS.md#the-notebook).  What was learned
 | `TakeOver/` | the take-over theorem for any graph and any order, its shares on the sphere, also for groups of bases; the bound from colourings with one mistake |
 | `Polygon/` | the largest share of directions at which a base fails, by the numbers of its neighbours; exact for two at every ray |
 | `CapRule/` | the cap rule: one inequality for every ray; two exact numbers; the 31 candidates on 25 rays have no rays in space |
+| `Mates/` | two neighbours at a right angle make the polygon larger; 3T + E ≥ n + 33, so at least 29 extra right angles for three loose bases and four bow-ties |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -41,8 +44,8 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
 **What it does not prove.**
 
  * That the lists of candidates are complete, so no bound on the number of rays.
- * The computed table with the largest share per base.  `Polygon/` proves a slightly weaker one, much weaker for rays with one
-   neighbour, so "29 extra right angles" is not in Lean.
+ * The computed table with the largest share per base.  `Mates/` proves one as good if every ray has at least two neighbours that count, weaker for one.
+ * 31 extra right angles: that is a certified computation ([`../experiments/bow-ties/`](../experiments/bow-ties/README.md)).
  * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/`.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.

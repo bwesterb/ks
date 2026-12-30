@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The polygon of a ray</title>
+<rect width="900" height="400" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">The directions nearer to v than to its three neighbours: a polygon</text>
+<path d="M330.0 147.3L230.0 89.5L130.0 147.3L130.0 262.7L230.0 320.5L330.0 262.7Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="230" cy="205" r="100" fill="none" stroke="#666666" stroke-dasharray="4 4"/>
+<path d="M92.0 205.0L368.0 205.0" fill="none" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M161.0 324.5L299.0 85.5" fill="none" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M299.0 324.5L161.0 85.5" fill="none" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="230.0" cy="205.0" r="6" fill="#f47230" stroke="#191919" stroke-width="1.2"/>
+<text x="244.0" y="193.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">v</text>
+<text x="230.0" y="366.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">evenly spaced: 30.98%</text>
+<text x="230.0" y="386.0" font-size="13" fill="#666666" text-anchor="middle">impossible: two of the three share a base with v</text>
+<path d="M770.0 163.6L711.4 105.0L570.0 105.0L570.0 246.4L628.6 305.0L770.0 305.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="670" cy="205" r="100" fill="none" stroke="#666666" stroke-dasharray="4 4"/>
+<path d="M532.0 205.0L808.0 205.0" fill="none" stroke="#f47230" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670.0 343.0L670.0 67.0" fill="none" stroke="#f47230" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M572.4 302.6L767.6 107.4" fill="none" stroke="#191919" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="670.0" cy="205.0" r="6" fill="#f47230" stroke="#191919" stroke-width="1.2"/>
+<text x="684.0" y="193.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">v</text>
+<text x="670.0" y="366.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">two at a right angle: at least 31.78%</text>
+<text x="670.0" y="386.0" font-size="13" fill="#666666" text-anchor="middle">orange: the two other rays of the base</text>
+</svg>

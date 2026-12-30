@@ -60,6 +60,8 @@ the *extra* right angles of the common ray count, those in no base.  The table o
 | 31 | open, 1.2% short |
 | 32 to 36 | open, 2.6% to 6% short |
 
+(Added: up to 28 is now in Lean without the table, and 29 and 30 are excluded by certified bounds, [round 37](37-squeezing.md).)
+
 One bow-tie with two neighbours per ray costs at most 16.8% instead of twice 9.3%: at the
 position that is worst for one base the other fails at the same directions.  (Numerical, by two programs that share no code.)
 

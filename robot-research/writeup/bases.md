@@ -328,11 +328,17 @@ neighbours at every ray at most 9.331% of the directions is left, and that is ex
 **The cap rule.**  One inequality for every ray v: among the directions within 45 degrees of v, which are 29.29% of all, some base
 must fail everywhere, though v has the 1.  With two numbers from space this excludes all 31 candidates on 25 rays (in Lean), with 16 and 17
 bases, and most on 26 and 27.  Conway-Kochen and Peres reach 36.7% and 37.3%.  The hardest graph with 11 bases found
-reaches 27.7%; whether all stay below 29.29% is open ([round 36](../notebook/36-the-cap-rule.md)).
+reaches 27.7%; whether all stay below 29.29% is open, but more than 130,000 graphs made by a solver do ([round 36](../notebook/36-the-cap-rule.md)).
 
 ![Left: the circle of v on the sphere.  Right: in Conway-Kochen the regions where a base fails cover this circle](img/cap-rule.svg)
 
 ![A line from 14 to 40 per cent: graphs with 11, 12 and 13 bases left of 29.29, real systems right of it](img/cap-scale.svg)
+
+**A formula.**  Let every base share at most one of its n rays with others, and every ray lie in at most three bases.  Then T bases need at
+least n + 33 - 3T extra right angles, those in no base (in Lean).  With 11 bases that is one per ray.  Three loose bases and four
+bow-ties need 31, by a certified computation ([round 37](../notebook/37-squeezing.md)).
+
+![The most blame possible against the number of extra right angles: by hand it passes 100% at 29, by computation at 31](img/extra-31.svg)
 
 Another attempt at this, with nothing proved: [cells.md](cells.md).
 History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/03-paths.md)
@@ -343,5 +349,5 @@ History: rounds [2](../notebook/02-left-field.md) (thread 18), [3](../notebook/0
 [32](../notebook/32-forcing-a-zero.md),
 [33](../notebook/33-the-pattern-rule.md),
 [34](../notebook/34-more-proofs-in-lean.md),
-[35](../notebook/35-taking-over.md) and
-[36](../notebook/36-the-cap-rule.md).
+[35](../notebook/35-taking-over.md),
+[36](../notebook/36-the-cap-rule.md) and [37](../notebook/37-squeezing.md).

@@ -18,6 +18,7 @@ Programs and certificates of [round 33](../../notebook/33-the-pattern-rule.md) ,
 | `every-ray-needs-seven.jsonl` | for each of the 17 open structures of 11 bases on 29 rays, a graph without a colouring in which every ray needs seven bases or more to be forced to 0; not embeddable |
 | `cap-rule.py` | the cap rule with two numbers: `cap-rule.py FILE.g6 all` gives the cheapest ray; needs numpy and scipy |
 | `cap-hard.g6` | the hardest graphs found on 29 rays: three each with 11, 12 and 13 bases |
+| `two-branches.g6` | 31 extra right angles: excluded, but only with two branches ([round 37](../../notebook/37-squeezing.md)) |
 | `take-over.py` | how often a base fails in a real system, with take-over and with half payment; needs numpy, a few seconds |
 | `extra-pairs.py` | the largest total blame for three loose bases and four bow-ties, by the number of extra right angles |
 | `loose-base.py` | whether a loose base is needed to keep its neighbours at 0 |

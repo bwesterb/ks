@@ -78,7 +78,9 @@ In 397 graphs from our lists for three loose bases and four bow-ties the cheapes
 The searches were short, so this is no proof, and for 12 and 13 bases it says little.  The hardest graph with 11 bases has cost k + 10h; with the proved h that is 30.4%, too much.  So a sharper
 proof for h is needed too.
 
-> **Open.**  Does every graph without a colouring with 11 bases on 29 rays, without a ring of four, have a ray whose sets are paid by k + 10h or less?
+> **Open.**  Does every graph without a colouring with 11 bases on 29 rays, without a ring of four, have a ray whose sets are paid by less than 29.29%?
+
+(Corrected: this first asked for one event k and ten events h.  That is false, see [round 37](37-squeezing.md).)
 
 This is a question about graphs only.
 
@@ -111,7 +113,7 @@ inside a circle.  Controls: Conway-Kochen satisfies the inequality at every ray,
 -------
 
  1. The open question above, by cases: why must some ray have so few ways to fail?
- 2. A proof that h is at most 2.26%.
+ 2. A proof that h is at most 2.26%.  (Done by certified computation, [round 37](37-squeezing.md).)
  3. Take-over inside the circle of every ray, added up over the rays.
 
 Programs: `cap-rule.py` and the hardest graphs `cap-hard.g6` in [`experiments/pattern-rule/`](../experiments/pattern-rule/README.md).

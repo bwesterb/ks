@@ -43,6 +43,7 @@ import TakeOver.Examples
 import Polygon.Examples
 import CapRule.Examples
 import CapRule.Order25
+import Mates.Examples
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -419,3 +420,22 @@ open CapRule
 #print axioms Examples.share_sharp
 #print axioms Examples.uncolourable_needed
 end
+
+#print axioms Mates.theoremC
+#print axioms Mates.mates_le
+#print axioms Mates.countTheorem
+#print axioms Mates.extra_ge
+#print axioms Mates.twentyNine
+#print axioms Mates.twentyNineSmallest
+#print axioms Mates.sh_tri_eq
+#print axioms Mates.polygon_eq
+#print axioms Mates.f_convex
+#print axioms Mates.q_le_Qstar
+#print axioms Mates.Qstar_eq
+#print axioms Mates.Qstar_even
+#print axioms Mates.Qstar_ge
+#print axioms Mates.more_shapes
+#print axioms Mates.eleven
+#print axioms Mates.table_two
+#print axioms Mates.d_one'
+#print axioms Mates.uncolourable_needed

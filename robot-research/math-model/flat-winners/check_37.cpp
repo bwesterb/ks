@@ -1,4 +1,5 @@
-// File for note 026c. Feed the output of python3 -B check_upper.py 37.
+// With no arguments this checks 026c on python3 -B check_upper.py 37.
+// With argument 36 this checks 026f on python3 -B rows_36.py.
 // Bits 0..3 are centres, 4+4*i..7+4*i the wings of centre i and
 // 20+3*i..22+3*i the loose base i. Wing slots 0,1 and 2,3 are mates.
 #include <algorithm>
@@ -7,6 +8,7 @@
 #include <iostream>
 #include <unordered_map>
 #include <vector>
+#include <string>
 using namespace std;
 
 constexpr int C = 15, W = (1<<20)-16;
@@ -31,6 +33,8 @@ Graph B,G;  // B contains only the prescribed bases
 int bases[11], type[29], k[29], counts[6];
 long long stages[6] = {};
 vector<int> answers;
+bool extra36=false;
+int strict_cores=0,strict_full=0;
 
 // End of the search. Enumerate independent transversals, picking the
 // first base not yet met. A shared centre may meet two bases at once.
@@ -41,15 +45,52 @@ int colour(int i,int yes,int no) {
     EACH(v,bases[i]&~no) total+=colour(i+1,yes|bit(v),no|G.a[v]);
     return total;
 }
+int cycle_root(int nbase) {
+    // At root v, each base touching v but not containing it contributes
+    // a pair with complementary squared overlaps. Whenever x,y are
+    // adjacent endpoints outside a pair, p(x)<p(mate(y)).
+    int limit=nbase==8?20:29;
+    for (int v=0;v<limit;v++) {
+        int todo=0, mate[29];
+        for (int b=0;b<nbase;b++) {
+            int z=bases[b];
+            if (z&bit(v)) continue;
+            int touched=z&G.a[v];
+            if (!touched) continue;
+            int pair=z^touched;
+            assert(!(todo&pair) && pop(pair)==2);
+            EACH(i,pair) mate[i]=pair^bit(i);
+            todo|=pair;
+        }
+        if (pop(todo)<6) continue;
+        int all=todo;
+        while (todo) {
+            int next=0;
+            EACH(x,todo) {
+                EACH(y,G.a[x]&all&~mate[x]) if (mate[y]&todo) {
+                    next|=bit(x);
+                    break;
+                }
+            }
+            if (next==todo) return v;
+            todo=next;
+        }
+    }
+    return -1;
+}
 void finish() {
     int degree=0;
     for (int i=0;i<29;i++) {
         degree+=pop(G.a[i]);
         for (int j=0;j<i;j++) assert(pop(G.a[i]&G.a[j])<=1);
     }
-    assert(degree==140);
+    assert(degree==(extra36?138:140));
     int n=colour(0,0,0);
     answers.push_back(n);
+    if (extra36) {
+        if (n) return;
+        if (cycle_root(11)>=0) { strict_full++; return; }
+    }
     cout<<"colourings "<<n<<"\nadjacency";
     for (int a:G.a) cout<<' '<<a;
     cout<<endl;
@@ -194,7 +235,19 @@ void choose(int i,int n,int separated) {
         membership[x]=0;
     }
 }
+bool cycle_tested;
+int core_root;
 void distribute() {
+    // Strict order depends only on the untyped core, so test once when
+    // we first find an admissible assignment of its wing types.
+    if (extra36) {
+        if (!cycle_tested) {
+            core_root=cycle_root(8);
+            cycle_tested=true;
+            if (core_root>=0) strict_cores++;
+        }
+        if (core_root>=0) return;
+    }
     stages[4]++;
     int n=0;
     for (int i=0;i<20;i++) if (residual[i]) {
@@ -207,6 +260,8 @@ void distribute() {
 
 // At this point all extra core edges are present. Assign the prescribed
 // wing types using the number q of CW edges and the number ww of WW.
+// Lower k bounds by number of incoming arrows and WW contacts so far.
+int lowk[4][4], min_k[20];
 int freq[50], q[20], ww[20], order16[16];
 void wing_types(int v) {
     if (v==16) return distribute();
@@ -265,9 +320,28 @@ void prepare_wings() {
 
 constexpr int pairs4[6][2]={{0,1},{0,2},{0,3},{1,2},{1,3},{2,3}};
 int used[4], per_pair[6], cap[6], arcs[4];
+// Each finished wing pair and its centre together have at most three
+// contacts on loose bases. Use lower k bounds before assigning wing types.
+bool enough_space(int i) {
+    for (int p=0;p<4;p+=2) {
+        int x=slot(i,p),y=x+1;
+        int rx=min_k[x]-1-2*q[x]-ww[x];
+        int ry=min_k[y]-1-2*q[y]-ww[y];
+        if (rx+ry+residual[i]>3) return false;
+    }
+    return true;
+}
 void wing_edges(int at) {
+    // With pairs4 in lexicographic order, the last partner of bow-tie 0
+    // has just been processed at index 3, that of 1 at 5, and 2,3 at 6.
+    if (extra36) {
+        if (at==3 && !enough_space(0)) return;
+        if (at==5 && !enough_space(1)) return;
+        if (at==6 && (!enough_space(2) || !enough_space(3))) return;
+    }
     if (at==6) {
         stages[3]++;
+        cycle_tested=false;
         int n=0;
         for (int p=2;p>=0;p--) for (int z=4;z<20;z++)
             if (min(2,q[z]+ww[z])==p) order16[n++]=z;
@@ -280,8 +354,17 @@ void wing_edges(int at) {
         int n=0;
         for (;n<m.n;n++) {
             int x=slot(i,m.x[n]),y=slot(j,m.y[n]);
-            // Including this edge, the lower bound for k(x) is 2+ww[x]+2*q[x].
+            // Including this edge, k(x) >= 2+ww[x]+2*q[x].
             if (4+ww[x]+ww[y]+2*(q[x]+q[y])>7 || !G.possible(x,y)) break;
+            if (extra36) {
+                int kx=lowk[q[x]][ww[x]+1],ky=lowk[q[y]][ww[y]+1];
+                if (kx+ky>7) break;
+                bool ok=true;
+                if (kx>min_k[x]) EACH(v,G.a[x]&~B.a[x]) if (kx+min_k[v]>7) ok=false;
+                if (ky>min_k[y]) EACH(v,G.a[y]&~B.a[y]) if (ky+min_k[v]>7) ok=false;
+                if (!ok) break;
+                min_k[x]=kx; min_k[y]=ky;
+            }
             G.add(x,y); ww[x]++; ww[y]++;
             used[i]|=bit(m.x[n]); used[j]|=bit(m.y[n]);
         }
@@ -290,6 +373,7 @@ void wing_edges(int at) {
             n--;
             int x=slot(i,m.x[n]),y=slot(j,m.y[n]);
             G.del(x,y); ww[x]--; ww[y]--;
+            min_k[x]=lowk[q[x]][ww[x]]; min_k[y]=lowk[q[y]][ww[y]];
         }
         used[i]=a; used[j]=b;
     }
@@ -300,6 +384,7 @@ void targets(int at) {
         for (int z=4;z<20;z++) histogram[q[z]]++;
         for (int z=4;z<20;z++) histogram[type[z]%10]--;
         for (int x:histogram) if (x) return;
+        for (int z=0;z<20;z++) min_k[z]=z<4?k[z]:lowk[q[z]][0];
         stages[2]++;
         return wing_edges(0);
     }
@@ -343,7 +428,20 @@ bool canonical() {
 }
 void allocate_ww(int at,int num) {
     if (at==6) {
-        if (num || !canonical()) return;
+        if (num) return;
+        if (extra36) {
+            // Sum the four smallest wing degrees. In any bow-tie its
+            // wings need at least this many incident edges in total.
+            int inc[4]={},minsum=0;
+            for (int e=0;e<6;e++) {
+                int i=pairs4[e][0],j=pairs4[e][1];
+                inc[i]+=per_pair[e]+((arcs[j]>>i)&1);
+                inc[j]+=per_pair[e]+((arcs[i]>>j)&1);
+            }
+            for (int z=4;z<8;z++) minsum+=type[z]/10;
+            for (int i=0;i<4;i++) if (inc[i]+6-2*residual[i]<minsum) return;
+        }
+        if (!canonical()) return;
         stages[1]++;
         return targets(0);
     }
@@ -378,6 +476,11 @@ void row() {
     for (int i=0;i<4;i++) k[i]=k0(type[i]);
     fill(freq,freq+50,0);
     for (int i=4;i<20;i++) freq[type[i]]++;
+    assert(is_sorted(type+4,type+20));
+    for (int c=0;c<=3;c++) for (int d=0;d<=3;d++) {
+        lowk[c][d]=10;
+        for (int m=c+d;m<=4;m++) if (freq[10*m+c]) { lowk[c][d]=1+m+c; break; }
+    }
     for (int mask=0;mask<64;mask++) if (pop(mask)==counts[0]) {
         G=B;
         bool ok=true;
@@ -390,7 +493,13 @@ void row() {
         if (ok) arrows(0,counts[1]);
     }
 }
-int main() {
+int main(int argc,char **argv) {
+#ifdef NDEBUG
+    cerr<<"Enable assertions to run this checker.\n";
+    return 2;
+#endif
+    assert(argc==1 || (argc==2 && string(argv[1])=="36"));
+    extra36=argc==2;
     prepare_wings();
     for (int i=0;i<8;i++) bases[i]=bit(i/2)|(3<<(4+2*i));
     for (int i=0;i<3;i++) bases[i+8]=7<<(20+3*i);
@@ -404,10 +513,17 @@ int main() {
             assert(k0(type[i])<=(i<20?4:5));
         }
         row();
+        if (extra36 && stages[0]%100==0) cerr<<stages[0]<<" rows processed"<<endl;
     }
     cout<<"stages";
     for (auto n:stages) cout<<' '<<n;
     cout<<endl;
     sort(answers.begin(),answers.end());
-    assert(stages[0]==732 && answers==vector<int>({4,5}));
+    if (extra36) {
+        cout<<"strict cores "<<strict_cores<<", full graphs "<<answers.size()
+            <<", strict uncolourable graphs "<<strict_full<<endl;
+        assert(stages[0]==1428);
+    } else {
+        assert(stages[0]==732 && answers==vector<int>({4,5}));
+    }
 }

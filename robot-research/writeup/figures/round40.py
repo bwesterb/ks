@@ -1,0 +1,40 @@
+"""Figures for notebook/40: one group"""
+from fig import *
+
+def one_group():
+    f = Fig('one-group', 930, 430, 'One group, three questions'); f.text(24, 34, 'One group per graph: every question is about where it can be sent', 16, bold=True)
+    f.rect(30, 165, 230, 110, BLUE2, 8, BLUE, 1.8); f.text(145, 195, 'the group G of the graph', 14.5, INK, 'middle', bold=True)
+    f.text(145, 220, 'one half turn per direction', 13, INK, 'middle'); f.text(145, 240, 'twice = nothing', 13, INK, 'middle'); f.text(145, 260, 'base: a · b · c = nothing', 13, INK, 'middle')
+    R = ((62, 'rotations of space', 'no half turn becomes "nothing"', 'a position in space', ORANGE, ORANGE2), (180, 'three half turns i, j, k', 'no half turn becomes "nothing"', 'a colouring with three colours', AQUA, AQUA2), (298, '+1 and -1', 'no base becomes +1, +1, +1', 'a colouring with 0 and 1', SOFT, '#f0f0f0'))
+    for y, t, c, q, col, fill in R:
+        f.arrow((264, 220), (396, y + 40), col, 2); f.rect(400, y, 215, 80, fill, 8, col, 1.8); f.text(507, y + 32, t, 14, INK, 'middle', bold=True); f.text(507, y + 56, c, 12, SOFT, 'middle')
+        f.text(640, y + 45, '= ' + q, 14.5, INK, bold=True)
+    f.arrow((560, 178), (560, 145), AQUA, 1.8); f.text(570, 166, 'is a part of', 12, SOFT)
+    f.arrow((560, 262), (560, 296), AQUA, 1.8); f.text(570, 283, 'one colour against the two others', 12, SOFT)
+    f.text(24, 412, 'A Kochen-Specker system: the arrow to the top exists (with different directions apart), the one to the bottom does not.', 13, SOFT); f.save()
+
+def half_turns():
+    f = Fig('half-turns', 900, 370, 'The three half turns of a base'); f.text(24, 34, 'Two half turns about perpendicular axes make the half turn about the third', 16, bold=True)
+    V = ((1, 0, 0), (0, 1, 0), (0, 0, 1)); p = unit((.5, .75, .5)); A = lambda v, x: tuple(2 * dot(v, x) * a - b for a, b in zip(v, x)); S = Sphere(f, 200, 205, 135, look=(1, .62, .5)); S.base()
+    for v in V: S.circle(v, pi / 2, stroke=AXIS, sw=1)
+    q = A(V[0], p); r = A(V[1], q); assert max(abs(a - b) for a, b in zip(r, A(V[2], p))) < 1e-12
+    for v, c, t, dx, dy in zip(V, (BLUE, ORANGE, AQUA), 'abc', (-4, 14, 0), (24, 18, -14)): x = S.xy(v); f.line((200, 205), x, c, 2.5); f.dot(x, 7, c); f.text(x[0] + dx, x[1] + dy, t, 16, c, 'middle', bold=True)
+    X = [S.xy(x) for x in (p, q, r)]; f.arrow(X[0], X[1], BLUE, 2); f.arrow(X[1], X[2], ORANGE, 2); f.arrow(X[0], X[2], AQUA, 2, dash='5 4')
+    for x, t in zip(X, ('p', 'after a', 'after a and b')): f.dot(x, 5, INK); f.text(x[0] + 9, x[1] - 8, t, 13, INK)
+    f.lines(410, 95, ['a · a = b · b = c · c = nothing', 'a · b = b · a = c', 'a · b · c = nothing'], size=15, dy=26, bold=True)
+    f.lines(410, 200, ['Turn p by a, then by b (solid arrows).  The half', 'turn about c does the same in one step (dashed).'], size=13.5, dy=20)
+    f.lines(410, 262, ['Conversely: two different half turns commute only if', 'their axes are perpendicular.  So the rules of the group', 'know when two directions are at a right angle.'], size=13.5, dy=20, fill=SOFT); f.save()
+
+CK = {1: 88, 2: 240, 3: 609, 4: 960, 5: 1346, 6: 1643, 7: 1444, 8: 1505, 9: 1503, 10: 1309, 11: 1319, 12: 998, 13: 806, 14: 668, 15: 564, 16: 441, 17: 301, 18: 225, 19: 98, 20: 116, 21: 47, 22: 35, 23: 34, 24: 29, 25: 10, 26: 12, 27: 12, 28: 6, 29: 6, 30: 4, 32: 1, 33: 4, 37: 1}
+def bad_bases():
+    assert sum(CK.values()) == 2 ** 14 and sum(k * v for k, v in CK.items()) * 4 == 37 * 2 ** 14
+    f = Fig('bad-bases', 900, 340, 'The 16,384 sign choices of Conway-Kochen'); f.text(24, 34, 'Conway-Kochen: all 16,384 sign choices have a bad base', 16, bold=True)
+    for k in range(38):
+        x, v = 50 + 21.5 * k, CK.get(k, 0); h = 210 * v / 1643
+        if v: f.rect(x, 280 - max(h, 1), 17, max(h, 1), BLUE3 if k > 1 else ORANGE, 1)
+        if k % 5 == 0 or k == 37: f.text(x + 8, 298, str(k), 12.5, SOFT, 'middle')
+    f.line((44, 280), (872, 280), AXIS, 1.2); f.text(58, 262, '0', 16, RED, 'middle', bold=True); f.text(80, 262 - 4, '88', 12.5, INK, 'middle', bold=True)
+    f.text(460, 325, 'number of bases that become +1, +1, +1 (of 37)', 13, INK, 'middle')
+    f.lines(560, 90, ['A colouring would be a choice with 0 bad bases.', 'There is none; 88 choices have only one.', 'The average is a quarter of 37.'], size=13.5, dy=20); f.save()
+
+ALL = [one_group, half_turns, bad_bases]

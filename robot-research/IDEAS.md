@@ -111,6 +111,7 @@ Embeddability
 | An interval for every angle, with the exact equation for four in a row | **works** on all 494 graphs tried, with 10 to 18 bases, and on no real system; floating point.  **Not all**: 49 graphs with 17 and 18 bases on 29 and 30 rays pass; open for 11 to 16 bases | [R38][r38] |
 | One case distinction, near or far, without bounds from colourings | **works** on all 232 graphs with 11 bases and 236 of 262 others, no real system; why is open | [R38][r38] |
 | Rings of five: a linear rule for squared cosines | **works** on all 494 graphs of round 38, the 49 that pass the interval test, and all 155,613 candidates on 25 to 28 rays, with whole-number certificates, and on no real system; rule and checker in Lean; cannot exclude a graph with a three-colouring; for all graphs open | [R39][r39] |
+| One group per graph: positions, three-colourings and 01-colourings are its maps to rotations, to Klein's four-group and to ±1 | **theorems** by hand; explains why tests with squared cosines cannot exclude three-colourable graphs; whether it gives a bound is open | [R40][r40] |
 
 Restricted theorems
 -------------------
@@ -243,6 +244,7 @@ The notebook
 | [R37][r37] | 30 | squeezing 11 bases: a formula, 31 extra right angles, the search |
 | [R38][r38] | 30 | all angles at once: the interval test, three halves, false statements, ten bases on 25 rays |
 | [R39][r39] | 30 | rings of five: three linear rules exclude every graph tried; they see three colours |
+| [R40][r40] | 30 | one group for space and colours |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -287,3 +289,4 @@ which draw the two figures on this page.
 [r37]: notebook/37-squeezing.md
 [r38]: notebook/38-all-angles-at-once.md
 [r39]: notebook/39-rings-of-five.md
+[r40]: notebook/40-one-group.md

@@ -1,0 +1,134 @@
+Fortieth round (30 December): one group for space and colours
+=============================================================
+
+[index](../IDEAS.md) | [previous](39-rings-of-five.md)
+
+Lab notes as written at the time; paths are relative to `robot-research/`.
+
+The question was whether one object could hold all information at once: every position in space and every colouring.  There is one.  To each graph belongs a group, and positions and colourings are the ways to send that group somewhere.
+This page explains it with proofs.  It is a new way to look for us, not yet a new result: what it proves is an open question (section 7).
+
+1. In short
+-----------
+
+Replace every direction by the **half turn** about it: turn space by 180 degrees with that direction as the axis.
+
+![Two half turns about perpendicular axes, one after the other, give the half turn about the third](../writeup/img/half-turns.svg)
+
+For a base a, b, c this gives simple rules.  Each half turn done twice does nothing, and the three after each other do nothing.
+Now forget space and keep only these rules.  What remains is a group that depends on the graph alone.
+
+![One group, with arrows to the rotations of space, to three half turns, and to +1 and -1](../writeup/img/one-group.svg)
+
+| what we look for | send the group to | condition |
+|---|---|---|
+| a position in space | the rotations of space | no half turn becomes "nothing" |
+| a colouring with three colours | "nothing" and the half turns about three perpendicular axes | no half turn becomes "nothing" |
+| a colouring with 0 and 1 | +1 and −1 | no base becomes +1, +1, +1 |
+
+2. The group
+------------
+
+**First complete the graph.**  A right angle a, b that lies in no base gets an extra ray, perpendicular to both, so that it becomes a base.  In space that ray exists, and it changes nothing about colourings: if a and b are not both 1, the extra ray gets the colour that is missing.
+With n rays, T bases and E right angles outside bases this gives n + E rays and T + E bases.  Conway-Kochen: 31 rays, 17 bases and 20 other right angles become 51 rays and 37 bases.
+
+**The group G.**  One generator h_v for every ray v, with two kinds of rules:
+
+ * h_v h_v = 1 for every ray;
+ * h_a h_b h_c = 1 for every base a, b, c.
+
+Here 1 is "do nothing".  The second rule says h_a h_b = h_c.  Since h_c h_c = 1 it follows that h_a h_b = h_b h_a: in a base the order does not matter.  So each base gives the four elements 1, h_a, h_b, h_c, known as Klein's four-group.
+Rays that share no base have no rule together.  All information of the graph is in how these small groups share elements.
+
+A *map* below means a map that respects multiplication (a homomorphism).  To give one, choose an image for every h_v such that the two kinds of rules hold.
+
+3. Positions in space
+---------------------
+
+> **Theorem 1.**  Positions of the graph in space, where rays without a right angle may coincide, are the same as maps from G to the rotations of space for which no h_v becomes 1.
+
+*From a position to a map.*  Send h_v to the half turn about v.  Twice is nothing.  For a base take its rays as axes: the half turns change the signs (+,−,−), (−,+,−) and (−,−,+), and together they change nothing.
+
+*From a map to a position.*  Let H_v be the image of h_v.  It is not 1, but twice is 1, so it is a half turn: a rotation by an angle that doubles to 360 degrees.  A half turn has one axis; take that as the ray v.
+For a base a, b, c: H_a ≠ H_b, for otherwise H_c = H_a H_b = 1.  Also H_a and H_b commute.  So H_b sends the axis of a to itself.  A half turn does that only with its own axis and the lines perpendicular to it.
+The axes are different because H_a ≠ H_b, so they are perpendicular.  The same holds for the other pairs.  ∎
+
+A real position needs one more condition: different rays of the graph get different axes.  So **embeddable** means: a map to the rotations in which all h_v stay different from 1 and from each other.
+
+4. Three colours
+----------------
+
+Let V be the group of 1 and the three half turns i, j, k about three perpendicular axes.  So i j = k, and so on.
+
+> **Theorem 2.**  Colourings with three colours, different at every right angle, are the same as maps from G to V for which no h_v becomes 1.
+
+*Proof.*  Give the colours the names i, j, k.  In a base the three images are not 1 and multiply to 1.  In V that happens only for i, j, k in some order: two equal ones multiply to 1, and then the third would be 1.
+So a base has three different colours.  Every right angle lies in a base of the completed graph, so its two rays differ.  Conversely three different colours in every base satisfy the rule.  For an extra ray take the third colour.  ∎
+
+**V is a part of the rotations of space.**  So by theorem 1:
+
+> A colouring with three colours *is* a position in space: put all rays of one colour on the same axis.
+
+This explains [round 39](39-rings-of-five.md).  The rules for squared cosines, such as the rings of five, stay true when rays coincide.  So they can never exclude a graph with three colours.  To exclude such a graph a test must use that different rays are different.
+
+5. Colourings with 0 and 1
+--------------------------
+
+> **Theorem 3.**  Colourings with one 1 in every base and no right angle between two 1s are the same as maps from G to +1 and −1 for which no base becomes +1, +1, +1.  Colour 1 is +1 and colour 0 is −1.
+
+*Proof.*  In a base the three signs multiply to +1, so they are +1, +1, +1 or one +1 and two −1.  The first is forbidden, the second is one 1 and two 0s.
+For a right angle outside the bases: if both rays were 1, the extra ray would be +1 as well, which is forbidden.  In the other cases the extra ray gets the product.  ∎
+
+Without the condition the maps are easy.  Write 0 for +1 and 1 for −1: then every base says that three numbers add up to an even number.  These are linear equations modulo 2, and their solutions form a space.
+The number of maps is therefore 2^d, where d is at least (n + E) − (T + E) = **n − T**.
+
+| graph | rays n | bases T | n − T | d | maps 2^d | colourings |
+|---|---|---|---|---|---|---|
+| two bases that share a ray | 5 | 2 | 3 | 3 | 8 | 5 |
+| the graph with 12 rays of round 39 | 12 | 6 | 6 | 6 | 64 | 8 |
+| Conway-Kochen | 31 | 17 | 14 | 14 | 16,384 | 0 |
+| Peres | 33 | 16 | 17 | 17 | 131,072 | 0 |
+
+So "no colouring" becomes: **every solution of the linear equations is +1, +1, +1 at some base.**  For Conway-Kochen one can go through all 16,384:
+
+![How many of the 16,384 sign choices of Conway-Kochen have 1, 2, 3 or more bad bases; none has 0](../writeup/img/bad-bases.svg)
+
+The average number of bad bases is exactly a quarter of the bases, here 37/4: of the four possibilities for a base one is bad.
+(That needs the two signs of a base to be free of each other.  They are for each of these graphs.)
+
+**From three colours to two.**  Send i to +1 and j, k to −1: this respects multiplication.  So each of the three colours, taken as 1 with the others as 0, is a colouring with 0 and 1.  The other way needs two colourings that fit: two maps to ±1 that together are never (+1, +1) at a ray.
+
+6. What a system is in this language
+------------------------------------
+
+> A **Kochen-Specker system** is a graph whose group can be sent to the rotations of space with all h_v different and not 1, while each map to +1 and −1 makes a whole base +1.
+
+Two things we already used turn out to be about this group.
+
+**Squared cosines.**  Write H_v as a matrix with three rows.  The sum of its diagonal, the *trace*, is −1 for a half turn.  For two half turns
+
+    trace(H_v H_w) = 4 cos²(v,w) − 1,
+
+because one after the other they give a rotation by twice the angle between the axes.  For a base the matrices add up: H_a + H_b + H_c = −1, minus the matrix of "nothing".  Multiply by H_v and take the trace:
+
+    (4c(v,a) − 1) + (4c(v,b) − 1) + (4c(v,c) − 1) = 1,   so   c(v,a) + c(v,b) + c(v,c) = 1.
+
+That is the rule for a ray and a base.  So all squared cosines together are one function on the group: the trace.  Such a function has a strong property, it is *positive*: the matrix of trace(H_v H_w), over all v and w, has no negative eigenvalue.
+That is a rule we had, in another form, in [embeddability](../writeup/embeddability.md), section 2.  Products of three or more half turns should give further rules.
+
+**Whole-number rays.**  For a ray with whole coordinates take |v|², the sum of squares.  In a base the product of the three is a square: it is the square of the volume of the box they span.
+So for every prime p the rule "+1 if p divides |v|² an even number of times, −1 if odd" is a map from the group to ±1.  It is a colouring if no base is even three times.
+In mathematics this is the *spinor norm*.  Our colouring by odd and even coordinates ([arithmetic](../writeup/arithmetic.md)) may be a relative of it; we have not worked that out.
+
+7. What we do not know
+----------------------
+
+ 1. **Does the group alone exclude graphs?**  If the rules force h_v = 1, or h_v = h_w for two rays, the graph is not embeddable, without any geometry.
+ 2. **A lower bound from counting.**  In a system every one of the 2^d solutions, d ≥ n − T, is bad somewhere, and one base is bad for only a quarter of them.  By itself that asks for four bases.  With few bases per ray, no ring of four, and every ray needed, one would hope for much more.
+    There are theorems on covering such spaces by smaller ones.
+ 3. **What sees more than three colours?**  Rules that hold in space but not in V, or that use that rays are different.
+ 4. **Is it known?**  In quantum information such groups are called solution groups of linear equations, as far as we remember; the literature is still to be read.  We did not find the three theorems in our own notes.
+
+An agent works on these four.
+
+Checked with a small program: the numbers in the table, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), and the matrix identities on random rays.  The proofs are by hand and nobody else has read them yet.

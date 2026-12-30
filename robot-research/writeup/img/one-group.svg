@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 430" width="930" height="430" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>One group, three questions</title>
+<rect width="930" height="430" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">One group per graph: every question is about where it can be sent</text>
+<rect x="30.0" y="165.0" width="230.0" height="110.0" rx="8" fill="#cce3fd" stroke="#257de0" stroke-width="1.8"/>
+<text x="145.0" y="195.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="600">the group G of the graph</text>
+<text x="145.0" y="220.0" font-size="13" fill="#191919" text-anchor="middle">one half turn per direction</text>
+<text x="145.0" y="240.0" font-size="13" fill="#191919" text-anchor="middle">twice = nothing</text>
+<text x="145.0" y="260.0" font-size="13" fill="#191919" text-anchor="middle">base: a · b · c = nothing</text>
+<path d="M264.0 220.0L396.0 102.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M389.3 103.9L396.0 102.0L393.3 108.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400.0" y="62.0" width="215.0" height="80.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1.8"/>
+<text x="507.0" y="94.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">rotations of space</text>
+<text x="507.0" y="118.0" font-size="12" fill="#666666" text-anchor="middle">no half turn becomes "nothing"</text>
+<text x="640.0" y="107.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">= a position in space</text>
+<path d="M264.0 220.0L396.0 220.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M389.7 217.0L396.0 220.0L389.7 223.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400.0" y="180.0" width="215.0" height="80.0" rx="8" fill="#c9f0e7" stroke="#00b894" stroke-width="1.8"/>
+<text x="507.0" y="212.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">three half turns i, j, k</text>
+<text x="507.0" y="236.0" font-size="12" fill="#666666" text-anchor="middle">no half turn becomes "nothing"</text>
+<text x="640.0" y="225.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">= a colouring with three colours</text>
+<path d="M264.0 220.0L396.0 338.0" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M393.3 331.5L396.0 338.0L389.3 336.1" fill="none" stroke="#666666" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="400.0" y="298.0" width="215.0" height="80.0" rx="8" fill="#f0f0f0" stroke="#666666" stroke-width="1.8"/>
+<text x="507.0" y="330.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">+1 and -1</text>
+<text x="507.0" y="354.0" font-size="12" fill="#666666" text-anchor="middle">no base becomes +1, +1, +1</text>
+<text x="640.0" y="343.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">= a colouring with 0 and 1</text>
+<path d="M560.0 178.0L560.0 145.0" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M557.0 151.3L560.0 145.0L563.0 151.3" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570.0" y="166.0" font-size="12" fill="#666666" text-anchor="start">is a part of</text>
+<path d="M560.0 262.0L560.0 296.0" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M563.0 289.7L560.0 296.0L557.0 289.7" fill="none" stroke="#00b894" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="570.0" y="283.0" font-size="12" fill="#666666" text-anchor="start">one colour against the two others</text>
+<text x="24.0" y="412.0" font-size="13" fill="#666666" text-anchor="start">A Kochen-Specker system: the arrow to the top exists (with different directions apart), the one to the bottom does not.</text>
+</svg>

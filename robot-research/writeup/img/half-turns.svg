@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The three half turns of a base</title>
+<rect width="900" height="370" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Two half turns about perpendicular axes make the half turn about the third</text>
+<circle cx="200.0" cy="205.0" r="135" fill="#fafafa" stroke="#c2c2c2" stroke-width="1.2"/>
+<path d="M273.8 318.1L276.8 315.9L279.7 313.7L282.5 311.3L285.3 308.8L287.9 306.2L290.4 303.4L292.8 300.5L295.1 297.5L297.3 294.4L299.4 291.2L301.3 287.9L303.1 284.5L304.8 281.0L306.4 277.3L307.8 273.6L309.1 269.9L310.3 266.0L311.3 262.1L312.2 258.0L313.0 254.0L313.6 249.8L314.1 245.7L314.5 241.4L314.7 237.1L314.7 232.8L314.7 228.5L314.5 224.1L314.1 219.7L313.6 215.3L313.0 210.8L312.2 206.4L311.3 201.9L310.3 197.5L309.1 193.1L307.8 188.6L306.4 184.3L304.8 179.9L303.1 175.5L301.3 171.2L299.4 167.0L297.3 162.8L295.1 158.6L292.8 154.5L290.4 150.4L287.9 146.4L285.3 142.5L282.5 138.7L279.7 135.0L276.8 131.3L273.8 127.7L270.6 124.2L267.4 120.8L264.2 117.6L260.8 114.4L257.4 111.3L253.9 108.4L250.3 105.5L246.7 102.8L243.0 100.2L239.2 97.8L235.5 95.4L231.6 93.2L227.8 91.2L223.9 89.3L219.9 87.5L216.0 85.8L212.0 84.3L208.0 83.0L204.0 81.8L200.0 80.8L196.0 79.9L192.0 79.1L188.0 78.5L184.0 78.1L180.1 77.8L176.1 77.7L172.2 77.7L168.4 77.9L164.5 78.2L160.8 78.7L157.0 79.4L153.3 80.2L149.7 81.1L146.1 82.2L142.6 83.5L139.2 84.9L135.8 86.4L132.6 88.1L129.4 90.0" fill="none" stroke="#c2c2c2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M231.2 73.7L228.9 73.2L226.6 73.0L224.3 72.9L222.0 73.0L219.6 73.2L217.2 73.6L214.8 74.1L212.4 74.8L209.9 75.7L207.4 76.7L205.0 77.9L202.5 79.3L200.0 80.8L197.5 82.4L195.0 84.2L192.6 86.1L190.1 88.2L187.6 90.4L185.2 92.8L182.8 95.3L180.4 97.9L178.0 100.7L175.7 103.6L173.4 106.6L171.1 109.7L168.8 113.0L166.6 116.4L164.4 119.8L162.3 123.4L160.2 127.1L158.2 130.9L156.2 134.7L154.3 138.7L152.4 142.7L150.6 146.8L148.8 151.0L147.1 155.2L145.5 159.5L143.9 163.9L142.4 168.3L141.0 172.7L139.7 177.2L138.4 181.7L137.2 186.3L136.1 190.9L135.0 195.5L134.0 200.1L133.2 204.7L132.3 209.3L131.6 213.9L131.0 218.5L130.4 223.1L129.9 227.6L129.6 232.1L129.3 236.6L129.0 241.1L128.9 245.5L128.9 249.9L128.9 254.2L129.0 258.4L129.3 262.6L129.6 266.7L129.9 270.8L130.4 274.7L131.0 278.6L131.6 282.4L132.3 286.1L133.2 289.7L134.0 293.2L135.0 296.5L136.1 299.8L137.2 303.0L138.4 306.0L139.7 308.9L141.0 311.7L142.4 314.3L143.9 316.9L145.5 319.2L147.1 321.5L148.8 323.6L150.6 325.5L152.4 327.4L154.3 329.0L156.2 330.5L158.2 331.9L160.2 333.1L162.3 334.1L164.4 335.0L166.6 335.8" fill="none" stroke="#c2c2c2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M65.0 205.2L65.1 207.0L65.4 208.9L65.8 210.7L66.4 212.5L67.1 214.4L68.0 216.2L69.1 218.0L70.4 219.7L71.8 221.5L73.3 223.2L75.0 225.0L76.9 226.6L78.9 228.3L81.0 230.0L83.3 231.6L85.8 233.1L88.3 234.7L91.1 236.2L93.9 237.7L96.9 239.1L100.0 240.5L103.2 241.8L106.6 243.1L110.0 244.4L113.6 245.6L117.3 246.7L121.0 247.8L124.9 248.9L128.9 249.9L132.9 250.8L137.0 251.7L141.2 252.5L145.5 253.3L149.9 254.0L154.3 254.7L158.7 255.3L163.2 255.8L167.8 256.3L172.4 256.7L177.0 257.0L181.7 257.3L186.4 257.5L191.1 257.7L195.8 257.8L200.5 257.8L205.2 257.8L209.9 257.7L214.6 257.5L219.3 257.3L223.9 257.0L228.5 256.6L233.1 256.2L237.7 255.7L242.2 255.2L246.6 254.6L251.0 253.9L255.3 253.2L259.6 252.4L263.8 251.5L267.9 250.6L271.9 249.7L275.9 248.7L279.7 247.6L283.5 246.5L287.1 245.3L290.7 244.1L294.1 242.9L297.4 241.5L300.6 240.2L303.7 238.8L306.7 237.4L309.5 235.9L312.2 234.4L314.7 232.8L317.1 231.2L319.4 229.6L321.5 228.0L323.5 226.3L325.3 224.6L327.0 222.9L328.5 221.1L329.9 219.4L331.1 217.6L332.1 215.8L333.0 214.0L333.8 212.2L334.3 210.3L334.7 208.5L334.9 206.7" fill="none" stroke="#c2c2c2" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0 205.0L128.9 249.9" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="128.9" cy="249.9" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="124.9" y="273.9" font-size="16" fill="#257de0" text-anchor="middle" font-weight="600">a</text>
+<path d="M200.0 205.0L314.7 232.8" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="314.7" cy="232.8" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="328.7" y="250.8" font-size="16" fill="#f47230" text-anchor="middle" font-weight="600">b</text>
+<path d="M200.0 205.0L200.0 80.8" fill="none" stroke="#00b894" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="80.8" r="7" fill="#00b894" stroke="#fff" stroke-width="2"/>
+<text x="200.0" y="66.8" font-size="16" fill="#00b894" text-anchor="middle" font-weight="600">c</text>
+<path d="M249.0 186.7L82.0 266.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.0 266.8L82.0 266.8L86.4 261.3" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M82.0 266.8L151.0 102.7" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145.8 107.4L151.0 102.7L151.4 109.7" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M249.0 186.7L151.0 102.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M153.8 109.1L151.0 102.7L157.8 104.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="249.0" cy="186.7" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="258.0" y="178.7" font-size="13" fill="#191919" text-anchor="start">p</text>
+<circle cx="82.0" cy="266.8" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="91.0" y="258.8" font-size="13" fill="#191919" text-anchor="start">after a</text>
+<circle cx="151.0" cy="102.7" r="5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="160.0" y="94.7" font-size="13" fill="#191919" text-anchor="start">after a and b</text>
+<text x="410.0" y="95.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">a · a = b · b = c · c = nothing</text>
+<text x="410.0" y="121.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">a · b = b · a = c</text>
+<text x="410.0" y="147.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">a · b · c = nothing</text>
+<text x="410.0" y="200.0" font-size="13.5" fill="#191919" text-anchor="start">Turn p by a, then by b (solid arrows).  The half</text>
+<text x="410.0" y="220.0" font-size="13.5" fill="#191919" text-anchor="start">turn about c does the same in one step (dashed).</text>
+<text x="410.0" y="262.0" font-size="13.5" fill="#666666" text-anchor="start">Conversely: two different half turns commute only if</text>
+<text x="410.0" y="282.0" font-size="13.5" fill="#666666" text-anchor="start">their axes are perpendicular.  So the rules of the group</text>
+<text x="410.0" y="302.0" font-size="13.5" fill="#666666" text-anchor="start">know when two directions are at a right angle.</text>
+</svg>

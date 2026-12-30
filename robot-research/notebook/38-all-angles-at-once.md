@@ -50,7 +50,7 @@ The second collection was made to survive other tests: the cap rule, or one ray 
 | excluded by [rings of five](39-rings-of-five.md) | **49**, with certificates in whole numbers |
 
 So none is embeddable, but the interval test does not see it.  Without a bound from colourings its equations can never empty an interval, and these graphs have few pairs with such a bound.
-With 11 to 16 bases about a million graphs were tried and none passed; for 11 and 12 bases the bound 1/5 decides (by the agent).
+Of 1.2 million graphs tried in all, none with 11 to 16 bases passed; for 11 and 12 bases the bound 1/5 decides (by the agent).
 
 As a test in the search it comes too late: round 27 found that angles say little before a graph is nearly complete.  Its use would be in a proof.
 

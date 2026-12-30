@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FifteenActive.Colouring
+import FifteenActive.Contexts
+import FifteenActive.Coords
+import FifteenActive.Examples
+import FifteenActive.Main
+import FifteenActive.Price
+import FifteenActive.Reduction
+import FifteenActive.Rigidity
+import FifteenActive.Statement
 import JoinedStars.Charge
 import JoinedStars.Common
 import JoinedStars.Count
@@ -1026,4 +1035,25 @@ section
 #print axioms JoinedStars.table
 #print axioms JoinedStars.finish
 #print axioms JoinedStars.Conf.low_save
+end
+
+section
+open FifteenActive
+#print axioms IsGHZ.active
+#print axioms ghz_of_isKS
+#print axioms rigidity
+#print axioms contexts_unique
+#print axioms Placement.isGHZ
+#print axioms context_needed
+#print axioms never_fifteen
+#print axioms sixteen_active
+#print axioms degree_add_17_le
+#print axioms degree_of_atLeast
+#print axioms zeroNeeds_of_atLeast
+#print axioms zeroNeeds_19
+#print axioms zeroNeeds_20
+#print axioms fifteen_attained
+#print axioms not_atLeast_16
+#print axioms extra_needed
+#print axioms ck_control
 end

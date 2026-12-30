@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -153,3 +153,7 @@ globs = ["TwoStarsOut.+"]
 [[lean_lib]]
 name = "JoinedStars"
 globs = ["JoinedStars.+"]
+
+[[lean_lib]]
+name = "FifteenActive"
+globs = ["FifteenActive.+"]

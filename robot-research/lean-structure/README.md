@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last sixteen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last seventeen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -61,6 +61,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwoStarsOut/` | those three cases are impossible: such a system always has a colouring ([023](../math-model/incidences/023-two-stars-impossible.md)) |
 | `JoinedStars/` | the same if a base contains both rays; so in 11 bases on at least 29 rays without a colouring **at most one ray lies in three bases, and none in more** ([023b](../math-model/incidences/023b-joined-stars-impossible.md)) |
 | `BowtieWings/` | 11 bases in bow-ties and loose bases, with r ≥ 2 shared rays that have at most two extra neighbours and none with more than four: at least 29 + 2r extra right angles ([017](../math-model/flat-eleven/017-bowtie-wings.md)) |
+| `FifteenActive/` | the smallest contradiction once one direction is set to 1: the example with 15 other rays, that it has only one placement in space, and that it never occurs in a system.  If the enumeration is right, every ray of a system on n rays has at most n − 17 right angles ([028](../math-model/active-rays/028-fifteen-active-rays.md), [028b](../math-model/active-audit/028b-context-search-and-rigidity.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.
@@ -74,6 +75,9 @@ of main theorems with the axioms they use; the `Examples.lean` files have contro
  * That a forced 0 needs 20 rays: a hypothesis in `ThreeLoose/` and in one part of `Partial/`.
  * That 98 cores are all cores with at most 13 shared rays: a hypothesis of the full classification in `FlatFits/`.
    Counted twice outside Lean, by the author and by us with nauty's `geng`: the same 98.
+ * That a contradiction with one direction set to 1 needs at least 15 other rays, not at a right angle to it, and that
+   15 only occurs in one graph: the hypothesis `Enumeration` in `FifteenActive/`, for the limit n − 17 only.  The author
+   has two programs for it; we ran the second one.  It also gives that a forced 0 needs 19 rays.
  * Hilbert reciprocity.  `parity`, `twin_or_dyadic` and `system_twin_or_dyadic` in
    `Fields/` have it as a hypothesis, `HilbertReciprocity F`; over Q it is not needed.
 

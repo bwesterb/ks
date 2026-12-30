@@ -148,6 +148,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 026, 026d | programs run | proved: `WeightedWinners/` |
 | 026e, 026g | programs run; sign equations tested on real systems with 33 and 49 rays | proved if the search is right: `NoFourTies/`, `CentreDegrees/` |
 | 029b, 031 | programs run; table of 029b and its constant for three blockers recomputed | bounds proved: `EndpointCaps/` |
+| 031c, 031f | the runs at 38 and 39 repeated | `AtMost36/`: 38 is proved without a search; 37 and 36 assume that the programs miss nothing |
 | 033, 033b | program run; forest, flip formula and counts tested with own code on six critical systems | proved: `FrameForest/` |
 | 034 | program run; repeated closure tested with own code on five critical systems with 31 to 39 rays, from every base | proved: `SevenStarts/` |
 | 034b, 035 | programs run; the census of 035 repeated with own code on 700 of the candidates with 28 rays | proved: `SixStarts/` |

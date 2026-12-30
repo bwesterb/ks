@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AtMost36.Cap
+import AtMost36.Check38a
+import AtMost36.Check38b
+import AtMost36.Check38c
+import AtMost36.Classify
+import AtMost36.Copy
+import AtMost36.Data38
+import AtMost36.Ends
+import AtMost36.ExampleData
+import AtMost36.Examples
+import AtMost36.Lines38
+import AtMost36.Main
+import AtMost36.Rules
+import AtMost36.Search
+import AtMost36.Seven
+import AtMost36.Statement
+import AtMost36.Table
 import TwoWinners.Angular
 import TwoWinners.Cert
 import TwoWinners.ConeUpper
@@ -1856,4 +1873,19 @@ open TwoWinners
 #print axioms Examples.separate_needed
 #print axioms Examples.uncolourable_needed
 #print axioms Examples.right_angle_needed
+end
+
+section
+#print axioms AtMost36.classificationTheorem
+#print axioms AtMost36.rulesTheorem
+#print axioms AtMost36.endCountsTheorem
+#print axioms AtMost36.reduce
+#print axioms AtMost36.excluded
+#print axioms AtMost36.cap38
+#print axioms AtMost36.runs39
+#print axioms AtMost36.atMost38
+#print axioms AtMost36.atMost37
+#print axioms AtMost36.atMost36
+#print axioms AtMost36.atMost36_one
+#print axioms AtMost36.rules_hold
 end

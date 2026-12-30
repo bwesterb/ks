@@ -53,6 +53,7 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 
 * [003, two choices](odd-walks/003-two-choices.md) gives a quantitative bound on the sum of the smallest squared projections, using a 2-SAT contradiction and odd orthogonality walks.
 * [052, odd holes surviving plane cuts](odd-holes/052-odd-holes-after-every-plane-cut.md) proves **an induced odd cycle of length ≥ 5 survives deletion of any plane**, and a matrix inequality for every set hitting all such cycles. In flat systems at least six are necessary. Both Conway–Kochen 31 and Peres 33 contain five vertex-disjoint such cycles and need nine vertices to hit them all.
+* [052b, pentagons at a base](odd-holes/052b-pentagons-at-a-base.md) gives **at least 22 pentagons on 29 rays or 15 on 30** for a ray-critical system with eleven geometric bases. The general estimate on odd holes improves to a sum of maximum multiplicities of at least 13, hence at least seven odd holes in the flat case.
 * [004, strict order](review/004-research-map.md) tests whether the remaining pairs after fixing v admit a strict geometric order.
 * [006, one untouched base](forcing/006-one-untouched.md) proves that forcing v to 0 in this case requires at least ten bases.
 * [007, independent touched pairs](forcing-extension/007-independent-pairs.md) gives restrictions for several untouched bases and an angular criterion for interacting pairs.
@@ -108,7 +109,7 @@ These notes count all orthogonal triples, including any triples a partial search
 
 ## Flat base structures
 
-For **exactly eleven geometric bases covering 29 rays**, at most **nine of the original eighteen** incidence patterns remain. The [original count](../notebook/41-thirteen-structures-left.md) leaves thirteen after 019, 023 and 023b. Two further nonflat patterns fall to 024 and two flat patterns to 026g and 031g with 042c. This leaves four with one threefold ray, and lines 1–5 of the [flat list](flat-data/flat11.txt).
+For **exactly eleven geometric bases covering 29 rays**, at most **five of the original eighteen** incidence patterns remain. The [original count](../notebook/41-thirteen-structures-left.md) leaves thirteen after 019, 023 and 023b. Two further nonflat patterns fall to 024 and two flat patterns to 026g and 031g with 042c. [027c](zero-arcs/027c-nine-required.md) eliminates all nonflat patterns at once. The survivors are lines 1–5 of the [flat list](flat-data/flat11.txt).
 
 * The [flat incidence lists](flat-data/README.md) give stable line numbers and an independent checker for the 486 flat patterns with 11 to 13 bases on 29 rays.
 * [021, matching the ends of extra pairs](transversals/021-matching-extra-ends.md) gives upper bounds on E for complete flat systems. With 29 rays the bounds are 40, 39, 38 and 36 for 11 to 14 bases respectively. For four bow-ties and three loose bases, 011 and 021 together give **32 ≤ E ≤ 38**.

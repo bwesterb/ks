@@ -51,6 +51,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [037b, forcing a one](prescribed/037b-forced-one.md) independently verifies that **a forced one needs at least 23 real rays**. The last search uses at most 15 vertices with an additional matching of forbidden pairs. It has a single failure, whose extension is geometrically impossible.
 * [051, cuts and types](connectivity/051-cuts-and-types.md) proves that **deleting any vertex and one further edge leaves the graph connected** in any ray-critical real KS system through 31 rays. Deleting the vertex alone works through 41.
 * [051b, the side forcing zero](connectivity/051b-twenty-three-on-one-side.md) shows that after deleting a ray and all its neighbours, at most **6, 7, 8** rays can be outside the largest remaining component on 29, 30, 31 rays respectively. Every remaining component contains a triangle.
+* [051c, two specified zeros](connectivity/051c-sharp-two-zeros.md) proves **exactly 20 real rays** are needed to prevent two specified rays from both being zero. The example on 20 has type {10,01,11}, with absolute inner product 2/11 between the unit boundary rays.
 
 ## Forcing a zero
 

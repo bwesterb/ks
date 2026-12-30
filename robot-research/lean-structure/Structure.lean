@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeOnAPlane.Certs
+import ThreeOnAPlane.Classify
+import ThreeOnAPlane.Cores
+import ThreeOnAPlane.Cosine
+import ThreeOnAPlane.ExampleB
+import ThreeOnAPlane.Examples
+import ThreeOnAPlane.Integer
+import ThreeOnAPlane.Main
+import ThreeOnAPlane.Merge
+import ThreeOnAPlane.Rigid
+import ThreeOnAPlane.Statement
+import ThreeOnAPlane.Table
 import SixCycles.Box
 import SixCycles.BoxA
 import SixCycles.BoxB
@@ -2755,4 +2767,55 @@ open SixCycles
 #print axioms Examples.hexagon_near_sharp
 #print axioms Examples.four_valid
 #print axioms Examples.four_different
+end
+
+section
+#print axioms ThreeOnAPlane.raysZ_rays
+#print axioms ThreeOnAPlane.colouringZ_iff
+#print axioms ThreeOnAPlane.colouringZ_count
+#print axioms ThreeOnAPlane.raysZ_forced
+#print axioms ThreeOnAPlane.raysZ_free
+#print axioms ThreeOnAPlane.raysZ_pairs
+#print axioms ThreeOnAPlane.raysZ_copy
+#print axioms ThreeOnAPlane.forced_unique
+#print axioms ThreeOnAPlane.forced_no_base
+#print axioms ThreeOnAPlane.cos_ex
+#print axioms ThreeOnAPlane.forced_sqrt2
+#print axioms ThreeOnAPlane.rational_exactly
+#print axioms ThreeOnAPlane.integer_exactly
+#print axioms ThreeOnAPlane.raysOff_rational
+#print axioms ThreeOnAPlane.raysB_rays
+#print axioms ThreeOnAPlane.raysB_pairs
+#print axioms ThreeOnAPlane.cosB
+#print axioms ThreeOnAPlane.fieldB
+#print axioms ThreeOnAPlane.rigidA
+#print axioms ThreeOnAPlane.rigidB
+#print axioms ThreeOnAPlane.lists_ways
+#print axioms ThreeOnAPlane.excluded_ref
+#print axioms ThreeOnAPlane.only_two
+#print axioms ThreeOnAPlane.classification
+#print axioms ThreeOnAPlane.sizes
+#print axioms ThreeOnAPlane.at_most_one
+#print axioms ThreeOnAPlane.detects
+#print axioms ThreeOnAPlane.two_marked
+#print axioms ThreeOnAPlane.three_marked
+#print axioms ThreeOnAPlane.four_marked
+#print axioms ThreeOnAPlane.eighteen
+#print axioms ThreeOnAPlane.nineteen
+#print axioms ThreeOnAPlane.pairs_see
+#print axioms ThreeOnAPlane.rational_pairs
+#print axioms ThreeOnAPlane.raysB_irredundant
+#print axioms ThreeOnAPlane.raysB_counts
+#print axioms ThreeOnAPlane.raysA_counts
+#print axioms ThreeOnAPlane.raysB_pairs_free
+#print axioms ThreeOnAPlane.raysFour_irredundant
+#print axioms ThreeOnAPlane.raysFour_type
+#print axioms ThreeOnAPlane.two_exactly
+#print axioms ThreeOnAPlane.three_exactly
+#print axioms ThreeOnAPlane.four_exactly
+#print axioms ThreeOnAPlane.Examples.base_irredundant
+#print axioms ThreeOnAPlane.Examples.graphA_type
+#print axioms ThreeOnAPlane.Examples.graphB_type
+#print axioms ThreeOnAPlane.Examples.met
+#print axioms ThreeOnAPlane.irredundant_iff
 end

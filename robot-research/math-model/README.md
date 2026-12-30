@@ -53,6 +53,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 ## Spherical bounds
 
 * [044, simultaneous winners](winner-contact/044-simultaneous-winners.md) proves that for every order of an uncolourable family **two disjoint bases have perpendicular winners**. The resulting two-angle probability bound has sharp loss coefficient 0.0095683455… and applies with shared rays.
+* [045, two averages](threshold/045-two-averages.md) proves **at least 35 contacts between disjoint bases** for eleven bases covering at least 29 rays, or whenever no incidence cycle uses an odd number of bases. It combines the strongest ray with a second rule keeping all rays with squared projections above one third. The same proof gives a penalty for repeated use of the same blocker.
 * [040, turns through a ray](turn-count/040-turns-between-bases.md) bounds a sum over two-step paths by the number of disjoint base pairs without an orthogonality between them. The sharp matrix inequality charges angular losses at both ends of a path.
 * [036, ten required bases always have a colouring](frame-average/036-ten-bases-always-colour.md) gives **at least eleven required bases** even if other geometric bases only impose pair constraints. The proof combines angular gaps with Legendre polynomials of degrees 4, 10, 14 and 26 and a short integer certificate. It needs no graph enumeration.
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.

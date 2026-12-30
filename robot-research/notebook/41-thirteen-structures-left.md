@@ -160,6 +160,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 040 | no program; the matrix inequality tested on random positions | proved: `Turns/`, without its last display |
 | 041 | no program; the leftover cases recounted | proved: `SharedDegree/`, with `TenRequired/` for 30 and 31 rays |
 | 041b | no program; the count of rays recomputed | proved: `OneException/`; on at most 29 rays a ray may be in three bases |
+| 041e | program run; the lemma on avoided edges tested on 175 graphs | proved: `TwoExtraEnds/`, without the program; the text leaves out components of five and nine bases, the proof covers them |
 | 042 | program run | proved: `ThreeBowTies/`, with weaker estimates than the text needs |
 | 042b | program run; the exceptional position recomputed | proved: `RigidCorner/`; the forms BG and CG break down at h = r = 1/√3, where a new base appears |
 | 044 | programs run; 23,200 random orders on 232 uncolourable graphs, no exception | proved: `TwoWinners/`, without its last section |

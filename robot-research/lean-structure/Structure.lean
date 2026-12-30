@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoExtraEnds.Cover
+import TwoExtraEnds.Examples
+import TwoExtraEnds.Factor
+import TwoExtraEnds.Fill
+import TwoExtraEnds.Hits
+import TwoExtraEnds.Inside
+import TwoExtraEnds.Main
+import TwoExtraEnds.Outside
+import TwoExtraEnds.Statement
+import TwoExtraEnds.Strict
 import OddCycles.Area
 import OddCycles.Branch
 import OddCycles.Cases
@@ -1994,4 +2004,18 @@ open OddCycles
 #print axioms Examples.cycle_met
 #print axioms Examples.inequality_met
 #print axioms Examples.uncolourable_needed
+end
+
+section
+#print axioms TwoExtraEnds.avoidEdge
+#print axioms TwoExtraEnds.no_exc
+#print axioms TwoExtraEnds.twoEnds
+#print axioms TwoExtraEnds.textForm
+#print axioms TwoExtraEnds.systemForm
+#print axioms TwoExtraEnds.Examples.ck_ends
+#print axioms TwoExtraEnds.Examples.needs_uncolourable
+#print axioms TwoExtraEnds.Examples.ring_met
+#print axioms TwoExtraEnds.Examples.ring_unsafe
+#print axioms TwoExtraEnds.Examples.degree_needed
+#print axioms TwoExtraEnds.Examples.critical_needed
 end

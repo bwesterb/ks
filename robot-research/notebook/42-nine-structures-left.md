@@ -148,7 +148,7 @@ We ran the programs of all notes in this table and got the numbers in the texts.
 | 043c | all combinations recounted: nine left over, each breaks a rule | in progress |
 | 045c | both thresholds recomputed | proved: `SharedOnce/` |
 | 046, 046b | constants and the table of cases recomputed | 046 proved: `ReflectedRepairs/`, without its full table; 046b proved: `SinksCandidates/` |
-| 046c | the last shapes on 29 rays enumerated with own code: the same four | not yet |
+| 046c | the last shapes on 29 rays enumerated with own code: the same four | proved: `SixCycles/` |
 | 047, 047b | known systems, see section 2 | 047 proved: `TwelveInterior/`; 047b in progress |
 
 024, 041e, 045, 045b and the first proof for four bow-ties (if its search is right) are in Lean; see the table of [round 41](41-thirteen-structures-left.md#8-what-was-checked-and-what-is-in-lean).

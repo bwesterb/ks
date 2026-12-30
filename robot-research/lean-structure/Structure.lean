@@ -63,6 +63,32 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixCycles.Box
+import SixCycles.BoxA
+import SixCycles.BoxB
+import SixCycles.BoxC
+import SixCycles.BoxCells
+import SixCycles.BoxD
+import SixCycles.BoxRun
+import SixCycles.BoxSound
+import SixCycles.Classify
+import SixCycles.Costs
+import SixCycles.Data
+import SixCycles.Degrees
+import SixCycles.Examples
+import SixCycles.Four
+import SixCycles.General
+import SixCycles.Hexagon
+import SixCycles.Local
+import SixCycles.Loose
+import SixCycles.Main
+import SixCycles.Odd4
+import SixCycles.Pentagon
+import SixCycles.Rule
+import SixCycles.Shadow
+import SixCycles.Statement
+import SixCycles.Table
+import SixCycles.Turn
 import TwelveInterior.Arrange
 import TwelveInterior.Certificates
 import TwelveInterior.Chain
@@ -2707,4 +2733,26 @@ open TwelveInterior
 #print axioms main_degree_pair
 #print axioms Examples.sharp
 #print axioms Examples.needs_uncolourable
+end
+
+section
+open SixCycles
+#print axioms turn_well_defined
+#print axioms local_savings
+#print axioms saving_bounds
+#print axioms hexagon
+#print axioms six_cycle_rule
+#print axioms four_rings
+#print axioms four_graphs
+#print axioms classification
+#print axioms loose_choice
+#print axioms thirty
+#print axioms twenty_nine
+#print axioms the_theorem
+#print axioms the_theorem_critical
+#print axioms hexagon_all
+#print axioms Examples.savings_met
+#print axioms Examples.hexagon_near_sharp
+#print axioms Examples.four_valid
+#print axioms Examples.four_different
 end

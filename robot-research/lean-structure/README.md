@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last nineteen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last twenty folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -64,6 +64,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FifteenActive/` | the smallest contradiction once one direction is set to 1: the example with 15 other rays, that it has only one placement in space, and that it never occurs in a system.  If the enumeration is right, every ray of a system on n rays has at most n − 17 right angles ([028](../math-model/active-rays/028-fifteen-active-rays.md), [028b](../math-model/active-audit/028b-context-search-and-rigidity.md)) |
 | `AtMost37/` | three loose bases and four bow-ties: at most 37 extra right angles, by counting alone ([026b](../math-model/flat-winners/026b-no-38.md)) |
 | `SeventeenActive/` | a system containing that example with 15 rays has at least five more rays not at a right angle to the direction; if the enumerations with 15 and 16 rays are right, every ray of a system on n rays has at most n − 18 right angles, and a forced 0 needs 20 rays ([030](../math-model/active-extension/030-seventeen-nonorthogonal.md), [030b](../math-model/active-extension/030b-extending-the-fifteen.md)) |
+| `SevenStarts/` | in a ray-critical system on at most 30 rays, any base and at most seven further rays, none with a zero coordinate in that base, give all rays by repeated common perpendiculars ([034](../math-model/skeleton-general/034-seven-starting-rays.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

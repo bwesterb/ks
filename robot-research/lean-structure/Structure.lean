@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SevenStarts.Blocks
+import SevenStarts.Charge
+import SevenStarts.Closure
+import SevenStarts.Examples
+import SevenStarts.General
+import SevenStarts.Listed
+import SevenStarts.Main
+import SevenStarts.Statement
+import SevenStarts.Table
 import SeventeenActive.Examples
 import SeventeenActive.Fifteen
 import SeventeenActive.Five
@@ -1108,4 +1117,22 @@ open SeventeenActive
 #print axioms five_outside
 #print axioms twenty_active
 #print axioms degree_add_21_le
+end
+
+section
+open SevenStarts
+#print axioms graph_lemma
+#print axioms interior_starts
+#print axioms table6
+#print axioms charge
+#print axioms seven
+#print axioms sharper
+#print axioms seven_critical
+#print axioms seven_smallest
+#print axioms determined
+#print axioms third_starts
+#print axioms critical_met
+#print axioms k4_sharp
+#print axioms three_needed
+#print axioms critical_needed
 end

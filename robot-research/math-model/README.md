@@ -11,6 +11,8 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [033, frame forest](frame-skeleton/033-frame-forest.md) discards all the non-axis rays in the three coordinate planes of any base. The remaining rays have a forest of labelled pairs. One root determines each tree over either ℝ or ℂ. A colouring test eliminates the discarded rays exactly.
 * [033b, few starting rays](frame-skeleton/033b-few-starting-rays.md) combines the forest with a spherical average. For a ray-critical flat real system with 11 to 13 bases, **nine rays beyond the frame suffice at 29, ten at 30**, using only bases and perpendicularities to the axes for reconstruction.
 * [034, seven starting rays](skeleton-general/034-seven-starting-rays.md) allows all orthogonalities in the instructions. **Any base and at most seven other rays** generate every ray of a ray-critical real KS system of order at most 30. There is no flatness hypothesis.
+* [034b, six starting rays](skeleton-general/034b-six-starting-rays.md) sharpens this to **six** by choosing when to supply a new ray and using small square-free graphs to bound what each step can complete.
+* [035, one starting ray](one-generator/035-reconstructing-from-one-ray.md) shows that a graph generated from a base and one more ray has only real placements up to a unitary transformation. Includes a 13-ray rigidity certificate inside Conway–Kochen 31 and a census. In every saved order-28 candidate, **any base and at most two other rays suffice**.
 
 ## Rays remaining after choosing a state
 
@@ -78,6 +80,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [026g, no four disjoint bow-ties](flat-winners/026g-no-four-bowties.md) excludes the remaining values 34 and 35. Each of the 115 last graphs is excluded both by a parity test on signs and by squared-cosine intervals.
 * [031, endpoint capacities](flat-continuation/031-endpoint-capacities.md) gives **E ≤ 39** on every 11-base flat pattern on 29 rays. The bound is 38 on line 6 and on lines 4 and 5 without an extra pair between shared rays.
 * [031b, adjacent centres](flat-continuation/031b-adjacent-centres.md) raises the minimum for line 6 to **E ≥ 32** using weighted comparisons, strict cycles and signs.
+* [031c, bases and ends](flat-continuation/031c-bases-and-ends.md) sharpens the upper bound to **E ≤ 37** on every 11-base flat pattern on 29 rays by assigning the degrees before searching for the pairs.
 
 ## Search at 29 and 30 rays
 

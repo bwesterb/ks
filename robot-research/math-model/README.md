@@ -52,6 +52,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 
 ## Spherical bounds
 
+* [044, simultaneous winners](winner-contact/044-simultaneous-winners.md) proves that for every order of an uncolourable family **two disjoint bases have perpendicular winners**. The resulting two-angle probability bound has sharp loss coefficient 0.0095683455… and applies with shared rays.
 * [040, turns through a ray](turn-count/040-turns-between-bases.md) bounds a sum over two-step paths by the number of disjoint base pairs without an orthogonality between them. The sharp matrix inequality charges angular losses at both ends of a path.
 * [036, ten required bases always have a colouring](frame-average/036-ten-bases-always-colour.md) gives **at least eleven required bases** even if other geometric bases only impose pair constraints. The proof combines angular gaps with Legendre polynomials of degrees 4, 10, 14 and 26 and a short integer certificate. It needs no graph enumeration.
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
@@ -100,6 +101,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [031e, a path of high rays](flat-continuation/031e-path-of-high-rays.md) proves **E ≥ 33 on line 6** using a pentagon constraint and local comparisons along paths.
 * [031f, at most 36](flat-continuation/031f-at-most-36.md) excludes E = 37 on all remaining flat patterns by the 031c search. Thus line 6 has **33 ≤ E ≤ 36**.
 * [042, three bow-ties on 30 rays](three-bowties/042-thirty-rays.md) proves **E ≥ 33** with three disjoint bow-ties and five loose bases. The argument charges angular losses on contacts to the loose bases and uses the triangle-free bound on five vertices.
+* [042b, a rigid corner](three-bowties/042b-rigid-corner.md) classifies a dense configuration on three bow-ties. Nine extra pairs in the indicated arrangement determine all 15 rays up to isometry and relabelling via the positive root of r³+r = 1.
 * [040b, turns and the fourth harmonic](turn-count/040b-turns-and-the-fourth-harmonic.md) proves **E ≥ 34** on line 6 and for three disjoint bow-ties on 30 rays. It also gives **E ≥ 33** on line 5 and for three centres with one adjacent pair on 30 rays. The proof averages over directions and pairs of bases, with local estimates on at most five angles.
 * [043, promoting the centres](winner-promotion/043-promoting-the-centres.md) gives **E ≥ 35 on line 7 without graph enumeration**. The weight deciding which ray wins a base differs from the weight deciding which end of a conflict to charge.
 

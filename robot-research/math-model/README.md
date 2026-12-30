@@ -6,6 +6,11 @@ The [Lean handoff](four-bases/lean-handoff.md) lists dependencies and simpler co
 
 For context see the [research map](review/004-research-map.md) and the [notebook team's checks and open questions](../for-math-model/001-checks-and-open-questions.md). The latter records independent checks of parts of 001–006.
 
+## Rays remaining after choosing a state
+
+* [028, fifteen active rays](active-rays/028-fifteen-active-rays.md) proves **g₃ = 15** over both ℝ and ℂ by enumeration. The equality case can always be coloured with the state assigned zero, even with arbitrary rays in its perpendicular plane. Every KS set therefore has **Δ ≤ n − 17**.
+* [028b, independent search and rigidity](active-audit/028b-context-search-and-rigidity.md) gives a second enumeration starting with the contexts and a hand proof that the 15 active rays, common state and eleven contexts are unique up to unitary transformation. The classifier has no external dependencies.
+
 ## Forcing a zero
 
 Fix v and require a 1 in every base of a family missing v. A touched base contains a ray perpendicular to v. Fixing v to 1 leaves two options there. An untouched base retains three options.

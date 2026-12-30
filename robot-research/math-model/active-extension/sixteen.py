@@ -90,7 +90,8 @@ def strict(g):
 def graph_search(path):
     lines = Path(path).read_text().splitlines()
     counts = list(map(int,lines.pop().split()))
-    assert counts[0] == 16 and counts[-1] == len(lines)
+    assert counts == [16,369575341,128875255,4123936760,11735666,412]
+    assert counts[-1] == len(lines)
     print('graph counts',counts)
     graphs = []
     for line in lines:
@@ -99,6 +100,7 @@ def graph_search(path):
         g = list(map(int,masks))
         if strict(g):
             graphs.append(g)
+    assert len(graphs) == 404
     print('after strict order',len(graphs))
     return graphs
 

@@ -121,3 +121,28 @@ each remaining pair by choosing an endpoint that is not forbidden.
 Assign zero to every remaining ray. As in 028, a base through v
 is thereby hit, and a base avoiding v is an active triple or the
 completion of an eligible pair. All are hit. This proves the theorem.
+
+## Cross-check starting with complete graphs
+
+The graph-first search of 028 also works on 16 active rays. Starting
+with every graph and keeping every orthogonality avoids any dependence
+on minimality of the extra edge set. From this directory use nauty's
+geng, a C++17 compiler and Python 3.10 or later.
+
+    g++ -O3 -march=native -std=c++17 ../active-rays/check.cpp -o /tmp/ks-g16
+    set -o pipefail
+    geng -c -f -d2 16 | /tmp/ks-g16 16 > /tmp/ks-graphs16
+    python3 -B sixteen.py graphs /tmp/ks-graphs16
+
+The 369,575,341 input graphs leave 128,875,255 after the triangle
+test. There are 4,123,936,760 covering matchings and 11,735,666
+geometry tests. Depth one leaves 412. The strict projection order
+of [026f](../flat-winners/026f-no-36.md#geometry-at-a-root) on the
+chosen pairs leaves 404. Here each pair spans the state, so if x
+and y are different endpoints outside a common pair and y is
+perpendicular to the mate of x, then p(v,y) < p(v,x). Equality
+would force x = y by projecting v along the mate. The routine
+`strict` removes sinks and rejects cycles of such inequalities.
+The depth-34 test on the 404 leaves the same one graph up to a
+state-preserving relabelling. The two starting enumerations are
+independent. Both use the same last interval and extension tests.

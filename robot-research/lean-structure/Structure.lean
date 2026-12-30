@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TenRequired.Angles
+import TenRequired.Check
+import TenRequired.Contact
+import TenRequired.Count
+import TenRequired.Data
+import TenRequired.Examples
+import TenRequired.Gap
+import TenRequired.Harmonic
+import TenRequired.Kernel
+import TenRequired.Main
+import TenRequired.Marks
+import TenRequired.Mesh
+import TenRequired.Pairs
+import TenRequired.Plug
+import TenRequired.Quarter
+import TenRequired.Select
+import TenRequired.Statement
 import CentreDegrees.Bounds
 import CentreDegrees.Count
 import CentreDegrees.Data
@@ -1544,4 +1561,25 @@ section
 #print axioms CentreDegrees.holdsForSystems
 #print axioms CentreDegrees.alwaysColouring
 #print axioms CentreDegrees.notThreeLoose
+end
+
+section
+#print axioms TenRequired.leg_psd
+#print axioms TenRequired.contact
+#print axioms TenRequired.no_mark
+#print axioms TenRequired.lost
+#print axioms TenRequired.takeover
+#print axioms TenRequired.total
+#print axioms TenRequired.ten
+#print axioms TenRequired.ten_graph
+#print axioms TenRequired.eleven_required
+#print axioms TenRequired.eleven_bases
+#print axioms TenRequired.colourPrice
+#print axioms TenRequired.shared_five_31
+#print axioms TenRequired.shared_system_31
+#print axioms TenRequired.Examples.std_base
+#print axioms TenRequired.Examples.ckb_base
+#print axioms TenRequired.Examples.seventeen_fails
+#print axioms TenRequired.Examples.ck_meets
+#print axioms TenRequired.Examples.not_base_fails
 end

@@ -151,10 +151,11 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 034 | program run; repeated closure tested with own code on five critical systems with 31 to 39 rays, from every base | proved: `SevenStarts/` |
 | 034b, 035 | programs run; the census of 035 repeated with own code on 700 of the candidates with 28 rays | proved: `SixStarts/` |
 | 034e, 034d (36 rays) | programs run; tables and the last inequality recomputed, the needed starts of the 36 rays recomputed | proved: `FiveStarts/` |
+| 036 | program run; total and inequalities recomputed | proved, with weights of its own: `TenRequired/` |
 | 038 | program run; areas recomputed by integration and by sampling, counts recomputed | proved: `Islands/` |
 | 039 | program run | proved: `OverlapIslands/`, with a certificate of its own; two sector counts for 12 and 13 bases one lower than in the text |
 | 040 | no program; the matrix inequality tested on random positions | proved: `Turns/`, without its last display |
-| 041 | no program; the leftover cases recounted | proved for at most 29 rays: `SharedDegree/`; 30 and 31 rays with 036 as a hypothesis |
+| 041 | no program; the leftover cases recounted | proved: `SharedDegree/`, with `TenRequired/` for 30 and 31 rays |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.
 

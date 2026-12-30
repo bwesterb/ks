@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last thirty-three folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last thirty-four folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -74,10 +74,11 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `Islands/` | the largest share of the sphere where one given choice of ones fails at a single base; with eleven bases at least 33 such islands in at least 23 sectors ([038](../math-model/islands/038-sharp-island-area.md)) |
 | `FiveStarts/` | with at most twelve bases five further rays are enough; a system of 36 rays in which eight of the nineteen bases need three ([034e](../math-model/skeleton-general/034e-five-starts-through-twelve-bases.md), first row of [034d](../math-model/skeleton-general/034d-forts-and-counterexamples.md)) |
 | `SevenCaps/` | seven bases never force a ray to be 0, so eight are needed; in an uncolourable list of T bases every ray lies in at most T − 8 of them.  Whole proof in the kernel; about 19 minutes to build ([025b](../math-model/cap-cover/025b-seven-cannot-cover.md)) |
-| `SharedDegree/` | in an uncolourable list of bases on at most 29 rays some shared ray has degree at least five; on 30 and 31 rays this still has the ten-base theorem [036](../math-model/frame-average/036-ten-bases-always-colour.md) as a hypothesis ([041](../math-model/matching/041-shared-rays.md)) |
+| `SharedDegree/` | in an uncolourable list of bases on at most 29 rays some shared ray has degree at least five; on 30 and 31 rays this uses the ten-base theorem, proved in `TenRequired/` [036](../math-model/frame-average/036-ten-bases-always-colour.md) ([041](../math-model/matching/041-shared-rays.md)) |
 | `Turns/` | a sharp inequality for the nine squared cosines between two bases, and what it says about two right angles in a row: good angles use up pairs of bases that do not touch ([040](../math-model/turn-count/040-turns-between-bases.md)) |
 | `OverlapIslands/` | with eleven bases there are at least 34 islands, and on at most 29 rays exactly one base fails on more than 69.3% of the sphere, in at least 29 sectors; also numbers for 10, 12 and 13 bases ([039](../math-model/islands/039-harmonic-overlap.md)) |
 | `CentreDegrees/` | four bow-ties and three loose bases: which degrees the four shared rays can have ([026e](../math-model/flat-winners/026e-centres.md)); and that this arrangement is impossible if the finite search of [026g](../math-model/flat-winners/026g-no-four-bowties.md) is right, assuming exactly what its programs check |
+| `TenRequired/` | **at most ten bases always have a colouring**, in which every direction of space gets a value, so a Kochen-Specker system has at least eleven bases; no hypothesis, no search, any number of rays ([036](../math-model/frame-average/036-ten-bases-always-colour.md)); `Plug` completes `SharedDegree/` for 30 and 31 rays |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

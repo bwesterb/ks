@@ -17,6 +17,9 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 * [009, half-turns and projection chains](odd-projections/009-turn-budget.md) strengthens the bound in 003 using the number of untouched bases and the longest chain of forced choices.
 * [012, blocked directions](nine-bases/012-blocked-span.md) gives a necessary spanning condition for partial selections, conditional on the computational 20-ray bound.
 * [025, weighted circles](cap-cover/025-affine-cap-test.md) rules out a 45° cap covering by six gaps, or by seven of which five are touched. This proves the seven-base bound independently of the 20-ray computation.
+* [025b, seven gaps cannot cover a 45° cap](cap-cover/025b-seven-cannot-cover.md) proves **at least eight bases are needed to force a zero** over the reals by comparing azimuths on two circles. See the [finite Lean handoff](cap-cover/lean-handoff.md).
+* [025c, angular separation](cap-cover/025c-angular-separation.md) gives quantitative bounds when one through seven bases miss two rays.
+* [025d, smaller certificate](cap-cover/025d-shorter-certificate.md) reproves 025b with fewer cells and both C++ and Python verifiers.
 
 The general conjecture remains open. Ten bases suffice by [round 38](../notebook/38-all-angles-at-once.md). If ten are necessary then in an eleven-base KS system every ray belongs to at most one base, requiring at least 33 rays.
 

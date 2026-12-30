@@ -111,6 +111,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [031g, at most 35 on line 6](flat-continuation/031g-line-six-at-most-35.md) excludes E = 36 by adding the angular degree budget to 031c. Together with 040c this leaves just 35.
 * [042c, marking private comparisons](three-bowties/042c-marked-comparisons.md) proves **E ≥ 37, 36, 35** on lines 7, 6, 5 respectively. Alongside 031g this **excludes line 6**. For three centres on 30 rays the bounds are **36** with disjoint bow-ties and **35** with one adjacent pair of centres.
 * [043c, four bow-ties always colour](winner-promotion/043c-four-bowties-colour.md) excludes line 7 without enumerating graphs or degree profiles. A single angular estimate with promoted centres and a count of the high-degree endpoints give incompatible requirements on E and the number of extra centre pairs.
+* [040d, multiple centre mates](turn-count/040d-multiple-centre-mates.md) gives **E ≥ 31, 34, 33, 34** on lines 1–4 respectively. Together with 042c this gives direct lower bounds for every flat 11-base pattern on 29 and 30 rays. In particular at least 64 perpendicular pairs altogether are needed on 29 rays, 65 on 30.
 
 ## Search at 29 and 30 rays
 

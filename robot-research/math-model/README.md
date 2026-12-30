@@ -66,6 +66,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [053b, five coplanar rays](plane-types/053b-five-coplanar-rays.md) proves that a five-ray requirement first occurs at **21 rays, uniquely, with field ℚ(√13)**. It determines the previously unresolved geometry of the 16-active-ray obstruction in 030. At least k+17 rays are needed for k ≥ 6.
 * [053c, seven coplanar rays](plane-types/053c-seven-coplanar-rays.md) proves the minimum **24**. At equality the graph and type are unique, with exactly two real geometries and a squared-cosine field of degree **ten**. For k ≥ 8 the lower bound rises to k+18.
 * [053d, six coplanar rays](plane-types/053d-six-coplanar-rays.md) gives **eight inequivalent types** at the sharp minimum of 23 rays, all with full pair projections. The checker verifies rational bounds for existence around the approximate coordinates.
+* [054, three-terminal costs](small-cuts/054-three-terminal-costs.md) determines the minimum rays and bases for every single excluded three-bit string. Excluding only 000 takes **14 rays and five bases**. For the six nonconstant strings the sharp alternatives are **15 rays with eight bases or 17 rays with six**. The 15-ray configuration is unique and rigid over a cubic field.
 
 ## Forcing a zero
 

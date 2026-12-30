@@ -12,7 +12,7 @@
 <rect x="400.0" y="62.0" width="215.0" height="80.0" rx="8" fill="#fde0d1" stroke="#f47230" stroke-width="1.8"/>
 <text x="507.0" y="94.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">rotations of space</text>
 <text x="507.0" y="118.0" font-size="12" fill="#666666" text-anchor="middle">no half turn becomes "nothing"</text>
-<text x="640.0" y="107.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">= a position in space</text>
+<text x="640.0" y="107.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="600">= a placement in space</text>
 <path d="M264.0 220.0L396.0 220.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M389.7 217.0L396.0 220.0L389.7 223.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="400.0" y="180.0" width="215.0" height="80.0" rx="8" fill="#c9f0e7" stroke="#00b894" stroke-width="1.8"/>

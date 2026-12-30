@@ -5,8 +5,9 @@ Fortieth round (30 December): one group for space and colours
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
-The question was whether one object could hold all information at once: every position in space and every colouring.  There is one.  To each graph belongs a group, and positions and colourings are the ways to send that group somewhere.
-This page explains it with proofs.  It is a new way to look for us, not yet a new result: what it proves is an open question (section 7).
+The question was whether one object could hold all information at once: every placement in space and every colouring.  There is one.  A *placement* gives every ray of the graph a line in space, so that all right angles of the graph are right angles.
+To each graph belongs a group, and placements and colourings are the ways to send that group somewhere.
+This page explains it with proofs.  It is a new way to look for us, not a new result: an agent found nothing it proves about systems that we could not prove before (section 7).
 
 1. In short
 -----------
@@ -22,7 +23,7 @@ Now forget space and keep only these rules.  What remains is a group that depend
 
 | what we look for | send the group to | condition |
 |---|---|---|
-| a position in space | the rotations of space | no half turn becomes "nothing" |
+| a placement in space | the rotations of space | no half turn becomes "nothing" |
 | a colouring with three colours | "nothing" and the half turns about three perpendicular axes | no half turn becomes "nothing" |
 | a colouring with 0 and 1 | +1 and −1 | no base becomes +1, +1, +1 |
 
@@ -42,18 +43,18 @@ Rays that share no base have no rule together.  All information of the graph is 
 
 A *map* below means a map that respects multiplication (a homomorphism).  To give one, choose an image for every h_v such that the two kinds of rules hold.
 
-3. Positions in space
+3. Placements in space
 ---------------------
 
-> **Theorem 1.**  Positions of the graph in space, where rays without a right angle may coincide, are the same as maps from G to the rotations of space for which no h_v becomes 1.
+> **Theorem 1.**  Placements of the graph in space, where rays without a right angle may coincide, are the same as maps from G to the rotations of space for which no h_v becomes 1.
 
-*From a position to a map.*  Send h_v to the half turn about v.  Twice is nothing.  For a base take its rays as axes: the half turns change the signs (+,−,−), (−,+,−) and (−,−,+), and together they change nothing.
+*From a placement to a map.*  Send h_v to the half turn about v.  Twice is nothing.  For a base take its rays as axes: the half turns change the signs (+,−,−), (−,+,−) and (−,−,+), and together they change nothing.
 
-*From a map to a position.*  Let H_v be the image of h_v.  It is not 1, but twice is 1, so it is a half turn: a rotation by an angle that doubles to 360 degrees.  A half turn has one axis; take that as the ray v.
+*From a map to a placement.*  Let H_v be the image of h_v.  It is not 1, but twice is 1, so it is a half turn: a rotation by an angle that doubles to 360 degrees.  A half turn has one axis; take that as the ray v.
 For a base a, b, c: H_a ≠ H_b, for otherwise H_c = H_a H_b = 1.  Also H_a and H_b commute.  So H_b sends the axis of a to itself.  A half turn does that only with its own axis and the lines perpendicular to it.
 The axes are different because H_a ≠ H_b, so they are perpendicular.  The same holds for the other pairs.  ∎
 
-A real position needs one more condition: different rays of the graph get different axes.  So **embeddable** means: a map to the rotations in which all h_v stay different from 1 and from each other.
+A placement with all rays different needs one more condition: different rays of the graph get different axes.  So **embeddable** means: a map to the rotations in which all h_v stay different from 1 and from each other.
 
 4. Three colours
 ----------------
@@ -67,7 +68,15 @@ So a base has three different colours.  Every right angle lies in a base of the 
 
 **V is a part of the rotations of space.**  So by theorem 1:
 
-> A colouring with three colours *is* a position in space: put all rays of one colour on the same axis.
+> A colouring with three colours *is* a placement in space: put all rays of one colour on the same axis.
+
+In steps:
+
+ 1. Take any three perpendicular lines in space.
+ 2. Put all rays of the first colour on the first line, those of the second on the second, and of the third on the third.
+ 3. Rays at a right angle in the graph have different colours, so they are on different lines, at a right angle.
+
+All rays of the graph then lie on three lines.  This has nothing to do with a placement where all rays are different, which the graph may also have or not have.  It does not count as embeddable, because different rays coincide.
 
 This explains [round 39](39-rings-of-five.md).  The rules for squared cosines, such as the rings of five, stay true when rays coincide.  So they can never exclude a graph with three colours.  To exclude such a graph a test must use that different rays are different.
 
@@ -120,15 +129,39 @@ That is a rule we had, in another form, in [embeddability](../writeup/embeddabil
 So for every prime p the rule "+1 if p divides |v|² an even number of times, −1 if odd" is a map from the group to ±1.  It is a colouring if no base is even three times.
 In mathematics this is the *spinor norm*.  Our colouring by odd and even coordinates ([arithmetic](../writeup/arithmetic.md)) may be a relative of it; we have not worked that out.
 
-7. What we do not know
-----------------------
+7. What it proves
+-----------------
 
- 1. **Does the group alone exclude graphs?**  If the rules force h_v = 1, or h_v = h_w for two rays, the graph is not embeddable, without any geometry.
- 2. **A lower bound from counting.**  In a system every one of the 2^d solutions, d ≥ n − T, is bad somewhere, and one base is bad for only a quarter of them.  By itself that asks for four bases.  With few bases per ray, no ring of four, and every ray needed, one would hope for much more.
-    There are theorems on covering such spaces by smaller ones.
- 3. **What sees more than three colours?**  Rules that hold in space but not in V, or that use that rays are different.
- 4. **Is it known?**  In quantum information such groups are called solution groups of linear equations, as far as we remember; the literature is still to be read.  We did not find the three theorems in our own notes.
+An agent worked on the open questions.  The three theorems hold, but nothing follows about systems with few bases or at most 30 rays that we could not prove before.
 
-An agent works on these four.
+| question | answer (by the agent) |
+|---|---|
+| can the rules of the group force h_v = 1 or h_v = h_w, and so exclude a graph? | not in any of 2213 unembeddable graphs tried; in a ring of four the group does not see that two rays must coincide |
+| does counting modulo 2 give a lower bound? | hardly: at least 5 bases, added ones included |
+| do larger finite groups help, such as the rotations of a cube or an icosahedron? | no: their half turns can be coloured with three colours, so a map to them exists only if a three-colouring does |
+| is it known? | such groups are studied for quantum games, as *solution groups* (Cleve, Liu and Slofstra); this use for graphs in three dimensions was not found |
 
-Checked with a small program: the numbers in the table, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), and the matrix identities on random rays.  The proofs are by hand and nobody else has read them yet.
+For the cube (9 half turns) and the icosahedron (15) we checked the three colours ourselves.
+
+8. A looser world, and what uses three dimensions
+-------------------------------------------------
+
+One thing did come out.  Give every ray *two of six* colours, with no colour in common at a right angle, and let c be half the number of common colours.
+Then a base uses all six colours, and the rule for a base and the rule for a right angle hold.  But this is not space: in a ring of five the other pairs can add up to 2.5.
+
+![A ring of five where every ray has two of the colours 1 to 6; the five other pairs share one colour each](../writeup/img/looser-world.svg)
+
+So the first two rules of round 39 hold in this looser world and cannot exclude a graph that lives there.  Two of our linear rules do use that space has three dimensions:
+
+| rule | in space at most | in the looser world |
+|---|---|---|
+| [rings of five](39-rings-of-five.md) | 2 | 2.5 |
+| [three squares round a base](28-three-forced-ones.md) | 1 | 1.5 |
+
+For three squares take a = 12, b = 34, c = 56, and u = 35, v = 15, w = 13: each two of u, v, w share one colour.
+
+The graph with 12 rays of round 39 lives in the looser world too: weights on its 8 colourings give every ray the colour 1 exactly a third of the time.  Only a rule for three dimensions can exclude it.
+
+**Next.**  Look for more linear rules of this kind: true for every three-colouring and in space, false in the looser world.
+
+Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, and the examples of section 8.  The proofs of the three theorems are by hand; the agent went through them.

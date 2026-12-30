@@ -5,7 +5,7 @@ def one_group():
     f = Fig('one-group', 930, 430, 'One group, three questions'); f.text(24, 34, 'One group per graph: every question is about where it can be sent', 16, bold=True)
     f.rect(30, 165, 230, 110, BLUE2, 8, BLUE, 1.8); f.text(145, 195, 'the group G of the graph', 14.5, INK, 'middle', bold=True)
     f.text(145, 220, 'one half turn per direction', 13, INK, 'middle'); f.text(145, 240, 'twice = nothing', 13, INK, 'middle'); f.text(145, 260, 'base: a · b · c = nothing', 13, INK, 'middle')
-    R = ((62, 'rotations of space', 'no half turn becomes "nothing"', 'a position in space', ORANGE, ORANGE2), (180, 'three half turns i, j, k', 'no half turn becomes "nothing"', 'a colouring with three colours', AQUA, AQUA2), (298, '+1 and -1', 'no base becomes +1, +1, +1', 'a colouring with 0 and 1', SOFT, '#f0f0f0'))
+    R = ((62, 'rotations of space', 'no half turn becomes "nothing"', 'a placement in space', ORANGE, ORANGE2), (180, 'three half turns i, j, k', 'no half turn becomes "nothing"', 'a colouring with three colours', AQUA, AQUA2), (298, '+1 and -1', 'no base becomes +1, +1, +1', 'a colouring with 0 and 1', SOFT, '#f0f0f0'))
     for y, t, c, q, col, fill in R:
         f.arrow((264, 220), (396, y + 40), col, 2); f.rect(400, y, 215, 80, fill, 8, col, 1.8); f.text(507, y + 32, t, 14, INK, 'middle', bold=True); f.text(507, y + 56, c, 12, SOFT, 'middle')
         f.text(640, y + 45, '= ' + q, 14.5, INK, bold=True)
@@ -37,4 +37,17 @@ def bad_bases():
     f.text(460, 325, 'number of bases that become +1, +1, +1 (of 37)', 13, INK, 'middle')
     f.lines(560, 90, ['A colouring would be a choice with 0 bad bases.', 'There is none; 88 choices have only one.', 'The average is a quarter of 37.'], size=13.5, dy=20); f.save()
 
-ALL = [one_group, half_turns, bad_bases]
+def looser_world():
+    f = Fig('looser-world', 880, 360, 'Two of six colours'); f.text(24, 34, 'Two of six colours per ray: the rules for bases and right angles hold, but this is not space', 16, bold=True)
+    C = ((0, 1), (2, 3), (0, 4), (1, 2), (3, 4)); H = (BLUE, ORANGE, AQUA, '#8e5bd0', '#e0b000'); P = [(180 + 110 * math.sin(2 * pi * i / 5), 205 - 110 * math.cos(2 * pi * i / 5)) for i in range(5)]
+    for i in range(5): assert not set(C[i]) & set(C[i - 1]) and len(set(C[i]) & set(C[(i + 2) % 5])) == 1
+    for i in range(5): f.line(P[i], P[(i + 2) % 5], H[(set(C[i]) & set(C[(i + 2) % 5])).pop()], 2, dash='6 5')
+    for i in range(5): f.line(P[i], P[(i + 1) % 5], INK, 2.2)
+    for (x, y), c in zip(P, C):
+        f.rect(x - 24, y - 13, 48, 26, '#fff', 13, INK, 1.2)
+        for k, j in enumerate(c): f.dot((x - 10 + 20 * k, y), 9, H[j]); f.text(x - 10 + 20 * k, y + 4.5, str(j + 1), 12, '#fff', 'middle', bold=True)
+    f.key(370, 100, [('line', INK, 'right angle: no colour in common, c = 0')]); f.line((370, 118), (385, 118), BLUE, 2, dash='4 3'); f.text(392, 122, 'one of two colours in common, c = 1/2', 12.5, SOFT)
+    f.lines(370, 170, ['Five other pairs, 1/2 each: 2.5 in total.', 'In space it is at most 2.'], size=15, dy=24, bold=True)
+    f.lines(370, 232, ['So the ring of five is a rule about three dimensions.', 'The two older rules are not.'], size=13.5, dy=20, fill=SOFT); f.save()
+
+ALL = [one_group, half_turns, bad_bases, looser_world]

@@ -67,7 +67,7 @@ Give every ray one of three colours, different at right angles, and let c = 1 fo
  * Two rays at a right angle do not both have the colour of v: at most 1.
  * A ring of five uses its colours two, two and one times: exactly two equal pairs.
 
-In fact such a colouring is a position in space where rays of one colour coincide ([round 40](40-one-group.md)).
+In fact such a colouring is a placement in space where rays of one colour coincide ([round 40](40-one-group.md)).
 
 > **A graph with a colouring in three colours satisfies all three rules**, and also every other rule of round 38.  So none of these tests can exclude it.
 

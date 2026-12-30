@@ -59,7 +59,7 @@ These notes count all orthogonal triples, including any triples a partial search
 * [021, matching the ends of extra pairs](transversals/021-matching-extra-ends.md) gives upper bounds on E for complete flat systems. With 29 rays the bounds are 40, 39, 38 and 36 for 11 to 14 bases respectively. For four bow-ties and three loose bases, 011 and 021 together give **32 ≤ E ≤ 38**.
 * [022, flat realizations](loose/022-flat-realizations.md) classifies the geometry of the required triples alone through 13 shared rays. Four forbidden subgraphs suffice. All but one of the 479 patterns with 12 or 13 bases on 29 rays admit placements with no additional orthogonal pairs. A KS exclusion in these cases must also use the extra orthogonalities or their consequences.
 
-For [flat11 line 7](flat-data/flat11.txt#L7), four bow-ties and three loose bases, the current extra-pair range is **34 ≤ E ≤ 35**, counting all bases.
+The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three loose bases **is impossible**, counting all bases. The exclusion is computer-assisted.
 
 * [026, weighted comparisons](flat-winners/026-weighted-conflicts.md) raises the minimum to 33.
 * [026b, endpoint counts](flat-winners/026b-no-38.md) excludes 38.
@@ -67,6 +67,7 @@ For [flat11 line 7](flat-data/flat11.txt#L7), four bow-ties and three loose base
 * [026d, angular losses](flat-winners/026d-no-33.md) excludes 33.
 * [026e, remaining centre degrees](flat-winners/026e-centres.md) restricts the degree profiles at 34 through 36.
 * [026f, strict projection order](flat-winners/026f-no-36.md) excludes 36. Of 3,529 completions in the last step, 363 lack a colouring and all 363 violate the strict order.
+* [026g, no four disjoint bow-ties](flat-winners/026g-no-four-bowties.md) excludes the remaining values 34 and 35. Each of the 115 last graphs is excluded both by a parity test on signs and by squared-cosine intervals.
 
 ## Squared cosines
 

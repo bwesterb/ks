@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Turns.Examples
+import Turns.Main
+import Turns.Matrix
+import Turns.Rays
+import Turns.Scalar
+import Turns.Sharp
+import Turns.Statement
+import Turns.Sum
 import SharedDegree.Examples
 import SharedDegree.Fit
 import SharedDegree.FiveFive
@@ -1456,4 +1464,26 @@ open SharedDegree
 #print axioms Examples.needs_uncolourable
 #print axioms Examples.needs_only
 #print axioms Examples.odd_needed
+end
+
+section
+open Turns
+#print axioms fact_one
+#print axioms fact_two
+#print axioms factOne_iff
+#print axioms least_coefficient
+#print axioms constant_sharp
+#print axioms factOne_equality
+#print axioms turn_theorem
+#print axioms turn_theorem_general
+#print axioms turn_theorem_weak
+#print axioms mate_irrelevant
+#print axioms ray_sum
+#print axioms ray_sum_general
+#print axioms low_sum
+#print axioms low_sum_general
+#print axioms low_sum_text
+#print axioms nine_equality
+#print axioms once_needed
+#print axioms not_orth_needed
 end

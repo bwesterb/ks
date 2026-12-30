@@ -19,8 +19,6 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 
 The general conjecture remains open. Ten bases suffice by [round 38](../notebook/38-all-angles-at-once.md). If ten are necessary then in an eleven-base KS system every ray belongs to at most one base, requiring at least 33 rays.
 
-The [flat incidence lists](flat-data/README.md) give stable line numbers and an independent checker for the 486 flat patterns with 11 to 13 bases on 29 rays.
-
 ## Spherical bounds
 
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
@@ -33,6 +31,12 @@ The [flat incidence lists](flat-data/README.md) give stable line numbers and an 
 * [020, two disjoint threefold stars](threefold/020-two-stars.md) gives three possible edge-count profiles and a minimum of 36 extra pairs for that eleven-base structure on 29 rays.
 * [023, quarter-turns](incidences/023-two-stars-impossible.md) rules out all three profiles left in 020. Two threefold rays in such a system would have to share a base.
 * [023b, joined stars](incidences/023b-joined-stars-impossible.md) rules out the common-base case. Together with 019 and 023, eleven required bases covering at least 29 rays in an uncolourable family have **at most one threefold ray and no ray of higher multiplicity**.
+
+## Flat base structures
+
+* The [flat incidence lists](flat-data/README.md) give stable line numbers and an independent checker for the 486 flat patterns with 11 to 13 bases on 29 rays.
+* [021, matching the ends of extra pairs](transversals/021-matching-extra-ends.md) gives upper bounds on E for complete flat systems. With 29 rays the bounds are 40, 39, 38 and 36 for 11 to 14 bases respectively. For four bow-ties and three loose bases, 011 and 021 together give **32 ≤ E ≤ 38**.
+* [022, flat realizations](loose/022-flat-realizations.md) classifies the geometry of the required triples alone through 13 shared rays. Four forbidden subgraphs suffice. All but one of the 479 patterns with 12 or 13 bases on 29 rays admit placements with no additional orthogonal pairs. A KS exclusion in these cases must also use the extra orthogonalities or their consequences.
 
 ## Squared cosines
 

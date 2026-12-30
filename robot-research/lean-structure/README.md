@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last forty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last forty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -87,6 +87,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `AtMost36/` | eleven bases on 29 rays, every ray in at most two: the seven patterns are all there are, and **at most 38 right angles lie in no base, without any search**; at most 37 and 36 follow from finite searches, assumed by name (`Runs38`, `Runs37`) ([031c](../math-model/flat-continuation/031c-bases-and-ends.md), [031f](../math-model/flat-continuation/031f-at-most-36.md)) |
 | `FourStarts/` | a smallest system with exactly 11 bases on 29 or 30 rays: **any base and at most four more rays** give all the others, one common perpendicular at a time; false without "smallest" ([034f](../math-model/skeleton-general/034f-four-starts-at-eleven-bases.md)) |
 | `TwoAverages/` | two averages over the sphere together: with eleven bases on at least 29 rays, or any number of bases without an odd cycle, **at least 35 pairs of disjoint bases are joined by a right angle**; without the cycle condition the argument fails for the bases of Conway and Kochen ([045](../math-model/threshold/045-two-averages.md)) |
+| `OddCycles/` | **at least 35 pairs of disjoint bases are joined by a right angle** for T bases on n rays with 3T − n at most 10, also with odd cycles: all systems with at most 13 bases on at least 29 rays; the directions that keep an odd ring of rays above 1/√3 lie within 19.48° of each other ([045b](../math-model/threshold/045b-odd-cycles.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

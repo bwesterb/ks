@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts", "WeightedWinners", "FrameForest", "EndpointCaps", "SharedMate", "NoFourTies", "SixStarts", "Islands", "FiveStarts", "SevenCaps", "SharedDegree", "Turns", "OverlapIslands", "CentreDegrees", "TenRequired", "RigidCorner", "FiveUntouched", "ThreeBowTies", "OneException", "TwoWinners", "AtMost36", "FourStarts", "TwoAverages"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts", "WeightedWinners", "FrameForest", "EndpointCaps", "SharedMate", "NoFourTies", "SixStarts", "Islands", "FiveStarts", "SevenCaps", "SharedDegree", "Turns", "OverlapIslands", "CentreDegrees", "TenRequired", "RigidCorner", "FiveUntouched", "ThreeBowTies", "OneException", "TwoWinners", "AtMost36", "FourStarts", "TwoAverages", "OddCycles"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -257,3 +257,7 @@ globs = ["FourStarts.+"]
 [[lean_lib]]
 name = "TwoAverages"
 globs = ["TwoAverages.+"]
+
+[[lean_lib]]
+name = "OddCycles"
+globs = ["OddCycles.+"]

@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OddCycles.Area
+import OddCycles.Branch
+import OddCycles.Cases
+import OddCycles.Count
+import OddCycles.Data
+import OddCycles.Examples
+import OddCycles.Graph
+import OddCycles.Local
+import OddCycles.Main
+import OddCycles.Mean
+import OddCycles.Ring
+import OddCycles.Rings
+import OddCycles.Statement
 import TwoAverages.Charge
 import TwoAverages.Count
 import TwoAverages.Data
@@ -1966,4 +1979,19 @@ open TwoAverages
 #print axioms Examples.charge_sharp
 #print axioms Examples.charge_needed
 #print axioms Examples.local_met
+end
+
+section
+open OddCycles
+#print axioms main_diameter
+#print axioms main_share
+#print axioms main_inequality
+#print axioms main_fewCycles
+#print axioms main
+#print axioms main_systems
+#print axioms Examples.ring_met
+#print axioms Examples.odd_needed
+#print axioms Examples.cycle_met
+#print axioms Examples.inequality_met
+#print axioms Examples.uncolourable_needed
 end

@@ -8,6 +8,8 @@ Is there a position in space for a graph?  Give the squared cosine of every pair
 
 `python3 interval.py FILE.g6 ..` (needs numpy) prints how many graphs each test excludes.  Floating point; no certificates.
 
+`python3 one-split.py FILE.g6 ..` tries one case distinction without any bound from colourings, and counts graphs that break rule 2.  About half a minute for all files together.
+
 | file | what |
 |---|---|
 | `eleven.g6` | 232 graphs with 11 bases on 29 rays, from the searches of rounds 30 to 36 |

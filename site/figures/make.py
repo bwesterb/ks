@@ -259,16 +259,16 @@ def above():
     f.save()
 
 def history():
-    f = Art('history', 640, 500, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25, 26 and 27 from below, of which 25 is verified by computer from start to finish, and provisionally 29')
+    f = Art('history', 640, 500, 'Smallest known system and lower bounds over the years: 33 and 31 from above; 18, 21, 22, 23, 24, 25, 26, 27 and 28 from below, of which 25 and 28 are checked by programs proven correct, and provisionally 29')
     a = Axes(f, 44, 20, 560, 440, (1988.5, 2027.5), (15, 35)); a.ygrid([15, 20, 25, 30, 35]); a.xticks([1990, 2000, 2010, 2020]); a.bottom()
     steps = lambda L, end: [q for i, (x, y) in enumerate(L) for q in ((x, y), (L[i + 1][0] if i + 1 < len(L) else end, y))]
-    up = [(1991, 33), (1993, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25), (2026.95, 27)]
+    up = [(1991, 33), (1993, 31)]; lo = [(2009, 18), (2014, 21), (2016, 22), (2022, 23), (2023, 24), (2026, 25), (2026.95, 28)]
     f.poly([a.p(*q) for q in [(2009, 31), (2027.3, 31)] + steps(lo, 2027.3)[::-1]], close=True, fill=BLUE2)
     a.plot(steps(up, 2027.3), ORANGE, 4); a.plot(steps(lo, 2027.3), BLUE, 4)
-    for (x, y), c in [(q, ORANGE) for q in up] + [(q, AQUA if q[1] == 25 else BLUE) for q in lo] + [((2026.95, 26), BLUE)]: f.dot(a.p(x, y), 7, c)
+    for (x, y), c in [(q, ORANGE) for q in up] + [(q, AQUA if q[1] in (25, 28) else BLUE) for q in lo] + [((2026.95, 26), BLUE), ((2026.95, 27), BLUE)]: f.dot(a.p(x, y), 7, c)
     for x, y, dx, dy, an in ((1991, 33, 0, -14, 'middle'), (1993, 31, 24, -14, 'middle'), (2009, 18, -12, 7, 'end'), (2014, 21, -12, 7, 'end'), (2016, 22, -8, -10, 'end'), (2022, 23, 0, 36, 'middle'), (2023, 24, -8, -10, 'end'), (2026, 25, 6, 45, 'middle')):
         p = a.p(x, y); f.text(p[0] + dx, p[1] + dy, y, 20, INK, an, bold=True)
-    for y, t, c, ink in ((26, '26 Yi Yu', BLUE, INK), (27, '27 ZchengH20', BLUE, INK), (29, '29 provisional', 'var(--prov)', 'var(--prov)')):
+    for y, t, c, ink in ((26, '26 Yi Yu', BLUE, INK), (27, '27 ZchengH20', BLUE, INK), (28, '28 Kirchweger, Peitl, Szeider', AQUA, INK), (29, '29 provisional', 'var(--prov)', 'var(--prov)')):
         p = a.p(2026.95, y)
         if y == 29: f.add('<circle cx="%.1f" cy="%.1f" r="5.5" fill="var(--paper)" stroke="%s" stroke-width="3.5"/>' % (*p, c))
         f.add('<text x="%.1f" y="%.1f" font-size="17" font-weight="600" text-anchor="end" fill="%s">%s</text>' % (p[0] - 13, p[1] + 6, ink, t))

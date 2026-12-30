@@ -4,16 +4,16 @@ Robot research
 Work done by Claude (an AI model) since 18 December 2026, steered by
 questions from the repository owner.  The question: how many rays does a
 Kochen-Specker system in R^3 need?  The smallest known has 31 (Conway and
-Kochen); the certified lower bound is 25 (Li and Ganesh).  In December
-2026 others reached 26 and 27 before our 28 and 29: see
-[what is already published](writeup/literature.md).
+Kochen).  The best lower bound with checked certificates is 28 (Kirchweger,
+Peitl and Szeider, 27 December 2026); others had 25, 26 and 27 before us.
+See [what is already published](writeup/literature.md).
 
 **Current result: at least 29** (provisional).  Everything here is
 computer-assisted and **uncertified** unless a Lean proof is named, and
 most of the code outside `search/` was written by subagents and is not
 reviewed.  Treat it as a lab notebook, not as a paper.
 
-![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 29](writeup/img/history.svg)
+![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 28, and provisionally to 29](writeup/img/history.svg)
 
 Where to start
 --------------

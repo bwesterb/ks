@@ -4,7 +4,9 @@ The number of bases
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
 
 **A Kochen-Specker system has at least 10 bases** (proved in Lean) **and
-at least 11** (computer-assisted, unreviewed).  Conway-Kochen has 17,
+at least 11** (computer-assisted).  Hsu published both before us, on 2
+and 5 December ([literature](literature.md#number-of-bases)); we found
+them separately, with a different proof for eleven.  Conway-Kochen has 17,
 Peres 16.
 
 | part | section | status |
@@ -20,9 +22,9 @@ the Lean proof gives one less than the table below.
 
 Found by a subagent on 18 December 2026; the argument below was checked
 by Claude, the constants recomputed in floating point and by Monte Carlo.
-Not reviewed otherwise.  A bound of 9 is the covering lemma of Li and
+A bound of 9 is the covering lemma of Li and
 Ganesh (arXiv:2611.35799, appendix D).  A search of the literature on 25
-December found none above 9, and a complex system with 14 bases
+December found none above 9 and missed Hsu; it found a complex system with 14 bases
 ([literature](literature.md#number-of-bases)).  Certified constants: `../experiments/ten-bases-cert.py`.
 
 Statement

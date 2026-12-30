@@ -28,9 +28,9 @@ def three_halves():
     f.lines(420, 265, ['"Near" follows from steps such as: a, b at a right', 'angle, v near a, so v is far from b.'], size=13, dy=20, fill=SOFT); f.save()
 
 GROUPS = (('11 bases,', '29 rays', 232), ('made to survive', 'another test', 19), ('16 to 18 bases,', '26 and 27 rays', 200), ('order 28, satisfy', 'the linear equations', 43), ('real systems', '(must survive)', 50))
-TESTS = (('one ray, one base', (232, 11, 26, 29, 0)), ('linear equations with 1/9', (232, 19, 200, 0, 0)), ('three halves', (232, 16, 60, 14, 0)), ('intervals, 2 moves', (232, 18, 43, 0, 0)), ('intervals, 5 moves', (232, 19, 200, 43, 0)))
+TESTS = (('one ray, one base', (232, 11, 26, 29, 0)), ('linear equations with 1/9', (232, 19, 200, 0, 0)), ('three halves', (232, 16, 60, 14, 0)), ('intervals, 2 moves', (232, 18, 43, 0, 0)), ('intervals, 5 moves', (232, 19, 200, 43, 0)), ('one split, no bounds', (232, 19, 189, 28, 0)))
 def which_test():
-    f = Fig('which-test', 900, 390, 'Which test excludes which graphs'); f.text(24, 34, 'Only the intervals exclude every graph, and no real system', 16, bold=True)
+    f = Fig('which-test', 900, 440, 'Which test excludes which graphs'); f.text(24, 34, 'Intervals with all bounds exclude every graph; one split comes close without them', 16, bold=True)
     X = lambda j: 230 + 131 * j; Y = lambda i: 116 + 50 * i
     for j, (a, b, n) in enumerate(GROUPS): f.text(X(j) + 62, 66, a, 12.5, INK, 'middle'); f.text(X(j) + 62, 82, b, 12.5, INK, 'middle'); f.text(X(j) + 62, 100, '%d graphs' % n, 12, SOFT, 'middle')
     for i, (t, r) in enumerate(TESTS):
@@ -74,4 +74,14 @@ def near_far():
         elif r == 0: f.poly([(x + 56, y + 42), (x + 56, y + 66), (80, y + 66)], stroke=INK, sw=1.5); f.arrow((80, y + 66), (80, y + 92), INK, 1.5)
     f.lines(24, 252, ['near: at most 45 degrees, far: at least 45.  From near to far: the two others are at a right angle.', 'From far to near: they share a base whose third ray is at a right angle to the first.'], size=13, dy=20, fill=SOFT); f.save()
 
-ALL = [near_far, row_of_four, three_halves, which_test, ten_on_25]
+def one_split():
+    f = Fig('one-split', 900, 400, 'One case distinction'); f.text(24, 34, 'Near or far?  If both are impossible, the graph has no position in space', 16, bold=True)
+    S = Sphere(f, 190, 225, 145, look=(.15, .1, 1)); S.base(); y = (0, 0, 1); S.region(lambda p: abs(p[2]) - math.sqrt(.5), fill=BLUE2); S.circle(y, pi / 4, stroke=BLUE, sw=2)
+    a, b = math.radians(28), math.radians(68); u, w = (math.sin(a), 0, math.cos(a)), (math.sin(b) * .85, -math.sin(b) * math.sqrt(1 - .85 ** 2), math.cos(b))
+    for v, c, t in ((y, INK, 'y'), (u, BLUE, 'u?'), (w, ORANGE, 'u?')): p = S.xy(v); f.dot(p, 7, c); f.text(p[0] - 14, p[1] - 10, t, 15, c, 'middle', bold=True)
+    for k, (c, t, L) in enumerate(((BLUE, 'near: at most 45 degrees', 'c(u,y) between 1/2 and 1'), (ORANGE, 'far: at least 45 degrees', 'c(u,y) between 0 and 1/2'))):
+        Y = 80 + 130 * k; f.arrow((345, 215), (415, Y + 45), INK, 1.6); f.rect(420, Y, 230, 90, '#fafafa', 6, c, 1.8); f.text(436, Y + 28, t, 14, INK, bold=True); f.text(436, Y + 50, L, 13, INK); f.text(436, Y + 72, 'shrink all the intervals', 13, SOFT)
+        f.arrow((652, Y + 45), (700, Y + 45), INK, 1.6); f.rect(705, Y, 170, 90, RED2 if 'RED2' in globals() else '#fdecea', 6, RED, 1.8); f.text(790, Y + 40, 'an interval', 14, INK, 'middle', bold=True); f.text(790, Y + 60, 'becomes empty', 14, INK, 'middle', bold=True)
+    f.text(420, 345, 'Used: base sums, right angles, four in a row.  No bound from colourings.', 13, SOFT); f.save()
+
+ALL = [one_split, near_far, row_of_four, three_halves, which_test, ten_on_25]

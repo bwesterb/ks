@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
 <title>Which test excludes which graphs</title>
-<rect width="900" height="390" rx="10" fill="#ffffff"/>
-<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Only the intervals exclude every graph, and no real system</text>
+<rect width="900" height="440" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Intervals with all bounds exclude every graph; one split comes close without them</text>
 <text x="292.0" y="66.0" font-size="12.5" fill="#191919" text-anchor="middle">11 bases,</text>
 <text x="292.0" y="82.0" font-size="12.5" fill="#191919" text-anchor="middle">29 rays</text>
 <text x="292.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle">232 graphs</text>
@@ -90,4 +90,19 @@
 <text x="685.0" y="344.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
 <rect x="754.0" y="316.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
 <text x="816.0" y="344.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
+<text x="24.0" y="394.0" font-size="13.5" fill="#191919" text-anchor="start">one split, no bounds</text>
+<rect x="230.0" y="366.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="230.0" y="366.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="292.0" y="394.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="361.0" y="366.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="361.0" y="366.0" width="125.0" height="44.0" rx="4" fill="#9dc8f7"/>
+<text x="423.0" y="394.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">all</text>
+<rect x="492.0" y="366.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="492.0" y="366.0" width="118.1" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="554.0" y="394.0" font-size="14" fill="#191919" text-anchor="middle">189</text>
+<rect x="623.0" y="366.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<rect x="623.0" y="366.0" width="81.4" height="44.0" rx="4" fill="#cce3fd"/>
+<text x="685.0" y="394.0" font-size="14" fill="#191919" text-anchor="middle">28</text>
+<rect x="754.0" y="366.0" width="125.0" height="44.0" rx="4" fill="#f3f3f3"/>
+<text x="816.0" y="394.0" font-size="14" fill="#191919" text-anchor="middle">none</text>
 </svg>

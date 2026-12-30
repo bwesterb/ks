@@ -140,7 +140,7 @@ and 54,000 with at most 31 none passes the cap rule.  But the loop shows no sign
 -------
 
  1. The bottleneck is now 12 and 13 bases.  The [cap rule](36-the-cap-rule.md) excluded every graph with 12 or 13 bases we tried: can it stop a branch early?  (Since then: no, and there are
-    graphs with 12 and with 13 bases that pass it.)
+    graphs with 12 and with 13 bases that pass it; those with 12 break rule 2, [round 38](38-all-angles-at-once.md).)
  2. The cap rule for all graphs with 11 bases: why is there always a cheap tree?  Often the best ray is an outer ray of a bow-tie, because the common ray is then 0 at once.
  3. The formula for bases that share two rays.
 

@@ -81,7 +81,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <p>From above there was quick progress: 117, then 33, then 31, published in 1993. Since then nobody has found a smaller system.</p>
       <p>From below every step means ruling out all graphs of one more size. Each time it took a new idea.</p>
     </div>
-    <figure>{{< fig history >}}<figcaption><b>Orange:</b> the smallest known system. <b>Blue:</b> lower bounds. <b>Green:</b> verified by computer from start to finish, with checkers proven correct. <b>Purple:</b> ours, provisional. The light blue area is open.</figcaption></figure>
+    <figure>{{< fig history >}}<figcaption><b>Orange:</b> the smallest known system. <b>Blue:</b> lower bounds. <b>Green:</b> every case checked by programs that were themselves proven correct. <b>Purple:</b> ours, provisional. The light blue area is open.</figcaption></figure>
   </div>
 </section>
 
@@ -127,16 +127,17 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       </ol>
       <p class="text">That took just over two days on a desktop computer and two laptops.</p>
       <p class="text">Others reached 26 and 27 before us. <a href="#zcheng26">ZchengH20</a> put a search online on 13 December that gives at least 27, even if the directions may have complex coordinates. <a href="#yu26">Yi Yu</a> has a computer proof of at least 26, and also of 27. It relies on the list of cases being complete and on the recorded checks being correct; the paper tests both.</p>
+      <p class="text"><a href="#kps26">Kirchweger, Peitl and Szeider</a> posted a much better supported proof of at least 28 on 27 December. They too place the triangles first. The proof checker Lean confirms that the bound follows if certain checks succeed, and programs proven correct in Lean carried out those checks for all 101,505,288 arrangements on their list. That took about 9,600 hours of computing.</p>
       <p class="text">Going from 25 to 29 took a faster program and five ideas. Not all of them are ours.</p>
       <div class="note">
-        <p><strong>New for 28 dots.</strong> We did not find these in the literature.</p>
+        <p><strong>New in our search for 28 dots</strong></p>
         <ul>
-          <li><a href="#four"><b>Four triangles must stay clear.</b></a> With 11 or 12 triangles the search became 4 to 5 times faster, with more triangles 1.3 to 1.6 times.</li>
-          <li><a href="#ring"><b>Look along one direction.</b></a> From 13 triangles on, this made it another 1.2 to 1.4 times faster, and a later version did better still.</li>
+          <li><a href="#four"><b>Four triangles must stay clear.</b></a> <a href="#kps26">Kirchweger, Peitl and Szeider</a> use the same rule; we found it separately. With 11 or 12 triangles the search became 4 to 5 times faster, with more triangles 1.3 to 1.6 times.</li>
+          <li><a href="#ring"><b>Look along one direction.</b></a> We did not find this in the literature. From 13 triangles on, this made it another 1.2 to 1.4 times faster, and a later version did better still.</li>
         </ul>
         <p style="margin-top:.9rem"><strong>Already used for the smaller sizes</strong></p>
         <ul>
-          <li><a href="#few"><b>With too few triangles there is always a colouring.</b></a> From <a href="#lg26">Li and Ganesh</a>, who showed that at least nine are needed. We went to ten.</li>
+          <li><a href="#few"><b>With too few triangles there is always a colouring.</b></a> From <a href="#lg26">Li and Ganesh</a>, who showed that at least nine are needed. <a href="#hsu26">Hsu</a> was the first to publish ten, and then eleven; we found both separately.</li>
           <li><a href="#signs"><b>Sharp or blunt.</b></a> <a href="#zcheng26">ZchengH20</a> published a similar test before us, which also covers complex directions.</li>
           <li><a href="#less"><b>Less than 1 is never 1.</b></a> Published first by <a href="#zcheng26">ZchengH20</a>.</li>
         </ul>
@@ -152,7 +153,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
         <figure>{{< fig corner-bad >}}<figcaption>Only a triple that stays <b>clear of all three planes</b> can spoil it, by missing the orange corners.</figcaption></figure>
       </div>
       <p class="text">There are four pairs of opposite corners, so four such colourings. In a Kochen–Specker system each of them has to fail. But a triple misses only one pair of corners, so it spoils only one of the four. So at least <strong>four triples</strong> stay clear of the planes.</p>
-      <p class="text">For the program this is just counting. Everything joined to one of the two dots lies in one of the planes. Remove those dots: are fewer than four triangles left? Then stop, because this can never become a Kochen–Specker system. (This is for a line that is not part of a triangle.) The colouring by corners is <a href="#aow11">older</a>; we did not find the counting rule in the literature.</p>
+      <p class="text">For the program this is just counting. Everything joined to one of the two dots lies in one of the planes. Remove those dots: are fewer than four triangles left? Then stop, because this can never become a Kochen–Specker system. (This is for a line that is not part of a triangle.) The colouring by corners is <a href="#aow11">older</a>; the counting rule is also in the work of <a href="#kps26">Kirchweger, Peitl and Szeider</a>.</p>
 
       <h4 id="ring">Look along one direction <span class="tag">new for 28 dots</span></h4>
       <p class="text">Most branches die because the graph no longer fits in space. The sooner you notice, the better. So pick one direction and look straight along it. Everything perpendicular to it becomes a line through the centre, everything else an arrow.</p>
@@ -178,7 +179,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
         <figure>{{< fig spoil-10 >}}<figcaption><b>Ten triples</b>, spread as well as we could, still leave gaps. An arrow into an orange gap gives a valid colouring.</figcaption></figure>
         <figure>{{< fig spoil-13 >}}<figcaption><b>Thirteen triples</b> from the system of Peres leave no gap.</figcaption></figure>
       </div>
-      <p class="text">Eight triples rule out at most 8 × 12.1% = 97% of the sphere, so there is always a gap. So a Kochen–Specker system has at least nine, as <a href="#lg26">Li and Ganesh</a> showed. A refined version of the argument gives ten, and also shows that a system with few triples needs many extra perpendicular pairs. That leaves the search far fewer cases.</p>
+      <p class="text">Eight triples rule out at most 8 × 12.1% = 97% of the sphere, so there is always a gap. So a Kochen–Specker system has at least nine, as <a href="#lg26">Li and Ganesh</a> showed. A refined version of the argument gives ten, as <a href="#hsu26">Hsu</a> had shown before us in another way. It also shows that a system with few triples needs many extra perpendicular pairs. That leaves the search far fewer cases.</p>
 
       <h4 id="signs">Sharp or blunt is often enough</h4>
       <p class="text">With 27 dots, 514 graphs were left over. Is one of them embeddable? Calculating coordinates is slow. But suppose it is, and make every direction an arrow. Any two arrows then make a sharp, a right or a blunt angle, and the right angles in the graph tie the others together: if these two are sharp, that one has to be blunt.</p>
@@ -369,6 +370,7 @@ description: Colour 31 points and find out why it cannot be done. The smallest k
       <tr><td>2026</td><td class="n">≥ 27</td><td><a href="#zcheng26">ZchengH20</a>, also for complex directions</td></tr>
       <tr><td>2026</td><td class="n">≥ 26</td><td><a href="#yu26">Yi Yu</a>, with 27 in the same paper</td></tr>
       <tr><td>2026</td><td class="n">≥ 28</td><td>Fable 5.2 <span class="tag">provisional</span></td></tr>
+      <tr><td>2026</td><td class="n">≥ 28</td><td><a href="#kps26">Kirchweger, Peitl and Szeider</a>, with checked certificates</td></tr>
       <tr><td>2026</td><td class="n">≥ 29</td><td>Fable 5.2 and Opus 5.6 <span class="tag">provisional</span></td></tr>
     </tbody>
   </table></div>

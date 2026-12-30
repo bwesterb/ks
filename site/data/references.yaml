@@ -58,6 +58,16 @@ yu26:
     authors: Yi Yu
     links:
         zenodo: https://doi.org/10.5281/zenodo.25514052
+kps26:
+    title: 'No Kochen-Specker set with at most 27 rays in dimension three: Lean 4 development and certified computation'
+    authors: Markus Kirchweger, Tomáš Peitl and Stefan Szeider
+    links:
+        zenodo: https://doi.org/10.5281/zenodo.25687697
+hsu26:
+    title: Eleven Complete Bases Are Necessary for Real Three-Dimensional Kochen–Specker Sets
+    authors: Chia Chuan Hsu
+    links:
+        zenodo: https://doi.org/10.5281/zenodo.24855313
 bwx26:
     title: Complete Proof of the Peres Conjecture for Contextuality
     authors: De-Ze Bu, Fu-Lin Wu and Zhen-Peng Xu

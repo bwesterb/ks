@@ -4,9 +4,9 @@ Orders 25 to 28
 [write-up](README.md) | [results](../README.md) | [index of ideas](../IDEAS.md)
 
 **A Kochen-Specker system has at least 29 rays** (provisional: computer-
-assisted and uncertified; no SAT proofs were logged).  The certified
-bound is 25; for 26 and 27 by others see
-[literature.md](literature.md#timeline).  Program and method: [../search/](../search/README.md).
+assisted and uncertified; no SAT proofs were logged).  The best
+bound with checked certificates is 28, by Kirchweger, Peitl and Szeider
+(27 December); see [literature.md](literature.md#timeline).  Program and method: [../search/](../search/README.md).
 
 ![The four steps of a search with the numbers of order 27: 425,593,323 structures, 524 candidates, 1 left by the sign test, 0 by exact algebra](img/pipeline.svg)
 

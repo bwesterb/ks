@@ -19,7 +19,11 @@ says that every surviving graph has an exact certificate and that the
 search itself has no proof log.  [Yu], a draft
 of 22 December, independently proves 26 under two stated hypotheses, and
 27 under a third; its computations at order 26 ran from 12 to 22
-December.  We do not know of another claim of 28 or 29; ours is provisional.
+December.  [KPS26], posted on 27 December, gives **28** over R: Lean proves
+that accepted checks imply the bound, and checkers compiled from Lean
+accepted 101,505,288 triple systems.  It names our uncertified 28 of 23
+December and rests on much stronger evidence.  We know of no other claim
+of 29; ours is provisional.  (Searched on 30 December.)
 
 Timeline
 --------
@@ -48,6 +52,7 @@ Lower bounds.
 | 2026, 17 Dec | 25 | C | Bu, Wu and Xu [BWX] | another enumeration; exact certificates |
 | 2026, 23 Dec | 26 (27) | R | Yu [Yu] | a certificate accepted for every structure; hypotheses on the recorded runs and the enumeration |
 | 2026, 23 Dec | 28, provisional | R | [these notes](lower-bound.md) | uncertified |
+| 2026, 27 Dec | 28 | R | Kirchweger, Peitl and Szeider [KPS26] | certificates run through checkers proved correct in Lean, 9,600 CPU-hours; the runs themselves are trusted |
 | 2026, 29 Dec | 29, provisional | R | [these notes](lower-bound.md) | uncertified |
 
 For complete systems, Pavičić and others scanned all systems with up to
@@ -109,6 +114,23 @@ Lower bounds: methods
       no priority for the numbers.  Our search went through the same
       number of structures at order 26 and found nothing either, but
       without certificates.
+ * **[KPS26].**  First the bases, as [LG], with programs of its own.  What
+   it adds, with our counterpart:
+    - triple systems without consistent signs are dropped while the list
+      is made; we use signs mostly on the graphs that are left;
+    - a ray leaves at least four bases untouched, five if it lies in at
+      most two, and an extra pair at least four: rules 1, 1' and 2 of
+      [round 22](../notebook/22-colouring-rules.md), found separately
+      (their files date the proofs 21 December, our notes 26 December);
+    - "rotation" rules: a ray with nearly the most extra pairs forces
+      certain others.  Not found in our notes;
+    - at least 10 bases, 11 on at most 28 rays, and from the same
+      argument an inequality for each triple system;
+    - a search in Lean without certificates for the 308 hardest.
+
+   The authors say that AI agents wrote the Lean code and the scripts and
+   that they read the definitions and the main statement, not the proofs.
+   The runs cannot be repeated from the record without the computation.
  * **[BWX].**  Give a ray v the colour 1 and delete it with its
    neighbours.  What is left is a contradiction for the state v, and
    needs at least 14 rays in dimension 3.  So a ray in a system on n rays
@@ -124,6 +146,11 @@ Number of bases
 
  * **[LG], appendix D**: at least 9, by the 45 degree rule and a random
    rotation.  This is the start of [bases.md](bases.md).
+ * **[Hsu]**: at least 10 (2 December) and at least 11 (5 December) for
+   every real system, before our 10 and 11 (18 to 20 December).  A random
+   direction, a threshold and a greedy choice; the last step is an
+   integral bounded in exact arithmetic by two programs, some lemmas are
+   in Lean.  [KPS26] has 10 in Lean, and 11 on at most 28 rays.
  * **[WC]**: a set of density 0.8978 of the sphere can be coloured, so a
    system has at least 10 *rays*, by the same averaging.  [App] had 0.87,
    and argues that at most about 0.99 is possible.  [Gra] counts bases
@@ -136,8 +163,8 @@ Number of bases
    [Pav] disputes the priority and counts differently: he keeps the rays
    that lie in one base only.
  * **[LBPC]**: 7 bases in dimension 6; asks for the least number of bases.
- * Nothing found: a bound above 9, or an inequality between numbers of
-   bases and further pairs.
+ * Nothing found: a bound above 11.  [KPS26] has an inequality for each
+   triple system that also uses the number of further pairs at a ray.
 
 Sets without orthogonal pairs
 -----------------------------
@@ -147,7 +174,8 @@ Sets without orthogonal pairs
    0.2953 (Czifra and others, according to [IGP]).
  * **[IGP]**, October 2026, a preprint: two caps of 45 degrees are best,
    density 1 - 1/sqrt 2 = 0.2929.  So the measurable fractional chromatic
-   number of the orthogonality graph is 2 + sqrt 2.  A separate Lean
+   number of the orthogonality graph is 2 + sqrt 2.  [Nie], December
+   2026: finite sets of lines come as close to this as one likes.  A separate Lean
    proof is reported.  It bears on thread 17 of
    [round 2](../notebook/02-left-field.md) (every embeddable graph has at
    most 2 + sqrt 2) and on "no rule of this kind beats 9".
@@ -224,8 +252,12 @@ Colourings from arithmetic
    by 6 (corollary 3.7).  Over F_2 and F_3 the rays are colourable, over
    F_5 not (theorems 3.4 and 3.6).
  * **[CMR]**: an uncolourable set of 85 integer vectors with norms
-   dividing powers of 462, so 5 is not needed.  Open: is the set of all
-   integer vectors with norm 2^a 3^b uncolourable?
+   dividing powers of 462, so 5 is not needed.  It left open whether the
+   integer vectors with norm 2^a 3^b are colourable.
+ * **[Cos]**, December 2026: they are.  Proof by a tree of cosets of the
+   rotations over Z[1/6]; the main theorem is in Lean.
+ * **[Erc]**, December 2026: infinitely many minimal N such that the
+   integer vectors with norms dividing powers of N are uncolourable.
  * **[HL]**: colourings of the sphere by 4 colours without an orthogonal
    pair in one class.  They come from an octahedron if every class has
    interior points; whether others exist is open.  By Hales and Straus,
@@ -277,6 +309,7 @@ Known before us
 | a gadget for proofs by counting alone, and its mirror step | [VN]; see [round 19](../notebook/19-ten-ideas-worked-out.md) |
 | unembeddable by products of sines | [Zch], as length contradictions, also over C |
 | at least 9 bases, 45 degree rule | [LG] appendix D |
+| at least 10 and 11 bases | [Hsu], 2 and 5 December; ours came later |
 | a random direction gives a bound on rays | [WC] (10 rays; ours 16) |
 | no flat system, small cases | 20 rays: [LG] theorem 3; part of 24 rays, over C: [BWX] B.2.  Between and above: ours or open |
 | graph properties of a smallest system | [Are], [AOW], [UW]; see [round 16](../notebook/16-minimal-systems.md) |
@@ -298,12 +331,11 @@ Known before us
 | the class {x > 0, y >= 0, z >= 0} and its opposite, used in rule B of [round 23](../notebook/23-sharper-rules.md) | Holmsen and Lee, [1505.02514](https://arxiv.org/abs/1505.02514), introduction |
 | rays seen from one ray, as a colouring by points of a circle | Noel, [2609.22680](https://arxiv.org/abs/2609.22680), who cites Ghebleh (thesis, 2007) and DeVos and others (2009) |
 
-Not found in print: the triangle rules and the ring test of
-[round 22](../notebook/22-colouring-rules.md), the frame lemma of
-[round 23](../notebook/23-sharper-rules.md), the rotation proof of
-[round 16](../notebook/16-minimal-systems.md), the matching rule of
-[round 15](../notebook/15-flat-systems.md), and at least 10 or 11 bases
-([bases.md](bases.md)).  Nearest to the matching rule: [BWX], section 6,
+The triangle rules of [round 22](../notebook/22-colouring-rules.md) and
+the frame lemma behind them are also in [KPS26].  Not found in print: the
+ring test of [round 22](../notebook/22-colouring-rules.md), the rotation
+proof of [round 16](../notebook/16-minimal-systems.md) and the matching
+rule of [round 15](../notebook/15-flat-systems.md).  Nearest to the matching rule: [BWX], section 6,
 gives colour 1 to the likelier ray of each *pair* that must contain a 1,
 when there are no bases, and uses that such pairs form a unique perfect
 matching.
@@ -331,7 +363,7 @@ Where the literature and our notes disagree
    ([limits.md](limits.md)) miss at least these four.  For the bilinear
    form over C, 60 numerical starts each found no realisation.  For the
    Hermitian form the bound 24 of [LBG] covers them.
- * **"The published bound is 25"** is right for certified results only;
+ * **Which bound is the best?**  28 with checked certificates [KPS26], 29 with ours, uncertified;
    see the top of this page.
  * **Golden ratio.**  [Ker] has 51 rays as the best set over Q(sqrt 5),
    in one completed set of rays.  We have
@@ -413,18 +445,22 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | CKP | Cabello, Kleinmann, Portillo, *Quantum state-independent contextuality requires 13 rays*, 2016, [1606.01848](https://arxiv.org/abs/1606.01848) | full |
 | Cli | Clifton, *Getting contextual and nonlocal elements-of-reality the easy way*, Am. J. Phys. 61 (1993) 443 | cited |
 | CMR | Cortez, Morales, Reyes, *Minimal ring extensions of the integers exhibiting Kochen-Specker contextuality*, [2211.13216](https://arxiv.org/abs/2211.13216) | part (section 2) |
+| Cos | Coshida, *Kochen-Specker colorability of the rational directions of norm 2^a 3^b*, December 2026, [doi](https://doi.org/10.5281/zenodo.25736739) | abstract, introduction, main theorem |
 | CoK | Conway, Kochen, *The strong free will theorem*, 2008, [0807.3286](https://arxiv.org/abs/0807.3286) | searched; it uses the 33 rays of Peres |
 | CPSS | Cabello, Portillo, Solís, Svozil, *Minimal true-implies-false and true-implies-true sets of propositions in noncontextual hidden-variable theories*, 2018, [1805.00796](https://arxiv.org/abs/1805.00796) | part |
 | DP | DeCorte, Pikhurko, *Spherical sets avoiding a prescribed set of angles*, 2015, [1502.05030](https://arxiv.org/abs/1502.05030) | searched for dimension 3 |
+| Erc | Ercan, *Infinitely many minimal Kochen-Specker obstructions in dimension three*, December 2026, [doi](https://doi.org/10.5281/zenodo.25711515) | abstract, introduction |
 | GA | Gould, Aravind, *Isomorphism between the Peres and Penrose proofs of the BKS theorem in three dimensions*, [0909.4502](https://arxiv.org/abs/0909.4502) | part |
 | Gra | Granström, *An incomplete Kochen-Specker colouring*, 2007, [quant-ph/0612103](https://arxiv.org/abs/quant-ph/0612103) | part (dimension 3) |
 | GZ | Godsil, Zaks, *Colouring the sphere*, 1988, [1201.0486](https://arxiv.org/abs/1201.0486) | full |
 | HKSS | Havlicek, Krenn, Summhammer, Svozil, *Colouring the rational quantum sphere and the Kochen-Specker theorem*, [quant-ph/9911040](https://arxiv.org/abs/quant-ph/9911040) | part |
 | HL | Holmsen, Lee, *Orthogonal colorings of the sphere*, 2015, [1505.02514](https://arxiv.org/abs/1505.02514) | full; proofs not checked |
+| Hsu | Hsu, *Eleven complete bases are necessary for real three-dimensional Kochen-Specker sets*, 5 December 2026, [doi](https://doi.org/10.5281/zenodo.24855313); *At least ten complete bases*, 2 December, [doi](https://doi.org/10.5281/zenodo.24760724) | the paper on eleven: full; nothing run |
 | IGP | Ibiapina, Gomes, Pio, Belo, Ferreira, *An orthogonality inequality in RP^(n-1) and the double-cap conjecture*, October 2026, [2610.27523](https://arxiv.org/abs/2610.27523) | introduction, corollaries; proof not checked |
 | Ker | Kernaghan, *The algebraic landscape of Kochen-Specker sets in dimension three*, 2026, [2603.16988](https://arxiv.org/abs/2603.16988) | part |
 | KOPT | Kutyniok, Okoudjou, Philipp, Tuley, *Scalable frames*, 2013, [1204.1880](https://arxiv.org/abs/1204.1880) | part (section 3) |
 | KPS | Kirchweger, Peitl, Szeider, *Co-certificate learning with SAT modulo symmetries*, 2023, [2306.10427](https://arxiv.org/abs/2306.10427) | part (sections 4 to 6) |
+| KPS26 | Kirchweger, Peitl, Szeider, *No Kochen-Specker set with at most 27 rays in dimension three: Lean 4 development and certified computation*, 27 December 2026, [doi](https://doi.org/10.5281/zenodo.25687697) | README files, statements and definitions; nothing built or run |
 | KS | Kochen, Specker, *The problem of hidden variables in quantum mechanics*, J. Math. Mech. 17 (1967) 59 | cited |
 | LBG | Li, Bright, Ganesh, *A SAT solver and computer algebra attack on the minimum Kochen-Specker problem*, [2306.13319](https://arxiv.org/abs/2306.13319) | nearly full |
 | LBPC | Lisoněk, Badziąg, Portillo, Cabello, *Kochen-Specker set with seven contexts*, [1308.6012](https://arxiv.org/abs/1308.6012) | abstract |
@@ -432,6 +468,7 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | LR | Liu, Ramanathan, *Optimal and feasible contextuality-based randomness generation*, [2412.20126](https://arxiv.org/abs/2412.20126) | abstract, introduction |
 | LTC | Li, Bright, Trandafir, Cabello, Ganesh, *SAT + NAUTY: orderly generation of small Kochen-Specker sets containing the smallest state-independent contextuality set*, April 2026, [2604.19947](https://arxiv.org/abs/2604.19947) | part |
 | Mey | Meyer, *Finite precision measurement nullifies the Kochen-Specker theorem*, 1999, [quant-ph/9905080](https://arxiv.org/abs/quant-ph/9905080) | part |
+| Nie | Nie, *finite-rational-orthogonality*, 29 December 2026, [repository](https://github.com/GhoulRabbit/finite-rational-orthogonality) | section 1; it uses [IGP] |
 | NS | Navara, Svozil, *Complex coordinates forced by finite orthogonality hypergraphs in dimension three*, 2026, [2609.20205](https://arxiv.org/abs/2609.20205) | part |
 | Pav | Pavičić, *On simplest Kochen-Specker sets*, [2512.10483](https://arxiv.org/abs/2512.10483) | most |
 | Pav10 | Pavičić, McKay, Megill, Fresl, *Graph approach to quantum systems*, 2010, [1004.0776](https://arxiv.org/abs/1004.0776) | searched for dimension 3 |
@@ -442,6 +479,7 @@ Depth: *full*; *part* (the sections used here); *abstract*; *cited*
 | PMMM | Pavičić, Merlet, McKay, Megill, *Kochen-Specker vectors*, 2005, [quant-ph/0409014](https://arxiv.org/abs/quant-ph/0409014) | part (dimension 3) |
 | RRHP | Ramanathan and others, *Gadget structures in proofs of the Kochen-Specker theorem*, 2020, [1807.00113](https://arxiv.org/abs/1807.00113) | part (sections 1 to 4) |
 | Sim | Simmons, *The chromatic number of the sphere*, J. Austral. Math. Soc. 21 (1976) 473-480, [doi](https://doi.org/10.1017/S1446788700019315) | most |
+| Sin | Singh, *Symmetries of Kochen-Specker sets in C^3 with at most 30 rays: code, certificates and search logs*, 15 December 2026, [doi](https://doi.org/10.5281/zenodo.25251900) | description of the data; the paper was not found |
 | SM | Siddique, Mian, *Machine-checked certificates for the geometric half of the minimum Kochen-Specker bound*, July 2026, [2607.26413](https://arxiv.org/abs/2607.26413) | part |
 | TC | Trandafir, Cabello, *Two fundamental solutions to the rigid Kochen-Specker set problem and the solution to the minimal Kochen-Specker set problem under one assumption*, [2501.11640](https://arxiv.org/abs/2501.11640) | full |
 | UW | Uijlen, Westerbaan, *A Kochen-Specker system has at least 22 vectors*, New Gener. Comput. 34 (2016) 3, [1412.8544](https://arxiv.org/abs/1412.8544) | full, from `../../paper` |

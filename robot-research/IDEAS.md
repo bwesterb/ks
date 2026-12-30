@@ -109,6 +109,7 @@ Embeddability
 | Angles forced by the colouring, with squared cosines | **works**: excludes all 1622 candidates of orders 25 to 27 from hand-proved ingredients, exact certificates; no known system | [R27][r27], [embeddability.md](writeup/embeddability.md) |
 | Three squares round a base: rays perpendicular to a, to b and to c have squared cosines that add up to at most 1 | **works**: with the sums over bases it excludes all 1622 candidates of orders 25 to 27, exact certificates; no known system | [R28][r28], [embeddability.md](writeup/embeddability.md) |
 | An interval for every angle, with the exact equation for four in a row | **works** on all 494 graphs tried, with 10 to 18 bases, and on no real system; floating point; whether it excludes every graph up to 30 rays is open | [R38][r38] |
+| One case distinction, near or far, without bounds from colourings | **works** on all 232 graphs with 11 bases and 236 of 262 others, no real system; why is open | [R38][r38] |
 
 Restricted theorems
 -------------------
@@ -158,7 +159,7 @@ Arguments without enumeration
 | How many rays a forced 0 needs | **20**, exactly (computer; the four hardest graphs in Lean) | [R32][r32], [R34][r34] |
 | Weighing a base that fails by its neighbours in the circle | **theorem** (the pattern rule); three numbers from space exclude all 39 graphs with 11 bases tried, 37 of them in Lean; for all graphs open; some graphs with 16 and 17 bases cannot be excluded this way | [R33][r33], [R34][r34], [R35][r35] |
 | Taking over the 1 from a ray of the same base | **theorem** for all graphs, in Lean; at least 29 extra right angles for 11 bases with three loose ones; nearly sharp in real systems; the largest share per base by a formula, exact for two neighbours per ray | [R35][r35] |
-| The cap rule: one inequality for every ray | **theorem**, in Lean; excludes all 31 candidates on 25 rays and most on 26 and 27; for all graphs with 11 bases open, the hardest found is 5% below the line; some graphs with 12, 13 and 16 bases pass | [R36][r36], [R38][r38] |
+| The cap rule: one inequality for every ray | **theorem**, in Lean; excludes all 31 candidates on 25 rays and most on 26 and 27; for all graphs with 11 bases open, the hardest found is 5% below the line; some graphs with 13 and 16 bases pass; those with 12 that pass break rule 2 | [R36][r36], [R38][r38] |
 | A formula for the right angles outside the bases | **theorem**, in Lean: 3T + E ≥ n + 33; in the search 11 bases go about 50 times faster, 12 and 13 do not | [R37][r37] |
 | Near and far: three halves | **lemma**, in Lean, whole numbers only: excludes all 232 graphs with 11 bases on 29 rays, not some others with 10 and 11; for all graphs open | [R38][r38] |
 | Bases untouched by a ray | **lemma**, in Lean (rule 1' of round 22): a ray in at most two bases leaves at least five; if ten bases with five untouched never force a 0, and fewer than ten never do, 12 bases need 36 rays | [R38][r38] |

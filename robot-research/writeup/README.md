@@ -7,11 +7,11 @@ most code outside `../search/` was written by subagents.  Hand proofs are
 marked as such and have not been read by anyone else.
 
 **A Kochen-Specker system has at least 29 rays** (provisional).  The
-certified bound is 25; our searches exclude 25 to 28.  Others
-reached 26 and 27 in December 2026, before our 28 and 29
+best bound with checked certificates is 28 (Kirchweger, Peitl and Szeider,
+27 December 2026).  Others reached 26 and 27 before us
 ([literature.md](literature.md)).  The smallest known system has 31.
 
-![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 25, and provisionally to 29](img/history.svg)
+![Bounds over the years: the smallest known system went from 33 to 31 rays, the lower bound from 18 to 28, and provisionally to 29](img/history.svg)
 
 | page | what it says |
 |------|--------------|
@@ -44,8 +44,8 @@ A Kochen-Specker system is a finite set of rays in R^3 without a
 exactly one 1 in every orthogonal triple (a *base*).  Its orthogonality
 graph is squarefree, and for a minimal system has minimum degree 3 and
 every vertex in a triangle.  The smallest known system has 31 rays
-(Conway and Kochen).  The published lower bound is 25 (Li and Ganesh,
-arXiv:2611.35799, certified in Lean).  Most of these properties are from
+(Conway and Kochen).  The best lower bound with checked
+certificates is 28 ([literature](literature.md#timeline)).  Most of these properties are from
 Arends's thesis: [literature](literature.md#lower-bounds-methods).
 
 ![The two rules: a base has exactly one ray of colour 1, and two orthogonal rays are never both 1](img/rules.svg)

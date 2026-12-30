@@ -1,6 +1,6 @@
 name = "structure"
 version = "0.1.0"
-defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts", "WeightedWinners", "FrameForest", "EndpointCaps", "SharedMate", "NoFourTies", "SixStarts"]
+defaultTargets = ["Structure", "ThreeSquares", "Exchange", "BowTies", "Balance", "StarBases", "Fields", "Cutting", "PatternRule", "OneMistake", "ThreeLoose", "FourGraphs", "TakeOver", "Polygon", "CapRule", "Mates", "Interval", "Linear", "SharedWinner", "TwoChoices", "Pentagon", "NoFourfold", "FlatBudget", "YuOh", "Partial", "StrictOrder", "Independent", "EndPrices", "CapCircles", "FlatFits", "TwoStars", "BowtieWings", "TwoStarsOut", "JoinedStars", "FifteenActive", "AtMost37", "SeventeenActive", "SevenStarts", "WeightedWinners", "FrameForest", "EndpointCaps", "SharedMate", "NoFourTies", "SixStarts", "Islands"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -193,3 +193,7 @@ globs = ["NoFourTies.+"]
 [[lean_lib]]
 name = "SixStarts"
 globs = ["SixStarts.+"]
+
+[[lean_lib]]
+name = "Islands"
+globs = ["Islands.+"]

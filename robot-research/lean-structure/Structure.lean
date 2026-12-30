@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Islands.Cells
+import Islands.Count
+import Islands.Examples
+import Islands.Local
+import Islands.Main
+import Islands.Numbers
+import Islands.Sharp
+import Islands.Slice
+import Islands.Statement
 import SixStarts.Angles
 import SixStarts.Block
 import SixStarts.Charge
@@ -1332,4 +1341,24 @@ open SixStarts
 #print axioms one_met
 #print axioms ten_attained
 #print axioms critical_needed'
+end
+
+section
+#print axioms Islands.localBound
+#print axioms Islands.closedForm
+#print axioms Islands.valueOne
+#print axioms Islands.island_constant
+#print axioms Islands.one_sector
+#print axioms Islands.oneIsland
+#print axioms Islands.oneSector
+#print axioms Islands.count
+#print axioms Islands.repetition
+#print axioms Islands.table
+#print axioms Islands.elevenBases
+#print axioms Islands.tenBases
+#print axioms Islands.elevenKS
+#print axioms Islands.attained
+#print axioms Islands.Examples.ck_uncolourable
+#print axioms Islands.Examples.ck_island
+#print axioms Islands.Examples.copies_none
 end

@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveStarts.Claim
+import FiveStarts.Examples
+import FiveStarts.Fort
+import FiveStarts.Greedy
+import FiveStarts.Main
+import FiveStarts.Statement
+import FiveStarts.Steps
 import Islands.Cells
 import Islands.Count
 import Islands.Examples
@@ -1361,4 +1368,24 @@ section
 #print axioms Islands.Examples.ck_uncolourable
 #print axioms Islands.Examples.ck_island
 #print axioms Islands.Examples.copies_none
+end
+
+section
+open FiveStarts
+#print axioms claim
+#print axioms run
+#print axioms late
+#print axioms count_thirty
+#print axioms no_count
+#print axioms five_graph
+#print axioms five
+#print axioms five_small
+#print axioms five_critical
+#print axioms five_smallest
+#print axioms three_can_be_needed
+#print axioms critical36
+#print axioms cost36
+#print axioms three_for_eight
+#print axioms critical_needed
+#print axioms critical_met
 end

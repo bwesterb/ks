@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -102,6 +102,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ForcedOne/` | a graph in which some ray is always 1 has **at least 23 rays**, if the enumerations with 15, 16 and 17 rays are right; 21 with only the first, 22 with the first two ([037b](../math-model/prescribed/037b-forced-one.md)) |
 | `OneCut/` | in a system where no ray can be left out: through 41 rays it stays connected when a ray is deleted, and through **31 rays** also when one more right angle is deleted, if a forced 0 needs 20 rays and a forced 1 needs 23.  For a smallest system the first part needs no hypothesis ([051](../math-model/connectivity/051-cuts-and-types.md)) |
 | `TangentTurns/` | 11 bases, no ray in three of them, and no shared ray with two shared mates: at least **36, 35 or 34** extra right angles on 29 rays if 0, 1 or 2 bases contain two shared rays, and 35 or 34 on 30 rays if 0 or 1 do.  No hypothesis left ([040c](../math-model/turn-count/040c-tangent-turns.md)) |
+| `OddHoles/` | an odd hole is a ring of 5, 7, 9, … right angles without shortcuts.  In every KS system with at most 30 rays (or at most 30 bases, or no ray in three bases) **one survives when all rays in any plane are deleted**, and also when a ray and all its neighbours are.  At least 9 in all, counted by the largest number of bases at a ray.  No hypothesis for these; larger systems assume the strong perfect graph theorem, and the bound 11 Lévy's isoperimetric inequality ([052](../math-model/odd-holes/052-odd-holes-after-every-plane-cut.md)) |
+| `LocalAngles/` | when the angles within the neighbourhoods of the rays determine the field of all angles; for groups joined by rings of length 5, 6 and 7 they do, and a system on 50 rays shows that they need not ([049f](../math-model/fields/049f-local-squared-cosines.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

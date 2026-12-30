@@ -63,6 +63,31 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LocalAngles.Attach
+import LocalAngles.Cycle
+import LocalAngles.Edge
+import LocalAngles.Examples
+import LocalAngles.Field
+import LocalAngles.Hidden
+import LocalAngles.Local
+import LocalAngles.Main
+import LocalAngles.Pentagon
+import LocalAngles.Roots
+import LocalAngles.Rot
+import LocalAngles.Statement
+import LocalAngles.Vec
+import OddHoles.Average
+import OddHoles.Cost
+import OddHoles.Count
+import OddHoles.Examples
+import OddHoles.Few
+import OddHoles.Kempe
+import OddHoles.Levy
+import OddHoles.Local
+import OddHoles.Main
+import OddHoles.Rays
+import OddHoles.Statement
+import OddHoles.Weights
 import TangentTurns.Bridge
 import TangentTurns.Checker
 import TangentTurns.Costs
@@ -2515,4 +2540,66 @@ open TangentTurns
 #print axioms product_inequality
 #print axioms checker_refuses
 #print axioms half_refused
+end
+
+section
+#print axioms OddHoles.cover
+#print axioms OddHoles.marginal
+#print axioms OddHoles.cost
+#print axioms OddHoles.hole_of_antihole
+#print axioms OddHoles.recolour
+#print axioms OddHoles.holesDecide_slim
+#print axioms OddHoles.threeColour_of_spg
+#print axioms OddHoles.decide_spg
+#print axioms OddHoles.decide_small
+#print axioms OddHoles.slim_of_few
+#print axioms OddHoles.ks_small
+#print axioms OddHoles.ks_flat
+#print axioms OddHoles.hitting_form
+#print axioms OddHoles.disjoint_hole
+#print axioms OddHoles.plane_cut
+#print axioms OddHoles.ray_cut
+#print axioms OddHoles.ks_plane_cut
+#print axioms OddHoles.component_cost
+#print axioms OddHoles.component_type
+#print axioms OddHoles.at_ray
+#print axioms OddHoles.after_deletion
+#print axioms OddHoles.eleven
+#print axioms OddHoles.nine
+#print axioms OddHoles.holeMean_levy
+#print axioms OddHoles.cell_diam
+#print axioms OddHoles.mean_two
+#print axioms OddHoles.Examples.met
+#print axioms OddHoles.Examples.ck_small
+#print axioms OddHoles.Examples.ring_five
+#print axioms OddHoles.Examples.one_base
+end
+
+section
+open LocalAngles
+#print axioms path_three
+#print axioms path_three_mem
+#print axioms edge_field
+#print axioms two_starts
+#print axioms generators_tfae
+#print axioms multiquadratic
+#print axioms degree_two_pow
+#print axioms isRot_iff
+#print axioms local_isometry
+#print axioms consecutive
+#print axioms cycle_lemma
+#print axioms Ring.word_ne
+#print axioms two_neighbours
+#print axioms field_eq_of_class
+#print axioms field_eq
+#print axioms degree_bound
+#print axioms field_eq_of_one_class
+#print axioms field_of_generators
+#print axioms criterion_of_pentagon
+#print axioms hidden_signs
+#print axioms fifty_rays
+#print axioms Examples.eight_fails
+#print axioms Examples.eight_conjugate
+#print axioms Examples.critical_not_local
+#print axioms Examples.ck_generates
 end

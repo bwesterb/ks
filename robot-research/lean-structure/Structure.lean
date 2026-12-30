@@ -63,6 +63,36 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TurnsHarmonic.Angles
+import TurnsHarmonic.Bridge
+import TurnsHarmonic.Checker
+import TurnsHarmonic.Costs
+import TurnsHarmonic.Count
+import TurnsHarmonic.Energy
+import TurnsHarmonic.Estimates
+import TurnsHarmonic.Examples
+import TurnsHarmonic.Harmonic
+import TurnsHarmonic.Joint
+import TurnsHarmonic.Local
+import TurnsHarmonic.Main
+import TurnsHarmonic.Pack
+import TurnsHarmonic.Prog
+import TurnsHarmonic.Round
+import TurnsHarmonic.Rules
+import TurnsHarmonic.RunC1
+import TurnsHarmonic.RunC2
+import TurnsHarmonic.RunC3
+import TurnsHarmonic.RunC4
+import TurnsHarmonic.RunP
+import TurnsHarmonic.Select
+import TurnsHarmonic.Small
+import TurnsHarmonic.Sound
+import TurnsHarmonic.Statement
+import TurnsHarmonic.TabData
+import TurnsHarmonic.Tables
+import TurnsHarmonic.Tasks
+import TurnsHarmonic.Total
+import TurnsHarmonic.Wide
 import SinksCandidates.Angle
 import SinksCandidates.Data
 import SinksCandidates.Examples
@@ -2273,4 +2303,26 @@ open SinksCandidates
 #print axioms Examples.one_uncolourable_needed
 #print axioms Examples.moore_sharp
 #print axioms Examples.eight_exists
+end
+
+section
+open TurnsHarmonic
+#print axioms jointBound
+#print axioms inequality_two
+#print axioms untouched_eq
+#print axioms total_raw
+#print axioms total_count
+#print axioms Eleven.part_one
+#print axioms Eleven.part_two
+#print axioms extraPairs
+#print axioms centreTable
+#print axioms privateTable
+#print axioms localEstimates
+#print axioms extraPairsTheorem
+#print axioms lattice
+#print axioms prog_sound
+#print axioms joint_at_one
+#print axioms joint_needs_orth
+#print axioms centre_empty_sharp
+#print axioms checker_refuses
 end

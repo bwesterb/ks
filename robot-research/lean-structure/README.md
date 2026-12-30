@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-one folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last fifty-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -96,6 +96,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `CriticalFields/` | KS systems in which no ray can be left out: their fields of squared cosines are **exactly the finitely generated real fields**, one graph on 50 rays serves every real number field, and the system of 36 rays moves with the same 79 right angles ([049c](../math-model/fields/049c-arbitrary-fields-and-a-motion.md)) |
 | `OneGenerator/` | all coordinates 0 or ± powers of one number t: there is a finite KS system **exactly when tᵃ + tᵇ = 1 with a, b both even or both odd**; in a totally real field only the powers of 2 and √2 remain ([049](../math-model/fields/049-one-multiplicative-generator.md), without the two ways of recognising such systems) |
 | `SinksCandidates/` | smallest systems with no ray in more than two bases: **at least 24, 19, 13 right angles in no base** for 12, 13, 14 bases on 29 rays, and 26, 21, 15 on 30 rays ([046b](../math-model/winner-backup/046b-sinks-and-candidates.md), without the pattern table of its section 4) |
+| `TurnsHarmonic/` | eleven bases, no ray in more than two of them, every shared ray joined to at most one other shared ray: **at least 34, 34, 33 right angles in no base** on 29 rays if 0, 1, 2 bases have two shared rays ([040b](../math-model/turn-count/040b-turns-and-the-fourth-harmonic.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

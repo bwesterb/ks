@@ -129,8 +129,9 @@ So h is a maximum over one angle.  A table with certified rounding gives **h ≤
 There is also a picture for the cap rule: a tree of forced moves.  Start with v = 1.  Take a base whose rays are not known to be 1, and let it fail or have a 1 at
 one of the rays that are still possible.  Go on until nothing is left.  The failures in the tree are the events to pay for.
 
-*A counterexample to the question as we asked it.*  A graph with 31 extra right angles needs k + 11h if only one base branches, too much.  But with two branches it costs 26.0%.
-It is excluded after all, with five rays below the line (checked with `cap-rule.py`).
+*A hard graph, and a correction.*  We first gave a graph with 31 extra right angles here as a counterexample: with only one branching base it would need k + 11h, too much.  That was wrong.
+At ray 12 it needs one k and ten h, 27.7%, because the two branches share a failure and it is paid once (found by an agent, repeated by us with a separate search).  With two branches another ray
+costs only 26.0%.  So the question with one k and ten h is still open.
 
 A solver now makes graphs for three loose bases and four bow-ties and learns from each which others it may skip.  After 78,000 graphs with at most 43 extra right angles
 and 54,000 with at most 31 none passes the cap rule.  But the loop shows no sign of ending, so this is no proof (by an agent).
@@ -138,7 +139,8 @@ and 54,000 with at most 31 none passes the cap rule.  But the loop shows no sign
 8. Next
 -------
 
- 1. The bottleneck is now 12 and 13 bases.  The [cap rule](36-the-cap-rule.md) excluded every graph with 12 or 13 bases we tried: can it stop a branch early?
+ 1. The bottleneck is now 12 and 13 bases.  The [cap rule](36-the-cap-rule.md) excluded every graph with 12 or 13 bases we tried: can it stop a branch early?  (Since then: no, and there are
+    graphs with 12 and with 13 bases that pass it.)
  2. The cap rule for all graphs with 11 bases: why is there always a cheap tree?  Often the best ray is an outer ray of a bow-tie, because the common ray is then 0 at once.
  3. The formula for bases that share two rays.
 

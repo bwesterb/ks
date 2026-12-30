@@ -46,7 +46,7 @@ if __name__ == '__main__':
     a, b = map(int, sys.argv[2].split('/')) if len(sys.argv) > 2 and '/' in sys.argv[2] else (0, 1); full = 'all' in sys.argv
     for i, s in enumerate(l.split()[0] for l in open(sys.argv[1]) if l.strip()):
         if i % b != a: continue
-        n, A = g6(s); T = [t for t in combinations(range(n), 3) if t[1] in A[t[0]] and t[2] in A[t[0]] and t[2] in A[t[1]]]; best = (9, None); below = 0
+        n, A = g6(s); T = [t for t in combinations(range(n), 3) if t[1] in A[t[0]] and t[2] in A[t[0]] and t[2] in A[t[1]]]; best = (9, -1); below = 0
         for v in sorted(range(n), key=lambda v: -len(A[v])):
             x, done = cost(n, A, T, v, best[0] if full and best[0] > C else C)
             if done or not full: best = min(best, (x, v))

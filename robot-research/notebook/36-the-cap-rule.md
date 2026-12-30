@@ -80,7 +80,7 @@ proof for h is needed too.
 
 > **Open.**  Does every graph without a colouring with 11 bases on 29 rays, without a ring of four, have a ray whose sets are paid by less than 29.29%?
 
-(Corrected: this first asked for one event k and ten events h.  That is false, see [round 37](37-squeezing.md).)
+The sharper form is open too: one event k and at most ten different events h, each paid once.  (For a while this page called that false; the graph in question does have such a ray, see [round 37](37-squeezing.md).)
 
 This is a question about graphs only.
 

@@ -39,6 +39,14 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 * [021, matching the ends of extra pairs](transversals/021-matching-extra-ends.md) gives upper bounds on E for complete flat systems. With 29 rays the bounds are 40, 39, 38 and 36 for 11 to 14 bases respectively. For four bow-ties and three loose bases, 011 and 021 together give **32 ≤ E ≤ 38**.
 * [022, flat realizations](loose/022-flat-realizations.md) classifies the geometry of the required triples alone through 13 shared rays. Four forbidden subgraphs suffice. All but one of the 479 patterns with 12 or 13 bases on 29 rays admit placements with no additional orthogonal pairs. A KS exclusion in these cases must also use the extra orthogonalities or their consequences.
 
+For [flat11 line 7](flat-data/flat11.txt#L7), four bow-ties and three loose bases, the current extra-pair range is **34 ≤ E ≤ 36**, counting all bases.
+
+* [026, weighted comparisons](flat-winners/026-weighted-conflicts.md) raises the minimum to 33.
+* [026b, endpoint counts](flat-winners/026b-no-38.md) excludes 38.
+* [026c, finite completion](flat-winners/026c-no-37.md) excludes 37 by checking the two graphs left by the degree count.
+* [026d, angular losses](flat-winners/026d-no-33.md) excludes 33.
+* [026e, remaining centre degrees](flat-winners/026e-centres.md) restricts the degree profiles at 34 through 36.
+
 ## Squared cosines
 
 * [005, pentagon convex hull](pentagon-cuts/005-pentagon-convex-hull.md) characterises all linear inequalities on a single orthogonal pentagon and implements exact separation.

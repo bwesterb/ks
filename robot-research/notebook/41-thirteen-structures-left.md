@@ -160,6 +160,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 041b | no program; the count of rays recomputed | proved: `OneException/`; on at most 29 rays a ray may be in three bases |
 | 042 | program run | proved: `ThreeBowTies/`, with weaker estimates than the text needs |
 | 042b | program run; the exceptional position recomputed | proved: `RigidCorner/`; the forms BG and CG break down at h = r = 1/√3, where a new base appears |
+| 044 | programs run; 23,200 random orders on 232 uncolourable graphs, no exception | proved: `TwoWinners/`, without its last section |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.
 

@@ -63,6 +63,24 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoWinners.Angular
+import TwoWinners.Cert
+import TwoWinners.ConeUpper
+import TwoWinners.Corner
+import TwoWinners.Count
+import TwoWinners.Examples
+import TwoWinners.Final
+import TwoWinners.Forms
+import TwoWinners.Gap
+import TwoWinners.Lost
+import TwoWinners.Main
+import TwoWinners.Poly
+import TwoWinners.Select
+import TwoWinners.Sharp
+import TwoWinners.SharpEnd
+import TwoWinners.Split
+import TwoWinners.Statement
+import TwoWinners.Tetra
 import OneException.Count
 import OneException.Equality
 import OneException.Examples
@@ -1818,4 +1836,24 @@ open OneException
 #print axioms Examples.met
 #print axioms Examples.needs_minimal
 #print axioms Examples.path_exposed
+end
+
+section
+open TwoWinners
+#print axioms selection_theorem
+#print axioms selection_theorem_iff
+#print axioms fixed_one_theorem
+#print axioms separate_of_no_square
+#print axioms separate_of_rays
+#print axioms angular_theorem
+#print axioms sharp_theorem
+#print axioms KK_closed
+#print axioms gg_closed
+#print axioms count_theorem
+#print axioms thirty_three
+#print axioms thirty_three_ks
+#print axioms Examples.hypotheses_met
+#print axioms Examples.separate_needed
+#print axioms Examples.uncolourable_needed
+#print axioms Examples.right_angle_needed
 end

@@ -1,4 +1,4 @@
-// Four loose bases, 046d. Input from verify.py. No external libraries.
+// Four loose bases, 046d and 046e. Input from verify.py. No external libraries.
 #include <algorithm>
 #include <cassert>
 #include <cstdint>
@@ -17,8 +17,8 @@ struct Row {
     int id, key;
 };
 
-int K;
-Set all, option[15], init[17], adj[29];
+int A, K; // Numbers of active rays and active selections.
+Set all, option[15], init[18], adj[30];
 vector<Row> rows;
 long long candidates, filtered, leaves;
 
@@ -60,8 +60,8 @@ void prepare() {
             prohibitions[i] |= Edges(1) << e;
             covers[e] |= Choices(1) << i;
             same_pair[e] = Edges(511) << (9*p);
-            left_end[e] = 17+3*a+pos[a];
-            right_end[e] = 17+3*b+pos[b];
+            left_end[e] = A+3*a+pos[a];
+            right_end[e] = A+3*b+pos[b];
             ++p;
         }
     }
@@ -80,7 +80,7 @@ void complete(Choices need, Edges possible, int depth) {
         for (int i : ids) cout << i << ' ';
         for (int i=0; i<depth; ++i) {
             int e=selected[i];
-            cout << left_end[e]-17 << ' ' << right_end[e]-17 << ' ';
+            cout << left_end[e]-A << ' ' << right_end[e]-A << ' ';
         }
         cout << '\n';
         return;
@@ -131,12 +131,12 @@ void check(const Row& r, const Row& s, const Row& t, const Row& u) {
             if ((h & split) && (h & split)!=split) return;
     }
     ++filtered;
-    copy(init,init+17,adj);
-    fill(adj+17,adj+29,0);
+    copy(init,init+A,adj);
+    fill(adj+A,adj+A+12,0);
     int free_slot[4][15]={};
     for (int i=0; i<4; ++i) {
         ids[i]=four[i]->id;
-        int x=17+3*i;
+        int x=A+3*i;
         link_pair(x,x+1);
         link_pair(x,x+2);
         link_pair(x+1,x+2);
@@ -163,13 +163,14 @@ bool compatible(const Row& x, const Row& y) {
 }
 
 int main() {
-    prepare();
     int n,keys;
-    cin >> K >> n >> keys;
+    cin >> A >> K >> n >> keys;
+    assert(A==17 || A==18);
+    prepare();
     assert(1<=K && K<=15);
     all=(Set(1)<<K)-1;
     for (int i=0; i<K; ++i) cin >> option[i];
-    for (auto& s : init) cin >> s;
+    for (int i=0; i<A; ++i) cin >> init[i];
     for (int i=0; i<n; ++i) {
         Row r;
         r.id=i;

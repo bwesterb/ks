@@ -57,6 +57,36 @@ ray lies in at most two bases ([round 24](../notebook/24-the-run-of-order-28.md)
 
 ![Shares of structures, time and candidates in the run of order 28, by number of bases](img/run-28.svg)
 
+Where the time of order 29 would go
+-----------------------------------
+
+An agent sampled structures with 29 rays on 30 December 2026, with the solver of order 28 (`~/ks-results/agents/ring5/SEARCH`).  CPU hours, all rough:
+
+| bases | structures | low | middle | high | share |
+|---|---|---|---|---|---|
+| 11 | 18 | 2,400 | 8,000 | 25,000 | 17% |
+| 12 | 348 | 5,000 | 15,000 | 90,000 | 33% |
+| 13 | 9,388 | 9,000 | 17,000 | 27,000 | 37% |
+| 14 | 280,530 | 1,500 | 3,300 | 5,400 | 7% |
+| 15 and more | about 3.2 billion | 1,900 | 2,600 | 4,500 | 6% |
+
+The middle values add up to about 46,000 hours, inside the range above; with [taking over](../notebook/35-taking-over.md) for 11 bases about 38,000.
+The value for 12 bases is the weakest: one sample gave 94,000 hours by itself, and the middle leaves it out.
+On 13 structures of order 28 with known times the method gave 0.9 ± 0.3 (12 bases) and 1.3 ± 0.5 (13 bases) times the truth.
+
+About three quarters of the middle sits in 486 **flat** structures, where every ray lies in at most two bases:
+
+| bases | flat | with three or more loose bases |
+|---|---|---|
+| 11 | 7 | 7 |
+| 12 | 53 | 34 |
+| 13 | 426 | 93 |
+
+So a proof that a system on 29 rays has at most two loose bases would remove a large part of the slowest work.
+Making everything with 14 or more bases free would save only 13%.
+
+**Tried: rings of five during the search** ([round 39](../notebook/39-rings-of-five.md)).  The test excludes 3 to 13% of the partial graphs that the present rules let through, but in nine easy cases the search did not get shorter, and one call costs as much as some 300 conflicts.
+
 Changes to the enumeration
 --------------------------
 

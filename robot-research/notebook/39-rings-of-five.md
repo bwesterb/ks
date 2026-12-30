@@ -116,6 +116,6 @@ The repaired test has not been broken, after a short attack only.
  1. A graph that passes the repaired test, or a proof for 11 bases.  If all c(v,·) for one ray v are 0 or 1, they are a colouring.  When can a solution be rounded to that?
  2. Three loose bases and four bow-ties: one question for a solver.  *Tried by an agent, not decided.*  In three runs of about 20 minutes every graph the solver proposed was excluded, but the end did not come nearer; its guess is one to hundreds of CPU days.
     For two loose bases and four bow-ties (10 bases, 26 rays) it did end: every graph without a colouring and without a ring of four is excluded by the three rules alone.  That raises no bound, as at least 11 bases are needed anyway.  Its proof files were not checked by us.
- 3. In the search?  Round 2 tried the two older rules there and found no early gain.
+ 3. In the search?  Round 2 tried the two older rules there and found no early gain.  *Tried by an agent: no gain* ([cost.md](../writeup/cost.md)).
 
 Programs: [`experiments/ring-of-five/`](../experiments/ring-of-five/README.md); Lean: `Linear/` in [`lean-structure/`](../lean-structure/README.md).

@@ -94,4 +94,16 @@ def folded_real():
     f.lines(710, 150, ['Each coloured pair is', '35 degrees apart in space', '(seen up to sign)', 'and coincides when folded.'], size=13.5, dy=20)
     f.lines(710, 255, ['Neither placement', 'can move.'], size=13.5, dy=20, bold=True); f.save()
 
-ALL = [one_group, half_turns, bad_bases, looser_world, one_axis, folded_real]
+def three_bases():
+    f = Fig('three-bases', 900, 330, 'Three bases'); f.text(24, 34, 'Both planes at once would make two of the nine rays coincide', 16, bold=True)
+    P = {'a0': (210, 85), 'a1': (330, 85), 'a2': (270, 150), 'b0': (430, 130), 'b1': (400, 225), 'b2': (470, 270), 'c0': (110, 130), 'c1': (140, 225), 'c2': (70, 270)}
+    for t in 'abc': f.poly([P[t + k] for k in '012'], fill='#e9eef6', stroke=AXIS, sw=1.2, close=True)
+    for p, q in (('a0', 'c0'), ('a1', 'b0')): f.line(P[p], P[q], INK, 2.2)
+    for k, h, m, o in (('1', BLUE, 205, -4), ('2', ORANGE, 292, 4)):
+        for x in ('b' + k, 'c' + k): f.line((270 + o, m), P[x], h, 2, dash='6 5')
+        f.line((270 + o, m), (270 + o, 150), h, 2, dash='6 5')
+    for x, p in P.items(): f.dot(p, 13, INK if x[1] == '0' or x[0] == 'a' else BLUE if x[1] == '1' else ORANGE); f.text(p[0], p[1] + 4, x, 11, '#fff', 'middle', bold=True)
+    f.key(540, 110, [('line', INK, 'right angle'), ('line', BLUE, 'a2, b1, c1 in one plane'), ('line', ORANGE, 'a2, b2, c2 in one plane')])
+    f.lines(540, 205, ['Shaded: the bases A, B and C.', 'One of the two planes is possible, both are not.'], size=13.5, dy=22); f.save()
+
+ALL = [one_group, half_turns, bad_bases, looser_world, one_axis, folded_real, three_bases]

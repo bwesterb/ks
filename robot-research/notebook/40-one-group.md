@@ -177,7 +177,7 @@ in both systems they do not commute in the class-2 quotient, at all 27 rays with
 ![Three rays perpendicular to v: their products are turns about v and commute in space, but not in the group](../writeup/img/one-axis.svg)
 
 So space has a law that the group misses: *all turns about one axis commute*.  With that law added for every ray one gets a smaller group G′, and every placement is still a map of it.
-Whether two rays are forced to coincide in G′ for some graph, which would exclude it, is being tested.
+**The law alone excludes nothing**: in all graphs an agent tried, all half turns stay different in G′.  Section 12 tells what happens when rays *must* be different.
 
 8. What it proves
 -----------------
@@ -264,5 +264,39 @@ These are the 13 rays of Yu and Oh without (−1, 1, 1).  In space nothing can m
 A three-colouring has three colourings with 0 and 1 in it, one for each colour, and each must go wrong somewhere.  One wrong right angle spoils at most two colours: one occurs twice, another may be missing.  So at least two right angles go wrong.
 
 This gives a small averaging rule.  Take three random perpendicular axes and give each ray the colour of the nearest one.  A right angle goes wrong with chance 0.0502 (numerical), and at least two do, so **a system has at least 40 right angles**.  Conway-Kochen has 71; our other rules are stronger.
+
+12. When rays must be different
+-------------------------------
+
+Add to the law of one axis that different rays stay different, and the rule for a ring of four.  Then plain algebra, without angles or colourings, does exclude graphs (by an agent):
+
+| graphs | excluded |
+|---|---|
+| 11 bases on 29 rays | 83 of 232 |
+| candidates on 25 rays | 21 of 31 |
+| candidates on 28 rays, a sample | 36 of 150 |
+| 50 real systems, Conway-Kochen, Peres | 0 |
+
+That is weaker than our other tests, and the proofs are long.  One small theorem came out.
+
+![Three bases with two right angles between them; two triples that cannot both lie in a plane](../writeup/img/three-bases.svg)
+
+> **Theorem 6.**  Let A, B, C be three bases with nine different rays, a0 at a right angle to c0 and a1 at a right angle to b0.
+> Then a2, b1, c1 in one plane and a2, b2, c2 in one plane is impossible.
+
+*Proof.*  Take a0, a1, a2 as the axes x, y, z.  As b0 is perpendicular to y and c0 to x, there are angles s, t, u, v with
+
+ * b0 = (cos s, 0, sin s),  b1 = (−cos u sin s, sin u, cos u cos s),  b2 = (sin u sin s, cos u, −sin u cos s);
+ * c0 = (0, cos t, sin t),  c1 = (sin v, −cos v sin t, cos v cos t),  c2 = (cos v, sin v sin t, −sin v cos t).
+
+Two rays lie in a plane with z when their first two coordinates are proportional.  For b1, c1 and for b2, c2 this says
+
+    cos u cos v sin s sin t = sin u sin v      and      sin u sin v sin s sin t = cos u cos v.
+
+Put X = sin u cos u sin v cos v and multiply: X sin²s sin²t = X.  Either sin s and sin t are 1 or −1, and then b0 = a2 = c0.
+Or X = 0, so one of the four factors is 0; then sin u sin v = 0 and cos u cos v = 0 by the two equations, and so sin u = 0 or cos u = 0.  Then b2 or b1 is the ray y, which is a1.  In each case two of the nine rays coincide.  ∎
+
+With the two perpendiculars of the planes this is a graph on 11 rays (``J@`ICC[Gv_?``) from our library, so it was known to be impossible; now there is a proof by hand.
+It has colourings with three colours, so no test with squared cosines alone can see it.  It is part of 53 of the 232 graphs with 11 bases (by the agent).
 
 Checked with a small program: the numbers in section 5, all sign choices of Conway-Kochen and Peres (Peres: 448 with one bad base, none with 0), the matrix identities on random rays, the examples of section 9, and the twelve rays and the chance of section 11.  The numbers of section 7 come from the same program and from GAP.  The proofs of theorems 1 to 3 are by hand, and an agent went through them; nobody else has read those of theorems 4 and 5 yet.

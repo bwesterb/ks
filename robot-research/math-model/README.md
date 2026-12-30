@@ -26,6 +26,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [041c, simultaneous omissions](matching/041c-simultaneous-omissions.md) leaves just one 30-ray shape in the independent-exposed case of 041b. It also proves a choice lemma for four disjoint bases and two possible prescribed rays with squared projections adding to at least one.
 * [041d, five loose bases](matching/041d-five-loose-bases.md) finishes the independent-exposed case on at most 30 rays. There is also a short hand proof that two prescribed rays with squared overlap at least 1/2 extend over any four disjoint bases avoiding them.
 * [041e, two extra ends](matching/041e-two-extra-ends.md) proves **M ≥ 2 for every flat uncolourable list on at most 30 rays**. Here M counts ends of extra perpendicular pairs on shared rays. The two ends could be at the same ray.
+* [041f, two exceptional shared rays](matching/041f-two-exceptional-edges.md) and [041g, one exceptional shared ray](matching/041g-one-exceptional-edge.md) exclude both ways for M = 2 to come from contacts with private rays. Thus **M ≥ 3 unless there is just one extra pair involving shared rays, joining two of them**. These bounds concern flat uncolourable lists on at most 30 rays.
 
 ## Rays remaining after choosing a state
 

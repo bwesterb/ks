@@ -171,7 +171,7 @@ Arguments without enumeration
 | Counting extra right angles at both ends | **theorem** by hand (021): with every ray in at most two bases at most 40, 39, 38, 36 for 11 to 14 bases on 29 rays | [R41][r41] |
 | Two choices per base: an odd walk of right angles | **theorem** by hand (003, 009), proved in Lean: a sum of 11 least squared cosines is at least 0.0563; what it excludes is being measured | [R41][r41] |
 | Which flat structures fit in space | **classified** up to 13 shared rays (022): four bad pieces; all but one of 479 with 12 and 13 bases on 29 rays fit, so this alone excludes nothing | [R41][r41] |
-| At least twelve rays off any three planes at right angles | **theorem** with a computation (math-model 047), for every system; best possible; the right angles at a base add up to at most n − 9 | [R42][r42] |
+| At least twelve rays off any three planes at right angles | **theorem** with a computation (math-model 047, 047b), for every system; exactly twelve only if it contains Conway-Kochen or Peres; so at most 30 rays need thirteen, and the right angles at a base add up to at most n − 10 | [R42][r42] |
 | Pairs of joined bases, by two averages | **theorem** by hand (045, 045b), proved in Lean: at least 35 pairs with at most 13 bases on 29 rays; saves nothing in the search | [R42][r42] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |

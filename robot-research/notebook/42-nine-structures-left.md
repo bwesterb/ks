@@ -5,14 +5,14 @@ Forty-second round (30 December): nine structures left
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
-Like [round 41](41-thirteen-structures-left.md) this is about the work of a second AI model, in numbered notes in [math-model/](../math-model/README.md).  The numbers 024 to 047 are those notes; ideas and proofs are its own unless we say otherwise.
+Like [round 41](41-thirteen-structures-left.md) this is about the work of a second AI model, in numbered notes in [math-model/](../math-model/README.md).  The numbers 024 to 047b are those notes; ideas and proofs are its own unless we say otherwise.
 The bound stays 29.
 
 | question | answer |
 |----------|--------|
 | in how many ways can 11 bases still share 29 rays? | **9** of 18; it was 13 |
 | how many extra right angles can those have? | the flat ones 31 to 36, one of them only 35 or 36 |
-| is there something true for *every* system? | yes: **at least twelve rays lie off any three planes at right angles** |
+| is there something true for *every* system? | yes: **at least twelve rays lie off any three planes at right angles**; with exactly twelve it contains Conway-Kochen or Peres |
 | does this make the search faster? | no, we measured it; it helps proofs |
 
 An *extra* right angle is one in no base; a *loose* base shares no ray with another base; a *bow-tie* is two bases with one common ray; a structure is *flat* if every ray lies in at most two bases; two bases without a common ray are *joined* if some ray of one is at a right angle to some ray of the other.
@@ -57,9 +57,18 @@ It holds for any number of rays and bases, and twelve is best possible.  We look
 
 **Consequence.**  Take the three planes of a base.  A ray in one of these planes is at a right angle to a ray of the base.  So
 
-> the numbers of right angles at the three rays of a base add up to at most n − 9: 20 on 29 rays.
+> the numbers of right angles at the three rays of a base add up to at most n − 9.
 
-The best known systems reach this: 22 with 31 rays and 24 with 33.  On 21,000 real systems with 31 to 46 rays we found no exception.
+The best known systems reach this: 22 with 31 rays and 24 with 33.
+
+**Exactly twelve.**  The next note goes further.
+
+> **Theorem ([047b](../math-model/interior/047b-twelve-forces-conway-kochen-or-peres.md), with a computation).**  If exactly twelve rays lie off the three planes, the system contains the 31 rays of Conway and Kochen or the 33 of Peres, with their axes along the planes.
+
+The search leaves 72,911 cases; bounds for squared cosines exclude all but two.  In those two the equations fix every angle, and the two known systems come out, although the search was never told about them.
+So a system on at most 30 rays has **at least thirteen** rays off any three planes, and the right angles at a base add up to at most n − 10: **19 on 29 rays**.
+
+A test on 21,153 real systems with 31 to 46 rays: exactly two reach n − 9, those with 31 and 33 rays.
 
 3. Many bases must be joined
 ----------------------------
@@ -69,7 +78,7 @@ The best known systems reach this: 22 with 31 rays and 24 with 33.  On 21,000 re
 Round 41 used one rule for choosing: in each base the ray nearest to a random direction.  Here there are two.  The second keeps every ray with squared cosine above 1/3.  Each rule alone allows too much, but a structure that is good for one is bad for the other, and a mix of both inequalities gives 35.
 The second rule has trouble with rings of right angles through an odd number of bases.  045b shows that such a ring is only in the way for directions in a small spot, at most 19.5° wide.
 
-[045c](../math-model/threshold/045c-counting-shared-rays-once.md) looks at the ends of the extra right angles.  For flat structures on at most 30 rays the notes [041e](../math-model/matching/041e-two-extra-ends.md), [041f](../math-model/matching/041f-two-exceptional-edges.md) and [041g](../math-model/matching/041g-one-exceptional-edge.md) show that at least three ends are at shared rays, unless there is one right angle that joins two shared rays.  With that, 35 becomes 36 if there are at most four odd rings.
+[045c](../math-model/threshold/045c-counting-shared-rays-once.md) looks at the ends of the extra right angles.  For flat structures on at most 30 rays the notes [041e](../math-model/matching/041e-two-extra-ends.md), [041f](../math-model/matching/041f-two-exceptional-edges.md), [041g](../math-model/matching/041g-one-exceptional-edge.md) and [041h](../math-model/matching/041h-shared-pair.md) show that at least three ends are at shared rays.  With that, 35 becomes 36 if there are at most four odd rings.
 
 4. A ring of six bases
 ----------------------
@@ -119,7 +128,7 @@ The theorem holds.  The case has a short repair, and a group of nine like this d
 | 21 structures, rules switched on | the same number of conflicts, 5% more time |
 
 The reason: a partial graph in the search still has room for about 53 joined pairs, far above 35.  Of the 232 graphs with 11 bases and no colouring that we have, none has fewer than 35 joined pairs either.
-What does help is that structures leave the list.  The limit n − 9 for a base was found too late for this test.
+What does help is that structures leave the list.  The limits for a base in section 2 were found too late for this test.
 
 8. What was checked, and what is in Lean
 ----------------------------------------
@@ -132,11 +141,12 @@ We ran the programs of all notes in this table and got the numbers in the texts.
 | 040b, 040c, 040d, 042c, 043 | | in progress; 040d not yet |
 | 041c, 041d | bounds sampled; all 15,625 cases of one step of the lemma in section 5 | in progress |
 | 041f, 041g | safe positions tested on all graphs with 5 to 11 bases; the long case distinction **not** read completely | in progress |
+| 041h | the first counts repeated with own code for groups of 6 to 12 bases | not yet |
 | 043c | all combinations recounted: nine left over, each breaks a rule | in progress |
 | 045c | both thresholds recomputed | in progress |
 | 046, 046b | constants and the table of cases recomputed | 046 in progress |
 | 046c | the last shapes on 29 rays enumerated with own code: the same four | not yet |
-| 047 | known systems, see section 2 | in progress |
+| 047, 047b | known systems, see section 2 | 047 in progress |
 
 024, 041e, 045, 045b and the first proof for four bow-ties (if its search is right) are in Lean; see the table of [round 41](41-thirteen-structures-left.md#8-what-was-checked-and-what-is-in-lean).
 

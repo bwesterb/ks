@@ -141,7 +141,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 023, 023b | read step by step, constants recomputed | proved: `TwoStarsOut/`, `JoinedStars/` |
 | 028 | second program run; example and second colouring recomputed | proved if the enumeration is right: `FifteenActive/` |
 | 026b | programs run; bounds and final table recomputed | proved, with a shorter argument: `AtMost37/` |
-| 030, 030b | programs run; closure, colourings and four finite facts of 030b recomputed | in progress |
+| 030, 030b | programs run; closure, colourings and four finite facts of 030b recomputed | proved if the enumerations are right: `SeventeenActive/` |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.
 

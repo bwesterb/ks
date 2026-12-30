@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SeventeenActive.Examples
+import SeventeenActive.Fifteen
+import SeventeenActive.Five
+import SeventeenActive.Main
+import SeventeenActive.Outside
+import SeventeenActive.Rigidity
+import SeventeenActive.Sixteen
+import SeventeenActive.Statement
+import SeventeenActive.Table
+import SeventeenActive.TableFacts
+import SeventeenActive.Tables
 import AtMost37.Blocks
 import AtMost37.Counting
 import AtMost37.Examples
@@ -1077,4 +1088,24 @@ open AtMost37
 #print axioms without_two
 #print axioms Examples.can_be_met
 #print axioms Examples.pair_needed
+end
+
+section
+open SeventeenActive
+#print axioms Zero.colouring
+#print axioms two_outside
+#print axioms never_one_more
+#print axioms Placement16.rigid
+#print axioms Placement16.extra
+#print axioms never_second_graph
+#print axioms seventeen_active
+#print axioms degree_add_18_le
+#print axioms four_sides16
+#print axioms noSixteenTwo
+#print axioms zeroNeeds_twenty
+#print axioms second_graph
+#print axioms ZeroV.colouring
+#print axioms five_outside
+#print axioms twenty_active
+#print axioms degree_add_21_le
 end

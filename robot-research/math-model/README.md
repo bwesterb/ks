@@ -83,6 +83,7 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 * [027d, eight with a margin](zero-arcs/027d-positive-margin.md) gives an independent selection on any eight bases using only rays of squared height greater than 1/3200 at any pole. Thus **each closed cap of radius one degree misses at least nine required bases**.
 * [027e, propagating height bounds](zero-arcs/027e-propagating-margins.md) shows that two rays missing at most seven required triples together are more than **20°** apart in an uncolourable family. It gives the corresponding bounds through six and an elementary independent-selection lemma for four triples.
 * [027f, sharp two-terminal bounds](zero-arcs/027f-two-terminals.md) determines the largest absolute inner product of two rays which cannot both be 1. With three or four required bases avoiding both, the sharp bounds are **1/√5 and 0.557875…**.
+* [027g, five other bases](zero-arcs/027g-five-contexts.md) proves that two prescribed rays can both be selected if **|x·y| ≥ 0.69** and at most five required bases avoid them. It also classifies the 24 possible minimal patterns for five bases with ≥2 available rays in each.
 * [025c, angular separation](cap-cover/025c-angular-separation.md) gives quantitative bounds when one through seven bases miss two rays.
 * [025d, smaller certificate](cap-cover/025d-shorter-certificate.md) reproves 025b with fewer cells and both C++ and Python verifiers.
 

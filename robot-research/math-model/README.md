@@ -81,6 +81,8 @@ These notes count all orthogonal triples, including any triples a partial search
 
 ## Flat base structures
 
+For **exactly eleven geometric bases covering 29 rays**, at most **nine of the original eighteen** incidence patterns remain. The [original count](../notebook/41-thirteen-structures-left.md) leaves thirteen after 019, 023 and 023b. Two further nonflat patterns fall to 024 and two flat patterns to 026g and 031g with 042c. This leaves four with one threefold ray, and lines 1–5 of the [flat list](flat-data/flat11.txt).
+
 * The [flat incidence lists](flat-data/README.md) give stable line numbers and an independent checker for the 486 flat patterns with 11 to 13 bases on 29 rays.
 * [021, matching the ends of extra pairs](transversals/021-matching-extra-ends.md) gives upper bounds on E for complete flat systems. With 29 rays the bounds are 40, 39, 38 and 36 for 11 to 14 bases respectively. For four bow-ties and three loose bases, 011 and 021 together give **32 ≤ E ≤ 38**.
 * [022, flat realizations](loose/022-flat-realizations.md) classifies the geometry of the required triples alone through 13 shared rays. Four forbidden subgraphs suffice. All but one of the 479 patterns with 12 or 13 bases on 29 rays admit placements with no additional orthogonal pairs. A KS exclusion in these cases must also use the extra orthogonalities or their consequences.
@@ -107,6 +109,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 * [040c, tangents and turns](turn-count/040c-tangent-turns.md) raises all five bounds of 040b by pricing the tangents of the angles to the nearest mates. On 29 rays **E ≥ 36, 35, 34** for lines 7, 6, 5 respectively. On 30 rays **E ≥ 35, 34** for three disjoint bow-ties and three centres with one adjacent pair respectively. Thus line 6 has only 35 and 36 left.
 * [043b, four bow-ties need 37](winner-promotion/043b-four-bowties-need-37.md) proves **E ≥ 37** on line 7 by averaging. Together with 031f this replaces all searches at E ≤ 36 on this pattern.
 * [031g, at most 35 on line 6](flat-continuation/031g-line-six-at-most-35.md) excludes E = 36 by adding the angular degree budget to 031c. Together with 040c this leaves just 35.
+* [042c, marking private comparisons](three-bowties/042c-marked-comparisons.md) proves **E ≥ 37, 36, 35** on lines 7, 6, 5 respectively. Alongside 031g this **excludes line 6**. For three centres on 30 rays the bounds are **36** with disjoint bow-ties and **35** with one adjacent pair of centres.
 
 ## Search at 29 and 30 rays
 

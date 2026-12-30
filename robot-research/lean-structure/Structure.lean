@@ -63,6 +63,33 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourStarts.Charge
+import FourStarts.Check
+import FourStarts.Count
+import FourStarts.Data
+import FourStarts.Examples
+import FourStarts.Facts
+import FourStarts.Graph
+import FourStarts.ListsA
+import FourStarts.ListsB
+import FourStarts.ListsC
+import FourStarts.ListsC0
+import FourStarts.ListsC1
+import FourStarts.ListsC2
+import FourStarts.ListsC3
+import FourStarts.ListsD
+import FourStarts.ListsD0
+import FourStarts.ListsD1
+import FourStarts.ListsD2
+import FourStarts.ListsE
+import FourStarts.ListsE0
+import FourStarts.ListsE1
+import FourStarts.ListsE2
+import FourStarts.Main
+import FourStarts.Sound
+import FourStarts.Statement
+import FourStarts.Steps
+import FourStarts.Table
 import AtMost36.Cap
 import AtMost36.Check38a
 import AtMost36.Check38b
@@ -1888,4 +1915,23 @@ section
 #print axioms AtMost36.atMost36
 #print axioms AtMost36.atMost36_one
 #print axioms AtMost36.rules_hold
+end
+
+section
+open FourStarts
+#print axioms Valid.step
+#print axioms valid_15
+#print axioms all_facts
+#print axioms small_facts
+#print axioms charge_three
+#print axioms charge_loose'
+#print axioms count
+#print axioms no_five
+#print axioms four_graph_of
+#print axioms four_graph
+#print axioms four
+#print axioms four_critical
+#print axioms four_smallest
+#print axioms critical_needed
+#print axioms critical_met
 end

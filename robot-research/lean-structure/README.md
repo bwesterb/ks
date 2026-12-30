@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last forty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last forty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -85,6 +85,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OneException/` | lists of bases without a colouring on at most 30 rays: if every ray is in at most two bases and the graph of bases has no odd cycle, **two shared rays have degree at least five**; what the one remaining exception looks like, on exactly 30 rays ([041b](../math-model/matching/041b-one-exceptional-ray.md)) |
 | `TwoWinners/` | order the rays in any way and let every base be won by its highest ray: there is no colouring **exactly when** every order gives two disjoint bases with winners at a right angle; at least 33 pairs of disjoint bases are joined by a right angle; the constant in the estimate is the best possible ([044](../math-model/winner-contact/044-simultaneous-winners.md), without its last section) |
 | `AtMost36/` | eleven bases on 29 rays, every ray in at most two: the seven patterns are all there are, and **at most 38 right angles lie in no base, without any search**; at most 37 and 36 follow from finite searches, assumed by name (`Runs38`, `Runs37`) ([031c](../math-model/flat-continuation/031c-bases-and-ends.md), [031f](../math-model/flat-continuation/031f-at-most-36.md)) |
+| `FourStarts/` | a smallest system with exactly 11 bases on 29 or 30 rays: **any base and at most four more rays** give all the others, one common perpendicular at a time; false without "smallest" ([034f](../math-model/skeleton-general/034f-four-starts-at-eleven-bases.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

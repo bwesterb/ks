@@ -18,6 +18,10 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [034f, four starting rays](skeleton-general/034f-four-starts-at-eleven-bases.md) reduces this to **four beyond every base** at 11 bases on 29 or 30 rays, by keeping track of vertices still needing a base.
 * [035, one starting ray](one-generator/035-reconstructing-from-one-ray.md) shows that a graph generated from a base and one more ray has only real placements up to a unitary transformation. Includes a 13-ray rigidity certificate inside Conway–Kochen 31 and a census. In every saved order-28 candidate, **any base and at most two other rays suffice**.
 
+## Choosing one ray for a group of bases
+
+* [041, matching shared rays](matching/041-shared-rays.md) proves that **on at most 31 rays an uncolourable list must have a shared ray of degree at least five**. If all shared rays have degree four, a matching reduces each of certain odd components to a single choice. This works with arbitrary degrees on private rays.
+
 ## Rays remaining after choosing a state
 
 * [028, fifteen active rays](active-rays/028-fifteen-active-rays.md) proves **g₃ = 15** over both ℝ and ℂ by enumeration. The equality case can always be coloured with the state assigned zero, even with arbitrary rays in its perpendicular plane. Every KS set therefore has **Δ ≤ n − 17**.
@@ -46,6 +50,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 
 ## Spherical bounds
 
+* [040, turns through a ray](turn-count/040-turns-between-bases.md) bounds a sum over two-step paths by the number of disjoint base pairs without an orthogonality between them. The sharp matrix inequality charges angular losses at both ends of a path.
 * [036, ten required bases always have a colouring](frame-average/036-ten-bases-always-colour.md) gives **at least eleven required bases** even if other geometric bases only impose pair constraints. The proof combines angular gaps with Legendre polynomials of degrees 4, 10, 14 and 26 and a short integer certificate. It needs no graph enumeration.
 * [001, pentagon loss](pentagon-loss/001-pentagon-loss.md) excludes a pentagon of extra edges under the two-neighbour hypothesis with eleven bases.
 * [002, cap bound](cap-bound/002-sharp-cap-bound.md) gives the analytic optimum for two specified neighbours of different rays of a missed base.

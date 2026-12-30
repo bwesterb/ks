@@ -44,6 +44,10 @@ import Polygon.Examples
 import CapRule.Examples
 import CapRule.Order25
 import Mates.Examples
+import Interval.Untouched
+import Interval.Forced
+import Interval.Examples
+import Interval.Crit
 
 #print axioms ThreeSquares.threeSquares
 #print axioms ThreeSquares.baseSum
@@ -439,3 +443,23 @@ end
 #print axioms Mates.table_two
 #print axioms Mates.d_one'
 #print axioms Mates.uncolourable_needed
+
+#print axioms Interval.row
+#print axioms Interval.edge
+#print axioms Interval.pathUnit
+#print axioms Interval.path
+#print axioms Interval.pathLe
+#print axioms Interval.phi1
+#print axioms Interval.phi2
+#print axioms Interval.phi3
+#print axioms Interval.fiveVectors
+#print axioms Interval.fiveGraph
+#print axioms Interval.fiveUntouched
+#print axioms Interval.residueCount
+#print axioms Interval.halvesSound
+#print axioms Interval.ninth_sharp
+#print axioms Interval.fifth_sharp
+#print axioms Interval.three_needs_more
+#print axioms Interval.ck_passes
+#print axioms Interval.Crit.no0
+#print axioms Interval.Crit.no216

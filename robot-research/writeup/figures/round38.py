@@ -63,4 +63,15 @@ def ten_on_25():
     f.lines(560, 190, ['Seen from above: v in the middle, the directions', 'at a right angle to v on the edge (open circle:', 'the other end of the same line).'], size=13, dy=19, fill=SOFT)
     f.lines(560, 275, ['In a real system a direction in one or two bases', 'leaves at least five bases without a neighbour.', 'Here only four.  So this set cannot be what', 'forces a direction in a system with 12 bases.'], size=13.5, dy=20); f.save()
 
-ALL = [row_of_four, three_halves, which_test, ten_on_25]
+CHAIN = 'F 0 5, N 0 6, F 6 27, N 6 26, F 6 9, N 6 8, F 6 14, N 6 10, F 6 26, N 6 27, F 6 0, N 0 5'      # first chain of graph 19 in lean-structure/Interval/Crit.lean
+def near_far():
+    f = Fig('near-far', 900, 300, 'A chain of near and far'); f.text(24, 34, 'If ray 0 is far from ray 5, then it is near ray 5.  So it is near.', 16, bold=True)
+    C = [c.split() for c in CHAIN.split(', ')]
+    for i, (k, a, b) in enumerate(C):
+        r, j = divmod(i, 6); x, y = 24 + 146 * j, 80 + 95 * r; near = k == 'N'; end = i in (0, 11)
+        f.rect(x, y, 112, 40, BLUE2 if near else '#f0f0f0', 6, ORANGE if end else BLUE if near else AXIS, 2.5 if end else 1.2); f.text(x + 56, y + 25, '%s %s %s' % (a, 'near' if near else 'far from', b), 13.5, INK, 'middle', bold=end)
+        if j < 5: f.arrow((x + 114, y + 20), (x + 143, y + 20), INK, 1.5)
+        elif r == 0: f.poly([(x + 56, y + 42), (x + 56, y + 66), (80, y + 66)], stroke=INK, sw=1.5); f.arrow((80, y + 66), (80, y + 92), INK, 1.5)
+    f.lines(24, 252, ['near: at most 45 degrees, far: at least 45.  From near to far: the two others are at a right angle.', 'From far to near: they share a base whose third ray is at a right angle to the first.'], size=13, dy=20, fill=SOFT); f.save()
+
+ALL = [near_far, row_of_four, three_halves, which_test, ten_on_25]

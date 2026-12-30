@@ -54,7 +54,9 @@ A chain of such steps from 1 - c(v,x) to c(v,x) says c(v,x) ≥ 1/2.  Two ends a
  * **three halves**: v is near all three rays of a base; the sum would be 3/2;
  * **a forced right angle**: two of the three already add up to 1, so the third is 0.  Add that right angle.  If it closes a ring of four, the graph is not embeddable.
 
-This uses whole numbers only.  It excludes all 232 graphs with 11 bases on 29 rays, and only 60 of 200 with 16 to 18 bases.  Three graphs with 10 and 11 bases survive it and need the bound 1/9.
+![Twelve steps, alternately far and near, that end in: ray 0 is near ray 5](../writeup/img/near-far.svg)
+
+This uses whole numbers only, and a list of steps is easy to check: Lean proves that a correct list excludes the graph (`lean-structure/Interval/`).  It excludes all 232 graphs with 11 bases on 29 rays, and only 60 of 200 with 16 to 18 bases.  Three graphs with 10 and 11 bases survive it and need the bound 1/9.
 
 3. What turned out false
 ------------------------
@@ -76,9 +78,11 @@ It gives cosine 0 to 74 pairs that are not joined in the graph.  43 of the candi
 
 Call a base untouched by v if it contains neither v nor a neighbour of v.
 
-> **Lemma** (hand proof, checked once by a second reader; not yet in Lean).  In a system a ray in at most two bases leaves at least **five** bases untouched.
+> **Lemma.**  In a system a ray in at most two bases leaves at least **five** bases untouched.
 
-The proof refines the frame lemma: colour by quarters round v, for an angle that no other ray of a base with v has, and count which bases can fail.  Conway-Kochen has a ray with 8, the least in Peres is 10.
+This is rule 1' of [round 22](22-colouring-rules.md), already in Lean (`lean-rules/Bridge/`); we proved it again before we noticed.  A second, shorter proof is in Lean now too.
+
+The new proof refines the frame lemma: colour by quarters round v, for an angle that no other ray of a base with v has, and count which bases can fail.  Conway-Kochen has a ray with 8, the least in Peres is 10.
 So with 11 bases a ray in one base has at most five extra right angles, a ray in two bases at most four.
 
 5. Ten bases that force a 0
@@ -117,7 +121,7 @@ Both conditions are open.  The evidence for the second is four examples.
 
  1. An adversary for the interval test: a graph without a colouring that passes it, or a short list of small contradictions that every graph contains.
  2. A proof for 11 bases with three halves and four in a row.
- 3. The lemma of section 4 and the equation of section 1 in Lean; a second program for the angles with four and five moves.
+ 3. A second program for the angles with four and five moves.  (The equation of section 1, the bounds 1/9 and 1/5 and the soundness of three halves are now in Lean, with certificates for 217 of the 232 graphs with 11 bases.)
  4. Ten bases with five untouched ones: find one, or prove there is none.
 
-Programs: [`experiments/interval-test/`](../experiments/interval-test/README.md) (sections 1 to 3), [`experiments/forcing-a-zero/`](../experiments/forcing-a-zero/README.md) (`check-ten.py` for the set D).
+Programs: [`experiments/interval-test/`](../experiments/interval-test/README.md) (sections 1 to 3), Lean: `Interval/` in [`lean-structure/`](../lean-structure/README.md), [`experiments/forcing-a-zero/`](../experiments/forcing-a-zero/README.md) (`check-ten.py` for the set D).

@@ -160,8 +160,8 @@ Arguments without enumeration
 | Taking over the 1 from a ray of the same base | **theorem** for all graphs, in Lean; at least 29 extra right angles for 11 bases with three loose ones; nearly sharp in real systems; the largest share per base by a formula, exact for two neighbours per ray | [R35][r35] |
 | The cap rule: one inequality for every ray | **theorem**, in Lean; excludes all 31 candidates on 25 rays and most on 26 and 27; for all graphs with 11 bases open, the hardest found is 5% below the line; some graphs with 12, 13 and 16 bases pass | [R36][r36], [R38][r38] |
 | A formula for the right angles outside the bases | **theorem**, in Lean: 3T + E ≥ n + 33; in the search 11 bases go about 50 times faster, 12 and 13 do not | [R37][r37] |
-| Near and far: three halves | **lemma**, whole numbers only: excludes all 232 graphs with 11 bases on 29 rays, not some others with 10 and 11; for all graphs open | [R38][r38] |
-| Bases untouched by a ray | **lemma**, by hand: a ray in at most two bases leaves at least five; if ten bases with five untouched never force a 0, and fewer than ten never do, 12 bases need 36 rays | [R38][r38] |
+| Near and far: three halves | **lemma**, in Lean, whole numbers only: excludes all 232 graphs with 11 bases on 29 rays, not some others with 10 and 11; for all graphs open | [R38][r38] |
+| Bases untouched by a ray | **lemma**, in Lean (rule 1' of round 22): a ray in at most two bases leaves at least five; if ten bases with five untouched never force a 0, and fewer than ten never do, 12 bases need 36 rays | [R38][r38] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; **no bound**, also not with lower bounds on angles | [R33][r33], [R38][r38] |

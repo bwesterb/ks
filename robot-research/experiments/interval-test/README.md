@@ -16,4 +16,5 @@ Is there a position in space for a graph?  Give the squared cosine of every pair
 | `cap-passes.g6` | 200 graphs on 26 and 27 rays that the cap rule does not exclude |
 | `order28-linear.g6` | the 43 candidates of order 28 that satisfy all linear equations with the bound 1/9 |
 | `real.g6` | 50 real systems, which no test may exclude (the program does not check again that those above 60 rays have no colouring) |
+| `lean-certificates.py` | writes the certificates of three halves as a Lean file (`../../lean-structure/Interval/Crit.lean`) |
 | `linear-solution.json` | exact solution of the linear equations for a graph with 11 bases on 27 rays |

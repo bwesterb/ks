@@ -40,6 +40,16 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 * [020, two disjoint threefold stars](threefold/020-two-stars.md) gives three possible edge-count profiles and a minimum of 36 extra pairs for that eleven-base structure on 29 rays.
 * [023, quarter-turns](incidences/023-two-stars-impossible.md) rules out all three profiles left in 020. Two threefold rays in such a system would have to share a base.
 * [023b, joined stars](incidences/023b-joined-stars-impossible.md) rules out the common-base case. Together with 019 and 023, eleven required bases covering at least 29 rays in an uncolourable family have **at most one threefold ray and no ray of higher multiplicity**.
+* [024, isolated threefold rays](single-centre/024-isolated-threefold.md) rules out both patterns where the unique threefold ray shares no base with a twofold ray. This counts all eleven bases on 29 covered rays.
+
+## Equality with four untouched bases
+
+These notes count all orthogonal triples, including any triples a partial search has yet to discover. They apply over the reals.
+
+* [024b, threefold centre](single-centre/024b-four-untouched.md) shows that if a threefold ray leaves four bases untouched, at least two bases through it consist entirely of shared rays.
+* [024c, pointed rigidity](single-centre/024c-conway-kochen-rigidity.md) identifies the system as Conway–Kochen 31 if there are at most 31 rays in that case.
+* [024d, five untouched bases](single-centre/024d-five-untouched.md) proves that **every ray leaves at least five bases untouched on at most 30 rays**, without a multiplicity assumption.
+* [024e, rigidity at any multiplicity](single-centre/024e-rigidity-any-multiplicity.md) proves that **a ray with just four untouched bases characterizes Conway–Kochen 31** among uncolourable systems of order at most 31. Existence of such a ray in an arbitrary 31-ray system remains open.
 
 ## Flat base structures
 

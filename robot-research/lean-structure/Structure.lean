@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EndPrices.Count
+import EndPrices.Examples
+import EndPrices.General
+import EndPrices.Main
+import EndPrices.Price
+import EndPrices.Rows
+import EndPrices.Statement
 import StrictOrder.Cases
 import StrictOrder.Checker
 import StrictOrder.Eleven
@@ -839,4 +846,27 @@ section
 #print axioms Independent.Examples.ck_not_forced
 #print axioms Independent.Examples.selection_needs_independence
 #print axioms Independent.Examples.regular_ring
+end
+
+section
+open EndPrices
+#print axioms touchedTheorem
+#print axioms pairTheorem
+#print axioms pathsTheorem
+#print axioms priceTheorem
+#print axioms tableTheorem
+#print axioms piecesTheorem
+#print axioms piecesSmallest
+#print axioms nearThirteen
+#print axioms nearPieces
+#print axioms table_graph
+#print axioms bowties_graph
+#print axioms touched_general
+#print axioms pair_any
+#print axioms paths_general
+#print axioms price_general
+#print axioms smallest_table
+#print axioms Examples.with_rule
+#print axioms Examples.without_rule
+#print axioms Examples.general_36
 end

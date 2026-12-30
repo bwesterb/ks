@@ -63,6 +63,27 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeBowTies.Arith
+import ThreeBowTies.Blocks
+import ThreeBowTies.Boxes
+import ThreeBowTies.Costs
+import ThreeBowTies.Cycle
+import ThreeBowTies.Ends
+import ThreeBowTies.Examples
+import ThreeBowTies.Family
+import ThreeBowTies.First
+import ThreeBowTies.Gains
+import ThreeBowTies.Graphs
+import ThreeBowTies.Last
+import ThreeBowTies.LastCases
+import ThreeBowTies.Main
+import ThreeBowTies.Numbers
+import ThreeBowTies.Pay
+import ThreeBowTies.Profiles
+import ThreeBowTies.Rows
+import ThreeBowTies.Statement
+import ThreeBowTies.Total
+import ThreeBowTies.Triangles
 import FiveUntouched.Board
 import FiveUntouched.Box
 import FiveUntouched.BoxB
@@ -1744,4 +1765,24 @@ section
 #print axioms FiveUntouched.fiveUntouched30
 #print axioms FiveUntouched.Examples.not_31
 #print axioms FiveUntouched.Examples.ck_sharp
+end
+
+section
+open ThreeBowTies
+#print axioms thirtyThree
+#print axioms sixtySix
+#print axioms thirtyThreeFlat
+#print axioms Fam.extra
+#print axioms Fam.edges
+#print axioms Fam.four_touch
+#print axioms Fam.gains
+#print axioms only_334
+#print axioms last_334
+#print axioms double
+#print axioms tri_all
+#print axioms tri_centre
+#print axioms pair_pay
+#print axioms Examples.needs_uncolourable
+#print axioms Examples.double_sharp
+#print axioms Examples.margins
 end

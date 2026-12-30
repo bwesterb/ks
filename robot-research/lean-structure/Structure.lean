@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CriticalFields.Degrees
+import CriticalFields.Examples
+import CriticalFields.Graphs
+import CriticalFields.Install
+import CriticalFields.Leaf
+import CriticalFields.Main
+import CriticalFields.Motion
+import CriticalFields.MotionMain
+import CriticalFields.Six
+import CriticalFields.Statement
+import CriticalFields.Turn
 import CosineField.Controls
 import CosineField.Core
 import CosineField.Degree
@@ -2176,4 +2187,26 @@ open CosineField
 #print axioms Examples.ck_frame
 #print axioms Examples.congruent_needs
 #print axioms Examples.axes_rigid
+end
+
+section
+open CriticalFields
+#print axioms motion36
+#print axioms dot_zw
+#print axioms rays36_over
+#print axioms rays36_degree
+#print axioms rays36_transcendental
+#print axioms cosField_eq_ratios
+#print axioms one_graph
+#print axioms text_count
+#print axioms fields_exactly
+#print axioms fifty_two_generators
+#print axioms fifty_number_fields
+#print axioms start36_edges
+#print axioms leaf_edges
+#print axioms Examples.delete_colourable
+#print axioms Examples.critical_not_smallest
+#print axioms Examples.six_needed
+#print axioms Examples.start_field
+#print axioms Examples.mixed_field
 end

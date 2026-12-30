@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last twenty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last twenty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -70,6 +70,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `EndpointCaps/` | on 29 rays with eleven bases, no ray in three, at most 39 right angles in no base, and at most 38 for some structures; a lower bound when the bases have different numbers of shared rays ([031](../math-model/flat-continuation/031-endpoint-capacities.md), [029b](../math-model/lower-extras/029b-unequal-bases.md)) |
 | `FrameForest/` | with any base as axes, the side pairs of the other rays form a forest; a colouring test without the rays in the coordinate planes; at most n − 20 starting rays for some base, if no ray is in three ([033](../math-model/frame-skeleton/033-frame-forest.md), [033b](../math-model/frame-skeleton/033b-few-starting-rays.md)) |
 | `NoFourTies/` | the sign test for any graph; four bow-ties and three loose bases always have a colouring, if a finite statement about graphs is right ([026g](../math-model/flat-winners/026g-no-four-bowties.md)) |
+| `SixStarts/` | six further rays are enough where `SevenStarts/` has seven; if one ray besides a base is enough, every placement with complex numbers is a real one after a unitary map ([034b](../math-model/skeleton-general/034b-six-starting-rays.md), [035](../math-model/one-generator/035-reconstructing-from-one-ray.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

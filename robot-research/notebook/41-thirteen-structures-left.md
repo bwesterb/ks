@@ -148,6 +148,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 029b, 031 | programs run; table of 029b and its constant for three blockers recomputed | bounds proved: `EndpointCaps/` |
 | 033, 033b | program run; forest, flip formula and counts tested with own code on six critical systems | proved: `FrameForest/` |
 | 034 | program run; repeated closure tested with own code on five critical systems with 31 to 39 rays, from every base | proved: `SevenStarts/` |
+| 034b, 035 | programs run; the census of 035 repeated with own code on 700 of the candidates with 28 rays | proved: `SixStarts/` |
 
 All these libraries were built again from scratch by us; none uses `sorry` or `native_decide`.  The proofs in Lean found small omissions in 012 and repaired them, and no false statement.
 

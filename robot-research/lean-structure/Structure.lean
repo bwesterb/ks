@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixStarts.Angles
+import SixStarts.Block
+import SixStarts.Charge
+import SixStarts.Contacts
+import SixStarts.Count
+import SixStarts.Examples
+import SixStarts.Main
+import SixStarts.Realify
+import SixStarts.Run
+import SixStarts.Small
+import SixStarts.Statement
 import NoFourTies.Certificate
 import NoFourTies.Examples
 import NoFourTies.Main
@@ -1300,4 +1311,25 @@ section
 #print axioms NoFourTies.Examples.sign_needed
 #print axioms NoFourTies.alwaysColouring_on
 #print axioms NoFourTies.alwaysColouring_of_crowded
+end
+
+section
+open SixStarts
+#print axioms real_of_one
+#print axioms no_complex
+#print axioms le_ff
+#print axioms new_le
+#print axioms start_block
+#print axioms run
+#print axioms no_queue
+#print axioms charge_all
+#print axioms charge_loose
+#print axioms charge_flat
+#print axioms six
+#print axioms six_critical
+#print axioms six_smallest
+#print axioms two_not_real
+#print axioms one_met
+#print axioms ten_attained
+#print axioms critical_needed'
 end

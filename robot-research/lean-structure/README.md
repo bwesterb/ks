@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last twenty-eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last twenty-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -73,6 +73,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SixStarts/` | six further rays are enough where `SevenStarts/` has seven; if one ray besides a base is enough, every placement with complex numbers is a real one after a unitary map ([034b](../math-model/skeleton-general/034b-six-starting-rays.md), [035](../math-model/one-generator/035-reconstructing-from-one-ray.md)) |
 | `Islands/` | the largest share of the sphere where one given choice of ones fails at a single base; with eleven bases at least 33 such islands in at least 23 sectors ([038](../math-model/islands/038-sharp-island-area.md)) |
 | `FiveStarts/` | with at most twelve bases five further rays are enough; a system of 36 rays in which eight of the nineteen bases need three ([034e](../math-model/skeleton-general/034e-five-starts-through-twelve-bases.md), first row of [034d](../math-model/skeleton-general/034d-forts-and-counterexamples.md)) |
+| `SevenCaps/` | seven bases never force a ray to be 0, so eight are needed; in an uncolourable list of T bases every ray lies in at most T − 8 of them.  Whole proof in the kernel; about 19 minutes to build ([025b](../math-model/cap-cover/025b-seven-cannot-cover.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

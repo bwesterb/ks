@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SevenCaps.Cells
+import SevenCaps.Chart
+import SevenCaps.Checker
+import SevenCaps.Chord
+import SevenCaps.Config
+import SevenCaps.Core
+import SevenCaps.Examples
+import SevenCaps.General
+import SevenCaps.Main
+import SevenCaps.Rows
+import SevenCaps.Slots
+import SevenCaps.Statement
+import SevenCaps.Transport
+import SevenCaps.Vertex
 import FiveStarts.Claim
 import FiveStarts.Examples
 import FiveStarts.Fort
@@ -1388,4 +1402,28 @@ open FiveStarts
 #print axioms three_for_eight
 #print axioms critical_needed
 #print axioms critical_met
+end
+
+section
+#print axioms SevenCaps.transport
+#print axioms SevenCaps.transport_bases
+#print axioms SevenCaps.chain
+#print axioms SevenCaps.row_pieces
+#print axioms SevenCaps.tri_sound
+#print axioms SevenCaps.eight_of_cover_of_check
+#print axioms SevenCaps.basePrice_eight_of_check
+#print axioms SevenCaps.finiteCheck
+#print axioms SevenCaps.eight_of_cover
+#print axioms SevenCaps.uncovered
+#print axioms SevenCaps.basePrice_eight
+#print axioms SevenCaps.members_le
+#print axioms SevenCaps.through_le
+#print axioms SevenCaps.uncovered_family
+#print axioms SevenCaps.not_forced
+#print axioms SevenCaps.Examples.met
+#print axioms SevenCaps.Examples.not_23
+#print axioms SevenCaps.Examples.one_direction
+#print axioms SevenCaps.Examples.refuses
+#print axioms SevenCaps.Examples.no_skip
+#print axioms SevenCaps.Examples.bases_needed
 end

@@ -136,6 +136,7 @@ The Lean proof gave a test as well: if six such bounds between four rays (0, 1/9
 | 007, 002, 001 (the loss of a ring) | formulas and integrals recomputed | proved: `Independent/`, with a slightly weaker number for the loss |
 | 021 | table and counts recomputed on 4803 graphs | proved: `EndPrices/` |
 | 025 (six bases never force a 0) | both bounds recomputed on 200,000 points | proved: `CapCircles/`, without the computed bound of 20 rays |
+| 025b (seven bases never force a 0) | program run | proved: `SevenCaps/`, with a smaller certificate of its own |
 | 017, 020 | totals of 020 recomputed | proved: `BowtieWings/`, `TwoStars/` |
 | 022 | formulas recomputed; the 98 cores counted again with nauty | proved: `FlatFits/`; the full classification if those 98 are all, which is counted twice outside Lean |
 | 023, 023b | read step by step, constants recomputed | proved: `TwoStarsOut/`, `JoinedStars/` |

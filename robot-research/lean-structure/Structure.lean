@@ -63,6 +63,41 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwelveEquality.Arrange
+import TwelveEquality.Cert1335
+import TwelveEquality.Cert1344
+import TwelveEquality.Cert2235
+import TwelveEquality.Cert2244
+import TwelveEquality.Certificates
+import TwelveEquality.Chain
+import TwelveEquality.Clauses
+import TwelveEquality.Completion
+import TwelveEquality.Conditional
+import TwelveEquality.Consequences
+import TwelveEquality.Critical
+import TwelveEquality.Data
+import TwelveEquality.Examples
+import TwelveEquality.Main
+import TwelveEquality.Search
+import TwelveEquality.Search1335
+import TwelveEquality.Search1344
+import TwelveEquality.Search2235
+import TwelveEquality.Search2244a
+import TwelveEquality.Search2244b
+import TwelveEquality.SearchSmall
+import TwelveEquality.Solve
+import TwelveEquality.Sound
+import TwelveEquality.Statement
+import ActivePairs.Arcs
+import ActivePairs.Cost
+import ActivePairs.Examples
+import ActivePairs.General
+import ActivePairs.Main
+import ActivePairs.Price
+import ActivePairs.Repair
+import ActivePairs.Statement
+import ActivePairs.Tab
+import ActivePairs.Twelve
 import OneHighRay.Choose
 import OneHighRay.Close
 import OneHighRay.Examples
@@ -6298,4 +6333,54 @@ section
 #print axioms OneHighRay.Examples.met
 #print axioms OneHighRay.Examples.met_colouring
 #print axioms OneHighRay.Examples.ck_control
+end
+
+section
+open ActivePairs
+#print axioms nine_le
+#print axioms contacts_le
+#print axioms one_le_deg_of_needed
+#print axioms one_le_deg
+#print axioms repair
+#print axioms inequality_two
+#print axioms table_le
+#print axioms two_low
+#print axioms table_exact
+#print axioms degree_sum
+#print axioms count
+#print axioms missing_ge
+#print axioms two_cost
+#print axioms pairs_card
+#print axioms surplus_eq
+#print axioms twofold_le
+#print axioms inequality_three
+#print axioms order_eq
+#print axioms five_missing
+#print axioms mates_le
+#print axioms pairs_le_four
+#print axioms table_twelve
+#print axioms two_low_twelve
+#print axioms all_private
+#print axioms Examples.twelve_needed
+#print axioms Examples.forbid_needed
+#print axioms Examples.ck_met
+#print axioms Examples.prices_refuse
+end
+
+section
+open TwelveEquality
+#print axioms main_copy
+#print axioms main_system
+#print axioms main_critical
+#print axioms main_thirteen
+#print axioms main_degree_base
+#print axioms main_degree_pair
+#print axioms main_degree_sum
+#print axioms search
+#print axioms critical_system
+#print axioms copy_of_search
+#print axioms Examples.both_occur
+#print axioms Examples.needs_uncolourable
+#print axioms Examples.ck_no_peres
+#print axioms Examples.peres_no_ck
 end

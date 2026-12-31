@@ -207,7 +207,7 @@ def source():
     s = replace_once(s, 'popcount(high)==2 && r[axis[1]]==3 && r[n]==3',
                      '!high && r[axis[1]]==2 && r[axis[2]]==2 && r[axis[3]]==2')
     s = replace_once(s, 'cap[x]=7-r[x];', 'cap[x]=6-r[x];')
-    s = replace_once(s, '29<=N&&N<=30', '26<=N&&N<=30')
+    s = replace_once(s, '29<=N&&N<=30', '25<=N&&N<=30')
     s = order_rows(s)
     s = replace_once(s, 'void solve(State h', """
 // Store, for each edge, the rows containing it.
@@ -284,7 +284,7 @@ def main():
     p = int(sys.argv[1])
     orders = (int(sys.argv[2]),) if len(sys.argv) > 2 else (29, 30)
     assert p in (0, 1, 2)
-    assert all(26 <= n <= 30 for n in orders)
+    assert all(25 <= n <= 30 for n in orders)
     data = instances(p, orders)
     with tempfile.TemporaryDirectory() as t:
         work = Path(t)

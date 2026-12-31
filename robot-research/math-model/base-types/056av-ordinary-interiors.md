@@ -9,7 +9,7 @@ two bases. A private ray occurs once, an ordinary ray twice.
 **Theorem, computer-assisted.** For every basis of three
 ordinary rays there must be **another ordinary ray
 nonorthogonal to all three**. Through order 29 there
-must be **at least two** such ordinary rays.
+must be **at least three** such ordinary rays.
 
 At order 29 this excludes
 [flat12 lines 12 and 14](../flat-data/flat12.txt#L12).
@@ -20,9 +20,19 @@ of degree three and its three neighbours. **An edge must
 remain.** Indeed the two bases containing the ordinary ray
 from the theorem are both disjoint from the chosen basis.
 
-Through order 29 at least two edges remain. This excludes
-[lines 1, 3, 9, 10, 11, 13 and 20](../flat-data/flat12.txt)
-in addition to 12 and 14.
+Through order 29 **at least three edges remain**. This excludes
+20 of the [53 incidence patterns](../flat-data/flat12.txt)
+on 29 covered rays. The table gives the minimum number of
+remaining edges, over choices of the original degree-three
+vertex. An edge here may come from an ordinary ray with an
+extra perpendicularity to the chosen basis, so the count is
+an upper bound on the number of ordinary interiors.
+
+| Remaining edges | Lines |
+|---:|:---|
+| 0 | 12, 14 |
+| 1 | 1, 3, 9, 10, 11, 13, 20 |
+| 2 | 2, 4, 7, 15, 18, 19, 27, 28, 29, 34, 42 |
 
 With 29 or 30 covered rays the first bound alone removes two
 tree shapes each. If no edge
@@ -61,8 +71,8 @@ where n counts distinct interiors. The first bound follows
 from [057zh](../azimuth-order/057zh-six-untouched-through-thirty.md)
 since 8−sᵢ bases are untouched at axis i. All other equations
 count rays and occurrences. Since s ≤ 6 this gives p ≥ 27−N.
-A counterexample
-would have p = 0 and N ≥ 27, or p = 1 and 26 ≤ N ≤ 29.
+A counterexample would have p = 0 and N ≥ 27, p = 1 and
+26 ≤ N ≤ 29, or p = 2 and 25 ≤ N ≤ 29.
 
 ## 2. Forms and geometric tests
 
@@ -141,6 +151,8 @@ one order. For the two smaller orders also run
 `python3 -B ordinary_frame.py 0 27` and
 `python3 -B ordinary_frame.py 0 28`. For p = 1 use
 `python3 -B ordinary_frame.py 1 N` with N from 26 through 29.
+For p = 2 use `python3 -B ordinary_frame.py 2 N` with N from
+25 through 29.
 
 | Order | p | Initial forms | Nodes | Unresolved leaves |
 |---:|---:|---:|---:|---:|
@@ -152,3 +164,8 @@ one order. For the two smaller orders also run
 | 27 | 1 | 134 | 174,868 | 0 |
 | 28 | 1 | 557 | 4,123,112 | 0 |
 | 29 | 1 | 1,628 | 100,083,839 | 0 |
+| 25 | 2 | 152 | 2,724 | 0 |
+| 26 | 2 | 1,449 | 103,770 | 0 |
+| 27 | 2 | 6,730 | 2,228,541 | 0 |
+| 28 | 2 | 20,698 | 40,593,360 | 0 |
+| 29 | 2 | 38,088 | 466,754,039 | 0 |

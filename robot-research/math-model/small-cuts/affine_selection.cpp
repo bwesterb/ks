@@ -1,14 +1,15 @@
-// 057zzbp. The input is low_degree_mates --list 17.
+// 057zzbp and 057zzbq. Input is low_degree_mates --list 17,
+// appending dense_eighteen for the explicit 18 option.
 // Use the selection recursion and path test from 054d.
 #define main unused_separation_main
 #include "three_separation.cpp"
 #undef main
 
 namespace {
-using Vector=array<long long,17>;
+using Vector=array<long long,18>;
 struct Pivots {
-    int r=0,where[17];
-    Vector row[17];
+    int r=0,where[18];
+    Vector row[18];
 
     // Unit pivots only. Skipping a row can only underestimate
     // the dimension certified by a unit minor.
@@ -29,7 +30,7 @@ struct Pivots {
     }
 };
 
-uint64_t total[18][4]{};
+uint64_t total[19][4]{};
 void solve_affine() {
     bases.clear();
     colourings.clear();
@@ -57,6 +58,9 @@ void solve_affine() {
         for (Mask p=left; p; p&=p-1)
             if (bases[countr_zero(p)]&~repeat) left^=bit(countr_zero(p));
     }
+    // Any surviving nonempty core on eighteen would have every
+    // ray twice by the neighbourhood bound, excluded by 057zzam.
+    if (n==18 && left) { ++total[n][3]; return; }
     visit(0,0);
     Pivots differences;
     for (Mask h:colourings) {
@@ -66,7 +70,7 @@ void solve_affine() {
     }
     auto& count=total[n];
     ++count[0];
-    if (!paths<17>()) return;
+    if (!paths<18>()) return;
     ++count[1];
     cosine::Test intervals;
     if (intervals.refuted(n,g,5)) return;
@@ -78,26 +82,38 @@ void solve_affine() {
 }
 } // namespace
 
-int main() {
+int main(int argc,char** argv) {
+    assert(argc==1 || (argc==2 && !strcmp(argv[1],"18")));
+    int limit=argc==1 ? 17 : 18;
+    uint64_t full=0;
     char s[4096];
     while (fgets(s,sizeof s,stdin)) {
         n=0;
         for (char* x=s; *x;) {
             if (*x<=32) { ++x; continue; }
-            assert(n<17 && *x>='0' && *x<='9');
+            assert(n<limit && *x>='0' && *x<='9');
             g[n++]=strtoul(x,&x,10);
         }
         if (n) {
             ++seen[n];
+            if (n==18) {
+                assert(all_of(g,g+n,[](Mask v){return popcount(v)>=3;}));
+                ++full;
+            }
             solve_affine();
         }
     }
     assert(feof(stdin));
-    uint64_t expected[18]={0,0,0,1,0,1,2,2,4,11,26,69,263,1279,
-                           7176,54227,488458,5231704};
-    for (int i=3; i<=17; ++i) {
+    uint64_t expected[19]={0,0,0,1,0,1,2,2,4,11,26,69,263,1279,
+                           7176,54227,488458,5231704,6050114};
+    for (int i=3; i<=limit; ++i) {
         assert(seen[i]==expected[i]);
         if (total[i][0])
             cerr<<i<<" "<<total[i][0]<<" "<<total[i][1]<<" "<<total[i][2]<<"\n";
+    }
+    if (limit==18) {
+        assert(total[18][3]==8);
+        cerr<<"Minimum degree three on eighteen "<<full
+            <<", nonpeeling "<<total[18][3]<<"\n";
     }
 }

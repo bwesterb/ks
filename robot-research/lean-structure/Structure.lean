@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import StarsApart.Angles
+import StarsApart.Contacts
+import StarsApart.Examples
+import StarsApart.Main
+import StarsApart.Nine
+import StarsApart.Realise
+import StarsApart.Select
+import StarsApart.Space
+import StarsApart.Statement
 import NineTransfer.Control
 import NineTransfer.ControlData
 import NineTransfer.Count
@@ -7911,4 +7920,40 @@ open NineTransfer
 #print axioms ck_plane_sharp
 #print axioms ck_slot_sharp
 #print axioms ck_mates_fail
+end
+
+section
+open StarsApart
+#print axioms exactly_one
+#print axioms fails_iff
+#print axioms equation
+#print axioms StarsApart.failure
+#print axioms select_of_no_order
+#print axioms select_of_perp
+#print axioms select_in_plane
+#print axioms prescribe_leaf
+#print axioms failure_hits
+#print axioms within_half
+#print axioms bisector_half
+#print axioms rayAngle_eq_min
+#print axioms Axes.cos
+#print axioms Axes.bisect
+#print axioms select_one
+#print axioms further_base
+#print axioms extend
+#print axioms realised
+#print axioms all_bases_iff
+#print axioms sharp
+#print axioms one_leaf
+#print axioms same_star
+#print axioms one_contact
+#print axioms degree_le_two
+#print axioms no_cycle
+#print axioms Situation.no_common
+#print axioms Situation.test
+#print axioms situation_of_count
+#print axioms triangle_test
+#print axioms Examples.met
+#print axioms Examples.every_order
+#print axioms Examples.both_centres
 end

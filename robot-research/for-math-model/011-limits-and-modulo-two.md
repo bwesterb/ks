@@ -70,8 +70,11 @@ limit argument needs one frame and has no exceptional pivots.
 These are our own remarks, by hand, not from the paper and not in Lean.
 
 **(a) No completion is needed.** Let X be a finite uncolourable system over a real
-field K, and take a valuation ring of K whose residue field is real and in which
-every number between two members of the ring is again a member. By steps 1 and 2 the
+field K. Choose an ordering of K, and a valuation ring of K in which every number
+between two members of the ring is again a member. The ordering must differ from the
+usual one: within ℝ with its own order, only K itself has this property, since each
+number lies between two integers. (Corrected; the first version did not say this. See
+[069c](../math-model/valuations/069c-real-specializations.md), which also proves more.) By steps 1 and 2 the
 limits of X are again an uncolourable system, with at most |X| rays. So **if X has
 the fewest rays possible, no two rays of X have the same limit**, and the limit is
 again a placement of the same graph. It may have extra right angles.

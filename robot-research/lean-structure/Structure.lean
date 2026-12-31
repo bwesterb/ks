@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SwitchCycles.Angle
+import SwitchCycles.Assign
+import SwitchCycles.Board
+import SwitchCycles.Duality
+import SwitchCycles.Exact
+import SwitchCycles.Examples
+import SwitchCycles.Five
+import SwitchCycles.Flow
+import SwitchCycles.Generic
+import SwitchCycles.GenericMain
+import SwitchCycles.Groups
+import SwitchCycles.Main
+import SwitchCycles.Statement
+import SwitchCycles.Walk
 import CommonMate.Contacts
 import CommonMate.Core
 import CommonMate.Examples
@@ -5943,4 +5957,40 @@ open CommonMate
 #print axioms Examples.ck_four
 #print axioms Examples.none_sharp
 #print axioms Examples.forced_needed
+end
+
+section
+#print axioms SwitchCycles.optimum
+#print axioms SwitchCycles.decompose
+#print axioms SwitchCycles.min_eq_max
+#print axioms SwitchCycles.board_cover
+#print axioms SwitchCycles.explicit
+#print axioms SwitchCycles.witness
+#print axioms SwitchCycles.antichain
+#print axioms SwitchCycles.min_assignment
+#print axioms SwitchCycles.turn_eq
+#print axioms SwitchCycles.edgePrice_eq
+#print axioms SwitchCycles.min_price
+#print axioms SwitchCycles.exists_pole
+#print axioms SwitchCycles.cover_generic
+#print axioms SwitchCycles.generic_rings
+#print axioms SwitchCycles.long_ring
+#print axioms SwitchCycles.generic_witness
+#print axioms SwitchCycles.ks_rings
+#print axioms SwitchCycles.ks_long_ring
+#print axioms SwitchCycles.groups_selection
+#print axioms SwitchCycles.groups_cover
+#print axioms SwitchCycles.groups_witness
+#print axioms SwitchCycles.demand_five
+#print axioms SwitchCycles.five_cycle
+#print axioms SwitchCycles.five_components
+#print axioms SwitchCycles.components_le
+#print axioms SwitchCycles.forced_cover
+#print axioms SwitchCycles.can_be_zero
+#print axioms SwitchCycles.five_untouched_cycle
+#print axioms SwitchCycles.five_untouched_components
+#print axioms SwitchCycles.two_of_repeated
+#print axioms SwitchCycles.Examples.ck_thirteen
+#print axioms SwitchCycles.Examples.bound_fails
+#print axioms SwitchCycles.Examples.five_met
 end

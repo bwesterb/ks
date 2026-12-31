@@ -63,6 +63,21 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourAngles.Adjoin
+import FourAngles.Angle
+import FourAngles.Cap
+import FourAngles.Conic
+import FourAngles.Examples
+import FourAngles.Family
+import FourAngles.FieldCore
+import FourAngles.FieldMain
+import FourAngles.Main
+import FourAngles.Numbers
+import FourAngles.Partition
+import FourAngles.Perturb
+import FourAngles.Quartic
+import FourAngles.Sharp
+import FourAngles.Statement
 import TwentyFiveExtra.Checks
 import TwentyFiveExtra.Cone
 import TwentyFiveExtra.Examples
@@ -10211,4 +10226,39 @@ open TwentyFiveExtra
 #print axioms Examples.closing_needed
 #print axioms Examples.five_needed
 #print axioms Examples.check_can_fail
+end
+
+section
+open FourAngles
+#print axioms exists_mu
+#print axioms family
+#print axioms sum_squares
+#print axioms no_cap_thirty
+#print axioms four_angles
+#print axioms sharp
+#print axioms sharp_angle
+#print axioms single_base_test
+#print axioms cap_of_triples
+#print axioms no_fit
+#print axioms forced_triple
+#print axioms forced_cap
+#print axioms exceptional_pair
+#print axioms exceptional_cap
+#print axioms no_coincidence
+#print axioms clean_of_partition
+#print axioms dual_operator
+#print axioms dual_nonpos
+#print axioms exists_second
+#print axioms second_unique
+#print axioms quartic_decides
+#print axioms placement_alternative
+#print axioms isolated_degree
+#print axioms isolated_two
+#print axioms dense_placements
+#print axioms one_square_root
+#print axioms Examples.smallest_exists
+#print axioms Examples.thirty_sharp
+#print axioms Examples.needs_xy
+#print axioms Examples.cap_needs_room
+#print axioms Examples.clean_exists
 end

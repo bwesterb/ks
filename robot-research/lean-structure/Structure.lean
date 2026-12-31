@@ -63,6 +63,35 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourBlockers.Arc
+import FourBlockers.Check
+import FourBlockers.Count
+import FourBlockers.Delete
+import FourBlockers.Examples
+import FourBlockers.Final
+import FourBlockers.Fine
+import FourBlockers.FineData
+import FourBlockers.First
+import FourBlockers.Graph
+import FourBlockers.GraphData
+import FourBlockers.Joint
+import FourBlockers.Last
+import FourBlockers.Link
+import FourBlockers.Low
+import FourBlockers.LowData
+import FourBlockers.LowDef
+import FourBlockers.LowPair
+import FourBlockers.LowSlice
+import FourBlockers.LowSums1
+import FourBlockers.LowSums2
+import FourBlockers.LowSums3
+import FourBlockers.LowSums4
+import FourBlockers.LowSums5
+import FourBlockers.LowSums6
+import FourBlockers.LowTable
+import FourBlockers.Main
+import FourBlockers.Statement
+import FourBlockers.Steps
 import DyadicAngles.Examples
 import DyadicAngles.Frames
 import DyadicAngles.General
@@ -9798,4 +9827,26 @@ section
 #print axioms DyadicAngles.Examples.ck_seventeen
 #print axioms DyadicAngles.Examples.ck_half
 #print axioms DyadicAngles.Examples.f4_not_two
+end
+
+section
+#print axioms FourBlockers.five_outgoing
+#print axioms FourBlockers.five_outgoing_of
+#print axioms FourBlockers.four_blockers_impossible
+#print axioms FourBlockers.low_pair
+#print axioms FourBlockers.high_overlap
+#print axioms FourBlockers.joint_bound
+#print axioms FourBlockers.small_loss
+#print axioms FourBlockers.last_sector
+#print axioms FourBlockers.count_kappa
+#print axioms FourBlockers.canon
+#print axioms FourBlockers.finals
+#print axioms FourBlockers.finalSpecial
+#print axioms FourBlockers.Four.missing_cross
+#print axioms FourBlockers.exists_four
+#print axioms FourBlockers.four_of_outgoing
+#print axioms FourBlockers.bases12_exists
+#print axioms FourBlockers.contacts_needed
+#print axioms FourBlockers.third_contact_needed
+#print axioms FourBlockers.eight_needed
 end

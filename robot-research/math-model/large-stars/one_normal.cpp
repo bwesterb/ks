@@ -1,5 +1,7 @@
 // 057zp. X absent, Y present, eleven rays off both planes.
-// The graph on these eleven rays uses bits 0 through 10.
+// 057zu with KS_OMIT_SECOND. Both directions present, X dropped
+// from a smallest active contradiction at Y. There are ten or
+// eleven old rays off both planes. The n graph bits are 0 to n-1.
 // Masks for the X-leaves separately use bits 0 through L-1.
 #include <algorithm>
 #include <bit>
@@ -12,7 +14,14 @@ using namespace std;
 using B=uint32_t;
 B bit(int i){return B(1)<<i;}
 int low(B t){return countr_zero(t);}
+#ifdef KS_OMIT_SECOND
+constexpr bool omit=true;
+constexpr int n=KS_OMIT_SECOND;
+static_assert(n==10||n==11);
+#else
+constexpr bool omit=false;
 constexpr int n=11;
+#endif
 constexpr B F=(B(1)<<n)-1;
 B g[n],inside;vector<B>tri,edges,trans;
 int t,id;
@@ -145,7 +154,7 @@ struct Planner{
         }
         bool erasures(int L)const{
             B left=bit(m)-1;
-            if(L==7){
+            if(omit||L==7){
                 for(int i=0;i<n;i++)if(!possible(left&~home[i],0))return false;
                 return true;
             }
@@ -160,7 +169,7 @@ struct Planner{
     // coincide. Add h if used and both centres, then test each
     // possible A in the forced case.
     bool geometry(const Active& b,B special){
-        bool forcedA=(R-na-bool(h)==3);
+        bool forcedA=!omit&&(R-na-bool(h)==3);
         int k=n+L;
         B adj[31]{};
         for(int i=0;i<k;i++)adj[i]=b.adj[i];
@@ -214,7 +223,7 @@ struct Planner{
     B canA;
     B forced[256],bad[256];
     bool after_deletion(const Pick& p)const{
-        for(B d=1;d<bit(L);d++)if(popcount(d)==(L==7?1:R<=14?3:4)){
+        for(B d=1;d<bit(L);d++)if(popcount(d)==(omit||L==7?1:R<=14?3:4)){
             bool ok=false;
             for(int i=0;i<int(options.size());i++)if(!(bad[i]&~d)){
                 B f=forced[i]&~d;
@@ -230,7 +239,7 @@ struct Planner{
     // a known integer weight. Test the equality case of 056y.
     void finish(Side& a){
         ++allocations;
-        bool special=(R-na-bool(h)==3);
+        bool special=!omit&&(R-na-bool(h)==3);
         canA=0;
         if(special){
             for(int j=0;j<L;j++){
@@ -348,7 +357,7 @@ struct Planner{
             spare&=~c;
         }
         for(B f=s;f;f&=f-1)atoms[na++]=bit(low(f));
-        for(L=7;L<=cap;L++){
+        for(L=18-n;L<=cap;L++){
             Side a;
             partition(a,0,0);
         }
@@ -357,6 +366,13 @@ struct Planner{
 void trial(B s,B x,B y,B h,int R){
     ++trials;
     if(!dag(x|h)||!dag(y|h)||!weights(s,x|y|h))return;
+    if(omit){
+        // A vertex on an X mark is in an active triangle and
+        // needs degree at least two within the n-vertex graph.
+        for(B t=x;t;t&=t-1)
+            for(B f=edges[low(t)];f;f&=f-1)
+                if(popcount(g[low(f)])<2)return;
+    }
     if(h){
         for(B f=edges[low(h)];f;f&=f-1)if(popcount(g[low(f)])<2)return;
     }
@@ -392,7 +408,9 @@ int main(){
     return 1;
 #endif
     while(cin>>g[0]){
-        ++id;for(int i=1;i<n;i++)cin>>g[i];assert(cin);
+        ++id;
+        if(omit&&id%2500==0)cerr<<"graphs "<<id<<" intervals "<<attempts<<" unresolved "<<viable<<"\n";
+        for(int i=1;i<n;i++)cin>>g[i];assert(cin);
         tri.clear();inside=0;edges.clear();
         for(B a=F;a;a&=a-1){
             int i=low(a);
@@ -413,6 +431,18 @@ int main(){
         for(B s=0;s<=F;s++){
             int z=popcount(s);
             if(z<3||z>8||!cone(s))continue;
+            if(omit){
+                // Here a counts triples completed by an old X-leaf
+                // and b counts all old pair contexts within F,
+                // including those completed by h.
+                for(int a=max(0,18-n-z);a+z<=8&&2*a+z<=n;a++){
+                    for(int b=0;b+z<=8&&2*b+z<=n;b++){
+                        if(n==11&&t+b<3)continue;
+                        solve(0,s,0,0,0,0,0,a,b,0,t+z+a+b);
+                    }
+                }
+                continue;
+            }
             for(int e=0;e<=1;e++)for(int mx=3;mx<=4-e;mx++){
                 int a=n-z-e-mx;
                 if(a<0||2*a+2*e+z>n||t+a<3)continue;
@@ -424,7 +454,7 @@ int main(){
             }
         }
     }
-    assert(cin.eof()&&id==20112);
+    assert(cin.eof()&&id==(n==11?20112:3839));
     cerr<<"graphs "<<id<<" markings "<<trials<<" retained "<<passed
         <<" assignments "<<allocations<<" needing matching search "<<rough
         <<" partial matchings after deletions "<<minimal

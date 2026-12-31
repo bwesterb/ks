@@ -1,4 +1,4 @@
-// Angular records in 056ak. No input, exact integer arithmetic.
+// Angular records in 056ak and 056aq (-DSIXTEEN). No input, exact integer arithmetic.
 #ifdef NDEBUG
 #error Enable assertions
 #endif
@@ -12,7 +12,12 @@ using namespace std;
 using Z = long long;
 using Big = __int128;
 using Triple = array<int,3>;
-constexpr int B = 15, H = 1000000, A = 1000000, pi = 3141592;
+#ifdef SIXTEEN
+constexpr int B = 16;
+#else
+constexpr int B = 15;
+#endif
+constexpr int H = 1000000, A = 1000000, pi = 3141592;
 constexpr Z C = 1000000000;
 using Row = array<int,B+1>;
 
@@ -51,6 +56,9 @@ int heightCap(int m) {
 }
 struct Arm {
     int m;
+    bool possible(int j) const {
+        return lower[j]<=upper[j] && lower[m-j]<=upper[m-j];
+    }
     Row upper{},lower{};
     void build(int count,int h) {
         assert(0<h && h<H/2);
@@ -59,6 +67,34 @@ struct Arm {
             upper[j]=j*angle(h,H-h,2*j);
             int k=m+1-j;
             lower[j]=max(0,pi-k*angle(h,H-h,k));
+            if constexpr (B==15) continue;
+            // The first j increments and the remaining k angles
+            // of (1) together must still meet the cosine product.
+            auto impossible=[&](int t){
+                int f=t/j,g=(pi-t)/k;
+                if(f>1570800||g>1570800)return true;
+                Z u=power(cosine(f),j),v=power(cosine(g),k);
+                return Big(u)*v*(H-h)<Big(C)*C*h;
+            };
+            int middle=(j*pi)/(m+1);
+            if(lower[j]<middle){
+                int l=lower[j],r=middle;
+                while(l+1<r){
+                    int t=(l+r)/2;
+                    if(impossible(t))l=t;
+                    else r=t;
+                }
+                lower[j]=l;
+            }
+            if(upper[j]>middle+1&&upper[j]<pi){
+                int l=middle+1,r=upper[j];
+                while(l+1<r){
+                    int t=(l+r)/2;
+                    if(impossible(t))r=t;
+                    else l=t;
+                }
+                upper[j]=r;
+            }
         }
         // Enforce the known increase with record index.
         for (int j=2; j<=m; ++j) lower[j]=max(lower[j],lower[j-1]);
@@ -108,9 +144,11 @@ bool possible(Triple m,Triple h) {
         pair[i].build(a[i],a[j],lo[i],lo[j],h[i],h[j]);
     }
     for (int x=0; x<=m[0]; ++x) for (int y=0; y<=m[1]; ++y) {
+        if (B==16 && (!a[0].possible(x) || !a[1].possible(y))) continue;
         int u=pair[0].cap[x][y];
         if (u<m[0]+m[1]-B) continue;
         for (int z=0; z<=m[2]; ++z) {
+            if (B==16 && !a[2].possible(z)) continue;
             int v=pair[1].cap[y][z], w=pair[2].cap[z][x];
             if (v>=m[1]+m[2]-B && w>=m[2]+m[0]-B &&
                 u+v+w>=m[0]+m[1]+m[2]-B) return true;
@@ -137,10 +175,11 @@ int main() {
     Row h{};
     for (int i=2; i<=B; ++i) {
         h[i]=heightCap(i);
-        assert(h[i]<424000);
+        assert(h[i]<(B==15 ? 424000 : 428000));
     }
     for (int a=2; a<=B; ++a) for (int b=a; b<=B; ++b)
         for (int c=b; c<=B; ++c) test({a,b,c},{h[a],h[b],h[c]});
-    assert(nodes==10464 && depth==6);
+    if (B==15) assert(nodes==10464 && depth==6);
+    else assert(nodes==77989 && depth==15);
     printf("boxes %d deepest %d\n",nodes,depth);
 }

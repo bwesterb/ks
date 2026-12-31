@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DisjointObstructions.Crossing
+import DisjointObstructions.Examples
+import DisjointObstructions.Main
+import DisjointObstructions.Statement
 import SmallestTwoFailures.Count
 import SmallestTwoFailures.Examples
 import SmallestTwoFailures.Failures
@@ -13071,4 +13075,22 @@ section
 #print axioms SmallestTwoFailures.attained
 #print axioms SmallestTwoFailures.not_covered
 #print axioms SmallestTwoFailures.sharp
+end
+
+section
+#print axioms DisjointObstructions.main_terminals
+#print axioms DisjointObstructions.main_crossings
+#print axioms DisjointObstructions.main_table
+#print axioms DisjointObstructions.main_assignment
+#print axioms DisjointObstructions.main_formal_rule
+#print axioms DisjointObstructions.two_copies
+#print axioms DisjointObstructions.main
+#print axioms DisjointObstructions.none_critical
+#print axioms DisjointObstructions.none_uncolourable
+#print axioms DisjointObstructions.critical_all
+#print axioms DisjointObstructions.uncolourable_all
+#print axioms DisjointObstructions.assigned
+#print axioms DisjointObstructions.sharp
+#print axioms DisjointObstructions.not_covered
+#print axioms DisjointObstructions.values
 end

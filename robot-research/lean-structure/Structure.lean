@@ -63,6 +63,42 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ParityBlocks.Boundary
+import ParityBlocks.Colour
+import ParityBlocks.Example25
+import ParityBlocks.Examples
+import ParityBlocks.Final18
+import ParityBlocks.Hard
+import ParityBlocks.Lists
+import ParityBlocks.Main
+import ParityBlocks.Place
+import ParityBlocks.Poly
+import ParityBlocks.Prism
+import ParityBlocks.PrismData
+import ParityBlocks.Profiles
+import ParityBlocks.Separate
+import ParityBlocks.Statement
+import ParityBlocks.Tab_pair16P0
+import ParityBlocks.Tab_pair19P0
+import ParityBlocks.Tab_pair19S0
+import ParityBlocks.Tab_pair22P0
+import ParityBlocks.Tab_pair22S0
+import ParityBlocks.Tab_pair22T0
+import ParityBlocks.Tab_pair23P0
+import ParityBlocks.Tab_pair24P0
+import ParityBlocks.Tab_pair24S0
+import ParityBlocks.Tab_pair24T0
+import ParityBlocks.Tab_prism14P0
+import ParityBlocks.Tab_prism15P0
+import ParityBlocks.Tab_prism17P0
+import ParityBlocks.Tab_prism17S0
+import ParityBlocks.Tab_prism17S1
+import ParityBlocks.Tab_prism17S2
+import ParityBlocks.Tab_prism17S3
+import ParityBlocks.Tab_prism17S4
+import ParityBlocks.Tab_prism17S5
+import ParityBlocks.Tab_prism17S6
+import ParityBlocks.Tab_prism17S7
 import SphericalMixtures.Average
 import SphericalMixtures.Check
 import SphericalMixtures.Core
@@ -12107,4 +12143,62 @@ section
 #print axioms SphericalMixtures.Examples.eleven_defect
 #print axioms SphericalMixtures.Examples.uncolourable_needed
 #print axioms SphericalMixtures.Examples.pentagon_needed
+end
+
+section
+#print axioms ParityBlocks.boundary_erase
+#print axioms ParityBlocks.parity
+#print axioms ParityBlocks.swap
+#print axioms ParityBlocks.minimal_pair
+#print axioms ParityBlocks.count_rays
+#print axioms ParityBlocks.count_bases
+#print axioms ParityBlocks.pair_rows
+#print axioms ParityBlocks.quad_rows
+#print axioms ParityBlocks.exchange
+#print axioms ParityBlocks.separated
+#print axioms ParityBlocks.step
+#print axioms ParityBlocks.normal
+#print axioms ParityBlocks.model_iff
+#print axioms ParityBlocks.follow
+#print axioms ParityBlocks.curve_of
+#print axioms ParityBlocks.to_model
+#print axioms ParityBlocks.prismPlacements
+#print axioms ParityBlocks.colourings_eq
+#print axioms ParityBlocks.placed_iff
+#print axioms ParityBlocks.prismColourings
+#print axioms ParityBlocks.special_unique
+#print axioms ParityBlocks.overlap_eq
+#print axioms ParityBlocks.congruent18
+#print axioms ParityBlocks.overlap18
+#print axioms ParityBlocks.eighteen
+#print axioms ParityBlocks.agree
+#print axioms ParityBlocks.twentyFive
+#print axioms ParityBlocks.basis_signs
+#print axioms ParityBlocks.hard_refuted
+#print axioms ParityBlocks.no_pair16
+#print axioms ParityBlocks.no_pair19
+#print axioms ParityBlocks.no_pair22
+#print axioms ParityBlocks.no_pair23
+#print axioms ParityBlocks.no_pair24
+#print axioms ParityBlocks.no_prism14
+#print axioms ParityBlocks.no_prism15
+#print axioms ParityBlocks.no_prism17
+#print axioms ParityBlocks.lengths
+#print axioms ParityBlocks.noPair24
+#print axioms ParityBlocks.independent24
+#print axioms ParityBlocks.at17
+#print axioms ParityBlocks.ten_exceptional
+#print axioms ParityBlocks.eleven_exceptional
+#print axioms ParityBlocks.fourAt17
+#print axioms ParityBlocks.threeAt18
+#print axioms ParityBlocks.Examples.frame_near
+#print axioms ParityBlocks.Examples.family_list
+#print axioms ParityBlocks.Examples.family_ten
+#print axioms ParityBlocks.Examples.family_first
+#print axioms ParityBlocks.Examples.not_complete
+#print axioms ParityBlocks.Examples.sharp25
+#print axioms ParityBlocks.Examples.generic
+#print axioms ParityBlocks.Examples.sharp17
+#print axioms ParityBlocks.Examples.sharp18
+#print axioms ParityBlocks.Examples.geometric_example
 end

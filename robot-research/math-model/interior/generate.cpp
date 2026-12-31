@@ -108,7 +108,12 @@ int main(){
                 canonical(h,{bit(n)-1},key);
                 if(!seen.insert(key).second)continue;
                 next.push_back(h);
+#ifdef KS_MINIMUM_TWO
+                // The added vertex attained the new minimum degree.
+                if(d >= 2){
+#else
                 if(s && (Limit <= 11 || n == Limit)){
+#endif
                     cout<<key<<'\n';
                     ++covered;
                 }

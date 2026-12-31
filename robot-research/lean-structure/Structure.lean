@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourOrdinary.ControlData
+import FourOrdinary.Count
+import FourOrdinary.Examples
+import FourOrdinary.Main
+import FourOrdinary.Statement
 import FourPairContexts.ControlData
 import FourPairContexts.Examples
 import FourPairContexts.Main
@@ -10072,6 +10077,25 @@ open FourPairContexts
 #print axioms exists_form
 #print axioms at_most_two_extra
 #print axioms at_most_two_extra'
+#print axioms rules_met
+#print axioms numbers_needed
+end
+
+section
+open FourOrdinary
+#print axioms mates_twice
+#print axioms active_count
+#print axioms Case.setting
+#print axioms Case.four
+#print axioms Case.load_eq
+#print axioms Case.two_le
+#print axioms Case.le_three_private
+#print axioms exists_form
+#print axioms no_case
+#print axioms no_mate_thirty
+#print axioms no_single_mate
+#print axioms ordinary_mates
+#print axioms ordinary_mates'
 #print axioms rules_met
 #print axioms numbers_needed
 end

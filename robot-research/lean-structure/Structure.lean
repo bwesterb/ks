@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NoMatchingPartition.Contacts
+import NoMatchingPartition.Critical
+import NoMatchingPartition.Examples
+import NoMatchingPartition.Main
+import NoMatchingPartition.Statement
 import AbsoluteDegree.Chart
 import AbsoluteDegree.Count
 import AbsoluteDegree.Examples
@@ -10546,4 +10551,26 @@ section
 #print axioms AbsoluteDegree.hypotheses_met
 #print axioms AbsoluteDegree.small_field
 #print axioms AbsoluteDegree.not_always
+end
+
+section
+open NoMatchingPartition
+#print axioms TriangleRules.IsSmallestKS.rayCritical
+#print axioms RayCritical.in_base
+#print axioms RayCritical.third
+#print axioms contacts_of_sizes
+#print axioms ContactPartition.pq
+#print axioms ContactPartition.forced_contacts
+#print axioms ContactPartition.exceptional
+#print axioms exceptional_needs_31
+#print axioms partition_of_matching
+#print axioms no_partition_through_30
+#print axioms smallest_no_partition
+#print axioms partition_at_31
+#print axioms repeated_contacts
+#print axioms repeated_needs_30
+#print axioms repeated_closed_by_one
+#print axioms Examples.critical_exists
+#print axioms Examples.two_contacts
+#print axioms Examples.three_contacts
 end

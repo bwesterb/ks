@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import UnavoidablePairs.Checker
+import UnavoidablePairs.Ends
+import UnavoidablePairs.Ends9
+import UnavoidablePairs.Examples
+import UnavoidablePairs.Extend
+import UnavoidablePairs.Facts
+import UnavoidablePairs.Fields
+import UnavoidablePairs.Goals
+import UnavoidablePairs.Main
+import UnavoidablePairs.Nine
+import UnavoidablePairs.Roots
+import UnavoidablePairs.Statement
+import UnavoidablePairs.Tests
+import UnavoidablePairs.Trees7
+import UnavoidablePairs.Trees8
+import UnavoidablePairs.Trees9a
+import UnavoidablePairs.Trees9b
 import TwoConflicts.Examples
 import TwoConflicts.Main
 import TwoConflicts.Statement
@@ -10726,4 +10743,20 @@ open TwoConflicts
 #print axioms Examples.no_switch_for_three
 #print axioms Examples.hypotheses_met
 #print axioms Examples.control_colourable
+end
+
+section
+open UnavoidablePairs
+#print axioms UnavoidablePairs.unavoidable_pairs
+#print axioms UnavoidablePairs.unselected_support
+#print axioms UnavoidablePairs.supports
+#print axioms UnavoidablePairs.peeling
+#print axioms UnavoidablePairs.fields
+#print axioms UnavoidablePairs.nine_outsiders
+#print axioms UnavoidablePairs.nine_family
+#print axioms UnavoidablePairs.nine_fields
+#print axioms UnavoidablePairs.Examples.six_met
+#print axioms UnavoidablePairs.Examples.nine_met
+#print axioms UnavoidablePairs.Examples.omission_needed
+#print axioms UnavoidablePairs.Examples.two_needed
 end

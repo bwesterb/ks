@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and twenty-six folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and twenty-seven folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -271,6 +271,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `RepeatedSupports/` | two loose bases that touch each other and lean on directions they **share**: an exact test of whether they fit in space, at most two positions when they can't move, and one square root is enough ([049zl](../math-model/fields/049zl-repeated-supports.md)); two conics that fix the position of a small outside part in at most four ways ([049zk](../math-model/fields/049zk-four-placements.md) §2–4). Nothing is assumed; the list of cases in 049zk §1 is not included |
 | `EveryDeletion/` | leave out any one direction and colour the rest: the directions that are 1 already fix the numbers of the whole system up to one square root, and leave at most two ways to complete it ([064l](../math-model/island-skeleton/064l-every-deletion-through-thirty-one.md)). Works for every system those directions generate; that they do so through 31 directions rests on the computer result 059e, as hypothesis `LeavesTwenty31`. A 36-direction system really has two completions |
 | `TwoConflicts/` | choose the strongest direction in every base: if exactly **two** pairs of chosen directions clash and each has two suitable alternatives, one change at each clash always repairs it. Answers problems 14 and 15 of the [forty problems](../math-model/handoff/076-forty-pointed-problems.md), building on [044](../math-model/winner-contact/044-simultaneous-winners.md). With three clashes it can fail: 18 whole-number directions, checked by Lean's kernel. Nothing is assumed |
+| `UnavoidablePairs/` | a part of a system that sticks out of a closed set: with six, seven or eight directions outside, at most 8, 4 or 1 pairs inside are unavoidable ([049zi](../math-model/fields/049zi-unavoidable-pairs.md)); up to nine outside, three omissions suffice, and each piece needs at most one square root ([049zf](../math-model/fields/049zf-eight-outsiders.md) §6). Nothing is assumed: the case trees, about 91,000 steps, are checked by Lean's kernel |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

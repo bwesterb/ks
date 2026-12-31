@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoBaseMatrix.Examples
+import TwoBaseMatrix.Forms
+import TwoBaseMatrix.Main
+import TwoBaseMatrix.Minors
+import TwoBaseMatrix.Param
+import TwoBaseMatrix.Statement
 import ForcedProjections.Avoid
 import ForcedProjections.Coplanar
 import ForcedProjections.Examples
@@ -10473,4 +10479,33 @@ open ForcedProjections
 #print axioms Examples.strict_ex
 #print axioms Examples.fails_ex
 #print axioms Examples.needs_coplanar
+end
+
+section
+open TwoBaseMatrix
+#print axioms parametrization
+#print axioms cone_iff
+#print axioms form_H
+#print axioms least_eigenvalue
+#print axioms common_least
+#print axioms min_eq_max
+#print axioms definite_of_cone
+#print axioms rational_definite
+#print axioms gen_iff
+#print axioms matrix_test
+#print axioms suffices_for_all
+#print axioms test_vectors
+#print axioms scalar_suffices
+#print axioms ray_iff
+#print axioms inner_ray
+#print axioms only_freedom
+#print axioms minors_iff
+#print axioms definite_test
+#print axioms rational_test
+#print axioms entries_mem
+#print axioms field_certificate
+#print axioms Examples.scalar_stronger
+#print axioms Examples.impossible_ex
+#print axioms Examples.orientation_needed
+#print axioms Examples.coplanar_case
 end

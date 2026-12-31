@@ -63,6 +63,37 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SignField.Blockers
+import SignField.Classes
+import SignField.Deletion
+import SignField.Examples
+import SignField.Four
+import SignField.FrameSigns
+import SignField.Main
+import SignField.Octant
+import SignField.OneLabel
+import SignField.Planes
+import SignField.SecondRoot
+import SignField.Signs
+import SignField.SixRays
+import SignField.Space
+import SignField.Statement
+import SignField.TwoLabels
+import SignField.Zero
+import LowOverlap.Checks
+import LowOverlap.Count
+import LowOverlap.Examples
+import LowOverlap.Gap
+import LowOverlap.Half
+import LowOverlap.Local
+import LowOverlap.Main
+import LowOverlap.Poly
+import LowOverlap.Price
+import LowOverlap.Sector
+import LowOverlap.Statement
+import LowOverlap.Tables
+import LowOverlap.Taylor
+import LowOverlap.Total
 import VirtualContact.Bounds
 import VirtualContact.Budget
 import VirtualContact.Costs
@@ -9496,4 +9527,169 @@ section
 #print axioms VirtualContact.Examples.needs_forced
 #print axioms VirtualContact.Examples.not_both
 #print axioms VirtualContact.Examples.needs_two
+end
+
+section
+#print axioms LowOverlap.atMost28
+#print axioms LowOverlap.atMost28_of
+#print axioms LowOverlap.tenBases
+#print axioms LowOverlap.forcedPair
+#print axioms LowOverlap.twelveConnected
+#print axioms LowOverlap.total
+#print axioms LowOverlap.term_one
+#print axioms LowOverlap.term_two
+#print axioms LowOverlap.Examples.ten_exist
+#print axioms LowOverlap.Examples.needs_forced
+#print axioms LowOverlap.Examples.one_forced_free
+#print axioms LowOverlap.Examples.private_tight
+end
+
+section
+#print axioms SignField.Four.pairs
+#print axioms SignField.Four.two_labels
+#print axioms SignField.Four.one_label
+#print axioms SignField.TwoRoots.degree
+#print axioms SignField.OneRoot.two
+#print axioms SignField.OneRoot.degree
+#print axioms SignField.adjoinTwo_roots
+#print axioms SignField.twoRoots_iff
+#print axioms SignField.tri_sq_mem
+#print axioms SignField.two_roots
+#print axioms SignField.degree
+#print axioms SignField.one_root_of_zero
+#print axioms SignField.zero_of_seven
+#print axioms SignField.one_root_of_seven
+#print axioms SignField.zero_of_plane
+#print axioms SignField.one_root_of_plane
+#print axioms SignField.degree_four
+#print axioms SignField.signField_le_cosField
+#print axioms SignField.selection_of_indep
+#print axioms SignField.z_pos
+#print axioms SignField.z_lt
+#print axioms SignField.z_eq
+#print axioms SignField.z_four
+#print axioms SignField.z_eq'
+#print axioms SignField.inner_vec
+#print axioms SignField.six_norm
+#print axioms SignField.six_cos
+#print axioms SignField.six_selection
+#print axioms SignField.six_rational
+#print axioms SignField.six_tri₁
+#print axioms SignField.six_tri₂
+#print axioms SignField.no_root
+#print axioms SignField.six_degree
+#print axioms SignField.Middle.zero
+#print axioms SignField.Selection.spans_or_plane
+#print axioms SignField.Selection.known_sign
+#print axioms SignField.Middle.spans
+#print axioms SignField.two_spans
+#print axioms SignField.kappa
+#print axioms SignField.no_power
+#print axioms SignField.not_both_bad
+#print axioms SignField.sum_perm
+#print axioms SignField.g_co
+#print axioms SignField.co_zero
+#print axioms SignField.co_blocker
+#print axioms SignField.plane_squares
+#print axioms SignField.six_zero
+#print axioms SignField.zero_label
+#print axioms SignField.adjoinTwo_le
+#print axioms SignField.left_mem
+#print axioms SignField.right_mem
+#print axioms SignField.oneRoot_of_degree
+#print axioms SignField.oneRoot_between
+#print axioms SignField.field_eq_sign
+#print axioms SignField.squares_root
+#print axioms SignField.axis_kray
+#print axioms SignField.root_of_axis
+#print axioms SignField.middle_of_base
+#print axioms SignField.mult_eq
+#print axioms SignField.base_of_mem
+#print axioms SignField.clique_of_base
+#print axioms SignField.met_or
+#print axioms SignField.two_bases
+#print axioms SignField.other_base
+#print axioms SignField.exists_base
+#print axioms SignField.two_blockers
+#print axioms SignField.reached_all
+#print axioms SignField.exists_middle
+#print axioms SignField.oneFailure_of_private
+#print axioms SignField.expand
+#print axioms SignField.orthonormal_of
+#print axioms SignField.zero_or_zero
+#print axioms SignField.three_planes
+#print axioms SignField.others
+#print axioms SignField.common
+#print axioms SignField.pos_left
+#print axioms SignField.Pos.oblique
+#print axioms SignField.pos_of
+#print axioms SignField.side_pos
+#print axioms SignField.hit
+#print axioms SignField.Side.same
+#print axioms SignField.Flip.orthonormal
+#print axioms SignField.Flip.zero
+#print axioms SignField.Flip.side
+#print axioms SignField.exists_flip
+#print axioms SignField.exists_flip_out
+#print axioms SignField.dot
+#print axioms SignField.coord_ne
+#print axioms SignField.base_hit
+#print axioms SignField.octant_misses
+#print axioms SignField.onAxis_of
+#print axioms SignField.OnAxis.ne
+#print axioms SignField.OnAxis.sum
+#print axioms SignField.OnAxis.adj
+#print axioms SignField.side_or_axis
+#print axioms SignField.no_planes_single
+#print axioms SignField.no_planes_deletion
+#print axioms SignField.sign_eq_of
+#print axioms SignField.sign_eq_single
+#print axioms SignField.sign_eq_deletion
+#print axioms SignField.slots
+#print axioms SignField.third
+#print axioms SignField.rows_mul
+#print axioms SignField.rows_orth
+#print axioms SignField.det_ne
+#print axioms SignField.det_shift
+#print axioms SignField.Touch.shift
+#print axioms SignField.eq_or_neg
+#print axioms SignField.Touch.table
+#print axioms SignField.sign_sq
+#print axioms SignField.Touch.ne
+#print axioms SignField.contact_law
+#print axioms SignField.row_law
+#print axioms SignField.walk_law
+#print axioms SignField.closed_walk_law
+#print axioms SignField.path_identity
+#print axioms SignField.normal_ne
+#print axioms SignField.path_ne
+#print axioms SignField.four_signs
+#print axioms SignField.Touch.ends
+#print axioms SignField.reached_of_two_blockers
+#print axioms SignField.field_of_alone
+#print axioms SignField.exact_test
+#print axioms SignField.one_missed_base
+#print axioms SignField.field_eq_of_single
+#print axioms SignField.field_eq_disc
+#print axioms SignField.no_private_ray
+#print axioms SignField.deletion_colouring
+#print axioms SignField.one_missed_base_31
+#print axioms SignField.OneRoot.eq_of_odd
+#print axioms SignField.OneRoot.root
+#print axioms SignField.odd_degree
+#print axioms SignField.relfinrank_bot
+#print axioms SignField.rigid_field
+#print axioms SignField.rational_selection
+#print axioms SignField.rational_rigid
+#print axioms SignField.Examples.exists_deletion
+#print axioms SignField.Examples.ck_hypotheses
+#print axioms SignField.Examples.ck_one_root
+#print axioms SignField.Examples.start36_one_root
+#print axioms SignField.Examples.colourable_no_zero
+#print axioms SignField.Examples.orth_f
+#print axioms SignField.Examples.orth_g
+#print axioms SignField.Examples.orth_g₁
+#print axioms SignField.Examples.apart_of
+#print axioms SignField.Examples.touching
+#print axioms SignField.Examples.apart_needed
 end

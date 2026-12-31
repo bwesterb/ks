@@ -63,6 +63,27 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoSidedRepairs.Circle
+import TwoSidedRepairs.Count
+import TwoSidedRepairs.Cover
+import TwoSidedRepairs.Examples
+import TwoSidedRepairs.Split
+import TwoSidedRepairs.Gaps
+import TwoSidedRepairs.Main
+import TwoSidedRepairs.Mono
+import TwoSidedRepairs.MonoE0
+import TwoSidedRepairs.MonoE1
+import TwoSidedRepairs.MonoE2
+import TwoSidedRepairs.MonoE3
+import TwoSidedRepairs.MonoT
+import TwoSidedRepairs.Price
+import TwoSidedRepairs.Repair
+import TwoSidedRepairs.Sides
+import TwoSidedRepairs.Slots
+import TwoSidedRepairs.Statement
+import TwoSidedRepairs.Tab
+import TwoSidedRepairs.Thin
+import TwoSidedRepairs.Widths
 import AngularRecords.Cert15
 import AngularRecords.Cert16
 import AngularRecords.Check
@@ -7303,4 +7324,52 @@ open AngularRecords
 #print axioms forces_eighteen
 #print axioms least_eighteen
 #print axioms not_basePrice_19
+end
+
+section
+#print axioms TwoSidedRepairs.arctan_lower
+#print axioms TwoSidedRepairs.one_sub_D
+#print axioms TwoSidedRepairs.cross_of
+#print axioms TwoSidedRepairs.wid_drop
+#print axioms TwoSidedRepairs.repair_one
+#print axioms TwoSidedRepairs.repair_both
+#print axioms TwoSidedRepairs.thin_of_colour
+#print axioms TwoSidedRepairs.thin_three
+#print axioms TwoSidedRepairs.isSided
+#print axioms TwoSidedRepairs.side3
+#print axioms TwoSidedRepairs.side5
+#print axioms TwoSidedRepairs.sided3
+#print axioms TwoSidedRepairs.sided5
+#print axioms TwoSidedRepairs.corr5
+#print axioms TwoSidedRepairs.graph_bound
+#print axioms TwoSidedRepairs.one_nat
+#print axioms TwoSidedRepairs.both_nat
+#print axioms TwoSidedRepairs.net_one
+#print axioms TwoSidedRepairs.net_both
+#print axioms TwoSidedRepairs.select_kept
+#print axioms TwoSidedRepairs.nine_miss
+#print axioms TwoSidedRepairs.exists_blocker_of_needed
+#print axioms TwoSidedRepairs.exists_blocker
+#print axioms TwoSidedRepairs.kept_le
+#print axioms TwoSidedRepairs.table_le_kept
+#print axioms TwoSidedRepairs.opposite_le_kept
+#print axioms TwoSidedRepairs.exceptional_le_two
+#print axioms TwoSidedRepairs.two_exceptional
+#print axioms TwoSidedRepairs.one_exceptional_of_seven
+#print axioms TwoSidedRepairs.twelve
+#print axioms TwoSidedRepairs.row_of_mono
+#print axioms TwoSidedRepairs.table3m_ok
+#print axioms TwoSidedRepairs.sided3m
+#print axioms TwoSidedRepairs.net_table
+#print axioms TwoSidedRepairs.SlotsForbid.forces
+#print axioms TwoSidedRepairs.slot_needed
+#print axioms TwoSidedRepairs.slots_le
+#print axioms TwoSidedRepairs.seven_binary
+#print axioms TwoSidedRepairs.slots_exceptional
+#print axioms TwoSidedRepairs.seven_forced
+#print axioms TwoSidedRepairs.seven_forced'
+#print axioms TwoSidedRepairs.Examples.nine_needed
+#print axioms TwoSidedRepairs.Examples.forbid_needed
+#print axioms TwoSidedRepairs.Examples.inequality_met
+#print axioms TwoSidedRepairs.Examples.Omega_refused
 end

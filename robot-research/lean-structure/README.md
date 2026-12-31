@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and twenty-three folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and twenty-four folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -268,6 +268,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `NoMatchingPartition/` | a system of which no direction can be left out, split into a big part and two bases that touch it at four different places by one right angle each: **this cannot happen with at most 30 directions**, and with 31 the big part has exactly 25 directions, at least eleven bases, forces the four directions that are touched, and selects at least six in every colouring ([072c](../math-model/rigid-pieces/072c-splitting-rigid-pieces.md), [057zzw](../math-model/large-stars/057zzw-four-forced.md), [057zzx](../math-model/large-stars/057zzx-five-selected.md)). Assumed by name: the sizes from 072c, the two computer searches and, for repeated places only, [057zzg](../math-model/large-stars/057zzg-always-assign-zero-on-23.md). If the bases may touch the same direction, 30 stays open |
 | `QuarticMaximum/` | any formula of degree four on space: **there are three axes at which it is largest in a certain sense, and then two of its mixed terms vanish**, exactly as in degree three; with it the formula for its sum on every base through one direction ([note 10](../for-math-model/010-a-shorter-proof-with-a-maximum.md), problems 33 and 34 of [076](../math-model/handoff/076-forty-pointed-problems.md)). Nothing is assumed. It does not yet give ten independent bases in degree four |
 | `FiveBowties/` | five directions, no two at a right angle, each shared by one or more bases with private partners: **at most three of the five can't be left out**, and when three can't, the right angles between them form one fixed pattern ([057zzaa](../math-model/large-stars/057zzaa-five-bowties.md) §1–3 and 5, [057zzab](../math-model/large-stars/057zzab-three-of-five-centres.md) §1–2; nothing assumed). With 056bz and 056bp5 as named assumptions: four forced ones on at most 25 rays need eleven bases |
+| `RepeatedSupports/` | two loose bases that touch each other and lean on directions they **share**: an exact test of whether they fit in space, at most two positions when they can't move, and one square root is enough ([049zl](../math-model/fields/049zl-repeated-supports.md)); two conics that fix the position of a small outside part in at most four ways ([049zk](../math-model/fields/049zk-four-placements.md) §2–4). Nothing is assumed; the list of cases in 049zk §1 is not included |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RepeatedSupports.Conics
+import RepeatedSupports.Examples
+import RepeatedSupports.Field
+import RepeatedSupports.Seven
+import RepeatedSupports.Statement
+import RepeatedSupports.Test
+import RepeatedSupports.YuOh
 import FiveBowties.Bases
 import FiveBowties.Examples
 import FiveBowties.Main
@@ -10619,4 +10626,41 @@ section
 #print axioms FiveBowties.no_five
 #print axioms FiveBowties.example_five
 #print axioms FiveBowties.control_apart
+end
+
+section
+#print axioms RepeatedSupports.contact_test
+#print axioms RepeatedSupports.obtuse
+#print axioms RepeatedSupports.acute
+#print axioms RepeatedSupports.test_free
+#print axioms RepeatedSupports.formula
+#print axioms RepeatedSupports.equality_one
+#print axioms RepeatedSupports.equality_two_pairs
+#print axioms RepeatedSupports.both_repeat
+#print axioms RepeatedSupports.coplanar_supports
+#print axioms RepeatedSupports.cand_impossible
+#print axioms RepeatedSupports.no_contacts_in_yuOh
+#print axioms RepeatedSupports.contact_outside_yuOh
+#print axioms RepeatedSupports.Field.placement_alternative
+#print axioms RepeatedSupports.Field.isolated_degree
+#print axioms RepeatedSupports.Field.isolated_two
+#print axioms RepeatedSupports.Field.equality_over
+#print axioms RepeatedSupports.Field.one_square_root
+#print axioms RepeatedSupports.five_points
+#print axioms RepeatedSupports.conic_degree
+#print axioms RepeatedSupports.not_proportional
+#print axioms RepeatedSupports.caseA_labels
+#print axioms RepeatedSupports.caseA_count
+#print axioms RepeatedSupports.caseA_degree
+#print axioms RepeatedSupports.quart_ne
+#print axioms RepeatedSupports.caseB_count
+#print axioms RepeatedSupports.caseB_degree
+#print axioms RepeatedSupports.Examples.one_colouring_needed
+#print axioms RepeatedSupports.Examples.negative_case
+#print axioms RepeatedSupports.Examples.positive_case
+#print axioms RepeatedSupports.Examples.table
+#print axioms RepeatedSupports.Examples.caseA_exists
+#print axioms RepeatedSupports.Examples.caseB_exists
+#print axioms RepeatedSupports.Examples.labels_different
+#print axioms RepeatedSupports.Examples.nonsingular_needed
 end

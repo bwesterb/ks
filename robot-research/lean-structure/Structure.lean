@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PrescribedCuts.Blocks
+import PrescribedCuts.Cover
+import PrescribedCuts.Deleted
+import PrescribedCuts.Examples
+import PrescribedCuts.Failures
+import PrescribedCuts.Forced
+import PrescribedCuts.Main
+import PrescribedCuts.Octants
+import PrescribedCuts.Pair
+import PrescribedCuts.Penalties
+import PrescribedCuts.Ring
+import PrescribedCuts.Slots
+import PrescribedCuts.Statement
+import PrescribedCuts.Weights
 import AlternatingPaths.Bounds
 import AlternatingPaths.Chain
 import AlternatingPaths.Combi
@@ -8778,4 +8792,60 @@ open AlternatingPaths
 #print axioms eighteen_attained
 #print axioms colourable_no_path
 #print axioms frame_required
+end
+
+section
+#print axioms PrescribedCuts.assignment
+#print axioms PrescribedCuts.prices
+#print axioms PrescribedCuts.marks_le
+#print axioms PrescribedCuts.marks_same_slot
+#print axioms PrescribedCuts.penalties
+#print axioms PrescribedCuts.old_weights
+#print axioms PrescribedCuts.equality_choices
+#print axioms PrescribedCuts.equality_misses
+#print axioms PrescribedCuts.switch_cycles
+#print axioms PrescribedCuts.cover
+#print axioms PrescribedCuts.old_stuck
+#print axioms PrescribedCuts.old_cover
+#print axioms PrescribedCuts.weights_antichain
+#print axioms PrescribedCuts.weights_cycles
+#print axioms PrescribedCuts.cover_of_bound
+#print axioms PrescribedCuts.single_cycle
+#print axioms PrescribedCuts.single_cycle_rays
+#print axioms PrescribedCuts.one_ring
+#print axioms PrescribedCuts.deleted_tests
+#print axioms PrescribedCuts.deleted_pair
+#print axioms PrescribedCuts.two_deleted
+#print axioms PrescribedCuts.two_deleted_one
+#print axioms PrescribedCuts.deleted_ring
+#print axioms PrescribedCuts.deleted_cycle
+#print axioms PrescribedCuts.net_at
+#print axioms PrescribedCuts.run_of_rise
+#print axioms PrescribedCuts.forces_of_discharged
+#print axioms PrescribedCuts.two_direct
+#print axioms PrescribedCuts.direct_indirect
+#print axioms PrescribedCuts.four_failures_of
+#print axioms PrescribedCuts.four_failures_hor
+#print axioms PrescribedCuts.four_failures_free
+#print axioms PrescribedCuts.FourFailures.locate
+#print axioms PrescribedCuts.locate_zeros
+#print axioms PrescribedCuts.locate_one
+#print axioms PrescribedCuts.repeated_ray
+#print axioms PrescribedCuts.beside_sum
+#print axioms PrescribedCuts.untouched_count
+#print axioms PrescribedCuts.meeting_count
+#print axioms PrescribedCuts.pair_le
+#print axioms PrescribedCuts.equal_pair
+#print axioms PrescribedCuts.equal_pair_forced
+#print axioms PrescribedCuts.equal_pair_sources
+#print axioms PrescribedCuts.extra_pair
+#print axioms PrescribedCuts.no_border
+#print axioms PrescribedCuts.octants
+#print axioms PrescribedCuts.octant_forced
+#print axioms PrescribedCuts.Examples.pair_met
+#print axioms PrescribedCuts.Examples.free_met
+#print axioms PrescribedCuts.Examples.deleted_met
+#print axioms PrescribedCuts.Examples.short_list
+#print axioms PrescribedCuts.Examples.one_on_axis
+#print axioms PrescribedCuts.Examples.no_hypothesis
 end

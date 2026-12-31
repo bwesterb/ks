@@ -70,6 +70,8 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [054, three-terminal costs](small-cuts/054-three-terminal-costs.md) determines the minimum rays and bases for every single excluded three-bit string. Excluding only 000 takes **14 rays and five bases**. For the six nonconstant strings the sharp alternatives are **15 rays with eight bases or 17 rays with six**. The 15-ray configuration is unique and rigid over a cubic field.
 * [054b, two-vertex cuts](small-cuts/054b-two-vertex-cuts.md) shows that in a ray-critical system through 31 rays the small side must be **one of two explicit graphs**, the eight-ray Clifton gadget or a ten-ray implication.
 * [054c, three- and four-edge cuts](small-cuts/054c-three-and-four-edge-cuts.md) proves **every three-edge cut isolates a ray or a basis** through 31 rays. A four-edge cut has a side with at most nine rays and gives a two-vertex cut or a three-edge cut around a base if both sides have at least four rays.
+* [055, deleting a pentagon](pentagon-types/055-pentagon-deletions-at-eleven-bases.md) proves **any pentagon has connected complement** in a ray-critical system with eleven geometric bases. Through six bases every pentagon has a colouring selecting exactly one of its members.
+* [056, deleting a basis](base-types/056-six-after-deleting-a-basis.md) proves at least **six required bases avoid every orthogonal frame** at arbitrary order, sharp on Peres 33. Consequently Σ r(x)² ≤ T(T−4).
 
 ## Forcing a zero
 
@@ -95,6 +97,8 @@ Fix v and require a 1 in every base of a family missing v. A touched base contai
 * [027e, propagating height bounds](zero-arcs/027e-propagating-margins.md) shows that two rays missing at most seven required triples together are more than **20°** apart in an uncolourable family. It gives the corresponding bounds through six and an elementary independent-selection lemma for four triples.
 * [027f, sharp two-terminal bounds](zero-arcs/027f-two-terminals.md) determines the largest absolute inner product of two rays which cannot both be 1. With three or four required bases avoiding both, the sharp bounds are **1/√5 and 0.557875…**.
 * [027g, five other bases](zero-arcs/027g-five-contexts.md) proves that two prescribed rays can both be selected if **|x·y| ≥ 0.69** and at most five required bases avoid them. It also classifies the 24 possible minimal patterns for five bases with ≥2 available rays in each.
+* [027h, nine-context cuts](zero-arcs/027h-nine-context-cuts.md) shows **two disjoint crossing pairs across every split** of nine bases forcing a zero. The active context graph stays connected after deleting any one context. With six triples even an overlap of 7/8 permits joint selection.
+* [027i, composing obstructions](zero-arcs/027i-composing-pair-obstructions.md) gives **six triples at 45 degrees**, sharp, and shows that exactly thirteen triple uses are needed to force zero in a tree of two-terminal obstructions of size at most five.
 * [025c, angular separation](cap-cover/025c-angular-separation.md) gives quantitative bounds when one through seven bases miss two rays.
 * [025d, smaller certificate](cap-cover/025d-shorter-certificate.md) reproves 025b with fewer cells and both C++ and Python verifiers.
 

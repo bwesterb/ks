@@ -26,8 +26,9 @@ apply to turns transcendental over ℚ(π).
 | Situation | Minimum E | Minimum comparisons |
 |:---|---:|---:|
 | 29 covered rays | 26 | 25 |
-| 29 rays, eleven patterns including flat12 lines 33 and 41 | 27 | 26 |
-| 29 rays, lines 45, 49, 52, 53 | 28 | 27 |
+| 29 rays, eleven patterns in §4 | 27 | 26 |
+| 29 rays, lines 33, 41, 44, 49, 51 | 28 | 27 |
+| 29 rays, lines 45, 52, 53 | 29 | 28 |
 | 30 covered rays | 27 | 25 |
 
 The argument below is by hand from earlier computer-assisted
@@ -150,18 +151,21 @@ But a ≥ 9+s and s ≤ 3. This contradiction proves the theorem.
 
 ## 4. The rows with higher E
 
-The list in [note 12 §A](../../for-math-model/012-sixteen-of-the-forty.md)
-can be reproduced with [line_bounds.py](line_bounds.py).
-Use the incidence patterns of [flat12](../flat-data/flat12.txt),
-discarding the 22 patterns of 066f. For each of the others
-take the maximum of 26 and the bound of
-[056r](../base-types/056r-blocked-candidates.md). On lines 26
-and 30 also use [066g](../flat-cycles/066g-high-ordinary-pair.md),
-which is needed for those two lines. This gives
+This updates [note 12 §A](../../for-math-model/012-sixteen-of-the-forty.md).
+Use [line_bounds.py](line_bounds.py) with the incidence patterns
+of [flat12](../flat-data/flat12.txt), discarding the 22 patterns
+of 066f. For each of the others take the maximum of 26 and
+the bound of [056r](../base-types/056r-blocked-candidates.md).
+Also use [066g](../flat-cycles/066g-high-ordinary-pair.md),
+[066e](../flat-cycles/066e-ordinary-comparison.md) and
+[066h](../flat-cycles/066h-seven-patterns.md).
+Grouping by the strongest applicable bound gives
 
-* E ≥ 27 on lines 26, 30, 31, 32, 33, 40, 41, 44, 48, 50, 51.
-* E ≥ 28 on lines 45, 49, 52, 53.
+* E ≥ 26 on lines 5, 6, 8, 16, 17, 23, 24, 25, 35, 36, 37, 38.
+* E ≥ 27 on lines 26, 30, 31, 32, 39, 40, 43, 46, 47, 48, 50.
+* E ≥ 28 on lines 33, 41, 44, 49, 51.
+* E ≥ 29 on lines 45, 52, 53.
 
-The two counts concern **different frame comparisons**, which
+The turn counts concern **different frame comparisons**, which
 can give repeated numerical angles. Neither a real placement
 nor equality in the bounds is asserted on any of these rows.

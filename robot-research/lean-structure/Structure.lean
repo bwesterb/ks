@@ -63,6 +63,33 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CubicArrows.Data
+import CubicArrows.Equal
+import CubicArrows.Examples
+import CubicArrows.Facts
+import CubicArrows.Kernel
+import CubicArrows.Main
+import CubicArrows.Mutual
+import CubicArrows.One
+import CubicArrows.Restore
+import CubicArrows.Sizes
+import CubicArrows.Statement
+import CubicArrows.Twelve
+import CubicArrows.Union
+import SixNeighbours.Bounds
+import SixNeighbours.Choices
+import SixNeighbours.Common
+import SixNeighbours.Contacts
+import SixNeighbours.Coordinates
+import SixNeighbours.Examples
+import SixNeighbours.Figure
+import SixNeighbours.Main
+import SixNeighbours.Numbers
+import SixNeighbours.Order
+import SixNeighbours.Paths
+import SixNeighbours.Recover
+import SixNeighbours.Statement
+import SixNeighbours.Words
 import SixPaths.Examples
 import SixPaths.Labels
 import SixPaths.Main
@@ -6920,4 +6947,186 @@ section
 #print axioms SixPaths.Examples.ck_section_three
 #print axioms SixPaths.Examples.no_path
 #print axioms SixPaths.Examples.square_needed
+end
+
+section
+open SixNeighbours
+#print axioms six_neighbours_31
+#print axioms six_neighbours
+#print axioms ks_six_neighbours
+#print axioms thirty_six_rays
+#print axioms fifth_elsewhere
+#print axioms five_horizontals_many
+#print axioms forced_completion
+#print axioms steps_reverse
+#print axioms shortest
+#print axioms Shortest.card_rays
+#print axioms Shortest.count
+#print axioms Shortest.products
+#print axioms exists_fig
+#print axioms Fig.mirror
+#print axioms Fig.contact
+#print axioms Fig.order
+#print axioms Fig.ratio_eq
+#print axioms Fig.first
+#print axioms Fig.second
+#print axioms Fig.mixed
+#print axioms Fig.none
+#print axioms Fig.zero
+#print axioms Fig.two
+#print axioms Fig.common
+#print axioms IsPath.recover
+#print axioms IsPath.conflict
+#print axioms IsPath.determined
+#print axioms Examples.six_sharp
+#print axioms Examples.zero_needed
+#print axioms Examples.method_stops
+end
+
+section
+#print axioms CubicArrows.Discharged.restore
+#print axioms CubicArrows.Discharged.sub
+#print axioms CubicArrows.Discharged.one_of
+#print axioms CubicArrows.discharged_of_peel
+#print axioms CubicArrows.restore_all
+#print axioms CubicArrows.colours_mono
+#print axioms CubicArrows.colours_trim
+#print axioms CubicArrows.mem_pred
+#print axioms CubicArrows.pred_sub
+#print axioms CubicArrows.Marked.source
+#print axioms CubicArrows.Marked.mono_source
+#print axioms CubicArrows.pred_discharged
+#print axioms CubicArrows.card_rest
+#print axioms CubicArrows.base_rest
+#print axioms CubicArrows.Discharged.card_le
+#print axioms CubicArrows.Discharged.card_le_plane
+#print axioms CubicArrows.never_rest
+#print axioms CubicArrows.mult_rest
+#print axioms CubicArrows.mult_rest_le
+#print axioms CubicArrows.pred_forces
+#print axioms CubicArrows.pred_card
+#print axioms CubicArrows.rest_colours
+#print axioms CubicArrows.pred_forcesOne
+#print axioms CubicArrows.pred_neighbour
+#print axioms CubicArrows.pred_neighbour_eq
+#print axioms CubicArrows.private_of_direct
+#print axioms CubicArrows.all_direct
+#print axioms CubicArrows.step_avoids
+#print axioms CubicArrows.one_neighbour
+#print axioms CubicArrows.two_marks
+#print axioms CubicArrows.two_marks_twelve
+#print axioms CubicArrows.mutual_of_source
+#print axioms CubicArrows.nonmutual_or
+#print axioms CubicArrows.marked_union
+#print axioms CubicArrows.pred_pair
+#print axioms CubicArrows.union_forbids
+#print axioms CubicArrows.union_plane
+#print axioms CubicArrows.union_pair
+#print axioms CubicArrows.union_normal
+#print axioms CubicArrows.pair_present
+#print axioms CubicArrows.no_entry
+#print axioms CubicArrows.how_marked
+#print axioms CubicArrows.slots_differ
+#print axioms CubicArrows.mem_pairSets
+#print axioms CubicArrows.star_le_three
+#print axioms CubicArrows.star_or_triangle
+#print axioms CubicArrows.union_card
+#print axioms CubicArrows.pairSets_meet
+#print axioms CubicArrows.pairSets_shape
+#print axioms CubicArrows.triangle_direct
+#print axioms CubicArrows.triangle
+#print axioms SeparatedTargets.Source.slot
+#print axioms CubicArrows.linked_disjoint
+#print axioms CubicArrows.link_unique
+#print axioms CubicArrows.two_cycle
+#print axioms CubicArrows.no_directed_cycle
+#print axioms CubicArrows.mutual_forest
+#print axioms CubicArrows.root_never
+#print axioms CubicArrows.root_card
+#print axioms CubicArrows.MutualTree.boundary
+#print axioms CubicArrows.free_never
+#print axioms CubicArrows.free_mult
+#print axioms CubicArrows.endpoint_source
+#print axioms CubicArrows.MutualTree.has_endpoint
+#print axioms CubicArrows.leaf_of
+#print axioms CubicArrows.exists_leaf
+#print axioms CubicArrows.tree_card
+#print axioms CubicArrows.card_endpoints
+#print axioms CubicArrows.free_gone
+#print axioms CubicArrows.tree_apart
+#print axioms CubicArrows.free_blocked
+#print axioms CubicArrows.free_two
+#print axioms CubicArrows.free_no_source
+#print axioms CubicArrows.tree_source
+#print axioms CubicArrows.extra_avoiding
+#print axioms CubicArrows.residual_extra
+#print axioms CubicArrows.no_arrow_in
+#print axioms CubicArrows.single_avoids
+#print axioms CubicArrows.card_free
+#print axioms CubicArrows.three_bases
+#print axioms CubicArrows.colours_of_col
+#print axioms CubicArrows.basesIn_rest
+#print axioms CubicArrows.pred_basesIn
+#print axioms CubicArrows.tree_basesIn
+#print axioms CubicArrows.pred_rays
+#print axioms CubicArrows.pair_rays
+#print axioms CubicArrows.tree_rays
+#print axioms CubicArrows.sourceCritical_of
+#print axioms CubicArrows.arrow_iff
+#print axioms CubicArrows.section_one
+#print axioms CubicArrows.section_one_twelve
+#print axioms CubicArrows.section_two
+#print axioms CubicArrows.section_two_pair
+#print axioms CubicArrows.section_two_twelve
+#print axioms CubicArrows.section_two_triangle
+#print axioms CubicArrows.section_three
+#print axioms CubicArrows.section_three_tree
+#print axioms CubicArrows.section_four
+#print axioms CubicArrows.section_four_twelve
+#print axioms CubicArrows.Examples.sound_of
+#print axioms CubicArrows.Examples.mem_sets
+#print axioms CubicArrows.Examples.Good.orth
+#print axioms CubicArrows.Examples.Good.isRays
+#print axioms CubicArrows.Examples.Good.adj
+#print axioms CubicArrows.Examples.Good.isBase
+#print axioms CubicArrows.Examples.Good.bases_eq
+#print axioms CubicArrows.Examples.Good.check_sound
+#print axioms CubicArrows.Examples.Good.isKS
+#print axioms CubicArrows.Examples.Good.colours
+#print axioms CubicArrows.Examples.Good.critical
+#print axioms CubicArrows.Examples.Good.arrow
+#print axioms CubicArrows.Examples.fact_card
+#print axioms CubicArrows.Examples.fact_A
+#print axioms CubicArrows.Examples.fact_20
+#print axioms CubicArrows.Examples.mem_listed
+#print axioms CubicArrows.Examples.comp_35
+#print axioms CubicArrows.Examples.fact_35
+#print axioms CubicArrows.Examples.comp_two
+#print axioms CubicArrows.Examples.fact_two
+#print axioms CubicArrows.Examples.mem_rest
+#print axioms CubicArrows.Examples.mem_duo
+#print axioms CubicArrows.Examples.mem_trio
+#print axioms CubicArrows.Examples.trio_card
+#print axioms CubicArrows.Examples.trio_rays
+#print axioms CubicArrows.Examples.four_le
+#print axioms CubicArrows.Examples.tree_of
+#print axioms CubicArrows.Examples.good41
+#print axioms CubicArrows.Examples.x41_critical
+#print axioms CubicArrows.Examples.listed41
+#print axioms CubicArrows.Examples.arrows41
+#print axioms CubicArrows.Examples.eB
+#print axioms CubicArrows.Examples.eC
+#print axioms CubicArrows.Examples.links41
+#print axioms CubicArrows.Examples.x41_tree
+#print axioms CubicArrows.Examples.mem_base41
+#print axioms CubicArrows.Examples.sets41
+#print axioms CubicArrows.Examples.equality_needed
+#print axioms CubicArrows.Examples.x41_chain
+#print axioms CubicArrows.Examples.own_source
+#print axioms CubicArrows.Examples.union_needs_nonmutual
+#print axioms CubicArrows.Examples.private_slot_needed
+#print axioms CubicArrows.Examples.order_needed
+#print axioms CubicArrows.Examples.good40
+#print axioms CubicArrows.Examples.x40_isKS
+#print axioms CubicArrows.Examples.critical_needed
 end

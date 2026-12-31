@@ -63,6 +63,21 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwentySevenExtra.Block
+import TwentySevenExtra.Choices
+import TwentySevenExtra.Drop
+import TwentySevenExtra.Examples
+import TwentySevenExtra.Inside
+import TwentySevenExtra.Main
+import TwentySevenExtra.Paths
+import TwentySevenExtra.Price
+import TwentySevenExtra.Rebate
+import TwentySevenExtra.Records
+import TwentySevenExtra.Second
+import TwentySevenExtra.Shape
+import TwentySevenExtra.Statement
+import TwentySevenExtra.Tree
+import TwentySevenExtra.TreeCheck
 import PathSigns.Autos
 import PathSigns.Checker
 import PathSigns.Examples
@@ -11280,4 +11295,30 @@ section
 #print axioms PathSigns.sample27_x0_no
 #print axioms PathSigns.sample28_0_no
 #print axioms PathSigns.sample28_x0_no
+end
+
+section
+open TwentySevenExtra
+#print axioms paths_spared
+#print axioms charge_spared
+#print axioms two_mates
+#print axioms second_hub
+#print axioms tree_table
+#print axioms tree_out
+#print axioms tree_excluded
+#print axioms internal_pairs
+#print axioms crossing_conditions
+#print axioms blocked_base
+#print axioms core_of
+#print axioms pentagon_excluded
+#print axioms two_cases
+#print axioms twenty_seven
+#print axioms twenty_seven_or_ring
+#print axioms record_counts
+#print axioms saving_needed
+#print axioms old_price_too_large
+#print axioms core_example
+#print TwentySevenExtra.Calculations
+#print TwentySevenExtra.Crossing
+#print TwentySevenExtra.AngleRecords
 end

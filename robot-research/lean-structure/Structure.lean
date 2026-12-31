@@ -63,6 +63,28 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ManyInOneCap.Azimuth
+import ManyInOneCap.Examples
+import ManyInOneCap.Floor
+import ManyInOneCap.Large1
+import ManyInOneCap.Large2
+import ManyInOneCap.Law
+import ManyInOneCap.Main
+import ManyInOneCap.Middle1
+import ManyInOneCap.Middle2
+import ManyInOneCap.Minorants
+import ManyInOneCap.Prescribe
+import ManyInOneCap.Rows
+import ManyInOneCap.Statement
+import ManyInOneCap.Variance
+import NineCover.Active
+import NineCover.Consequences
+import NineCover.Count
+import NineCover.Examples
+import NineCover.FormOf
+import NineCover.Main
+import NineCover.Space
+import NineCover.Statement
 import EveryDirection.Blocker
 import EveryDirection.Cells
 import EveryDirection.Counts
@@ -8059,4 +8081,145 @@ section
 #print axioms EveryDirection.Examples.ck_card
 #print axioms EveryDirection.Examples.ck_works
 #print axioms EveryDirection.Examples.noCap_needed
+end
+
+section
+#print axioms NineCover.pt_none
+#print axioms NineCover.pt_some
+#print axioms NineCover.mem_flat
+#print axioms NineCover.mem_bases'
+#print axioms NineCover.mem_up
+#print axioms NineCover.some_mem
+#print axioms NineCover.none_mem
+#print axioms NineCover.base_up
+#print axioms NineCover.Blocks.not_line
+#print axioms NineCover.Blocks.with_pole
+#print axioms NineCover.Blocks.up_base
+#print axioms NineCover.Blocks.up_card
+#print axioms NineCover.Blocks.forces
+#print axioms NineCover.Blocks.one_flat
+#print axioms NineCover.Blocks.sq
+#print axioms NineCover.Blocks.sqY
+#print axioms NineCover.Blocks.group
+#print axioms NineCover.pairs_up
+#print axioms NineCover.pairs_card
+#print axioms NineCover.adj_in
+#print axioms NineCover.mates_adj
+#print axioms NineCover.in_of_two
+#print axioms NineCover.one_contact
+#print axioms NineCover.supply_extra
+#print axioms NineCover.supply_mates
+#print axioms NineCover.count
+#print axioms NineCover.contacts_le_budget
+#print axioms NineCover.not_flat
+#print axioms NineCover.flat_some
+#print axioms NineCover.act_some
+#print axioms NineCover.ret_adj
+#print axioms NineCover.ret_retained
+#print axioms NineCover.Blocks.blocked
+#print axioms NineCover.Blocks.realises
+#print axioms NineCover.Blocks.forbids
+#print axioms NineCover.Blocks.blocker_mem
+#print axioms NineCover.Blocks.blocker_pos
+#print axioms NineCover.Blocks.low_exceptional
+#print axioms NineCover.Blocks.kept_le_budget
+#print axioms NineCover.Blocks.arrow_lower
+#print axioms NineCover.Blocks.form
+#print axioms NineCover.Blocks.pairs_sum
+#print axioms NineCover.Blocks.flat_le_pairs
+#print axioms NineCover.sumTo_eq
+#print axioms NineCover.ten_contexts
+#print axioms NineCover.table17
+#print axioms NineCover.triS_card
+#print axioms NineCover.tri_card
+#print axioms NineCover.mem_tri
+#print axioms NineCover.mem_cut
+#print axioms NineCover.Blocks.active
+#print axioms NineCover.Blocks.ghz
+#print axioms NineCover.Blocks.triple_ctx
+#print axioms NineCover.Blocks.least
+#print axioms NineCover.Blocks.bases_sub
+#print axioms NineCover.Blocks.ctx_card
+#print axioms NineCover.Blocks.full_add
+#print axioms NineCover.Blocks.flat_two
+#print axioms NineCover.Blocks.eighteen
+#print axioms NineCover.Blocks.act_card
+#print axioms NineCover.cut_bases
+#print axioms NineCover.adj_rename
+#print axioms NineCover.mem_rename
+#print axioms NineCover.bases_rename
+#print axioms NineCover.flat_rename
+#print axioms NineCover.pairs_rename
+#print axioms NineCover.Blocks.rename
+#print axioms NineCover.Blocks.one_in
+#print axioms NineCover.Blocks.two_flat
+#print axioms NineCover.Blocks.pairs_six
+#print axioms NineCover.Blocks.form21
+#print axioms NineCover.Blocks.pairs_five
+#print axioms NineCover.Blocks.core
+#print axioms NineCover.Blocks.not_two
+#print axioms NineCover.external_nine
+#print axioms NineCover.external_nine_of_nineBases
+#print axioms NineCover.plane_zero
+#print axioms NineCover.one_horizontal
+#print axioms NineCover.external_list
+#print axioms NineCover.never_list
+#print axioms NineCover.ten_forced_one
+#print axioms NineCover.two_arrows
+#print axioms NineCover.no_two_loose_arrows
+#print axioms NineCover.no_loose_and_one_shared
+#print axioms NineCover.not_cover_missing
+#print axioms NineCover.missing_card
+#print axioms NineCover.missing_22
+#print axioms NineCover.mates_count
+#print axioms NineCover.cover_missing
+#print axioms NineCover.base_same
+#print axioms NineCover.shared_le_touched
+#print axioms NineCover.multiplicity
+#print axioms NineCover.thirteen
+#print axioms NineCover.fourteen
+#print axioms NineCover.fifteen
+#print axioms NineCover.transfer
+#print axioms NineCover.Examples.ten_sharp
+#print axioms NineCover.Examples.twenty_adj
+#print axioms NineCover.Examples.setT_card
+#print axioms NineCover.Examples.setT_inj
+#print axioms NineCover.Examples.triples11_card
+#print axioms NineCover.Examples.at_all
+#print axioms NineCover.Examples.all_at
+#print axioms NineCover.Examples.covers
+#print axioms NineCover.Examples.twenty_triples
+#print axioms NineCover.Examples.nine_needed
+end
+
+section
+open ManyInOneCap
+#print axioms ManyInOneCap.table
+#print axioms ManyInOneCap.thirtyFour
+#print axioms ManyInOneCap.averages
+#print axioms ManyInOneCap.floor
+#print axioms ManyInOneCap.floorValues
+#print axioms ManyInOneCap.varUpper
+#print axioms ManyInOneCap.varLower
+#print axioms ManyInOneCap.mean_sq
+#print axioms ManyInOneCap.rows
+#print axioms ManyInOneCap.cap_mean
+#print axioms ManyInOneCap.prescribe
+#print axioms ManyInOneCap.twelveTwoZeros
+#print axioms ManyInOneCap.elevenOne
+#print axioms ManyInOneCap.fourTwoZeros
+#print axioms ManyInOneCap.sixOneZero
+#print axioms ManyInOneCap.moreBases
+#print axioms ManyInOneCap.twelveUncolourable
+#print axioms ManyInOneCap.missOrSelect
+#print axioms ManyInOneCap.elevenUncolourable
+#print axioms ManyInOneCap.missed_elsewhere
+#print axioms ManyInOneCap.all_twelve
+#print axioms ManyInOneCap.gain
+#print axioms ManyInOneCap.Examples.first_row_best
+#print axioms ManyInOneCap.Examples.copies_twelve
+#print axioms ManyInOneCap.Examples.three_zeros
+#print axioms ManyInOneCap.Examples.tie
+#print axioms ManyInOneCap.Examples.kernel_refuses
+#print axioms ManyInOneCap.Examples.minorant_refuses
 end

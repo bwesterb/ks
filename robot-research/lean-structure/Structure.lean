@@ -63,6 +63,27 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PolePair.Count
+import PolePair.Examples
+import PolePair.Extend
+import PolePair.General
+import PolePair.Main
+import PolePair.Statement
+import PolePair.System
+import PolePair.Table
+import SecondSphere.Basic
+import SecondSphere.Cost
+import SecondSphere.Count
+import SecondSphere.Cover
+import SecondSphere.Examples
+import SecondSphere.Main
+import SecondSphere.Pairs
+import SecondSphere.Seven
+import SecondSphere.Six
+import SecondSphere.Statement
+import SecondSphere.Step
+import SecondSphere.Swap
+import SecondSphere.Three
 import SingleOrbit.Core
 import SingleOrbit.Eight
 import SingleOrbit.Examples
@@ -4857,4 +4878,38 @@ open SingleOrbit
 #print axioms one_orbit_needed
 #print axioms uncolourable_needed
 #print axioms half_not_third
+end
+
+section
+#print axioms SecondSphere.second_sphere
+#print axioms SecondSphere.second_sphere_graph
+#print axioms SecondSphere.two_far
+#print axioms SecondSphere.price
+#print axioms SecondSphere.Swap.eight
+#print axioms SecondSphere.Sys.degree
+#print axioms SecondSphere.second_sphere_eleven
+#print axioms SecondSphere.Examples.met
+#print axioms SecondSphere.Examples.uncolourable_needed
+end
+
+section
+#print axioms PolePair.extra_pair_colourable
+#print axioms PolePair.extra_pair_colourable'
+#print axioms PolePair.exists_poles
+#print axioms PolePair.Poles.form_of
+#print axioms PolePair.Poles.section_one
+#print axioms PolePair.extra_total
+#print axioms PolePair.side_exists
+#print axioms PolePair.load_bound4
+#print axioms PolePair.missed_octant
+#print axioms PolePair.Form.count
+#print axioms PolePair.Form.side_words
+#print axioms PolePair.Form.triple_words
+#print axioms PolePair.Form.three_blocks
+#print axioms PolePair.beside_maximal
+#print axioms PolePair.not_both_maximal
+#print axioms PolePair.not_both_maximal_all
+#print axioms PolePair.Examples.hypotheses_met
+#print axioms PolePair.Examples.geometry_met
+#print axioms PolePair.Examples.twelve_needed
 end

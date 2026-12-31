@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -149,6 +149,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ThirteenHoles/` | exactly 13 bases on at least 29 directions, each in a base: if there is a ring of five right angles, **some ring of five leaves room for a second odd ring without a common direction**. The integer check runs in Lean, no hypothesis. On 29 or 30 directions such a ring of five always exists; that part has one hypothesis, a search over graphs without a ring of five ([052f](../math-model/odd-holes/052f-thirteen-bases-from-a-pentagon.md), [052g](../math-model/odd-holes/052g-thirteen-bases-have-two-holes.md)) |
 | `TwoThreefold/` | exactly 12 bases on at most 30 directions, none to spare: **two directions that each lie in three bases are never at a right angle**; so a base of three directions that lie in seven bases counted together has the pattern 3, 2, 2, and at most four directions lie in three bases. Three hypotheses: at least fourteen directions off the three planes (047c), the search of 056e, and the search of 056n, which is stated about graphs and numbers without vectors; the step from vectors to it is proved ([056n](../math-model/base-types/056n-two-threefold-rays.md)) |
 | `SingleOrbit/` | fix three axes at right angles, and let all directions off their three planes come from **one** starting triple of squared coordinates by the three side moves: such a set can only be uncolourable if the triple **(1/3, 1/3, 1/3)** itself occurs, so all of them are whole-number solutions of a² + b² + c² = 3abc; Conway–Kochen is an example. Also a test without that condition: for every choice of axes and every one of the three, one of a few named obstacles must be there. No hypothesis ([061](../math-model/frame-skeleton/061-a-single-orbit.md)) |
+| `SecondSphere/` | an uncolourable system without a ring of five right angles, every direction in a base: go two steps away from any direction. If at most five bases avoid both the direction and all its neighbours, **at least two obstructions** are found there; with six such bases also on at most 39 directions or with at most 13 bases, with seven on at most 31 directions. No hypothesis ([052h](../math-model/odd-holes/052h-two-obstructions-in-the-second-sphere.md)) |
+| `PolePair/` | at most 12 bases and **any number of directions**: if two directions at a right angle that share no base each lie in three bases, a colouring exists. Also without any search: such a pair in r and s of the T bases has r + s + 4 ≤ T. One hypothesis, the search of 056u, stated about finite graphs with numbers; the step to it is proved ([056u](../math-model/base-types/056u-an-extra-pair-of-threefold-rays.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

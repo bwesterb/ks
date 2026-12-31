@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and fifty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and fifty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -195,6 +195,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `AngularRecords/` | **18 is the least number of bases, at most one of them full, that can force a direction to 0.** Give a direction the value 1; a base is full if it does not contain that direction and has no member at a right angle to it. With one full base and at most 16 others a colouring always exists (the text has 15); with one full base and 17 others there is an example where none exists. So at most 17 bases that force a 0 contain at least two full ones. For any number of directions, no hypothesis ([056ak](../math-model/base-types/056ak-fifteen-binary-pairs.md)) |
 | `TwoSidedRepairs/` | **if nine bases force a direction to 0, their right angles are spread over both sides.** Give the direction the value 1; some of the nine bases then keep two choices. In all but at most two of these, both choices have a right angle on each side; with seven or more such bases, all but at most one. With exactly seven, the choices have at most 31 right angles between them. No hypothesis; the statement for 12 bases takes three earlier bounds as conditions ([056ae](../math-model/base-types/056ae-blockers-on-both-sides.md), [056al](../math-model/base-types/056al-splitting-repeated-slots.md), sections 3 and 4) |
 | `ForcedCosts/` | **what forced values cost, and where loose bases can point.** Exactly ten bases, on directions that have no other bases, that force a direction to 1 cover at least 24 directions. In an uncolourable system with 12 bases on at most 29 directions two loose bases never point at the same direction, and their arrows form single points, mutual pairs or stars with at most three arrows going out. Rests on named searches: `UniqueTwenty`, `CoplanarFive`, `NineBases`, `ZeroBases`, and those of 037 ([056bk](../math-model/base-types/056bk-costs.md), [056bl](../math-model/base-types/056bl-forced-zero.md) section 3, [056bi](../math-model/base-types/056bi-two-zero-cost.md) section 4, [056bj](../math-model/base-types/056bj-nine-base-cost.md) introduction) |
+| `OddFive/` | **three full bases, at most six bases with two choices left, and an odd ring: a colouring always exists** with the prescribed direction at 1. With `SplitSlots/` it follows that with at most three full and six other bases, each base may choose on its own. The list may be infinite. No hypothesis ([056an](../math-model/base-types/056an-the-odd-incidence-cycle.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OddFive.Examples
+import OddFive.Geometry
+import OddFive.Main
+import OddFive.Paths
+import OddFive.Plane
+import OddFive.Select
+import OddFive.Statement
+import OddFive.Uses
 import ForcedCosts.Contacts
 import ForcedCosts.Core
 import ForcedCosts.Degree
@@ -7549,4 +7557,26 @@ section
 #print axioms ForcedCosts.Examples.two_mutual_41
 #print axioms ForcedCosts.Examples.path_not_star
 #print axioms ForcedCosts.Examples.star_holds
+end
+
+section
+#print axioms OddFive.five
+#print axioms OddFive.Five.s_le
+#print axioms OddFive.Path.angle
+#print axioms OddFive.overlap_le_marks
+#print axioms OddFive.swept_of_conflict
+#print axioms OddFive.row_five
+#print axioms OddFive.row_four
+#print axioms OddFive.no_two_sweeps
+#print axioms OddFive.no_three_blocks
+#print axioms OddFive.plane
+#print axioms OddFive.select_five
+#print axioms OddFive.odd_cycle
+#print axioms OddFive.odd_cycle_colouring
+#print axioms OddFive.independent_slots
+#print axioms OddFive.no_odd_cycle
+#print axioms OddFive.forces_iff_slots_three
+#print axioms OddFive.nine_six
+#print axioms OddFive.Examples.met
+#print axioms OddFive.Examples.size_needed
 end

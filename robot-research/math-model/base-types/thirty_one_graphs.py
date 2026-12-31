@@ -196,15 +196,15 @@ def swap_terms(p,swap):
     return {(j,i) if swap else (i,j):v for (i,j),v in p.items()}
 
 
-def solve(E):
+def solve(E,extra_ratios=(),extra_factors=()):
     if any(map(definite,E)):
         return []
     # Trial relations y=a(x)/b(x), with optional swap. Each must
     # come from exact division of one of the computed equations.
-    ratios=[(1,1),(1,x),(x,1),(1,x+1),(x,x+1),(x+1,x),(1-x,x),(1-x,x+1),
+    ratios=list(extra_ratios)+[(1,1),(1,x),(x,1),(1,x+1),(x,x+1),(x+1,x),(1-x,x),(1-x,x+1),
             (x-1,x+1),(1-x-x*x,x*x),(1-x*x,x*x),(x*x-x-1,x),
             (2*x*x+x,x+1),(1-x,x*x)]
-    factors=[x-1,x-2,2*x-1,4*x-5,x*x-2,2*x*x-1,x*x+x-1,x*x-x-1,
+    factors=list(extra_factors)+[x-1,x-2,2*x-1,4*x-5,x*x-2,2*x*x-1,x*x+x-1,x*x-x-1,
              x*x+2*x-1,x*x-2*x-1,x**3+x*x-1]
     for swap in (False,True):
         for a,b in ratios:

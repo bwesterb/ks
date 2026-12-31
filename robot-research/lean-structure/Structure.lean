@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Specialize.Examples1
+import Specialize.Examples2
+import Specialize.Extend
+import Specialize.Finite
+import Specialize.Heights
+import Specialize.Main1
+import Specialize.Main2
+import Specialize.Main3
+import Specialize.Order
+import Specialize.Orders
+import Specialize.PoleStatement
+import Specialize.Rational
+import Specialize.Reduction
+import Specialize.Select
+import Specialize.Statement
+import Specialize.Table
 import OddTransversal.Caps
 import OddTransversal.Classes
 import OddTransversal.Examples1
@@ -9961,4 +9977,40 @@ section
 #print axioms OddTransversal.Examples.root_needed
 #print axioms OddTransversal.Examples.tests_met
 #print axioms OddTransversal.Examples.poles_met
+end
+
+section
+#print axioms Specialize.substitution
+#print axioms Specialize.IsPlacement.orth
+#print axioms Specialize.IsPlacement.uncolourable
+#print axioms Specialize.IsPlacement.bounds
+#print axioms Specialize.image_system
+#print axioms Specialize.smallest_faithful
+#print axioms Specialize.most_faithful
+#print axioms Specialize.rational_faithful
+#print axioms Specialize.real_of_rank
+#print axioms Specialize.place_integral
+#print axioms Specialize.real_place
+#print axioms Specialize.algebraic_injective
+#print axioms Specialize.algebraic_embedding
+#print axioms Specialize.Examples.ck_all
+#print axioms Specialize.Examples.not_without
+#print axioms Specialize.Examples.formal_vector
+#print axioms Specialize.exists_pole
+#print axioms Specialize.exists_maxPole
+#print axioms Specialize.two_le_pole
+#print axioms Specialize.pole_two
+#print axioms Specialize.pole_three
+#print axioms Specialize.pole_unramified
+#print axioms Specialize.pole_ramified
+#print axioms Specialize.pattern_two
+#print axioms Specialize.pattern_three
+#print axioms Specialize.selection
+#print axioms Specialize.standard_two
+#print axioms Specialize.rational_full
+#print axioms Specialize.rational_two
+#print axioms Specialize.Examples.ck_two
+#print axioms Specialize.Examples.axes_none
+#print axioms Specialize.parts_two
+#print axioms Specialize.parts_three
 end

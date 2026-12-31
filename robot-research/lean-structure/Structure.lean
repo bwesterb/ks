@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SingleOrbit.Core
+import SingleOrbit.Eight
+import SingleOrbit.Examples
+import SingleOrbit.Local
+import SingleOrbit.Main
+import SingleOrbit.Orbit
+import SingleOrbit.Statement
 import TwoThreefold.Count
 import TwoThreefold.Examples
 import TwoThreefold.General
@@ -4821,4 +4828,33 @@ section
 #print axioms TwoThreefold.Twelve.at_most_four
 #print axioms TwoThreefold.Examples.geometry_met
 #print axioms TwoThreefold.Examples.order_needed
+end
+
+section
+open SingleOrbit
+#print axioms extend
+#print axioms local_test
+#print axioms local_test_exact
+#print axioms local_test_text
+#print axioms central_exists
+#print axioms Orbit.inv
+#print axioms central_unique
+#print axioms no_inverse
+#print axioms no_ratio
+#print axioms central_neighbour
+#print axioms no_triple
+#print axioms flip_sq
+#print axioms no_obstruction
+#print axioms odd_colourable
+#print axioms no_chars
+#print axioms odd_colourable_two
+#print axioms half_colourable
+#print axioms single_orbit
+#print axioms single_orbit_from
+#print axioms single_orbit_markov
+#print axioms orbit_supports_iff
+#print axioms met
+#print axioms one_orbit_needed
+#print axioms uncolourable_needed
+#print axioms half_not_third
 end

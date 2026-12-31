@@ -206,6 +206,7 @@ struct Pattern {
     }
 };
 
+#ifndef SEVEN_LIBRARY
 int main() {
     prepare();
     set<string> prev={"-"};
@@ -239,3 +240,4 @@ int main() {
         }
     }
 }
+#endif

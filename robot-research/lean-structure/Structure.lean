@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SmallCuts.Angle
+import SmallCuts.Basics
+import SmallCuts.Clifton
+import SmallCuts.Equal
+import SmallCuts.EqualAll
+import SmallCuts.Examples
+import SmallCuts.Four
+import SmallCuts.FourEdges
+import SmallCuts.FourSound
+import SmallCuts.FourTools
+import SmallCuts.Implies
+import SmallCuts.Main
+import SmallCuts.Small
+import SmallCuts.Statement
+import SmallCuts.ThreeEdges
+import SmallCuts.TwoRays
 import TwelveThroughThirty.Budget
 import TwelveThroughThirty.Edge
 import TwelveThroughThirty.Eight
@@ -6124,4 +6140,30 @@ open TwelveThroughThirty
 #print axioms missing_sum
 #print axioms placed_swap
 #print axioms placed_sign
+end
+
+section
+#print axioms SmallCuts.three_edges
+#print axioms SmallCuts.PrivateBase.card
+#print axioms SmallCuts.PrivateBase.private
+#print axioms SmallCuts.PrivateBase.cut
+#print axioms SmallCuts.leave_out
+#print axioms SmallCuts.clifton_inside
+#print axioms SmallCuts.implies_exact
+#print axioms SmallCuts.IsClifton.typ
+#print axioms SmallCuts.IsImplies.typ
+#print axioms SmallCuts.equal_search
+#print axioms SmallCuts.equal_zero
+#print axioms SmallCuts.two_rays
+#print axioms SmallCuts.Table2.angle
+#print axioms SmallCuts.three_of_four
+#print axioms SmallCuts.triple_base
+#print axioms SmallCuts.four_edges
+#print axioms SmallCuts.four_edges_small
+#print axioms SmallCuts.five_across
+#print axioms SmallCuts.Examples.clifton_real
+#print axioms SmallCuts.Examples.implies_real
+#print axioms SmallCuts.Examples.shapes_real
+#print axioms SmallCuts.Examples.system
+#print axioms SmallCuts.Examples.critical_needed
 end

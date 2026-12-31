@@ -49,10 +49,10 @@ struct Complete : Pattern {
     }
 };
 
-// With argument 6, emit the signed six-base input for 056bp29.
+// Arguments 6 and 5 give the signed inputs for 056bp29 and 056bp30.
 int main(int argc,char**argv){
-    assert(argc==1 || (argc==2 && string(argv[1])=="6"));
-    int target=argc==1?7:6;
+    assert(argc==1 || (argc==2 && (string(argv[1])=="6" || string(argv[1])=="5")));
+    int target=argc==1?7:argv[1][0]-'0';
     prepare();
     set<string> codes{"-00-"};
     for(int n=3;n<=target;n++){

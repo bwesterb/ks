@@ -4,7 +4,11 @@
 #include "../connectivity/degree_four.cpp"
 #undef main
 namespace {
+#ifdef EVEN_TWENTY
+constexpr int T=20;
+#else
 constexpr int T=18;
+#endif
 set<Graph> seen;
 uint64_t nodes=0;
 long long answer[T+1]{};

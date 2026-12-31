@@ -5,7 +5,7 @@
 #include <bitset>
 
 namespace {
-constexpr int unknown=2, N=27;
+constexpr int unknown=2, N=30;
 using Basis=array<int,3>;
 struct Signs {
     int D[N][N];
@@ -133,6 +133,7 @@ int stage(Graph& G) {
 }
 }
 
+#ifndef EVEN_EXTENSION
 int main() {
     map<int,array<int,4>> totals;
     string s;
@@ -149,3 +150,4 @@ int main() {
         cerr<<"\n";
     }
 }
+#endif

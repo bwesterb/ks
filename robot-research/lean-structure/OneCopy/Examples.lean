@@ -22,6 +22,17 @@ theorem final_first : First (LinearIsometryEquiv.refl ℝ E) matrixR := by
   obtain ⟨q, hq, o, qa⟩ := two_neighbours (copy_big b2) a
   exact ⟨a, copy_big a1, copy_big a2, b, copy_big b1, q, hq, o, ab.symm, qa⟩
 
+/-- The position of `R` is that of a listed matrix. -/
+theorem final_listed : ∃ W, Listed W ∧ Rel base matrixR base W := listed (Or.inl final_first)
+
+/-- `R` has the absolute values that the program looks for, and `Y` itself does not. -/
+theorem alike_control : Alike (mat matrixR) matR ∧ ¬Alike (mat base) matR := by
+  refine ⟨⟨1, 1, Or.inl fun i j => by rw [mat_matrixR]; rfl⟩, fun h => ?_⟩
+  rw [← mat_matrixR] at h
+  exact final_different (by
+    obtain ⟨g, ⟨h1, h2⟩ | ⟨h1, h2⟩⟩ := alike_rel h
+    exacts [h1.trans h2.symm, h2.trans h1.symm])
+
 /-- Its budget: `k = 4` for `J = ∅`, `31 = 23 + 4 + 4`. -/
 theorem final_budget : (copy (LinearIsometryEquiv.refl ℝ E) ∪ copy matrixR).card + (loose (LinearIsometryEquiv.refl ℝ E) matrixR (copy (LinearIsometryEquiv.refl ℝ E) ∪ copy matrixR)).card + 4 = 31 := by
   obtain ⟨-, h1, h2, -⟩ := final_numbers final_exists

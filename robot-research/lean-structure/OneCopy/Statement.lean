@@ -147,7 +147,7 @@ def Generated (Q M : Finset Ray) : Prop := ∀ T : Set Ray, (Q : Set Ray) ⊆ T 
 def Connected (M : Finset Ray) : Prop := ∀ T ⊆ M, T.Nonempty → T ≠ M → ∃ a ∈ T, ∃ b ∈ M, b ∉ T ∧ Orth rep a b
 
 open Classical in
-/-- **A component for the search of 049zzf**: outside `Q`, not empty, connected, generated from `Q`, at most `k` units; in `Q ∪ M` every ray of `M` is in a base and has degree at least three. -/
+/-- **A component** (049zzf, section 3; only used in the proofs): outside `Q`, not empty, connected, generated from `Q`, at most `k` units; in `Q ∪ M` every ray of `M` is in a base and has degree at least three. -/
 structure Component (Q F M : Finset Ray) (k : ℕ) : Prop where
   outside : Disjoint Q M
   nonempty : M.Nonempty
@@ -171,15 +171,72 @@ structure TestsTwo (Q F : Finset Ray) : Prop where
   three : ∀ p ∈ F, ∀ x y z, PairAt Q p x y → ∀ q ∈ Q, q ≠ p → Base rep q x z → z ∉ Q → Colourable (Q ∪ {x, y, z})
   four : ∀ p ∈ F, ∀ q ∈ F, p ≠ q → ∀ x y u v, PairAt Q p x y → PairAt Q q u v → Anchored Q p x → Anchored Q q u → x ≠ u → x ≠ v → y ≠ u → y ≠ v → Colourable (Q ∪ {x, y, u, v})
 
+/-! ### The listed matrices of `two_yu_oh.py` -/
+
+/-- Three coordinates. -/
+def cz (z : ℤ × ℤ × ℤ) : Fin 3 → ℤ := ![z.1, z.2.1, z.2.2]
+
+def crossZ (v w : ℤ × ℤ × ℤ) : ℤ × ℤ × ℤ := (v.2.1 * w.2.2 - v.2.2 * w.2.1, v.2.2 * w.1 - v.1 * w.2.2, v.1 * w.2.1 - v.2.1 * w.1)
+
+/-- The pairs of an aligned ray `z` and a contact ray `p` (the list `choices`): one `z` of each length, `p` up to the symmetries of the cube that fix `z`. -/
+def choices : List ((ℤ × ℤ × ℤ) × (ℤ × ℤ × ℤ)) := [((0, 0, 1), (0, 1, -1)), ((0, 0, 1), (0, 1, 0)), ((0, 0, 1), (1, -1, -1)), ((0, 0, 1), (1, -1, 0)), ((0, 0, 1), (1, -2, -1)), ((0, 0, 1), (1, -1, -2)),
+  ((0, 1, 1), (0, 0, 1)), ((0, 1, 1), (0, 1, -1)), ((0, 1, 1), (1, -1, -1)), ((0, 1, 1), (1, -1, 0)), ((0, 1, 1), (1, -1, 1)), ((0, 1, 1), (1, 0, 0)), ((0, 1, 1), (1, -2, -1)), ((0, 1, 1), (1, -2, 1)),
+  ((0, 1, 1), (2, -1, -1)), ((0, 1, 1), (2, -1, 1)), ((1, 1, 1), (0, 0, 1)), ((1, 1, 1), (0, 1, -1)), ((1, 1, 1), (0, 1, 1)), ((1, 1, 1), (1, -1, -1)), ((1, 1, 1), (1, -2, -1)), ((1, 1, 1), (1, -2, 1)),
+  ((1, 1, 1), (1, 1, 2)), ((1, 1, 2), (0, 0, 1)), ((1, 1, 2), (0, 1, -1)), ((1, 1, 2), (0, 1, 0)), ((1, 1, 2), (0, 1, 1)), ((1, 1, 2), (1, -1, -1)), ((1, 1, 2), (1, -1, 0)), ((1, 1, 2), (1, 1, -1)),
+  ((1, 1, 2), (1, 1, 0)), ((1, 1, 2), (1, 1, 1)), ((1, 1, 2), (1, -2, -1)), ((1, 1, 2), (1, -2, 1)), ((1, 1, 2), (1, -1, -2)), ((1, 1, 2), (1, 1, -2)), ((1, 1, 2), (1, 2, -1)), ((1, 1, 2), (1, 2, 1))]
+
+/-- The matrix of an orthogonal map. -/
+noncomputable def mat (V : E ≃ₗᵢ[ℝ] E) (i j : Fin 3) : ℝ := V (EuclideanSpace.single j 1) i
+
+/-- **The matrix `L` of 049zze, section 2**, with `L v = z` and `p ⊥ L q`: `s` is the square root `±√(aμ/(b²λ) - a r²)`, `ε` the orientation. -/
+noncomputable def formula (z p v q : ℤ × ℤ × ℤ) (s ε : ℝ) (i j : Fin 3) : ℝ :=
+  let a : ℝ := Interval.dotZ z z
+  let d : ℝ := Interval.dotZ z p
+  let b : ℝ := Interval.dotZ v v
+  let e : ℝ := Interval.dotZ v q
+  let l : ℝ := a * Interval.dotZ p p - d ^ 2
+  let m : ℝ := b * Interval.dotZ q q - e ^ 2
+  let r : ℝ := -d * e / (b * l)
+  let u : ℝ := a * cz p i - d * cz z i
+  let n : ℝ := cz (crossZ z p) i
+  cz z i * cz v j / b + (r * u + s * n) * (b * cz q j - e * cz v j) / m + ε * √(b / a) * (a * r * n - s * u) * cz (crossZ v q) j / m
+
+/-- `V` is, up to the scale `√(b/a)`, the matrix of `z, p, v, q` for one of the signs of the root and one orientation. -/
+def FromPair (z p v q : ℤ × ℤ × ℤ) (V : E ≃ₗᵢ[ℝ] E) : Prop := ∃ s ε : ℝ,
+  s ^ 2 = (Interval.dotZ z z : ℝ) * (Interval.dotZ v v * Interval.dotZ q q - Interval.dotZ v q ^ 2) / (Interval.dotZ v v ^ 2 * (Interval.dotZ z z * Interval.dotZ p p - Interval.dotZ z p ^ 2)) -
+    Interval.dotZ z z * (-(Interval.dotZ z p : ℝ) * Interval.dotZ v q / (Interval.dotZ v v * (Interval.dotZ z z * Interval.dotZ p p - Interval.dotZ z p ^ 2))) ^ 2 ∧
+  (ε = 1 ∨ ε = -1) ∧ ∀ i j, mat V i j = √((Interval.dotZ v v : ℝ) / Interval.dotZ z z) * formula z p v q s ε i j
+
+/-- **The matrices that the program makes**: for two members of the list `choices` (in the order of the list), and for the one pair of the second description. -/
+def Listed (V : E ≃ₗᵢ[ℝ] E) : Prop := (∃ i j : Fin choices.length, i ≤ j ∧ FromPair choices[i].1 choices[i].2 choices[j].1 choices[j].2 V) ∨ FromPair (1, 2, 3) (1, -2, 1) (1, 2, 3) (1, 1, -1) V
+
+/-- Equal absolute values of the entries, up to the order of rows and columns and up to transposition (the function `key`). -/
+def Alike (M N : Fin 3 → Fin 3 → ℝ) : Prop := ∃ σ τ : Equiv.Perm (Fin 3), (∀ i j, |M i j| = |N (σ i) (τ j)|) ∨ ∀ i j, |M i j| = |N (τ j) (σ i)|
+
+/-- **The matrix `R`.** -/
+noncomputable def matR : Fin 3 → Fin 3 → ℝ := ![![-√2 / 2, 1 / 2, -1 / 2], ![-√2 / 2, -1 / 2, 1 / 2], ![0, √2 / 2, √2 / 2]]
+
+/-- The copy `Y` itself. -/
+noncomputable abbrev base : E ≃ₗᵢ[ℝ] E := LinearIsometryEquiv.refl ℝ E
+
 open Classical in
-/-- **What `two_yu_oh.py` shows** (049zze, sections 2 to 4).  Two different copies with one of the two descriptions; `J`: any of the common normals `S`; `W = A ∪ B ∪ J` and `k = 31 - |W| - |F'| ≥ 0`,
-where `F'` are the bodies loose in `W`.
-* `k = 0`: `W` with all common normals of a loose body and a ray of `W` has a KS colouring (so have its subsets);
+/-- The bodies that are still loose with `J` by the rule of the program (`reduce`): no base with one member of `J` and one ray of the copies, none with two members of `J`. -/
+noncomputable def left (U V : E ≃ₗᵢ[ℝ] E) (J : Finset Ray) : Finset Ray :=
+  (loose U V (copy U ∪ copy V)).filter fun p => ¬((∃ r ∈ J, ∃ w ∈ copy U ∪ copy V, Base rep p r w) ∨ ∃ r ∈ J, ∃ r' ∈ J, Base rep p r r')
+
+open Classical in
+/-- **The tests of `two_yu_oh.py` for one matrix `V`** (049zze, sections 3 and 4), copies `Y` and `V Y`.  `J`: common normals `S` that the walk of the program does not prune (no part `J'` of `J` leaves more
+than twice as many loose bodies as there are positions); `W = A ∪ B ∪ J` and `k = 31 - |W| - |F'| ≥ 0`, `F'` the bodies left.
+* `k = 0`: `W` with all common normals of a member of `F'` and a ray of `W` has a KS colouring (so have its subsets);
 * `k ≥ 1`: the closure `Q` of `W` is finite and has a KS colouring; the tests for one (`k = 1`) or two (`k ≥ 2`) spare positions succeed;
-* `k ≥ 3` occurs only in the final position. -/
-def Positions : Prop := ∀ U V : E ≃ₗᵢ[ℝ] E, copy U ≠ copy V → First U V ∨ Second U V → ∀ J : Finset Ray, (∀ r ∈ J, Common U V r) → ∀ W k, W = copy U ∪ copy V ∪ J → W.card + (loose U V W).card + k = 31 →
-  (k = 0 → ∀ X : Finset Ray, (∀ r ∈ X, r ∈ W ∨ ∃ p ∈ loose U V W, ∃ w ∈ W, Base rep r p w) → Colourable X) ∧
-  (1 ≤ k → ∃ Q, IsClosure W Q ∧ Colourable Q ∧ (k = 1 → TestsOne Q (loose U V W)) ∧ (2 ≤ k → TestsTwo Q (loose U V W))) ∧ (3 ≤ k → Final U V)
+* `k ≥ 3` occurs only for a matrix with the absolute values of `R`. -/
+def Tests (V : E ≃ₗᵢ[ℝ] E) : Prop := ∀ J : Finset Ray, (∀ r ∈ J, Common base V r) → (∀ J' ⊆ J, J'.card + ((left base V J').card + 1) / 2 ≤ 31 - (copy base ∪ copy V).card) →
+  ∀ W k, W = copy base ∪ copy V ∪ J → W.card + (left base V J).card + k = 31 →
+  (k = 0 → ∀ X : Finset Ray, (∀ r ∈ X, r ∈ W ∨ ∃ p ∈ left base V J, ∃ w ∈ W, Base rep r p w) → Colourable X) ∧
+  (1 ≤ k → ∃ Q, IsClosure W Q ∧ Colourable Q ∧ (k = 1 → TestsOne Q (left base V J)) ∧ (2 ≤ k → TestsTwo Q (left base V J))) ∧ (3 ≤ k → Alike (mat V) matR)
+
+/-- **What `two_yu_oh.py` shows**: every listed matrix has the absolute values of a listed matrix (the one that is kept) which gives the same copy or passes the tests. -/
+def Positions : Prop := ∀ V, Listed V → ∃ V', Listed V' ∧ Alike (mat V) (mat V') ∧ (copy base = copy V' ∨ Tests V')
 
 open Classical in
 /-- **The omission tests of `two_yu_dense.py`** (049zzf, section 2): `Q` alone and with a pair at a loose body: any two rays can be zero; with a pair at any ray of `Q`, with two pairs, with a pair and the common
@@ -192,19 +249,72 @@ structure OmitTests (Q F : Finset Ray) : Prop where
   three : ∀ p ∈ F, ∀ x y z, PairAt Q p x y → ∀ q ∈ Q, q ≠ p → Base rep q x z → z ∉ Q → Omits Q {x, y, z} 1
   touch : ∀ p ∈ F, ∀ q ∈ F, p ≠ q → ∀ x y u v, PairAt Q p x y → PairAt Q q u v → Anchored Q p x ∨ Anchored Q p y → Orth rep x u → x ≠ u → x ≠ v → y ≠ u → y ≠ v → Omits Q {x, y, u, v} 1
 
-open Classical in
-/-- **The component search `two_yu_dense.cpp`, with section 3 of 049zzf** (which shows that the search reaches every such component): no component has one unit; every component with at most `k` units extends
-some KS colouring of `Q`; for any two components of two units one KS colouring of `Q` extends over both. -/
-structure ComponentSearch (Q F : Finset Ray) (k : ℕ) : Prop where
-  one : ∀ M, ¬Component Q F M 1
-  extends_ : ∀ M, Component Q F M k → Colourable (Q ∪ M)
-  both : ∀ M M', Component Q F M 2 → Component Q F M' 2 → ∃ c c', IsColouring rep (Q ∪ M : Finset Ray) c ∧ IsColouring rep (Q ∪ M' : Finset Ray) c' ∧ ∀ v ∈ Q, v ∈ c ↔ v ∈ c'
+/-! ### The search `two_yu_dense.cpp` -/
+
+/-- The state of the search: the rays `V[0..len)`, the loose bodies in use, the number of units. -/
+structure State where
+  rays : Finset Ray
+  used : Finset Ray
+  cost : ℕ
 
 open Classical in
-/-- **What `two_yu_dense` shows**: in the final position, for `J` empty or one of the common normals, the closure `Q` of `W = A ∪ B ∪ J` is finite and passes the omission tests and the component search with
-`4 - |J|` units. -/
-def Dense : Prop := ∀ U V : E ≃ₗᵢ[ℝ] E, Final U V → ∀ J : Finset Ray, (∀ r ∈ J, Common U V r) → J.card ≤ 1 → ∀ W, W = copy U ∪ copy V ∪ J →
-  ∃ Q, IsClosure W Q ∧ OmitTests Q (loose U V W) ∧ ComponentSearch Q (loose U V W) (4 - J.card)
+/-- **`put`**: append `x` alone, or with its mate as a pair at a loose body that is not in use.  The option says which. -/
+inductive Put (F : Finset Ray) (s : State) (x : Ray) : Option Ray → State → Prop
+  | one : x ∉ s.rays → Put F s x none ⟨insert x s.rays, s.used, s.cost + 1⟩
+  | two (p y : Ray) : p ∈ F → p ∉ s.used → Base rep p x y → x ∉ s.rays → y ∉ s.rays → Put F s x (some p) ⟨insert x (insert y s.rays), insert p s.used, s.cost + 1⟩
+
+/-- `x` and `i` have a common neighbour in `Q`: the edge is mixed. -/
+def Mixed (Q : Finset Ray) (i x : Ray) : Prop := ∃ q ∈ Q, Orth rep q i ∧ Orth rep q x
+
+/-- **`adjacent i loose`**: a unit whose first ray `x` touches `i`.  A pair at `p`; a single ray with a mixed edge; if `l` holds a single ray with a neighbour in `Q` and an edge that is not mixed. -/
+inductive Adjacent (Q F : Finset Ray) (s : State) (i : Ray) (l : Prop) : Ray → Option Ray → State → Prop
+  | pair (p x : Ray) (t : State) : ¬Orth rep i p → Orth rep i x → x ∉ Q → Put F s x (some p) t → Adjacent Q F s i l x (some p) t
+  | mixed (x : Ray) (t : State) : Orth rep i x → Mixed Q i x → Put F s x none t → Adjacent Q F s i l x none t
+  | plain (q x : Ray) (t : State) : l → q ∈ Q → ¬Orth rep q i → Orth rep q x → Orth rep i x → x ∉ Q → ¬Mixed Q i x → Put F s x none t → Adjacent Q F s i l x none t
+
+/-- **The start**: a common normal of two rays of `Q`, outside `Q`, alone or in a pair. -/
+def Seed (Q F : Finset Ray) (x : Ray) (o : Option Ray) (s : State) : Prop := x ∉ Q ∧ (∃ a ∈ Q, ∃ b ∈ Q, a ≠ b ∧ Orth rep x a ∧ Orth rep x b) ∧ Put F ⟨∅, ∅, 0⟩ x o s
+
+open Classical in
+/-- **The recursion `mixed`** with budget `B`: the states with the single rays that wait for a mixed edge. -/
+inductive MixedAt (Q F : Finset Ray) (B : ℕ) : State → Finset Ray → Prop
+  | single (x : Ray) (s : State) : Seed Q F x none s → MixedAt Q F B s {x}
+  | pair (x p : Ray) (s : State) : Seed Q F x (some p) s → MixedAt Q F B s ∅
+  | step (s t : State) (w w' : Finset Ray) (i x : Ray) (o : Option Ray) : MixedAt Q F B s w → s.cost ≠ B → i ∈ s.rays → (w.erase i).card < B - s.cost → Adjacent Q F s i (w.card + 2 ≤ B - s.cost) x o t →
+      (Mixed Q i x ∧ w' = w.erase i ∨ ¬Mixed Q i x ∧ (o = none ∧ w' = insert x w ∨ o ≠ none ∧ w' = w)) → w'.card ≤ B - t.cost → MixedAt Q F B t w'
+
+/-- **The calls of `triangle i`** in `start`: from the root, or (budget four) from a unit reached from the root, with a mixed edge if the root is a single ray. -/
+inductive Begin (Q F : Finset Ray) (B : ℕ) : State → Ray → Prop
+  | root (x i : Ray) (o : Option Ray) (s : State) : Seed Q F x o s → i ∈ s.rays → Begin Q F B s i
+  | next (x i y j : Ray) (o o' : Option Ray) (s t : State) : 4 ≤ B → Seed Q F x o s → i ∈ s.rays → Adjacent Q F s i (o ≠ none) y o' t → (o = none → Mixed Q i y) → j ∈ t.rays → j ∉ s.rays → Begin Q F B t j
+
+/-- **`triangle i`**: a second ray `j`, and the common normal of `i` and `j`, alone or in a pair. -/
+def Triangle (Q F : Finset Ray) (B : ℕ) (u : State) : Prop := ∃ s i j x o o' t, Begin Q F B s i ∧ Adjacent Q F s i True j o t ∧ ¬Mixed Q i j ∧ Orth rep x i ∧ Orth rep x j ∧ Put F t x o' u
+
+/-- **The states for which `check` is called.** -/
+inductive Visited (Q F : Finset Ray) (B : ℕ) : State → Prop
+  | mixed (s : State) : MixedAt Q F B s ∅ → Visited Q F B s
+  | pure (s : State) : Triangle Q F B s → Visited Q F B s
+  | fourth (s t : State) (i x : Ray) (o : Option Ray) : Triangle Q F B s → s.cost < B → i ∈ s.rays → Adjacent Q F s i False x o t → Visited Q F B t
+
+open Classical in
+/-- The filter of `check`: every new ray is in a base and has degree at least three. -/
+def Passes (Q : Finset Ray) (s : State) : Prop := (∀ v ∈ s.rays, Covered rep (Q ∪ s.rays) v) ∧ ∀ v ∈ s.rays, ¬LowDegree rep (Q ∪ s.rays) v
+
+open Classical in
+/-- **The assertions of `two_yu_dense.cpp`** with budget `B`: a visited state that passes the filter does not have one unit, and a KS colouring of `Q` extends; for two such states of two units one KS colouring of
+`Q` extends over both. -/
+structure SearchOutput (Q F : Finset Ray) (B : ℕ) : Prop where
+  one : ∀ s, Visited Q F B s → Passes Q s → s.cost ≠ 1
+  extends_ : ∀ s, Visited Q F B s → Passes Q s → Colourable (Q ∪ s.rays)
+  both : ∀ s t, Visited Q F B s → Passes Q s → s.cost = 2 → Visited Q F B t → Passes Q t → t.cost = 2 →
+    ∃ c c', IsColouring rep (Q ∪ s.rays : Finset Ray) c ∧ IsColouring rep (Q ∪ t.rays : Finset Ray) c' ∧ ∀ v ∈ Q, v ∈ c ↔ v ∈ c'
+
+open Classical in
+/-- **What `two_yu_dense` shows**: for the copies `Y` and `R Y` and for `J` empty or one of the common normals, the closure `Q` of `W = A ∪ B ∪ J` is finite and passes the omission tests and the component search
+with budget `4 - |J|`. -/
+def Dense : Prop := ∀ V : E ≃ₗᵢ[ℝ] E, mat V = matR → ∀ J : Finset Ray, (∀ r ∈ J, Common base V r) → J.card ≤ 1 → ∀ W, W = copy base ∪ copy V ∪ J →
+  ∃ Q, IsClosure W Q ∧ OmitTests Q (loose base V W) ∧ SearchOutput Q (loose base V W) (4 - J.card)
 
 /-- The two programs. -/
 structure Inputs : Prop where

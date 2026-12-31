@@ -299,6 +299,12 @@ theorem all_generated (hQ : Closed Q) (hF : F ⊆ Q) (T : OmitTests Q F) (hd : D
 
 /-! ### Components (049zzf, section 4) -/
 
+/-- The component search as it is used: all components, not only the visited states. -/
+structure ComponentSearch (Q F : Finset Ray) (k : ℕ) : Prop where
+  one : ∀ M, ¬Component Q F M 1
+  extends_ : ∀ M, Component Q F M k → Colourable (Q ∪ M)
+  both : ∀ M M', Component Q F M 2 → Component Q F M' 2 → ∃ c c', IsColouring rep (Q ∪ M : Finset Ray) c ∧ IsColouring rep (Q ∪ M' : Finset Ray) c' ∧ ∀ v ∈ Q, v ∈ c ↔ v ∈ c'
+
 /-- A part without right angles to the rest. -/
 def Apart (M K : Finset Ray) : Prop := ∀ a ∈ K, ∀ b ∈ M, Orth rep a b → b ∈ K
 

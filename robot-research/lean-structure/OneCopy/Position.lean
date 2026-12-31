@@ -79,6 +79,9 @@ theorem apart_rays {L L' : List Vec} (h1 : ∀ v ∈ L, Good v) (h2 : ∀ v ∈ 
   obtain ⟨w, hw, e⟩ := mem_rays.1 k
   exact h v hv ⟨w, hw, (pt_eq (h1 v hv) (h2 w hw)).1 e.symm⟩
 
+/-- The common normals `S` that belong to `X`: the set `J`. -/
+noncomputable def commons (U V : E ≃ₗᵢ[ℝ] E) (X : Finset Ray) : Finset Ray := X.filter (Common U V)
+
 /-- What is calculated, for the copies `rays g YV` and `rays g YR`. -/
 structure Position (U V : E ≃ₗᵢ[ℝ] E) (g : E ≃ₗᵢ[ℝ] E) : Prop where
   union : copy U ∪ copy V = rays g UL
@@ -181,9 +184,8 @@ theorem matrixR_apply (v : E) : matrixR v = !₂[(-√2 * v 0 + v 1 - v 2) / 2, 
   rw [map_add, map_add, map_smul, map_smul, map_smul, matrixR_basis, matrixR_basis, matrixR_basis]
   ext i; fin_cases i <;> simp [colR, vec, turn, Num.val] <;> ring
 
-/-- **The position exists**: `A = Y`, `B = R Y`. -/
-theorem final_exists : Final (LinearIsometryEquiv.refl ℝ E) matrixR := by
-  refine ⟨.refl ℝ E, Or.inl ⟨rfl, ?_⟩⟩
+/-- The copy of `R`. -/
+theorem copy_matrixR : copy matrixR = rays (.refl ℝ E) YR := by
   have e : YR = YZ.map turn := by decide +kernel
   have gt : ∀ z ∈ YZ, Good (turn z) ∧ Good (whole z) := by decide +kernel
   have key : ∀ z ∈ YZ, pt matrixR (whole z) = pt (.refl ℝ E) (turn z) := fun z hz => by
@@ -201,5 +203,8 @@ theorem final_exists : Final (LinearIsometryEquiv.refl ℝ E) matrixR := by
   constructor
   · rintro ⟨_, ⟨z, hz, rfl⟩, rfl⟩; exact ⟨_, ⟨z, hz, rfl⟩, (key z hz).symm⟩
   · rintro ⟨_, ⟨z, hz, rfl⟩, rfl⟩; exact ⟨_, ⟨z, hz, rfl⟩, key z hz⟩
+
+/-- **The position exists**: `A = Y`, `B = R Y`. -/
+theorem final_exists : Final (LinearIsometryEquiv.refl ℝ E) matrixR := ⟨.refl ℝ E, Or.inl ⟨rfl, copy_matrixR⟩⟩
 
 end OneCopy

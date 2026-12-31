@@ -1,5 +1,5 @@
-import OneCopy.Generated
-import OneCopy.Position
+import OneCopy.Pure
+import OneCopy.Cover
 import YuOh.Statement
 
 /-! # At most one copy of the thirteen rays through 31 (049zze, 049zzf) -/
@@ -12,9 +12,6 @@ namespace OneCopy
 variable {U V : E ≃ₗᵢ[ℝ] E} {X W Q : Finset Ray}
 
 /-! ### The budget (049zze, section 3) -/
-
-/-- The common normals `S` that belong to `X`: the set `J`. -/
-noncomputable def commons (U V : E ≃ₗᵢ[ℝ] E) (X : Finset Ray) : Finset Ray := X.filter (Common U V)
 
 /-- `W`: both copies with `J`. -/
 noncomputable def whole_ (U V : E ≃ₗᵢ[ℝ] E) (X : Finset Ray) : Finset Ray := copy U ∪ copy V ∪ commons U V X
@@ -126,27 +123,96 @@ theorem card_whole {g : E ≃ₗᵢ[ℝ] E} (p : Position U V g) : (whole_ U V X
     exact Finset.disjoint_right.2 fun r hr => (Finset.mem_filter.1 hr).2.1
   · rw [whole_, loose_eq (J := commons U V X) p fun r hr => (common_iff p).1 (Finset.mem_filter.1 hr).2, card_FL]
 
-/-- **049zze**: two different copies with covered bodies in a family without a colouring are in the position `Y`, `R Y`, and `|X| ≥ 30 + |X ∩ S|`. -/
-theorem one_position (hP : Positions) (h : Setting U V X) (hc : ¬Colourable X) (hne : copy U ≠ copy V) : Final U V ∧ 30 + (commons U V X).card ≤ X.card := by
+/-! ### The rule of the program for the bodies left, and its pruning (049zze, section 3) -/
+
+theorem left_eq (U V : E ≃ₗᵢ[ℝ] E) (J : Finset Ray) : left U V J = loose U V (copy U ∪ copy V ∪ J) := by
+  ext p
+  rw [left, loose, loose, Finset.mem_filter, Finset.mem_filter, Finset.mem_filter, and_assoc]
+  refine and_congr_right fun _ => ⟨fun ⟨h1, h2⟩ => ?_, fun h => ⟨?_, ?_⟩⟩
+  · rintro ⟨a, ha, b, hb, B⟩
+    rcases Finset.mem_union.1 ha with ha | ha <;> rcases Finset.mem_union.1 hb with hb | hb
+    · exact h1 ⟨a, ha, b, hb, B⟩
+    · exact h2 (Or.inl ⟨b, hb, a, ha, B.swap⟩)
+    · exact h2 (Or.inl ⟨a, ha, b, hb, B⟩)
+    · exact h2 (Or.inr ⟨a, ha, b, hb, B⟩)
+  · rintro ⟨a, ha, b, hb, B⟩; exact h ⟨a, Finset.mem_union_left _ ha, b, Finset.mem_union_left _ hb, B⟩
+  · rintro (⟨a, ha, b, hb, B⟩ | ⟨a, ha, b, hb, B⟩)
+    exacts [h ⟨a, Finset.mem_union_right _ ha, b, Finset.mem_union_left _ hb, B⟩, h ⟨a, Finset.mem_union_right _ ha, b, Finset.mem_union_right _ hb, B⟩]
+
+/-- **One further common normal covers at most two bodies.** -/
+theorem left_step {J J' : Finset Ray} (hJ : ∀ r ∈ J, Common U V r) (hs : J' ⊆ J) : (left U V J').card ≤ (left U V J).card + 2 * (J \ J').card := by
+  have sub : left U V J' ⊆ left U V J ∪ (J \ J').biUnion fun r => (rays U bodyV ∪ rays V bodyV).filter fun p => Orth rep p r := by
+    intro p hp
+    rw [Finset.mem_union, or_iff_not_imp_left]
+    intro hn
+    rw [left_eq] at hp hn
+    obtain ⟨m, h1⟩ := Finset.mem_filter.1 hp
+    have h2 : Covered rep (copy U ∪ copy V ∪ J) p := by by_contra k; exact hn (Finset.mem_filter.2 ⟨m, k⟩)
+    obtain ⟨a, ha, b, hb, B⟩ := h2
+    have key : ∀ {r}, r ∈ copy U ∪ copy V ∪ J → r ∉ copy U ∪ copy V ∪ J' → Orth rep p r → p ∈ (J \ J').biUnion fun r => (rays U bodyV ∪ rays V bodyV).filter fun p => Orth rep p r := fun {r} h h' o => by
+      rw [Finset.mem_union, not_or] at h'
+      exact Finset.mem_biUnion.2 ⟨r, Finset.mem_sdiff.2 ⟨(Finset.mem_union.1 h).resolve_left h'.1, h'.2⟩, Finset.mem_filter.2 ⟨m, o⟩⟩
+    by_cases k : a ∈ copy U ∪ copy V ∪ J'
+    · exact key hb (fun k' => h1 ⟨a, k, b, k', B⟩) B.2.1
+    · exact key ha k B.1
+  refine (Finset.card_le_card sub).trans ((Finset.card_union_le _ _).trans (Nat.add_le_add_left ?_ _))
+  rw [mul_comm]
+  refine Finset.card_biUnion_le_card_mul _ _ _ fun r hr => ?_
+  have out := (hJ r (Finset.mem_sdiff.1 hr).1).1
+  rw [Finset.mem_union, not_or] at out
+  rw [Finset.filter_union]
+  refine (Finset.card_union_le _ _).trans (Nat.add_le_add (Finset.card_le_one.2 fun p hp q hq => ?_) (Finset.card_le_one.2 fun p hp q hq => ?_))
+  · exact one_body' out.1 (Finset.mem_filter.1 hp).1 (Finset.mem_filter.1 hq).1 (Finset.mem_filter.1 hp).2 (Finset.mem_filter.1 hq).2
+  · exact one_body' out.2 (Finset.mem_filter.1 hp).1 (Finset.mem_filter.1 hq).1 (Finset.mem_filter.1 hp).2 (Finset.mem_filter.1 hq).2
+
+/-- **The walk of the program does not prune `J = X ∩ S`.** -/
+theorem not_pruned (h : Setting U V X) : ∀ J' ⊆ commons U V X, J'.card + ((left U V J').card + 1) / 2 ≤ 31 - (copy U ∪ copy V).card := by
+  intro J' hs
+  have h1 := left_step (U := U) (V := V) (J := commons U V X) (fun r hr => (Finset.mem_filter.1 hr).2) hs
+  have h2 := Finset.card_sdiff_add_card_eq_card hs
+  have h3 := budget h
+  have h4 : (whole_ U V X).card = (copy U ∪ copy V).card + (commons U V X).card := Finset.card_union_of_disjoint (Finset.disjoint_right.2 fun r hr => (Finset.mem_filter.1 hr).2.1)
+  have h5 := h.card
+  rw [whole_, ← left_eq] at h3
+  rw [whole_] at h4
+  omega
+
+/-- The conclusion of 049zze for one position. -/
+theorem of_tests {V : E ≃ₗᵢ[ℝ] E} (hP : Tests V) (h : Setting base V X) (hc : ¬Colourable X) : Final base V ∧ 30 + (commons base V X).card ≤ X.card := by
   have b := budget h
   have hX := h.card
-  obtain ⟨k, hk⟩ : ∃ k, (whole_ U V X).card + (loose U V (whole_ U V X)).card + k = 31 := ⟨31 - ((whole_ U V X).card + (loose U V (whole_ U V X)).card), by omega⟩
-  obtain ⟨p0, p1, p3⟩ := hP U V hne (descriptions h) (commons U V X) (fun r hr => (Finset.mem_filter.1 hr).2) _ k rfl hk
+  obtain ⟨k, hk⟩ : ∃ k, (whole_ base V X).card + (loose base V (whole_ base V X)).card + k = 31 := ⟨31 - ((whole_ base V X).card + (loose base V (whole_ base V X)).card), by omega⟩
+  have T := hP (commons base V X) (fun r hr => (Finset.mem_filter.1 hr).2) (not_pruned h) _ k rfl (by rw [left_eq]; exact hk)
+  rw [left_eq] at T
+  obtain ⟨p0, p1, p3⟩ := T
   by_cases k0 : k = 0
   · exact absurd (p0 k0 X (no_spare h (by omega))) hc
   obtain ⟨Q, cQ, colQ, t1, t2⟩ := p1 (by omega)
   have hU := units h cQ.closed cQ.sub
-  have hF : loose U V (whole_ U V X) ⊆ Q := loose_whole.trans cQ.sub
-  have big : 3 ≤ X.card - (whole_ U V X).card - (loose U V (whole_ U V X)).card := by
+  have hF : loose base V (whole_ base V X) ⊆ Q := loose_whole.trans cQ.sub
+  have big : 3 ≤ X.card - (whole_ base V X).card - (loose base V (whole_ base V X)).card := by
     by_contra lt
     refine hc (colour_outside (Q := Q) ?_)
     by_cases k1 : k = 1
     · exact spare cQ.closed hF Finset.disjoint_sdiff (hU.mono (k' := 1) (by omega)) colQ (fun _ => t1 k1) (fun e => by omega) (by omega)
     · exact spare cQ.closed hF Finset.disjoint_sdiff (hU.mono (k' := 2) (by omega)) colQ (fun e => by omega) (fun _ => t2 (by omega)) le_rfl
-  have fin := p3 (by omega)
+  have fin : Final base V := (alike_rel (V' := matrixR) (by rw [mat_matrixR]; exact p3 (by omega))).final final_exists
   obtain ⟨g, hg⟩ := fin.position
   have := card_whole (X := X) hg
   exact ⟨fin, by omega⟩
+
+/-- **049zze**: two different copies with covered bodies in a family without a colouring are in the position `Y`, `R Y`, and `|X| ≥ 30 + |X ∩ S|`. -/
+theorem one_position (hP : Positions) (h : Setting U V X) (hc : ¬Colourable X) (hne : copy U ≠ copy V) : Final U V ∧ 30 + (commons U V X).card ≤ X.card := by
+  obtain ⟨W, hW, r1⟩ := listed (descriptions h)
+  obtain ⟨W', -, al, hW'⟩ := hP W hW
+  have rel : Rel U V base W' := r1.trans (alike_rel al)
+  obtain ⟨X', s', c', e1, e2⟩ := rel.family h hc
+  have ne : copy base ≠ copy W' := fun e => by
+    obtain ⟨g, ⟨h1, h2⟩ | ⟨h1, h2⟩⟩ := rel
+    · exact hne (Finset.image_injective move_injective (h1.symm.trans (e.trans h2)))
+    · exact hne (Finset.image_injective move_injective (h1.symm.trans (e.symm.trans h2)))
+  obtain ⟨f, n⟩ := of_tests (hW'.resolve_left ne) s' c'
+  exact ⟨rel.final f, by omega⟩
 
 /-- **The final position**: `|A ∩ B| = 3`, 23 rays, four loose bodies whatever common normals are added, four common normals. -/
 theorem final_numbers (h : Final U V) : (copy U ∩ copy V).card = 3 ∧ (copy U ∪ copy V).card = 23 ∧ (∀ J : Finset Ray, (∀ r ∈ J, Common U V r) → (loose U V (copy U ∪ copy V ∪ J)).card = 4) ∧
@@ -172,12 +238,16 @@ theorem not_disjoint (hP : Positions) (h : Setting U V X) (hc : ¬Colourable X) 
 theorem one_copy (hI : Inputs) (h : Setting U V X) (hc : ¬Colourable X) : copy U = copy V := by
   by_contra hne
   obtain ⟨fin, h30⟩ := one_position hI.positions h hc hne
-  have hX := h.card
-  obtain ⟨g, hg⟩ := fin.position
-  obtain ⟨cW, cF⟩ := card_whole (X := X) hg
-  obtain ⟨Q, cQ, T, C⟩ := hI.dense U V fin (commons U V X) (fun r hr => (Finset.mem_filter.1 hr).2) (by omega) _ rfl
-  have hU := (units h cQ.closed cQ.sub).mono (k' := 4 - (commons U V X).card) (by omega)
-  exact hc (colour_outside (dense cQ.closed (loose_whole.trans cQ.sub) T (by omega) C Finset.disjoint_sdiff hU))
+  -- move to the copies `Y` and `R Y`
+  obtain ⟨X', h', hc', e1, e2⟩ := fin.rel.family h hc
+  have hX := h'.card
+  obtain ⟨g, hg⟩ : ∃ g, Position base matrixR g := final_exists.position
+  obtain ⟨cW, cF⟩ := card_whole (X := X') hg
+  have j1 : (commons base matrixR X').card ≤ 1 := by omega
+  obtain ⟨Q, cQ, T, O⟩ := hI.dense matrixR mat_matrixR (commons base matrixR X') (fun r hr => (Finset.mem_filter.1 hr).2) j1 _ rfl
+  have hF : loose base matrixR (whole_ base matrixR X') ⊆ Q := loose_whole.trans cQ.sub
+  have hU := (units h' cQ.closed cQ.sub).mono (k' := 4 - (commons base matrixR X').card) (by omega)
+  exact hc' (colour_outside (dense cQ.closed hF T (by omega) (component_search cQ.closed hF (by omega) (by omega) O) Finset.disjoint_sdiff hU))
 
 /-! ### For a family of vectors -/
 

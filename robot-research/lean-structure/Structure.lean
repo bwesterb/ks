@@ -301,6 +301,7 @@ import SharpContacts.Outside
 import SharpContacts.Reduce
 import SharpContacts.Statement
 import OneCopy.Axis
+import OneCopy.Cover
 import OneCopy.Descriptions
 import OneCopy.Examples
 import OneCopy.Facts
@@ -308,7 +309,12 @@ import OneCopy.Generated
 import OneCopy.Geometry
 import OneCopy.Main
 import OneCopy.Matched
+import OneCopy.Matrices
+import OneCopy.Moves
 import OneCopy.Position
+import OneCopy.Pure
+import OneCopy.Reach
+import OneCopy.Signs
 import OneCopy.Spare
 import OneCopy.Statement
 import OneCopy.Units
@@ -12853,40 +12859,59 @@ open ThreeColours
 end
 
 section
-open OneCopy
-#print axioms two_bodies
-#print axioms covered_iff
-#print axioms two_old_C
-#print axioms C_two
-#print axioms C_apart
-#print axioms two_neighbours
-#print axioms three_matched
-#print axioms first_of_coincidence
-#print axioms second_of_none
-#print axioms descriptions
-#print axioms final_exists
-#print axioms matrixR_apply
-#print axioms final_numbers
-#print axioms budget
-#print axioms no_spare
-#print axioms units
-#print axioms spare
-#print axioms one_position
-#print axioms not_disjoint
-#print axioms omit_one
-#print axioms omit_two
-#print axioms outsiders
-#print axioms all_generated
-#print axioms dense
-#print axioms one_copy
-#print axioms family
-#print axioms covered_family
-#print axioms final_different
-#print axioms final_first
-#print axioms final_budget
-#print axioms fact_one_needs_bodies
-#print axioms weights_sharp
-#print axioms unit_count
+#print axioms OneCopy.two_bodies
+#print axioms OneCopy.covered_iff
+#print axioms OneCopy.two_old_C
+#print axioms OneCopy.C_two
+#print axioms OneCopy.C_apart
+#print axioms OneCopy.two_neighbours
+#print axioms OneCopy.three_matched
+#print axioms OneCopy.first_of_coincidence
+#print axioms OneCopy.second_of_none
+#print axioms OneCopy.descriptions
+#print axioms OneCopy.final_exists
+#print axioms OneCopy.matrixR_apply
+#print axioms OneCopy.final_numbers
+#print axioms OneCopy.budget
+#print axioms OneCopy.no_spare
+#print axioms OneCopy.units
+#print axioms OneCopy.spare
+#print axioms OneCopy.one_position
+#print axioms OneCopy.not_disjoint
+#print axioms OneCopy.omit_one
+#print axioms OneCopy.omit_two
+#print axioms OneCopy.outsiders
+#print axioms OneCopy.all_generated
+#print axioms OneCopy.dense
+#print axioms OneCopy.one_copy
+#print axioms OneCopy.family
+#print axioms OneCopy.covered_family
+#print axioms OneCopy.final_different
+#print axioms OneCopy.final_first
+#print axioms OneCopy.final_budget
+#print axioms OneCopy.fact_one_needs_bodies
+#print axioms OneCopy.weights_sharp
+#print axioms OneCopy.unit_count
+#print axioms OneCopy.image_formula
+#print axioms OneCopy.fromPair
+#print axioms OneCopy.representatives
+#print axioms OneCopy.listed
+#print axioms OneCopy.signs
+#print axioms OneCopy.alike_rel
+#print axioms OneCopy.mat_matrixR
+#print axioms OneCopy.left_eq
+#print axioms OneCopy.left_step
+#print axioms OneCopy.not_pruned
+#print axioms OneCopy.of_tests
+#print axioms OneCopy.edge_unique
+#print axioms OneCopy.reach_mixed
+#print axioms OneCopy.PureBase.supported
+#print axioms OneCopy.PureBase.fourth_mixed
+#print axioms OneCopy.PureBase.reach
+#print axioms OneCopy.visited
+#print axioms OneCopy.component_search
+#print axioms OneCopy.final_listed
+#print axioms OneCopy.alike_control
 end
 
 section

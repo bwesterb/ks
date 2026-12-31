@@ -43,6 +43,10 @@ def symmetries(contexts):
 def graphs(extra):
     """One generator per multiset of octant words."""
     contexts = ['012', '013', '023', '123'] + ([extra] if extra else [])
+    yield from incidences(contexts)
+
+
+def incidences(contexts):
     at = [[j for j, t in enumerate(contexts) if str(c) in t] for c in range(4)]
     sym = list(symmetries(contexts))
     seen = set()

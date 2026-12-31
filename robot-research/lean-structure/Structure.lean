@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ActiveProblem.Classify
+import ActiveProblem.Control
+import ActiveProblem.ControlData
+import ActiveProblem.Examples
+import ActiveProblem.FormOf
+import ActiveProblem.LocalCuts
+import ActiveProblem.Main
+import ActiveProblem.Pairs
+import ActiveProblem.Reduction
+import ActiveProblem.ShapeData
+import ActiveProblem.Shapes
+import ActiveProblem.Statement
 import LensEstimate.Cap
 import LensEstimate.Cases
 import LensEstimate.Errors
@@ -6840,4 +6852,35 @@ section
 #print axioms LensEstimate.exactly_38_numbers
 #print axioms LensEstimate.Examples.radii_trivial
 #print axioms LensEstimate.Examples.radii_not_all
+end
+
+section
+open ActiveProblem
+#print axioms load_pair
+#print axioms Names.unc
+#print axioms Names.exists_minimal
+#print axioms Names.form
+#print axioms Names.card_slots
+#print axioms shapes_complete
+#print axioms lists_iso
+#print axioms exists_names
+#print axioms exists_form_five
+#print axioms exists_form_four
+#print axioms not_connected
+#print axioms not_connected_thirty
+#print axioms not_connected_one_mate
+#print axioms needs_ordinary_mate
+#print axioms needs_ordinary_mate'
+#print axioms all_pairs
+#print axioms extra_pairs
+#print axioms load_pair_general
+#print axioms cut_full_general
+#print axioms cut_full
+#print axioms cut_slot_general
+#print axioms cut_slot
+#print axioms rules_met
+#print axioms numbers_needed
+#print axioms no_heights
+#print axioms no_form
+#print axioms ck_pair_sharp
 end

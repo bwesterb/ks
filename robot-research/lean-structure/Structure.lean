@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoFailures.Check
+import TwoFailures.Counts
+import TwoFailures.Data
+import TwoFailures.DataA
+import TwoFailures.DataB
+import TwoFailures.DataC
+import TwoFailures.DataD
+import TwoFailures.Examples
+import TwoFailures.Form
+import TwoFailures.Main
+import TwoFailures.Signs
+import TwoFailures.Statement
 import EqualPairs.Chart
 import EqualPairs.Chart10
 import EqualPairs.Chart11
@@ -13207,4 +13219,29 @@ section
 #print axioms EqualPairs.two_roots
 #print axioms EqualPairs.free_cover
 #print axioms EqualPairs.not_two
+end
+
+section
+#print axioms TwoFailures.two_different
+#print axioms TwoFailures.two_different'
+#print axioms TwoFailures.some_frame
+#print axioms TwoFailures.not_all_same
+#print axioms TwoFailures.exists_frame
+#print axioms TwoFailures.rules
+#print axioms TwoFailures.turn
+#print axioms TwoFailures.sorted_frame
+#print axioms TwoFailures.Rules.home
+#print axioms TwoFailures.Rules.apart
+#print axioms TwoFailures.Rules.eleven
+#print axioms TwoFailures.Rules.sevens
+#print axioms TwoFailures.Rules.untouched_card
+#print axioms TwoFailures.Rules.sides_through
+#print axioms TwoFailures.Rules.sides_apart
+#print axioms TwoFailures.Rules.side_word
+#print axioms TwoFailures.Rules.triple_word
+#print axioms TwoFailures.Rules.three_normals
+#print axioms TwoFailures.Rules.normal_bound
+#print axioms TwoFailures.Control.rules_met
+#print axioms TwoFailures.Control.colouring_needed
+#print axioms TwoFailures.Control.counts_needed
 end

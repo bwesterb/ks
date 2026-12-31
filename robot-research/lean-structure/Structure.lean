@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FlexibleEighteen.Colour
+import FlexibleEighteen.Even
+import FlexibleEighteen.Examples
+import FlexibleEighteen.Field
+import FlexibleEighteen.Main
+import FlexibleEighteen.Odd
+import FlexibleEighteen.Place
+import FlexibleEighteen.Statement
+import FlexibleEighteen.Three
+import FlexibleEighteen.Tools
 import UsefulAngles.Count
 import UsefulAngles.Data
 import UsefulAngles.Examples
@@ -13023,4 +13033,20 @@ section
 #print axioms UsefulAngles.Examples.sharp
 #print axioms UsefulAngles.Examples.axes
 #print axioms UsefulAngles.Examples.not_all_types
+end
+
+section
+open FlexibleEighteen
+#print axioms graph_critical
+#print axioms not_colorable18
+#print axioms check0
+#print axioms placements
+#print axioms shapes_differ
+#print axioms moves18
+#print axioms degree_two
+#print axioms irreducible_of_slope
+#print axioms every_degree_near
+#print axioms every_degree
+#print axioms transcendental_point
+#print axioms smallest
 end

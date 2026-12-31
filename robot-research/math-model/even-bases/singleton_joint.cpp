@@ -18,7 +18,13 @@ using namespace std;
 namespace {
 using U=uint32_t;
 using Mask=__uint128_t;
-constexpr int n=29, y=n, z=n+1;
+#ifdef PAIR_SUPPORT
+// 057zzbe. The two terminal labels 0,1 cannot be perpendicular.
+constexpr int n=28;
+#else
+constexpr int n=29;
+#endif
+constexpr int y=n, z=n+1;
 using Graph=array<U,n+2>;
 struct Hash {
     size_t operator()(Mask x) const {
@@ -34,9 +40,9 @@ uint64_t nodes=0,emitted=0,single=0;
 
 void emit(const Graph& g) {
     emitted++;
-    string s(1+(31*30+11)/12,'?');
-    s[0]+=31;
-    for (int i=1,b=0; i<31; i++) for (int j=0; j<i; j++,b++)
+    string s(1+((n+2)*(n+1)+11)/12,'?');
+    s[0]+=n+2;
+    for (int i=1,b=0; i<n+2; i++) for (int j=0; j<i; j++,b++)
         if (g[i]&bit(j)) s[1+b/6]+=1<<(5-b%6);
     cout<<s<<'\n';
 }
@@ -87,7 +93,7 @@ struct System {
             int d=int(string("-0+?").find(signs[k]))-1;
             D[i][j]=D[j][i]=d;
             assert((d==0)==bool(g[i]&bit(j)));
-            if (d==2) {
+            if (d==2 && !(n==28 && i==1 && j==0)) {
                 idx[i][j]=idx[j][i]=m++;
                 edges.emplace_back(i,j);
             }
@@ -116,7 +122,7 @@ struct System {
                 else triangles.emplace_back(b,u);
             }
         }
-        assert(bases.size()==19);
+        assert(n==29 ? bases.size()==19 : (bases.size()==18 || bases.size()==20));
         colour(0,0);
     }
 
@@ -219,7 +225,7 @@ struct System {
             if (best.size()==1) break;
         }
         if (best.empty()) {
-            if (!l || !r) single++; // Already excluded by 057zzbb.
+            if (!l || !r) single++; // Covered by the one-added-ray step.
             else emit(h);
             return;
         }

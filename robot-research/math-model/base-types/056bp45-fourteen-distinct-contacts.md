@@ -134,6 +134,11 @@ S ≤ 17−3a+Lα, which is at most 15 in every column.
 
 ## 3. A product obstruction
 
+The argument here is the two-by-two obstruction of
+[057e §6](../frame-cliques/057e-seven-dense-frames.md)
+and [056bs §2](056bs-three-centres.md), specialised
+to the centre graph above.
+
 Suppose three centres A,B,C form a path in G with both
 edges outside H, and A,C are nonadjacent. Pick two bases
 through A and two through C, all avoiding B. **The four

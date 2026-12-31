@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ElevenRays.Coordinates
+import ElevenRays.Cycles
+import ElevenRays.Descent
+import ElevenRays.Dodecahedron
+import ElevenRays.Examples
+import ElevenRays.Gram
+import ElevenRays.Main
+import ElevenRays.Main1
+import ElevenRays.Main2
+import ElevenRays.Main3
+import ElevenRays.Plane
+import ElevenRays.Statement
+import ElevenRays.Switch
+import ElevenRays.Triple
 import MateConic.Conic
 import MateConic.Examples
 import MateConic.Main
@@ -10361,4 +10375,36 @@ section
 #print axioms MateConic.Examples.same_base_occurs
 #print axioms MateConic.Examples.other_base_occurs
 #print axioms MateConic.Examples.same_base_needs_unknown
+end
+
+section
+#print axioms ElevenRays.determined
+#print axioms ElevenRays.determined_iff
+#print axioms ElevenRays.second_class
+#print axioms ElevenRays.two_classes
+#print axioms ElevenRays.frame_unique
+#print axioms ElevenRays.rotation
+#print axioms ElevenRays.ten
+#print axioms ElevenRays.ten_not_enough
+#print axioms ElevenRays.dodec_text
+#print axioms ElevenRays.ten_fields
+#print axioms ElevenRays.ten_planes
+#print axioms ElevenRays.ten_plane
+#print axioms ElevenRays.field_determined
+#print axioms ElevenRays.field_exception
+#print axioms ElevenRays.coordinates_determined
+#print axioms ElevenRays.coordinates_exception
+#print axioms ElevenRays.coordinates_iff
+#print axioms ElevenRays.descent
+#print axioms ElevenRays.twist
+#print axioms ElevenRays.not_covered
+#print axioms ElevenRays.long_cycle
+#print axioms ElevenRays.long_cycle_field
+#print axioms ElevenRays.omit_fourteen
+#print axioms ElevenRays.omit_fourteen_coordinates
+#print axioms ElevenRays.cosField_restrict
+#print axioms ElevenRays.Examples.exception_met
+#print axioms ElevenRays.Examples.different_needed
+#print axioms ElevenRays.Examples.lists
+#print axioms ElevenRays.Examples.omit_met
 end

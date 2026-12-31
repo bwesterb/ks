@@ -63,6 +63,29 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FivePrices.Bridge
+import FivePrices.Checker
+import FivePrices.DedTab
+import FivePrices.Examples
+import FivePrices.Local
+import FivePrices.Main
+import FivePrices.Prog
+import FivePrices.RunA
+import FivePrices.RunA0
+import FivePrices.RunB
+import FivePrices.RunB0
+import FivePrices.RunN
+import FivePrices.RunN0
+import FivePrices.RunQ
+import FivePrices.RunQ0
+import FivePrices.RunS
+import FivePrices.RunS0
+import FivePrices.RunZ
+import FivePrices.RunZ0
+import FivePrices.RunZ1
+import FivePrices.RunZ2
+import FivePrices.Sound
+import FivePrices.Statement
 import ElevenOffTwo.Basic
 import ElevenOffTwo.Counts
 import ElevenOffTwo.Enlarge
@@ -11989,4 +12012,22 @@ section
 #print axioms ElevenOffTwo.Examples.facts_of
 #print axioms ElevenOffTwo.Examples.met
 #print axioms ElevenOffTwo.Examples.uncolourable_needed
+end
+
+section
+#print axioms FivePrices.price_of_task
+#print axioms FivePrices.price_eleven
+#print axioms FivePrices.price_twenty
+#print axioms FivePrices.price_twenty_one
+#print axioms FivePrices.price_special_zero
+#print axioms FivePrices.price_special_twenty
+#print axioms FivePrices.five
+#print axioms FivePrices.sharp41
+#print axioms FivePrices.sharp52
+#print axioms FivePrices.line41
+#print axioms FivePrices.line52
+#print axioms FivePrices.sevenPatterns
+#print axioms FivePrices.sharp_eleven
+#print axioms FivePrices.sharp_special_twenty
+#print axioms FivePrices.need_deductions
 end

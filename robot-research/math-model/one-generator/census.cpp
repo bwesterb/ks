@@ -76,6 +76,7 @@ struct Graph {
     }
 };
 
+#ifndef KS_COST_LIBRARY
 int main() {
     std::string s;
     std::map<std::array<int,3>,int> counts;
@@ -90,3 +91,4 @@ int main() {
         std::cout << k[0] << " " << k[1] << " " << k[2] << " " << v << "\n";
     std::cout << "total " << total << "\n";
 }
+#endif

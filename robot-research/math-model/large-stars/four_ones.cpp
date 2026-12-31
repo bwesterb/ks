@@ -1,4 +1,4 @@
-// 057zzn. Four forced ones, all of multiplicity two or three,
+// 057zzn and 057zzs. At least three forced ones of multiplicity two or three,
 // on 24 rays with every mate of every forced one of degree at most four.
 #define main oldmain
 #include "../connectivity/degree_four.cpp"
@@ -32,7 +32,7 @@ struct Solver {
                 if((j<f)==(i<f) && (j<m)==(i<m) && !((g[i]^g[j])&~(bit(i)|bit(j))))
                     twins.emplace_back(i,j);
         }
-        // First list every good colouring. At most ten residual rays.
+        // First list every good colouring. At most twelve residual rays.
         vector<Mask> good;
         colour(g,F,Z,good);
         if(!feasible(good))return;
@@ -116,6 +116,10 @@ struct Solver {
         if(low==999){
             ++stats.raw;
             if(!Search::strict(g,n))return;
+            if(f==3){
+                cosine::Test test;
+                for(int d:{1,8,34})if(test.refuted(n,g.data(),d))return;
+            }
             ++stats.open;
             cout<<n<<" "<<f<<" "<<m;
             for(int i=0;i<n;i++)cout<<" "<<g[i];
@@ -258,7 +262,7 @@ int main(int argc,char**argv){
     assert(argc==1 || argc==3);
     int a=argc>1?stoi(argv[1]):4;
     int b=argc>2?stoi(argv[2]):8;
-    assert(4<=a && a<=b && b<=8);
+    assert(3<=a && a<=b && b<=8);
     for(int i=a;i<=b;i++) for(int j=0;j<=i&&6*i+5*j<=48;j++){
         Build{i,j};
         stats.print();

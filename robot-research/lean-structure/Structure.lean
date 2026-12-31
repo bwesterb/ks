@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SavingsProof.Angle
+import SavingsProof.Area
+import SavingsProof.Bounds
+import SavingsProof.Cells
+import SavingsProof.Data
+import SavingsProof.Examples
+import SavingsProof.General
+import SavingsProof.Main
+import SavingsProof.Poly
+import SavingsProof.Reflect
+import SavingsProof.Statement
+import SavingsProof.Table
 import FlatTwelve.Control
 import FlatTwelve.Data
 import FlatTwelve.Examples
@@ -9355,4 +9367,22 @@ open FlatTwelve
 #print axioms Control.rules_met₂
 #print axioms Control.rules_met₃
 #print axioms Control.colouring_needed
+end
+
+section
+open SavingsProof
+#print axioms main_table
+#print axioms first_inequality
+#print axioms second_inequality_zero
+#print axioms second_inequality
+#print axioms rays_29
+#print axioms rays_30
+#print axioms rays_30_six
+#print axioms high_main
+#print axioms SavingsProof.second_any
+#print axioms rays_29_any
+#print axioms rays_30_any
+#print axioms Examples.at_45
+#print axioms Examples.entry_false
+#print axioms Examples.check_can_fail
 end

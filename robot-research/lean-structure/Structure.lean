@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EveryDeletion.Examples
+import EveryDeletion.Field
+import EveryDeletion.Generate
+import EveryDeletion.Main
+import EveryDeletion.Quadratic
+import EveryDeletion.Second
+import EveryDeletion.Statement
 import RepeatedSupports.Conics
 import RepeatedSupports.Examples
 import RepeatedSupports.Field
@@ -10663,4 +10670,42 @@ section
 #print axioms RepeatedSupports.Examples.caseB_exists
 #print axioms RepeatedSupports.Examples.labels_different
 #print axioms RepeatedSupports.Examples.nonsingular_needed
+end
+
+section
+#print axioms EveryDeletion.generates
+#print axioms EveryDeletion.spans_of_all
+#print axioms EveryDeletion.spans
+#print axioms EveryDeletion.mates_blocked
+#print axioms EveryDeletion.blocked_of_base
+#print axioms EveryDeletion.Blocked.distinct
+#print axioms EveryDeletion.Blocked.equation
+#print axioms EveryDeletion.two_roots
+#print axioms EveryDeletion.same_of_v
+#print axioms EveryDeletion.one_completion
+#print axioms EveryDeletion.two_completions
+#print axioms EveryDeletion.Coordinates.field_eq
+#print axioms EveryDeletion.field_eq_disc
+#print axioms EveryDeletion.exists_coordinates
+#print axioms EveryDeletion.exists_conjugation
+#print axioms EveryDeletion.completion_of_embedding
+#print axioms EveryDeletion.exactly_two
+#print axioms EveryDeletion.proportional
+#print axioms EveryDeletion.second_placement
+#print axioms EveryDeletion.first_case
+#print axioms EveryDeletion.second_case
+#print axioms EveryDeletion.one_root
+#print axioms EveryDeletion.nonsquare
+#print axioms EveryDeletion.two_forms
+#print axioms EveryDeletion.two_neighbours
+#print axioms EveryDeletion.every_deletion_31
+#print axioms EveryDeletion.quadratic_31
+#print axioms EveryDeletion.odd_degree_31
+#print axioms EveryDeletion.rigid_31
+#print axioms EveryDeletion.rational_31
+#print axioms EveryDeletion.second_placement_31
+#print axioms EveryDeletion.smallest_rigid
+#print axioms EveryDeletion.instance_exists
+#print axioms EveryDeletion.two_completions_occur
+#print axioms EveryDeletion.oblique_needed
 end

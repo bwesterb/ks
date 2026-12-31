@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SeparatedTargets.Basic
+import SeparatedTargets.Count
+import SeparatedTargets.Examples
+import SeparatedTargets.Four
+import SeparatedTargets.Main
+import SeparatedTargets.One
+import SeparatedTargets.Statement
+import SeparatedTargets.Three
+import SeparatedTargets.Two
 import FourLoose.Approx
 import FourLoose.Bits
 import FourLoose.Canon
@@ -5693,4 +5702,110 @@ open FourLoose
 #print axioms at_most_three_of
 #print axioms Examples.hypotheses_met
 #print axioms Examples.three_forbidden
+end
+
+section
+#print axioms SeparatedTargets.forced
+#print axioms SeparatedTargets.forcesOne
+#print axioms SeparatedTargets.target_neighbour
+#print axioms SeparatedTargets.target_private
+#print axioms SeparatedTargets.same_target
+#print axioms SeparatedTargets.targets_distinct
+#print axioms SeparatedTargets.mate_never
+#print axioms SeparatedTargets.not_source_base
+#print axioms SeparatedTargets.no_select
+#print axioms SeparatedTargets.card_two
+#print axioms SeparatedTargets.base_two
+#print axioms SeparatedTargets.mate_two_extra
+#print axioms SeparatedTargets.mate_one_extra
+#print axioms SeparatedTargets.mate_cases
+#print axioms SeparatedTargets.no_centre_of_ten
+#print axioms SeparatedTargets.centre_two_extra
+#print axioms SeparatedTargets.centre_isolated
+#print axioms SeparatedTargets.deg_ge
+#print axioms SeparatedTargets.source_deg
+#print axioms SeparatedTargets.source_of
+#print axioms SeparatedTargets.source_iff
+#print axioms SeparatedTargets.four_of_two_extra
+#print axioms SeparatedTargets.mate_deg
+#print axioms SeparatedTargets.mate_deg_or
+#print axioms SeparatedTargets.centre_deg
+#print axioms SeparatedTargets.cubic_points_back
+#print axioms SeparatedTargets.adjacent_mutual
+#print axioms SeparatedTargets.base_ne
+#print axioms SeparatedTargets.plane_general
+#print axioms SeparatedTargets.margin_general
+#print axioms SeparatedTargets.not_both_zero
+#print axioms SeparatedTargets.card_dd
+#print axioms SeparatedTargets.two_targets
+#print axioms SeparatedTargets.still_in_base
+#print axioms SeparatedTargets.common_outside
+#print axioms SeparatedTargets.mutual_no_common
+#print axioms SeparatedTargets.common_neighbour
+#print axioms SeparatedTargets.disjoint_of_private
+#print axioms SeparatedTargets.common_not_target
+#print axioms SeparatedTargets.same_base_not_adj
+#print axioms SeparatedTargets.no_common_base
+#print axioms SeparatedTargets.exceptional_of
+#print axioms SeparatedTargets.atMostTwo_of
+#print axioms SeparatedTargets.same_base_of_path
+#print axioms SeparatedTargets.not_three
+#print axioms SeparatedTargets.target_deg_two
+#print axioms SeparatedTargets.no_triangle
+#print axioms SeparatedTargets.no_path_five
+#print axioms SeparatedTargets.targets_paths
+#print axioms SeparatedTargets.mutual_isolated
+#print axioms SeparatedTargets.sources_apart
+#print axioms SeparatedTargets.path_alternates
+#print axioms SeparatedTargets.path_four_bases
+#print axioms SeparatedTargets.mem_sources
+#print axioms SeparatedTargets.mem_targets
+#print axioms SeparatedTargets.card_targets
+#print axioms SeparatedTargets.one_or_two
+#print axioms SeparatedTargets.split_targets
+#print axioms SeparatedTargets.count_one
+#print axioms SeparatedTargets.mutual_le
+#print axioms SeparatedTargets.count_two
+#print axioms SeparatedTargets.degrees
+#print axioms SeparatedTargets.count_three
+#print axioms SeparatedTargets.no_exceptional
+#print axioms SeparatedTargets.listed_of
+#print axioms SeparatedTargets.Eleven.listed
+#print axioms SeparatedTargets.Eleven.source_iff
+#print axioms SeparatedTargets.Eleven.private_or_centre
+#print axioms SeparatedTargets.Eleven.section_one
+#print axioms SeparatedTargets.Eleven.section_two
+#print axioms SeparatedTargets.Eleven.three_sources
+#print axioms SeparatedTargets.Eleven.quantitative
+#print axioms SeparatedTargets.Eleven.atMostTwo
+#print axioms SeparatedTargets.Eleven.counts
+#print axioms SeparatedTargets.Eleven.counts_text
+#print axioms SeparatedTargets.Eleven.paths
+#print axioms SeparatedTargets.Eleven.mutual_pair
+#print axioms SeparatedTargets.Eleven.alternation
+#print axioms SeparatedTargets.no_centre_target
+#print axioms SeparatedTargets.loose_target
+#print axioms SeparatedTargets.CentrePath.symm
+#print axioms SeparatedTargets.CentrePath.linked
+#print axioms SeparatedTargets.CentrePath.no_extra
+#print axioms SeparatedTargets.bases_same
+#print axioms SeparatedTargets.numBases_same
+#print axioms SeparatedTargets.shared_same
+#print axioms SeparatedTargets.rules
+#print axioms SeparatedTargets.extra_low
+#print axioms SeparatedTargets.contact_high
+#print axioms SeparatedTargets.ends_not_both
+#print axioms SeparatedTargets.line_three_count
+#print axioms SeparatedTargets.line_three_aux
+#print axioms SeparatedTargets.line_three
+#print axioms SeparatedTargets.section_four
+#print axioms SeparatedTargets.Examples.source_iff_pointsTo
+#print axioms SeparatedTargets.Examples.ck_adj
+#print axioms SeparatedTargets.Examples.ck_mk
+#print axioms SeparatedTargets.Examples.ck_source
+#print axioms SeparatedTargets.Examples.ck_forced
+#print axioms SeparatedTargets.Examples.eleven_needed_private
+#print axioms SeparatedTargets.Examples.eleven_needed_disjoint
+#print axioms SeparatedTargets.Examples.uncolourable_needed
+#print axioms SeparatedTargets.restore
 end

@@ -2,12 +2,8 @@
 
 from itertools import combinations
 from functools import reduce
-from sympy.polys.rings import ring
-from sympy import ZZ
 import sys
 
-R,z,x,y=ring("z,x,y",ZZ)
-O,I=R.zero,R.one
 
 def graph(s):
     n=ord(s[0])-63
@@ -41,17 +37,18 @@ def starts(g,t):
                     if not todo:
                         yield (a,b,*q,v),steps
 
-def norm(u,v):
+def norm(u,v,x,y):
     a,b,c=u;d,e,f=v
     w=(y*(b*f-c*e),x*(c*d-a*f),x*y*(a*e-b*d))
     q=reduce(lambda r,s:r.gcd(s),w)
     if not q:return None
     return tuple(e//q for e in w)
 
-def dot(u,v):
+def dot(u,v,x,y):
     return x*u[0]*v[0]+y*u[1]*v[1]+u[2]*v[2]
 
-def equations(key,steps):
+def equations(key,steps,ring_data):
+    O,I,z,x,y=ring_data
     a,b,u,*extra,v=key
     r={a:(I,O,O),b:(O,I,O),u:(O,I,I),v:(I,O,I)}
     if extra:
@@ -60,14 +57,17 @@ def equations(key,steps):
         # In a five-ray start the two extra neighbours at a
         # must be nonadjacent. Callers check that condition.
     for i,j,k,m in steps:
-        r[i]=norm(r[j],r[k])
+        r[i]=norm(r[j],r[k],x,y)
         if r[i] is None:yield I;return
         for l in m:
-            p=dot(r[i],r[l])
+            p=dot(r[i],r[l],x,y)
             if p: yield p
 
 
 def second_pass(lines):
+    from sympy.polys.rings import ring
+    from sympy import ZZ
+    R,z,x,y=ring("z,x,y",ZZ)
     counts = {}
     for line in lines:
         tag, s = line.split()
@@ -75,7 +75,7 @@ def second_pass(lines):
         if tag == '0':
             continue
         key, steps = next(starts(graph(s), 2))
-        polys = equations(key, steps)
+        polys = equations(key, steps, (R.zero, R.one, z, x, y))
         a, b = next(polys), next(polys)
         h = a.gcd(b)
         assert len(h) == 1

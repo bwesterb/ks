@@ -159,13 +159,39 @@ int test(const Graph& h,int&cost,int&tries) {
     }
     return path?6:0;
 }
+// Check the uncolourability hypothesis independently of the geometry.
+bool colourable(const Graph &h, const vector<Mask>& bases, Mask on, Mask off) {
+    Mask branch=0;
+    for(Mask b:bases) if(!(b&on)) {
+        Mask options=b&~off;
+        if(!options)return false;
+        if(!branch||count(options)<count(branch))branch=options;
+    }
+    if(!branch)return true;
+    for(;branch;branch&=branch-1) {
+        int i=low(branch);
+        if(colourable(h,bases,on|bit(i),off|h.g[i]))return true;
+    }
+    return false;
+}
+void require_uncolourable(const Graph& h) {
+    vector<Mask> bases;
+    for(int i=0;i<h.n;++i)
+        for(Mask r=h.g[i]&(bit(i)-1);r;r&=r-1) {
+            int j=low(r);
+            Mask m=h.g[i]&h.g[j]&(bit(j)-1);
+            if(m)bases.push_back(bit(i)|bit(j)|m);
+        }
+    assert(!colourable(h,bases,0,0));
+}
 int main() {
     string s;
     map<int,int> counts,sizes;
     int tr=0;
     while(getline(cin,s)) {
         int cost=0,tries=0;
-        int k=test(Graph(s),cost,tries);
+        Graph h(s); require_uncolourable(h);
+        int k=test(h,cost,tries);
         ++counts[k];++sizes[cost];tr+=tries;
         if(!k||k==6)cout<<k<<" "<<s<<'\n';
     }

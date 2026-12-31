@@ -154,9 +154,9 @@ vector. The first two nonidentity equations have gcd 1 on three
 graphs, A on one, B on four and AB on four. They thus have only
 finitely many common zeros with A,B positive. This finishes
 **all 152,519 order-28 graphs with a generating path**. The
-census uses the uncolourability hypothesis on the input graphs.
-The tests do not certify uncolourability or the existence of a
-placement. In particular these order-28 candidates have already
+updated checker verifies uncolourability separately by branching
+on an unhit basis with fewest remaining choices. It does not
+certify the existence of a placement. In particular these order-28 candidates have already
 been excluded by other methods.
 
 Run from this directory, with SymPy for the second pass.

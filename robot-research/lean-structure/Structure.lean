@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LinkedWings.Cores
+import LinkedWings.Examples
+import LinkedWings.Main
+import LinkedWings.Polys
+import LinkedWings.Space
+import LinkedWings.Statement
 import RaySign.Closing
 import RaySign.Conic
 import RaySign.Core
@@ -10312,4 +10318,28 @@ open RaySign
 #print axioms Examples.needs_smallest
 #print axioms Examples.one_wing_moves
 #print axioms Examples.wings_exist
+end
+
+section
+open LinkedWings
+#print axioms LinkedWings.three_groups_degree
+#print axioms LinkedWings.three_groups_root
+#print axioms LinkedWings.one_basis_degree
+#print axioms LinkedWings.one_basis_root
+#print axioms LinkedWings.two_bases_degree
+#print axioms LinkedWings.two_bases_root
+#print axioms LinkedWings.Mate.mark
+#print axioms LinkedWings.planes_differ
+#print axioms LinkedWings.normals_not_orth
+#print axioms LinkedWings.no_pentagon
+#print axioms LinkedWings.no_hexagon
+#print axioms LinkedWings.one_basis_core
+#print axioms LinkedWings.two_bases_core
+#print axioms LinkedWings.Examples.three_groups_occur
+#print axioms LinkedWings.Examples.one_basis_occurs
+#print axioms LinkedWings.Examples.two_bases_occur
+#print axioms LinkedWings.Examples.three_groups_needs_distinct
+#print axioms LinkedWings.Examples.one_basis_needs_another
+#print axioms LinkedWings.Examples.outgoing_projection
+#print axioms LinkedWings.Examples.incoming_not_projection
 end

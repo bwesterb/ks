@@ -105,6 +105,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [057k, the eight-frame bound](frame-cliques/057k-eight-frames-and-four-more.md) proves the pattern with 25 contacts is rigid over a cubic field. It remains colourable after **any four further bases**, so at most 24 contacts are possible in such an eight within an uncolourable list of twelve.
 * [057l, signed clashes](type-costs/057l-three-signed-winners.md) uses reflection to rule out an all-private basis of three degree-three rays at eleven geometric bases at **any order**.
 * [057m, four blockers](type-costs/057m-four-blockers.md) proves every all-private basis at eleven geometric bases through order thirty has at least **five outgoing perpendicular pairs**, excluding degrees 3, 3, 4.
+* [057n, five further bases](frame-cliques/057n-five-further-bases.md) extends the seven-frame obstruction of 057h to twelve listed bases through order 34. It accounts for intersections of clashes between new and old bases.
 * [058, deleting a closed neighbourhood](neighbourhood-types/058-deleting-a-closed-neighbourhood.md) gives the exact type at a ray after **any subset of its neighbours** is deleted. At eleven geometric bases the unique extra neighbours of private degree-three rays must all be distinct, with only private neighbours of their own.
 
 ## Forcing a zero

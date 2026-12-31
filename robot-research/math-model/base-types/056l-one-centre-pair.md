@@ -240,16 +240,25 @@ are indexed by the interior in a wing contact.
 
 | j | g | Forms | Nodes | Surviving leaves |
 |---:|---:|---:|---:|---:|
-| 0 | 1 | 20 | 97,429 | 0 |
-| 0 | 2 | 79 | 11,909,020 | 0 |
-| 0 | 3 | 87 | 611,109 | 0 |
-| 1 | 0 | 2 | 111,941 | 0 |
-| 1 | 1 | 2 | 1,407,741 | 0 |
-| 1 | 2 | 3 | 89,098 | 0 |
+| 0 | 1 | 20 | 101,272 | 0 |
+| 0 | 2 | 79 | 12,645,705 | 0 |
+| 0 | 3 | 87 | 635,776 | 0 |
+| 1 | 0 | 2 | 113,158 | 0 |
+| 1 | 1 | 2 | 1,501,980 | 0 |
+| 1 | 2 | 3 | 93,704 | 0 |
 | 3 | 0 | 1 | 52,535 | 0 |
 | 3 | 1 | 2 | 490,049 | 0 |
-| 3 | 2 | 2 | 150,929 | 0 |
-| **Total** | | **198** | **14,919,851** | **0** |
+| 3 | 2 | 2 | 155,837 | 0 |
+| **Total** | | **198** | **15,790,016** | **0** |
+
+The counts include the correction in [audit 9 §1](../../for-math-model/009-three-mistakes-in-the-searches.md).
+At the private third axis there is no further paired normal.
+Several interiors outside the sides of label 3 may still have
+a common projection line in that plane. Require equal signs
+and at most 4−t₃ untouched occurrences in such a group, counting
+the repeated interior twice if present. The original programme
+rejected any such merge. Rerunning the corrected search visits
+870,165 additional nodes and still leaves no unresolved record.
 
 The 87 forms with g = 3 cost less than five percent of the
 nodes. The two complete sets of contacts in §1 are particularly

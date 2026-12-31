@@ -57,8 +57,8 @@ C++ compiler.
     python3 -B edge.py
     python3 -B three.py
 
-The second complete run of these three programs closed the same
-37, 198 and 1,250 forms in 108,795,799, 14,919,851 and 69,560,784
+The three searches, including the corrected 056l, close
+37, 198 and 1,250 forms in 108,795,799, 15,790,016 and 69,560,784
 nodes respectively. Each search starts by removing a suitable
 basis, leaving at most eighteen interior rays in its coordinate
 frame. These are counts of nodes in three different searches,

@@ -190,7 +190,12 @@ struct Slots {
             if(group&~same_sign[i][z])return false;
             // Count untouched occurrences. A repeated interior in a side still contributes one.
             if(popcount(group&~side[i])+(!mode && (group&bit(first)))>4-sides[i])return false;
-        }else if(i==3 || !fits[i][group])return false;
+        }else if(i==3){
+            // No wing pair here. Several interiors can still project to
+            // the same line, even with no side in the projection group.
+            if(group&~same_sign[i][x])return false;
+            if(popcount(group)+(!mode && (group&bit(first)))>4-sides[i])return false;
+        }else if(!fits[i][group])return false;
 
         Mask ends=side[i];
         if(group&ends){

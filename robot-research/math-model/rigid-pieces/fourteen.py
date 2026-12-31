@@ -17,7 +17,7 @@ POLY,z,x,y=ring("z,x,y",ZZ)
 
 def rows(stream):
     for line in stream:
-        first,last=line.split('|')
+        first,last=line.split(' | ')
         n,s,b,*rest=first.split()
         n=int(n)
         assert ord(s[0])-63==n

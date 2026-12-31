@@ -1,5 +1,5 @@
-// Read square-free graphs of minimum degree two, orders 3..14, in graph6.
-// See 072g and 072h. Each outside neighbour of a vertex in U is in R.
+// Read square-free graphs of minimum degree two, orders 3..15, in graph6.
+// See 072g, 072h, 072j and 072l. Each outside neighbour of a vertex in U is in R.
 // A mark is on its endpoint in U. Several marks can have one outside ray.
 #include <algorithm>
 #include <bit>
@@ -15,7 +15,7 @@ using Mask = unsigned;
 #define KS_COMPONENTS 12
 #endif
 constexpr int N = KS_COMPONENTS;
-static_assert(N<=14);
+static_assert(N<=15);
 constexpr Mask bit(int i) { return 1u << i; }
 #define FOR(i,m) for (Mask t_##i=(m), i; t_##i && (i=countr_zero(t_##i),true); t_##i&=t_##i-1)
 
@@ -114,7 +114,36 @@ struct Component {
         return false;
     }
 
+    bool one_mark_fails(Mask b) const {
+        // If a mark generates the whole component there is no motion.
+        Mask todo=b;
+        while(todo) {
+            Mask z=todo&-todo, scanned=0,one=b;
+            while (z!=scanned) {
+                Mask t=z&~scanned;
+                scanned=z;
+                FOR(i,t) {
+                    z|=one&g[i];
+                    one|=g[i];
+                }
+            }
+            if(z==all) return false;
+            todo&=todo-1;
+        }
+        return true;
+    }
+
+    bool three() const {
+        for(Mask z:bad)if(!z)return true;
+        for(int i=0;i<int(bad.size());++i)
+          for(int j=0;j<i;++j) if(!(bad[i]&bad[j]))
+             for(int k=0;k<j;++k) if(!((bad[i]|bad[j])&bad[k]))return true;
+        return false;
+    }
+
     void inspect(Mask b, Mask cross) {
+        if (n==15 && !cross && popcount(b)<9) return;
+
         Mask conics=0;
         for (Mask h:triples) {
             Mask deep=h&~b;
@@ -126,6 +155,7 @@ struct Component {
             }
         }
         if (n>=13 && triangle(b^cross)) return;
+        if (n==15 && !one_mark_fails(b)) return;
         auto& c=count_at[n];
         ++c.marks;
         // Outside a crossing pair, blocking more marks can only hurt.
@@ -164,8 +194,10 @@ struct Component {
             if (!(seen&(bit(i)|bit(j)))) return;
             if (either[i]&either[j]) return;
         }
+        if (n==15 && !three()) return;
         ++c.passed;
         int d=bound(b);
+        if (n==15) assert(d==100);
         if (d<=2*N) { ++c.generated[d]; return; }
         cout<<n<<" "<<shape<<" "<<b;
         for (auto p:pairs) cout<<" "<<p;
@@ -177,6 +209,12 @@ struct Component {
     void mark(Mask cross) {
         Mask forced=cross|low;
         if (popcount(forced)>n-2) return;
+        if (n==15) {
+            // Further marks can only enlarge the generated set.
+            for (Mask h:triples) if (!(h&~forced)) return;
+            if (triangle(forced^cross)) return;
+            if (!one_mark_fails(forced)) return;
+        }
         ++count_at[n].matching;
         ++id;
         pair_masks={0};

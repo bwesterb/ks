@@ -63,6 +63,32 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoHoles.Angles
+import TwoHoles.Check
+import TwoHoles.Eleven
+import TwoHoles.Energy
+import TwoHoles.Examples
+import TwoHoles.Flat
+import TwoHoles.Graph
+import TwoHoles.High
+import TwoHoles.Local
+import TwoHoles.Main
+import TwoHoles.NoFive
+import TwoHoles.Odd
+import TwoHoles.Rows
+import TwoHoles.Runs
+import TwoHoles.Runs29
+import TwoHoles.Runs29a
+import TwoHoles.Runs30
+import TwoHoles.Second
+import TwoHoles.Select
+import TwoHoles.Slack
+import TwoHoles.Sound
+import TwoHoles.Sphere
+import TwoHoles.Statement
+import TwoHoles.Transversal
+import TwoHoles.Trees
+import TwoHoles.Twelve
 import FiveOnAPlane.Blocks
 import FiveOnAPlane.Box
 import FiveOnAPlane.Count
@@ -3461,4 +3487,17 @@ section
 #print axioms FiveOnAPlane.Examples.met
 #print axioms FiveOnAPlane.Examples.seven_needs_last_pair
 #print axioms FiveOnAPlane.Examples.box_rejects
+end
+
+section
+#print axioms TwoHoles.eleven_bases
+#print axioms TwoHoles.twelve_bases
+#print axioms TwoHoles.four_ineq
+#print axioms TwoHoles.slack
+#print axioms TwoHoles.no_leftover
+#print axioms TwoHoles.pentagon_of_twelve
+#print axioms TwoHoles.flat
+#print axioms TwoHoles.second_check
+#print axioms TwoHoles.Examples.met
+#print axioms TwoHoles.Examples.uncolourable_needed
 end

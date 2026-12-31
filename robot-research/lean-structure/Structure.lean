@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightHinges.Bridge
+import EightHinges.Contacts
+import EightHinges.Count
+import EightHinges.Examples
+import EightHinges.Field
+import EightHinges.Gadget
+import EightHinges.Join
+import EightHinges.Kernel
+import EightHinges.Links
+import EightHinges.Main
+import EightHinges.Reconstruct
+import EightHinges.Statement
 import FiveClasses.Classes
 import FiveClasses.Colour
 import FiveClasses.Examples
@@ -11028,4 +11040,24 @@ open FiveClasses
 #print axioms Examples.ck_irrationalTurnClasses
 #print axioms Examples.ck_turnRank
 #print axioms Examples.axes_one
+end
+
+section
+open EightHinges
+#print axioms eight_for_derivations
+#print axioms eight_for_fields
+#print axioms eight_from_searches
+#print axioms two_hinge_block
+#print axioms clifton_calculation
+#print axioms incidence
+#print axioms only_prism
+#print axioms three_contacts
+#print axioms derivation_theorem
+#print axioms field_span
+#print axioms field_reconstruction
+#print axioms field_trdeg
+#print axioms Examples.cube_family
+#print axioms Examples.prism_family
+#print axioms Examples.moving_exists
+#print axioms Examples.moving_few
 end

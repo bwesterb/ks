@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SignedOrders.Check
+import SignedOrders.Examples
+import SignedOrders.Main
+import SignedOrders.Octants
+import SignedOrders.Refusals
+import SignedOrders.Rules
+import SignedOrders.Statement
 import TwoOmitted.Basic
 import TwoOmitted.Examples
 import TwoOmitted.Geometry
@@ -13276,4 +13283,33 @@ section
 #print axioms TwoOmitted.hypotheses_apart
 #print axioms TwoOmitted.hypotheses_common
 #print axioms TwoOmitted.criterion_needs_bound
+end
+
+section
+#print axioms SignedOrders.same_order
+#print axioms SignedOrders.exp_sum
+#print axioms SignedOrders.octant_rule
+#print axioms SignedOrders.rule_one
+#print axioms SignedOrders.rule_two
+#print axioms SignedOrders.rule_three
+#print axioms SignedOrders.rule_four
+#print axioms SignedOrders.rule_five
+#print axioms SignedOrders.normal_rule
+#print axioms SignedOrders.side_rule
+#print axioms SignedOrders.checker_sound
+#print axioms SignedOrders.Examples.solvable
+#print axioms SignedOrders.Examples.never
+#print axioms SignedOrders.Examples.wrong_side
+#print axioms SignedOrders.Refusals.no0
+#print axioms SignedOrders.Refusals.no1
+#print axioms SignedOrders.Refusals.no2
+#print axioms SignedOrders.Refusals.no3
+#print axioms SignedOrders.Refusals.no4
+#print axioms SignedOrders.Refusals.no5
+#print axioms SignedOrders.Refusals.no6
+#print axioms SignedOrders.Refusals.no7
+#print axioms SignedOrders.Refusals.no8
+#print axioms SignedOrders.Refusals.no9
+#print axioms SignedOrders.Refusals.no10
+#print axioms SignedOrders.Refusals.no11
 end

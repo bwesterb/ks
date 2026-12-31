@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreePoles.Classes
+import ThreePoles.Examples
+import ThreePoles.Main
+import ThreePoles.Statement
 import NoSmallCompletion.Checks
 import NoSmallCompletion.Conf
 import NoSmallCompletion.Examples
@@ -12350,4 +12354,20 @@ open NoSmallCompletion
 #print axioms applies
 #print axioms X_zero
 #print axioms seventy_eight
+end
+
+section
+#print axioms ThreePoles.pattern
+#print axioms ThreePoles.sees_all
+#print axioms ThreePoles.disjoint_blockers
+#print axioms ThreePoles.classes_of_colouring
+#print axioms ThreePoles.frame_pattern
+#print axioms ThreePoles.frame_uncolourable
+#print axioms ThreePoles.frame_flat
+#print axioms ThreePoles.twelve_bases
+#print axioms ThreePoles.twelve_bases_graph
+#print axioms ThreePoles.Examples.ck_frame
+#print axioms ThreePoles.Examples.ck_frame'
+#print axioms ThreePoles.Examples.ck_pattern
+#print axioms ThreePoles.Examples.one_base
 end

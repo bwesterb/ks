@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ClosedNeighbourhood.Basic
+import ClosedNeighbourhood.Criterion
+import ClosedNeighbourhood.Drop
+import ClosedNeighbourhood.Examples
+import ClosedNeighbourhood.Main
+import ClosedNeighbourhood.Masks
+import ClosedNeighbourhood.Rows
+import ClosedNeighbourhood.Sizes
+import ClosedNeighbourhood.Statement
+import ClosedNeighbourhood.Trees
 import OnePair.Big146
 import OnePair.Big207
 import OnePair.Big212
@@ -3709,4 +3719,74 @@ section
 #print axioms OnePair.Examples.exists_component
 #print axioms OnePair.Examples.sign_needed
 #print axioms OnePair.Examples.outs_length
+end
+
+section
+#print axioms ClosedNeighbourhood.partner_unique
+#print axioms ClosedNeighbourhood.horizontal_unique
+#print axioms ClosedNeighbourhood.contact_disjoint
+#print axioms ClosedNeighbourhood.pair_unique
+#print axioms ClosedNeighbourhood.contacts_not_orth
+#print axioms ClosedNeighbourhood.base_cases
+#print axioms ClosedNeighbourhood.obstructions_disjoint
+#print axioms ClosedNeighbourhood.extendsOne_iff
+#print axioms ClosedNeighbourhood.extendsZero_iff
+#print axioms ClosedNeighbourhood.one_possible_iff
+#print axioms ClosedNeighbourhood.zero_possible_iff
+#print axioms ClosedNeighbourhood.hit_iff
+#print axioms ClosedNeighbourhood.active_test
+#print axioms ClosedNeighbourhood.row_blocked
+#print axioms ClosedNeighbourhood.delete_one_iff
+#print axioms ClosedNeighbourhood.delete_zero_iff
+#print axioms ClosedNeighbourhood.single_witness
+#print axioms ClosedNeighbourhood.without_v_iff
+#print axioms ClosedNeighbourhood.only_zz
+#print axioms ClosedNeighbourhood.degree_le_states
+#print axioms ClosedNeighbourhood.unpaired_le_states
+#print axioms ClosedNeighbourhood.least_one
+#print axioms ClosedNeighbourhood.least_zero
+#print axioms ClosedNeighbourhood.bases_count
+#print axioms ClosedNeighbourhood.unpaired_count
+#print axioms ClosedNeighbourhood.zero_bases
+#print axioms ClosedNeighbourhood.oneDegree_19
+#print axioms ClosedNeighbourhood.zeroInBase_21
+#print axioms ClosedNeighbourhood.restore
+#print axioms ClosedNeighbourhood.forced_one
+#print axioms ClosedNeighbourhood.kept_compl
+#print axioms ClosedNeighbourhood.kept_card
+#print axioms ClosedNeighbourhood.kept_bases
+#print axioms ClosedNeighbourhood.colouring_without
+#print axioms ClosedNeighbourhood.kept_one_iff
+#print axioms ClosedNeighbourhood.kept_zero_iff
+#print axioms ClosedNeighbourhood.sizes_one
+#print axioms ClosedNeighbourhood.sizes_one_low
+#print axioms ClosedNeighbourhood.sizes_zero
+#print axioms ClosedNeighbourhood.failed_test
+#print axioms ClosedNeighbourhood.pair_exists
+#print axioms ClosedNeighbourhood.card_le_lostBases
+#print axioms ClosedNeighbourhood.deletion_bounds_general
+#print axioms ClosedNeighbourhood.deletion_bounds
+#print axioms ClosedNeighbourhood.zero_unchanged
+#print axioms ClosedNeighbourhood.deletion_bound_low
+#print axioms ClosedNeighbourhood.lostRays_single
+#print axioms ClosedNeighbourhood.pointsTo_unique
+#print axioms ClosedNeighbourhood.PointsTo.removable
+#print axioms ClosedNeighbourhood.lostBases_pointers
+#print axioms ClosedNeighbourhood.pointers_le
+#print axioms ClosedNeighbourhood.pointer_forces
+#print axioms ClosedNeighbourhood.eleven_different
+#print axioms ClosedNeighbourhood.eleven_private
+#print axioms ClosedNeighbourhood.eleven_forced
+#print axioms ClosedNeighbourhood.eleven_not_target
+#print axioms ClosedNeighbourhood.deletion_bounds_of_searches
+#print axioms ClosedNeighbourhood.Examples.ck_critical
+#print axioms ClosedNeighbourhood.Examples.bases_card
+#print axioms ClosedNeighbourhood.Examples.axis_z
+#print axioms ClosedNeighbourhood.Examples.axis_y
+#print axioms ClosedNeighbourhood.Examples.points
+#print axioms ClosedNeighbourhood.Examples.pole
+#print axioms ClosedNeighbourhood.Examples.condition_needed
+#print axioms ClosedNeighbourhood.Examples.pole_removal
+#print axioms ClosedNeighbourhood.Examples.uncolourable_needed
+#print axioms ClosedNeighbourhood.eleven_removable
 end

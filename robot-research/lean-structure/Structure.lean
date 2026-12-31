@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ElevenOffTwo.Basic
+import ElevenOffTwo.Counts
+import ElevenOffTwo.Enlarge
+import ElevenOffTwo.Examples
+import ElevenOffTwo.Main
+import ElevenOffTwo.Old
+import ElevenOffTwo.Sixteen
+import ElevenOffTwo.Small
+import ElevenOffTwo.Statement
 import IntegralRank.Binary
 import IntegralRank.Components
 import IntegralRank.Examples
@@ -11948,4 +11957,36 @@ section
 #print axioms IntegralRank.dodeca_no_inverse
 #print axioms IntegralRank.four_triples
 #print axioms IntegralRank.copy_of_place
+end
+
+section
+#print axioms ElevenOffTwo.ten_beside
+#print axioms ElevenOffTwo.no_sel
+#print axioms ElevenOffTwo.sixteen
+#print axioms ElevenOffTwo.leaf_count
+#print axioms ElevenOffTwo.three_blocks_of
+#print axioms ElevenOffTwo.enlarge
+#print axioms ElevenOffTwo.restore
+#print axioms ElevenOffTwo.Big.toSmall
+#print axioms ElevenOffTwo.Big.side
+#print axioms ElevenOffTwo.Big.side'
+#print axioms ElevenOffTwo.Big.blocks
+#print axioms ElevenOffTwo.nineCase_of
+#print axioms ElevenOffTwo.tenCase_of
+#print axioms ElevenOffTwo.put_back
+#print axioms ElevenOffTwo.centre_old
+#print axioms ElevenOffTwo.old_of
+#print axioms ElevenOffTwo.reduce
+#print axioms ElevenOffTwo.ten
+#print axioms ElevenOffTwo.eleven_of
+#print axioms ElevenOffTwo.eleven_any
+#print axioms ElevenOffTwo.eleven_any'
+#print axioms ElevenOffTwo.degree_count
+#print axioms ElevenOffTwo.degrees_ten
+#print axioms ElevenOffTwo.degrees_eleven
+#print axioms ElevenOffTwo.two_nines
+#print axioms ElevenOffTwo.beside_eleven
+#print axioms ElevenOffTwo.Examples.facts_of
+#print axioms ElevenOffTwo.Examples.met
+#print axioms ElevenOffTwo.Examples.uncolourable_needed
 end

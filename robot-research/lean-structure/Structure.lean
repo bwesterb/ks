@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CoincidentFailures.Cost
+import CoincidentFailures.Data
+import CoincidentFailures.Examples
+import CoincidentFailures.Main
+import CoincidentFailures.Statement
+import CoincidentFailures.Systems
 import SharpContacts.Colour
 import SharpContacts.Examples
 import SharpContacts.Main
@@ -12686,4 +12692,16 @@ section
 #print axioms SharpContacts.Examples.sharpPairs'
 #print axioms SharpContacts.Examples.exists_shared
 #print axioms SharpContacts.Examples.anchor_needs
+end
+
+section
+open CoincidentFailures
+#print axioms CoincidentFailures.one_normal
+#print axioms CoincidentFailures.Frame.normal
+#print axioms CoincidentFailures.two_poles
+#print axioms CoincidentFailures.three_same
+#print axioms CoincidentFailures.twelve_profile
+#print axioms CoincidentFailures.two_systems
+#print axioms CoincidentFailures.nine_sides44
+#print axioms CoincidentFailures.colouring_needed
 end

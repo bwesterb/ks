@@ -63,6 +63,26 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExceptionalProducts.Basic
+import ExceptionalProducts.CK31
+import ExceptionalProducts.CKData
+import ExceptionalProducts.CKStiff
+import ExceptionalProducts.CosField
+import ExceptionalProducts.Examples
+import ExceptionalProducts.ExamplesC
+import ExceptionalProducts.Extension
+import ExceptionalProducts.Hall
+import ExceptionalProducts.Incidence
+import ExceptionalProducts.Linear
+import ExceptionalProducts.Main
+import ExceptionalProducts.Matrix
+import ExceptionalProducts.Params
+import ExceptionalProducts.Placements
+import ExceptionalProducts.Quadratic
+import ExceptionalProducts.Results
+import ExceptionalProducts.Rigid
+import ExceptionalProducts.Shapes
+import ExceptionalProducts.Statement
 import SixResidual.Certs
 import SixResidual.Criterion
 import SixResidual.Examples
@@ -3934,4 +3954,61 @@ open SixResidual
 #print axioms twelve_bases
 #print axioms thirteen_bases
 #print axioms ks_at_least_six
+end
+
+section
+open ExceptionalProducts
+#print axioms homog_const
+#print axioms homog_zero
+#print axioms rank_mat
+#print axioms relation_30
+#print axioms relation_or_ck
+#print axioms relation_xor_ck
+#print axioms ck_rigid
+#print axioms ck_stiff
+#print axioms all_edges
+#print axioms certificate
+#print axioms certificate_relation
+#print axioms quantitative
+#print axioms ratio_powers
+#print axioms common_denominator
+#print axioms placement_unique
+#print axioms minimum_30
+#print axioms rank_needs
+#print axioms at_most_two
+#print axioms finite_oneValue
+#print axioms no_motion
+#print axioms algebraic_of_one
+#print axioms exc_mem_cosField
+#print axioms cosField_eq
+#print axioms field_of_one
+#print axioms ck_every_frame
+#print axioms ck_table
+#print axioms table_bases
+#print axioms ck_k
+#print axioms ck_quarter
+#print axioms stiff_needed
+#print axioms connected_met
+#print axioms connected_needed
+#print axioms side_base
+#print axioms interior_base
+#print axioms base_kinds
+#print axioms interior_isX
+#print axioms edge_same
+#print axioms exceptional_params
+#print axioms unit_not_orth
+#print axioms incidence
+#print axioms exc_touches
+#print axioms outside_nonempty
+#print axioms component_two
+#print axioms components_lt
+#print axioms two_exceptions
+#print axioms meets
+#print axioms one_field
+#print axioms no_triangle
+#print axioms seven_bases
+#print axioms fields_eq
+#print axioms cosField_quadratic
+#print axioms ck_meets_c
+#print axioms needed_needed
 end

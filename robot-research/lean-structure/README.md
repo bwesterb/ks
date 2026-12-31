@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last eighty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last eighty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -130,6 +130,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ClosedNeighbourhood/` | what happens at a ray v when any set of its neighbours is removed: **exactly which removals allow v = 1 and which allow v = 0**. With exactly 11 bases, a ray in one base with one further right angle has its own neighbour v outside the base, all neighbours of v lie in only one base, and removing the ray **forces v to 1**. No hypothesis, except for the bounds that count rays ([058](../math-model/neighbourhood-types/058-deleting-a-closed-neighbourhood.md)) |
 | `TypeCosts/` | what it takes to link two rays that are not at a right angle: **2 bases so that they are never both 1, 3 bases so that a 1 at one forces a 1 at the other, 6 bases so that they are always equal**; examples for every allowed angle, and most of the table of all types of one and two rays. The minima have no hypothesis; the complete description at six bases rests on one search, `NinePatterns` ([057](../math-model/type-costs/057-implication-and-equality.md), [057b](../math-model/type-costs/057b-six-base-equality.md), [057c](../math-model/type-costs/057c-one-and-two-terminal-table.md)) |
 | `SixResidual/` | in an uncolourable list of bases, **every three directions at right angles miss at least six bases**, also if they are not in the list; so the numbers of bases through the rays of a base add up to at most T - 4, and the squares over all rays to at most T(T - 4). Six is reached by Peres' 33 rays. No hypothesis: the finite check runs in the kernel ([056](../math-model/base-types/056-six-after-deleting-a-basis.md)) |
+| `ExceptionalProducts/` | uneven right angles: the three products of coordinates have three different sizes, seen from three axes at right angles. On at most 30 rays that are all needed, **every choice of axes from the system or outside it has such a right angle**, and at 31 only Conway and Kochen's system in its own axes has none; if they all lie outside the bases there are **at least two**. No hypothesis there; that one square root then suffices for the coordinates rests on the search `ForcedZeroRule` ([050b](../math-model/powers/050b-exceptional-products.md), [050c](../math-model/powers/050c-exceptions-outside-bases.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

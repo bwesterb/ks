@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwelveUnknown.Angles
+import TwelveUnknown.Bridge
+import TwelveUnknown.Completion
+import TwelveUnknown.Count
+import TwelveUnknown.Examples
+import TwelveUnknown.Local
+import TwelveUnknown.Main
+import TwelveUnknown.Marked
+import TwelveUnknown.Moving
+import TwelveUnknown.Nine
+import TwelveUnknown.Rays
+import TwelveUnknown.Reduce
+import TwelveUnknown.Six
+import TwelveUnknown.Statement
+import TwelveUnknown.Step
+import TwelveUnknown.Unique
+import TwelveUnknown.Wing
 import QuarticPencil.Algebra
 import QuarticPencil.Examples
 import QuarticPencil.Family
@@ -10854,4 +10871,25 @@ open QuarticPencil QuarticPencil.Examples
 #print axioms four_possible
 #print axioms one_basis
 #print axioms two_not_enough
+end
+
+section
+open TwelveUnknown
+#print axioms TwelveUnknown.completion_theorem
+#print axioms TwelveUnknown.nearby_theorem
+#print axioms TwelveUnknown.motion_theorem
+#print axioms TwelveUnknown.one_pair_theorem
+#print axioms TwelveUnknown.angle_theorem
+#print axioms TwelveUnknown.angles
+#print axioms TwelveUnknown.marked_base
+#print axioms TwelveUnknown.two_wings
+#print axioms TwelveUnknown.next_axis
+#print axioms TwelveUnknown.ten
+#print axioms TwelveUnknown.nine
+#print axioms TwelveUnknown.generated_degree
+#print axioms TwelveUnknown.Examples.table_values
+#print axioms TwelveUnknown.Examples.six_passes
+#print axioms TwelveUnknown.Examples.loose_pair_exists
+#print axioms TwelveUnknown.Examples.outgoing_projection
+#print axioms TwelveUnknown.Examples.incoming_not_projection
 end

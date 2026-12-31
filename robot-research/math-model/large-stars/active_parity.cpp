@@ -155,10 +155,11 @@ struct Enumerate {
 };
 
 int main(int argc,char** argv) {
-    assert(argc==3);
+    assert(argc==3 || argc==4);
     int lo=stoi(argv[1]), hi=stoi(argv[2]);
     assert(1<=lo && lo<=hi && hi<=active_limit);
     for (int n=lo; n<=hi; n++) for (int k=1; k<=n/2; k+=2) {
+        if (argc==4 && k!=stoi(argv[3])) continue;
         Graph g{};
         for (int i=0; i<2*k; i++) g[i]=bit(i^1);
         Enumerate p{n,k};

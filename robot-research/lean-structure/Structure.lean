@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RigidFifteen.Apart
+import RigidFifteen.Colour
+import RigidFifteen.Copied
+import RigidFifteen.Cover
+import RigidFifteen.Disjoint
+import RigidFifteen.Examples
+import RigidFifteen.Field
+import RigidFifteen.Main
+import RigidFifteen.Numbers
+import RigidFifteen.PairChecks
+import RigidFifteen.PairData
+import RigidFifteen.PairGeo
+import RigidFifteen.Place
+import RigidFifteen.Statement
 import ExtremeEights.Averaging
 import ExtremeEights.Examples
 import ExtremeEights.Four
@@ -12496,4 +12510,53 @@ open ExtremeEights
 #print axioms all_bounds
 #print axioms Examples.exists_31
 #print axioms Examples.wt_self
+end
+
+section
+#print axioms RigidFifteen.exists_root
+#print axioms RigidFifteen.tau_unique
+#print axioms RigidFifteen.irreducible
+#print axioms RigidFifteen.rays15
+#print axioms RigidFifteen.orth15
+#print axioms RigidFifteen.placement
+#print axioms RigidFifteen.fifteen_critical
+#print axioms RigidFifteen.fifteen_ks
+#print axioms RigidFifteen.bases_exact
+#print axioms RigidFifteen.loose_exact
+#print axioms RigidFifteen.critical_iff
+#print axioms RigidFifteen.field15
+#print axioms RigidFifteen.degree15
+#print axioms RigidFifteen.cos_one_five
+#print axioms RigidFifteen.field_placement
+#print axioms RigidFifteen.third_ray
+#print axioms RigidFifteen.four_new
+#print axioms RigidFifteen.four_enough
+#print axioms RigidFifteen.rays13
+#print axioms RigidFifteen.orth13
+#print axioms RigidFifteen.thirteen_critical
+#print axioms RigidFifteen.thirteen_ks
+#print axioms RigidFifteen.placement13
+#print axioms RigidFifteen.classify
+#print axioms RigidFifteen.exactly_two
+#print axioms RigidFifteen.sizes
+#print axioms RigidFifteen.two_minimal
+#print axioms RigidFifteen.two_failures
+#print axioms RigidFifteen.not_in_eighteen
+#print axioms RigidFifteen.srch_sound
+#print axioms RigidFifteen.coincide
+#print axioms RigidFifteen.sysB
+#print axioms RigidFifteen.sysY
+#print axioms RigidFifteen.cosB
+#print axioms RigidFifteen.cosY
+#print axioms RigidFifteen.searchBB
+#print axioms RigidFifteen.searchBY
+#print axioms RigidFifteen.no_two_fifteens
+#print axioms RigidFifteen.no_yu_oh_fifteen
+#print axioms RigidFifteen.yu_oh_fifteen_apart
+#print axioms RigidFifteen.fifteens_apart
+#print axioms RigidFifteen.minimal_left
+#print axioms RigidFifteen.failures_left
+#print axioms RigidFifteen.Examples.premises
+#print axioms RigidFifteen.Examples.t_bounds
+#print axioms RigidFifteen.Examples.covered_nineteen
 end

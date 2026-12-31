@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SignedWinners.Count
+import SignedWinners.Examples
+import SignedWinners.Main
+import SignedWinners.Sphere
+import SignedWinners.Statement
 import SignField.Blockers
 import SignField.Classes
 import SignField.Deletion
@@ -9692,4 +9697,23 @@ section
 #print axioms SignField.Examples.apart_of
 #print axioms SignField.Examples.touching
 #print axioms SignField.Examples.apart_needed
+end
+
+section
+#print axioms SignedWinners.noCubicBase
+#print axioms SignedWinners.noCubicBase_le
+#print axioms SignedWinners.fourOutgoing
+#print axioms SignedWinners.deleted_impossible
+#print axioms SignedWinners.deleted_impossible_of
+#print axioms SignedWinners.threeForced
+#print axioms SignedWinners.atMostTwo
+#print axioms SignedWinners.counts
+#print axioms SignedWinners.paths
+#print axioms SignedWinners.signedContact
+#print axioms SignedWinners.signRule
+#print axioms SignedWinners.threeWinners
+#print axioms SignedWinners.count
+#print axioms SignedWinners.three_ok
+#print axioms SignedWinners.sign_needed
+#print axioms SignedWinners.third_sharp
 end

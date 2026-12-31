@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoOmitted.Basic
+import TwoOmitted.Examples
+import TwoOmitted.Geometry
+import TwoOmitted.Main
+import TwoOmitted.Move
+import TwoOmitted.Route
+import TwoOmitted.Statement
+import TwoOmitted.Table
 import TwoFailures.Check
 import TwoFailures.Counts
 import TwoFailures.Data
@@ -13244,4 +13252,28 @@ section
 #print axioms TwoFailures.Control.rules_met
 #print axioms TwoFailures.Control.colouring_needed
 #print axioms TwoFailures.Control.counts_needed
+end
+
+section
+#print axioms TwoOmitted.family_of_rays
+#print axioms TwoOmitted.Main.failures
+#print axioms TwoOmitted.Main.criterion
+#print axioms TwoOmitted.Main.six_rows
+#print axioms TwoOmitted.Main.table
+#print axioms TwoOmitted.Main.support
+#print axioms TwoOmitted.Main.sum_three
+#print axioms TwoOmitted.Main.early_ge
+#print axioms TwoOmitted.Main.pair_count
+#print axioms TwoOmitted.Main.both_three
+#print axioms TwoOmitted.Main.exchange
+#print axioms TwoOmitted.Main.exchange_flat
+#print axioms TwoOmitted.Main.each_wing
+#print axioms TwoOmitted.Main.discard_keeps
+#print axioms TwoOmitted.Main.route
+#print axioms TwoOmitted.Main.two_routes
+#print axioms TwoOmitted.survives_iff
+#print axioms TwoOmitted.all_rows_occur
+#print axioms TwoOmitted.hypotheses_apart
+#print axioms TwoOmitted.hypotheses_common
+#print axioms TwoOmitted.criterion_needs_bound
 end

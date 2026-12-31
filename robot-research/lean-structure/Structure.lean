@@ -63,6 +63,29 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeColours.Algebra
+import ThreeColours.Bits
+import ThreeColours.Coord
+import ThreeColours.Data17
+import ThreeColours.Data17b
+import ThreeColours.Data18
+import ThreeColours.Data4
+import ThreeColours.Data5
+import ThreeColours.Eighteen
+import ThreeColours.Embed
+import ThreeColours.Examples
+import ThreeColours.Field
+import ThreeColours.Four
+import ThreeColours.Main
+import ThreeColours.Marks
+import ThreeColours.Rows
+import ThreeColours.Search
+import ThreeColours.Seventeen
+import ThreeColours.Shapes
+import ThreeColours.Spread
+import ThreeColours.Statement
+import ThreeColours.Statement18
+import ThreeColours.Thirteen
 import RigidFifteen.Apart
 import RigidFifteen.Colour
 import RigidFifteen.Copied
@@ -12559,4 +12582,23 @@ section
 #print axioms RigidFifteen.Examples.premises
 #print axioms RigidFifteen.Examples.t_bounds
 #print axioms RigidFifteen.Examples.covered_nineteen
+end
+
+section
+open ThreeColours
+#print axioms threeColours16
+#print axioms main073
+#print axioms main073_16
+#print axioms main073_17
+#print axioms main073b
+#print axioms main073c_rows
+#print axioms main073c
+#print axioms main073c_weights
+#print axioms coverage_needed
+#print axioms sixteen_sharp
+#print axioms lists_needed
+#print axioms survivors_small
+#print axioms row72_only_equations
+#print axioms exception_real
+#print axioms special_not_three_eighths
 end

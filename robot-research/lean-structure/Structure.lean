@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DirectedContacts.Core
+import DirectedContacts.Examples
+import DirectedContacts.General
+import DirectedContacts.Main
+import DirectedContacts.Pairs
+import DirectedContacts.Statement
 import HeightSupports.Bounds
 import HeightSupports.Examples
 import HeightSupports.Intervals
@@ -6446,4 +6452,44 @@ open HeightSupports
 #print axioms HeightSupports.omit_needs_member
 #print axioms HeightSupports.five_ring
 #print axioms HeightSupports.four_joined
+end
+
+section
+open DirectedContacts
+#print axioms restore
+#print axioms directed_iff
+#print axioms extends_erase
+#print axioms DirectedContacts.discard
+#print axioms reduces_iff
+#print axioms nine_remain
+#print axioms discarded_le
+#print axioms one_le_of_nine
+#print axioms one_le_of_needed
+#print axioms core_unique
+#print axioms exists_core
+#print axioms ks_discarded
+#print axioms twelve_two
+#print axioms twelve_one
+#print axioms other_contacts
+#print axioms neighbour_mem
+#print axioms example_twelve
+#print axioms directed_formula
+#print axioms dirDeg_formula
+#print axioms threefold_one_le
+#print axioms enlarged_directed
+#print axioms payers_sum
+#print axioms repair_directed
+#print axioms inequality_two_directed
+#print axioms table_directed
+#print axioms two_dirLow
+#print axioms two_dirLow_remain
+#print axioms ks_two_dirLow
+#print axioms dirDeg_le_deg
+#print axioms lowPairs_sub_dirLow
+#print axioms Examples.ck_two_discards
+#print axioms Examples.ck_core_not_least
+#print axioms Examples.zero_and_active_needed
+#print axioms Examples.ck_formula
+#print axioms Examples.ck_eleven
+#print axioms Examples.count_from_the_occurrence
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -177,6 +177,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ActivePairs/` | **what nine bases that forbid a 1 must look like.** Leave out the directions at a right angle to the forbidden one: at most two of the nine bases then have two directions left of which one has just a single link to the other bases. The list of sums behind it is checked by the kernel. Also a bound on the missing links for every Kochen-Specker system and every direction. No hypothesis ([056aa](../math-model/base-types/056aa-repairing-active-pairs.md)) |
 | `TwelveEquality/` | **twelve directions off the planes of a frame force Conway-Kochen or Peres.** If an uncolourable system has at most twelve directions outside the three planes of some three orthogonal axes, it contains one of these two systems, in these axes. So a system of at most 30 directions has at least 13 of them for every choice of axes. One hypothesis, `Missing`: two of the 34 cases of the finite search are checked by a program only, the other 32 by the kernel ([047b](../math-model/interior/047b-twelve-forces-conway-kochen-or-peres.md)) |
 | `HeightSupports/` | **a few bases that force or forbid a value limit an angle.** Give one direction the value 1. If `k` bases then forbid another direction, or force it to be 1, the angle between the two lies within fixed limits that depend only on `k`. For any number of bases, also when only some of the right angles are used. Also proved: how the search lists these groups of bases, and why its test with intervals is safe. The searches themselves are not part of it. No hypothesis ([056bc](../math-model/base-types/056bc-active-supports.md), sections 1 to 4) |
+| `DirectedContacts/` | **bases that can be left out when a direction is forbidden to be 1.** A base with a direction from which nothing leads on to another base changes nothing: leave it out and the direction is still forbidden. This may be repeated, but at least nine bases always stay. So with twelve bases at most one or two can go. Also: at most two of nine such bases have only a single lead to the others. No hypothesis ([056ac](../math-model/base-types/056ac-directed-contacts.md); its remark on 056ab is not part of it) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

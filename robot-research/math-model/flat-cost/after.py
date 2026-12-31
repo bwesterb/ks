@@ -6,12 +6,29 @@ from ring5. They need no numbering agreement between the two archives.
 import argparse
 from collections import Counter
 import csv
+from functools import cache
 from pathlib import Path
 import os
+import runpy
 
 ROOT = Path(os.environ.get("KS_RESULTS", "~/ks-results")).expanduser()/"agents"
 LISTS = ROOT/"cover31/A1/lists"
 TIMES = ROOT/"ring5/SEARCH/a"
+
+
+@cache
+def flat_lookup():
+    folder = Path(__file__).resolve().parents[1]/'flat-data'
+    read = runpy.run_path(str(folder/'check.py'))['read']
+    keys = {read(line,12,29):i for i,line in
+            enumerate((folder/'flat12.txt').read_text().splitlines(),1)}
+    assert len(keys)==53
+    return read,keys
+
+
+def flat_number(line):
+    read,keys = flat_lookup()
+    return keys[read(' '.join(line.split()[3:]),12,29)]
 
 
 def classify(line, original=False):
@@ -27,7 +44,9 @@ def classify(line, original=False):
     assert min(r) > 0
     d, e = sorted(r, reverse=True)[:2]
     # Pass one. 056x, 057zl.
-    if t < 12 or d > (3 if (n, t) == (30, 12) else t-10):
+    # The latest count includes 056ay also at n = 30.
+    exceptional = (n, t) == (30, 12) and original != "latest"
+    if t < 12 or d > (3 if exceptional else t-10):
         return d, 0
     # Pass two. 057zk, 057zj, 057zh. k is a lower bound,
     # including one extra neighbour at every private ray.
@@ -57,9 +76,11 @@ def classify(line, original=False):
                     for b in bases:
                         if not set(base).isdisjoint(b):
                             touched.update(b)
-                    needed = 1 + (n == 29 and not original)
+                    needed = 1 if n == 30 or original is True else (3 if original == 'latest' else 2)
                     if sum(v == 2 and x not in touched for x, v in enumerate(r)) < needed:
                         return d, 2
+            if n==29 and original=='latest' and flat_number(line) in (21,22):
+                return d, 2
     return d, 3
 
 
@@ -132,8 +153,11 @@ def timings(original):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--timings', action='store_true')
-    parser.add_argument('--original', action='store_true',
-                        help='Use the first version of 056av with one surviving edge')
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--original', action='store_true',
+                       help='Use the first version of 056av with one surviving edge')
+    group.add_argument('--latest', action='store_const', const='latest', dest='original',
+                       help='Three edges at order 29, 066f on patterns 21 and 22, and 056ay')
     args = parser.parse_args()
     if args.timings:
         timings(args.original)

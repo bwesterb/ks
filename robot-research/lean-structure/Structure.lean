@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineContacts.Examples
+import NineContacts.Main
+import NineContacts.Statement
 import CoincidentFailures.Cost
 import CoincidentFailures.Data
 import CoincidentFailures.Examples
@@ -12704,4 +12707,17 @@ open CoincidentFailures
 #print axioms CoincidentFailures.two_systems
 #print axioms CoincidentFailures.nine_sides44
 #print axioms CoincidentFailures.colouring_needed
+end
+
+section
+open NineContacts
+#print axioms NineContacts.sharpNine
+#print axioms NineContacts.maxNine
+#print axioms NineContacts.order_four
+#print axioms NineContacts.atThirtyOne
+#print axioms NineContacts.nineGraphs
+#print axioms NineContacts.all_bounds
+#print axioms NineContacts.Examples.attained
+#print axioms NineContacts.Examples.exact_values
+#print axioms NineContacts.Examples.three_missing
 end

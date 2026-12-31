@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and seventy-three folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and seventy-four folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -318,6 +318,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OneCopy/` | **an uncolourable system of at most 31 rays in which every ray lies in a base contains Yu and Oh's thirteen rays at most once** ([049zzf](../math-model/fields/049zzf-unique-yu-oh.md), with [049zze](../math-model/fields/049zze-two-yu-oh.md)). Proved without hypotheses: how two copies must lie, by which rays they share or cover; the one position that remains, with 23 rays; and that the tests of the programs give a colouring. Two named hypotheses: the outcome of the two searches. They also contain two arguments made by hand in the texts and not yet in Lean: that the 614 relative positions are all of them, and that the second search reaches every component |
 | `SharpContacts/` | **the largest possible number of linked pairs among eight, nine or ten disjoint bases of an uncolourable system of at most 31 rays is 25, 31 and 38, and the system of Conway and Kochen reaches all three** ([056bp40](../math-model/base-types/056bp40-sharp-contact-pairs.md)). Proved without hypotheses: the three examples, the averaging from eight to nine to ten, the reduction of the search and its colouring test, and that without "uncolourable" 26 and 32 do occur. The upper bounds use the searches of the text as named hypotheses, including the lists of 24 and 15 patterns |
 | `CoincidentFailures/` | **if two perpendicular good viewpoints miss the same base, at least seven other bases are disjoint from it; if all three do, at least nine, and its three rays occur in no other base** ([085d](../math-model/three-poles/085d-coincident-failures.md)); for twelve bases only four distributions remain in that last case. Also the two examples, on 33 and 44 rays, where this happens, with the unique shortest list of bases for each. No hypotheses |
+| `NineContacts/` | **any nine bases have at most 31 right angles between them, and at most 32 pairs of them are linked; both occur** ([056bp30](../math-model/base-types/056bp30-thirty-one-contacts.md)), whether or not there is a colouring. What `ExtremeEights/` took from that text as one hypothesis is reduced here to a single search with four prescribed missing pairs, besides the searches on eight bases used before. Also the first section of [056bp32](../math-model/base-types/056bp32-prescription-at-thirty-one.md) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

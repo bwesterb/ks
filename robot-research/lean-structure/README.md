@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -232,6 +232,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwoCycles/` | **choose one ring direction in every base, by looking from any general viewpoint; an uncolourable system then has two rings that each turn by more than 180° and share no right angle outside the bases** ([060l](../math-model/holonomy/060l-two-cycles-for-one-matching.md)). No hypotheses. With a general version for q elements per base, q a prime power |
 | `CubicCurve/` | **a closed curve on the sphere that gives every base on which one given cubic function is zero exactly one 1** ([067e](../math-model/frame-cubics/067e-four-weights.md), [067f](../math-model/frame-cubics/067f-colouring-the-cubic.md)), so no KS system has all its bases there. No hypotheses. The proof is one inequality with logarithms, shorter than the text |
 | `TwoExceptions/` | **in a system with at most 14 bases and 30 directions from which no direction can be left out, the directions that are 1 when you colour by the 45° cap and exactly one base goes wrong determine the whole system**, except possibly the missed base itself, or a ring of five in one described case ([064e](../math-model/island-skeleton/064e-only-two-exceptions.md)). Hypotheses: its finite search (`LargeSearch`), [064d](../math-model/island-skeleton/064d-thirteen-and-fourteen.md) (`ThirteenFourteen`) and eight earlier results. |
+| `FrameCubics/` | **give every base the product of its three coordinate functions; if no colouring exists, seven of these cubic functions are independent, the most there can be** ([067](../math-model/frame-cubics/067-seven-independent-frames.md), [067i](../math-model/frame-cubics/067i-seven-listed-bases.md), [067j](../math-model/frame-cubics/067j-forcing-one.md)). No hypotheses when every right angle is completed to a base, or when some listed base has all three directions in at least two other listed bases (as in Conway and Kochen's 31). For the listed bases alone one hypothesis is left (`ZeroFramesColourable`), for a forced 1 another (`ThreeSelections`): colourings for the cubic functions not treated yet. Also proved: the inner product of two such functions is, up to sign and a factor 6, the determinant of the nine squared cosines |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

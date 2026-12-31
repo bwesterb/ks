@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FrameCubics.Basic
+import FrameCubics.Examples
+import FrameCubics.Families
+import FrameCubics.Forced
+import FrameCubics.Gram
+import FrameCubics.Local
+import FrameCubics.Main
+import FrameCubics.Octant
+import FrameCubics.Space
+import FrameCubics.Statement
+import FrameCubics.Systems
 import TwoExceptions.Examples
 import TwoExceptions.General
 import TwoExceptions.Graph28
@@ -9291,4 +9302,32 @@ section
 #print axioms TwoExceptions.Examples.not_selectable36
 #print axioms TwoExceptions.Examples.conway_kochen
 #print axioms TwoExceptions.Examples.three_labels
+end
+
+section
+open FrameCubics
+#print axioms finrank_harmonicCubics
+#print axioms completed_frames
+#print axioms seven_local
+#print axioms four_neighbours
+#print axioms repeated_basis
+#print axioms inner_eq_det
+#print axioms inner_eq_det_of_pos
+#print axioms gram_posSemidef
+#print axioms independent_iff_det
+#print axioms FullRank.exists_det
+#print axioms triangle_selection
+#print axioms zonal_selection
+#print axioms zeroFramesColourable_iff
+#print axioms listed_bases
+#print axioms forced_one
+#print axioms third_omitted
+#print axioms bases_missing
+#print axioms zonal_three
+#print axioms ks_completed
+#print axioms ks_listed
+#print axioms Examples.ck_fullRank
+#print axioms Examples.zero_cubic
+#print axioms Examples.one_basis
+#print axioms Examples.zonal_example
 end

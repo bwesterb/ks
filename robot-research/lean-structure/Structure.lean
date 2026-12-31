@@ -63,6 +63,21 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OddTransversal.Caps
+import OddTransversal.Classes
+import OddTransversal.Examples1
+import OddTransversal.Examples2
+import OddTransversal.Generation
+import OddTransversal.Gram
+import OddTransversal.Hubs
+import OddTransversal.Main
+import OddTransversal.Main1
+import OddTransversal.Main2
+import OddTransversal.Main3
+import OddTransversal.Poles
+import OddTransversal.Roots
+import OddTransversal.Shape
+import OddTransversal.Statement
 import ThreeContacts.Consequences
 import ThreeContacts.Count
 import ThreeContacts.Examples
@@ -9903,4 +9918,47 @@ open ThreeContacts
 #print axioms field_degree
 #print axioms infinite_placements
 #print axioms infinite_rotations
+end
+
+section
+#print axioms OddTransversal.graph_generates
+#print axioms OddTransversal.graph_generates'
+#print axioms OddTransversal.odd_cycles_iff
+#print axioms OddTransversal.step_unique
+#print axioms OddTransversal.generation
+#print axioms OddTransversal.generation_helped
+#print axioms OddTransversal.generation_two
+#print axioms OddTransversal.generation_colours
+#print axioms OddTransversal.four_colouring
+#print axioms OddTransversal.two_caps
+#print axioms OddTransversal.twelve
+#print axioms OddTransversal.perpendicular_pair
+#print axioms OddTransversal.pair_of_meets
+#print axioms OddTransversal.generating_one_root
+#print axioms OddTransversal.meets_of_oddCycles
+#print axioms OddTransversal.main_theorem
+#print axioms OddTransversal.main_theorem_helped
+#print axioms OddTransversal.three_tests
+#print axioms OddTransversal.odd_cycles_tests
+#print axioms OddTransversal.triangleFree_colours
+#print axioms OddTransversal.two_colours
+#print axioms OddTransversal.exists_maxPair
+#print axioms OddTransversal.complete_multipartite
+#print axioms OddTransversal.parts_le
+#print axioms OddTransversal.two_or_three
+#print axioms OddTransversal.bases
+#print axioms OddTransversal.base_identity
+#print axioms OddTransversal.cauchy_schwarz
+#print axioms OddTransversal.quotient_free
+#print axioms OddTransversal.sum_identity
+#print axioms OddTransversal.projection
+#print axioms OddTransversal.rays_ring
+#print axioms OddTransversal.Examples.met
+#print axioms OddTransversal.Examples.needs_uncolourable
+#print axioms OddTransversal.Examples.needs_critical
+#print axioms OddTransversal.Examples.over_tri
+#print axioms OddTransversal.Examples.five_inner
+#print axioms OddTransversal.Examples.root_needed
+#print axioms OddTransversal.Examples.tests_met
+#print axioms OddTransversal.Examples.poles_met
 end

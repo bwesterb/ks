@@ -320,7 +320,14 @@ struct Affine {
         if (!O.possible(30,S,bases)) return;
         stats.order++;
         survived=true;
+#ifdef EVEN_CLASSIFY
+        cout<<assignment<<" ";
+        for (int i=0;i<30;i++) for (int j=0;j<i;j++)
+            cout<<"-0+?"[S.D[i][j]+1];
+        cout<<"\n";
+#else
         Extension run(G,S,bases);
+#endif
     }
 };
 }
@@ -333,6 +340,9 @@ int main() {
         stats.graphs++;
         if (!G.paths(false)) continue;
         stats.parity++;
+#ifdef EVEN_CLASSIFY
+        cout<<">"<<s<<"\n";
+#endif
         Affine run(G);
     }
     cerr<<"graphs "<<stats.graphs<<" consistent "<<stats.parity

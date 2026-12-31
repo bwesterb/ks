@@ -188,4 +188,21 @@ def cap():
         S.curve(loop(z), BLUE, 4); S.front(); f.text(235 + 460 * c, 72, t, 14.5, INK, 'middle', bold=True); f.lines(50 + 460 * c, 385, u, size=13, dy=20)
     f.save()
 
-ALL = [one_and_two, saddle, cap, whole, rings]
+def stopped_too_early():
+    """for-math-model 9: more_sweep.cpp, line 375, tests a bound halfway that only holds at the end."""
+    q, p = 5, 0; n, t = 16 - p + 2 * q, 10; W = [(n, t)]
+    for dn, dt in ((2, 1), (2, 1), (0, 1), (0, 1)): n += dn; t += dt; W.append((n, t))
+    V = [t + 30 - n for n, t in W]; assert V == [14, 13, 12, 13, 14] and W[-1] == (30, 14)
+    f = Fig('stopped-too-early', 900, 340, 'A test that is only right at the end was made halfway')
+    f.text(24, 34, 'One arrangement that the program never tried: the test is right at the end, not halfway', 16, bold=True)
+    X = lambda k: 130 + 165 * k; Y = lambda v: 250 - 70 * (v - 12)
+    f.line((90, Y(14)), (830, Y(14)), RED, 2, dash='7 5'); f.text(838, Y(14) + 5, 'needed', 14, RED, bold=True)
+    for v in (12, 13, 14): f.text(66, Y(v) + 5, str(v), 14.5, INK, 'end')
+    for k in range(4): f.line((X(k), Y(V[k])), (X(k + 1), Y(V[k + 1])), BLUE, 2.5)
+    for k, v in enumerate(V): f.dot((X(k), Y(v)), 9, ORANGE if v < 14 else BLUE)
+    for k, l in enumerate((['start'], ['side with two', 'new directions'], ['side with two', 'new directions'], ['side with two', 'known ones'], ['side with two', 'known ones'])): f.lines(X(k), 284, l, size=13.5, dy=18, anchor='middle')
+    f.text(X(1) + 14, Y(13) - 14, 'the program stops here', 14, ORANGE, bold=True); f.text(X(4) - 10, Y(14) - 18, '30 directions, 14 bases', 14, BLUE, 'middle', bold=True)
+    f.text(24, 330, 'Height: bases that are still possible at 30 directions.', 13.5); f.save()
+
+
+ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early]

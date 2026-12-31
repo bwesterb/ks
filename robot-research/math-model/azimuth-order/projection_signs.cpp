@@ -270,6 +270,7 @@ struct Search {
     }
 };
 
+#ifndef KS_NO_PROJECTION_MAIN
 int main() {
 #ifdef NDEBUG
     cerr<<"Run with assertions enabled.\n";
@@ -304,3 +305,4 @@ int main() {
     cout<<"Nodes "<<total[0]<<" "<<total[1]<<" unresolved "<<left<<endl;
     return left?1:0;
 }
+#endif

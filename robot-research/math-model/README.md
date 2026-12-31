@@ -164,6 +164,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [057zc, no cubic ray at 39 contacts](turn-count/057zc-no-cubic-at-thirty-nine.md) proves that at eleven geometric bases and 39 contacts, every covered ray has at least two extra neighbours and the sum of the excesses over four extra neighbours is at most three.
 * [057zd, five untouched bases](azimuth-order/057zd-five-untouched-bases.md) uses signs of projected walks to show every covered ray has **at most four extra neighbours** at eleven disjoint geometric bases.
 * [057ze, 39-contact profiles](turn-count/057ze-thirty-nine-contact-profiles.md) requires extra neighbours in **both angular quarters** at every covered ray. At eleven geometric bases and 39 contacts, at most three rays have four extra neighbours.
+* [057zf, six untouched bases](azimuth-order/057zf-six-untouched-bases.md) proves that at eleven geometric bases, **deleting any covered ray and all its neighbours leaves at least six bases**, with arbitrary sharing.
 * [058, deleting a closed neighbourhood](neighbourhood-types/058-deleting-a-closed-neighbourhood.md) gives the exact type at a ray after **any subset of its neighbours** is deleted. At eleven geometric bases the unique extra neighbours of private degree-three rays must all be distinct, with only private neighbours of their own.
 
 ## Forcing a zero
@@ -224,6 +225,7 @@ The general conjecture remains open. Ten bases suffice by [round 38](../notebook
 * [038b, touching islands](islands/038b-touching-islands.md) proves that a meeting can transfer a failure only by one perpendicular exchange of equal multiplicities. Each island has **at most three sites** for such transfers. The exact counts are 16 touches in Conway–Kochen 31 and 48 in Peres 33.
 * [038c, rings of exchanges](islands/038c-rings-of-exchanges.md) shows that a closed sequence of single transfers through m distinct failures forces an **induced odd ring of m twice-occurring rays**. For islands the ring has coherent signs and needs at least three fixed blockers.
 * [039, harmonic overlap](islands/039-harmonic-overlap.md) uses variance and the concentration of high failure counts. Eleven bases on 29 rays require **at least 34 islands, 29 occupied sectors and over 69.33% of the sphere in islands**.
+* [039b, islands through seventeen bases](islands/039b-more-bases.md) extends the area bound to higher multiplicities. At 14, 15, 16 and 17 required bases on at most 30 rays there must be **18, 12, 7 and 2 islands** respectively, or more.
 * [011, shared winners](twelve-bases/011-bowtie-bound.md) proves that eleven bases consisting of disjoint bow-ties and loose bases require at least 32 extra orthogonal pairs. In the case of four bow-ties and three loose bases, round 37 had 31.
 * [013, flat systems](flat/013-flat-pair-budget.md) gives a linear inequality on extra pairs and shared rays and proves the rule of 23 for certain 12-base configurations.
 * [015, winner stability](stability/015-winner-stability.md) proves that eleven uncolourable bases require 32 rays if each incidence has at most two counting neighbours.

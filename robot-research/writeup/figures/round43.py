@@ -224,4 +224,28 @@ def by_a_maximum():
     f.save()
 
 
-ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early, by_a_maximum]
+def two_reductions():
+    """for-math-model 11: a limit keeps every ray; working modulo 2 loses those with two odd coordinates"""
+    f = Fig('two-reductions', 940, 420, 'Reducing coordinates: in a limit every ray has an image, modulo 2 some have none')
+    f.text(235, 34, 'A letter t goes to 0', 16, INK, 'middle', bold=True); f.text(705, 34, 'Whole numbers modulo 2', 16, INK, 'middle', bold=True)
+    o, R = (235, 330), 215; P = lambda a, r=R: (o[0] + r * math.cos(rad(a)), o[1] - r * math.sin(rad(a)))
+    for a, c in ((25, ORANGE), (115, BLUE)):
+        l = a - 25; f.line(o, P(l, R + 5), c, 2, dash='6 5'); f.line(o, P(a), c, 4)
+        f.arrow(P(a - 3, 150), P(l + 3, 150), c, 2); f.dot(P(l, R + 5), 7, c)
+    f.text(P(25)[0] - 4, P(25)[1] - 10, '(1, t, 0)', 14, ORANGE, 'middle', bold=True); f.text(P(115)[0] - 6, P(115)[1] - 10, '(−t, 1, 0)', 14, BLUE, 'middle', bold=True)
+    f.text(P(0)[0] - 4, 352, '(1, 0, 0)', 14, ORANGE, 'middle', bold=True); f.text(247, 108, '(0, 1, 0)', 14, BLUE, bold=True)
+    f.lines(30, 388, ['Every ray has a limit, and right angles stay right angles.', 'So a colouring of the limits colours the original.'], size=13, dy=20)
+    C, g = (705, 330), 62; Q = lambda x, y: (C[0] + g * x, C[1] - g * y); seen = [0, 0]
+    for x in range(-3, 4):
+        for y in range(0, 5):
+            if math.gcd(x, y) != 1: continue
+            bad = x % 2 and y % 2; assert ((x * x + y * y) % 2 == 0) == bool(bad); seen[bool(bad)] += 1
+            f.cross(Q(x, y), 5, RED, 2.5) if bad else f.dot(Q(x, y), 6, ORANGE if x % 2 else BLUE)
+    assert min(seen) > 3
+    for v, c in (((2, 1), BLUE), ((-1, 2), ORANGE), ((1, 1), RED), ((-1, 1), RED)): f.line(C, Q(*v), c, 2.5)
+    f.dot(C, 4, INK)
+    f.lines(500, 368, ['Orange becomes (1, 0, 0), blue becomes (0, 1, 0). The red crosses', 'have two odd coordinates: their length squared is even, so as unit', 'vectors they have a denominator at 2 and no image.'], size=13, dy=20)
+    f.save()
+
+
+ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early, by_a_maximum, two_reductions]

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Reducing coordinates: in a limit every ray has an image, modulo 2 some have none</title>
+<rect width="940" height="420" rx="10" fill="#ffffff"/>
+<text x="235.0" y="34.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">A letter t goes to 0</text>
+<text x="705.0" y="34.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">Whole numbers modulo 2</text>
+<path d="M235.0 330.0L455.0 330.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M235.0 330.0L429.9 239.1" fill="none" stroke="#f47230" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374.1 273.8L384.8 322.1" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M386.4 315.3L384.8 322.1L380.5 316.7" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="455.0" cy="330.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M235.0 330.0L235.0 110.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<path d="M235.0 330.0L144.1 135.1" fill="none" stroke="#257de0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M178.8 190.9L227.1 180.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220.3 178.6L227.1 180.2L221.7 184.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235.0" cy="110.0" r="7" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="425.9" y="229.1" font-size="14" fill="#f47230" text-anchor="middle" font-weight="600">(1, t, 0)</text>
+<text x="138.1" y="125.1" font-size="14" fill="#257de0" text-anchor="middle" font-weight="600">(−t, 1, 0)</text>
+<text x="446.0" y="352.0" font-size="14" fill="#f47230" text-anchor="middle" font-weight="600">(1, 0, 0)</text>
+<text x="247.0" y="108.0" font-size="14" fill="#257de0" text-anchor="start" font-weight="600">(0, 1, 0)</text>
+<text x="30.0" y="388.0" font-size="13" fill="#191919" text-anchor="start">Every ray has a limit, and right angles stay right angles.</text>
+<text x="30.0" y="408.0" font-size="13" fill="#191919" text-anchor="start">So a colouring of the limits colours the original.</text>
+<path d="M514.0 263.0L524.0 273.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M514.0 273.0L524.0 263.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="519.0" cy="206.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="519.0" cy="82.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="581.0" cy="268.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="581.0" cy="144.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="643.0" cy="330.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M638.0 263.0L648.0 273.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M638.0 273.0L648.0 263.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="643.0" cy="206.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M638.0 139.0L648.0 149.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M638.0 149.0L648.0 139.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="643.0" cy="82.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="705.0" cy="268.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="767.0" cy="330.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M762.0 263.0L772.0 273.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M762.0 273.0L772.0 263.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="767.0" cy="206.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M762.0 139.0L772.0 149.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M762.0 149.0L772.0 139.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="767.0" cy="82.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="829.0" cy="268.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="829.0" cy="144.0" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<path d="M886.0 263.0L896.0 273.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M886.0 273.0L896.0 263.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="891.0" cy="206.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="891.0" cy="82.0" r="6" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<path d="M705.0 330.0L829.0 268.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M705.0 330.0L643.0 206.0" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M705.0 330.0L767.0 268.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M705.0 330.0L643.0 268.0" fill="none" stroke="#dc3c3d" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="705.0" cy="330.0" r="4" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="500.0" y="368.0" font-size="13" fill="#191919" text-anchor="start">Orange becomes (1, 0, 0), blue becomes (0, 1, 0). The red crosses</text>
+<text x="500.0" y="388.0" font-size="13" fill="#191919" text-anchor="start">have two odd coordinates: their length squared is even, so as unit</text>
+<text x="500.0" y="408.0" font-size="13" fill="#191919" text-anchor="start">vectors they have a denominator at 2 and no image.</text>
+</svg>

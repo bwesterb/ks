@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThirtySixContacts.Centre
+import ThirtySixContacts.Cone
+import ThirtySixContacts.Delete
+import ThirtySixContacts.Examples
+import ThirtySixContacts.Gaps
+import ThirtySixContacts.Loss
+import ThirtySixContacts.Main
+import ThirtySixContacts.Quarter
+import ThirtySixContacts.Rays
+import ThirtySixContacts.Rows
+import ThirtySixContacts.Statement
+import ThirtySixContacts.Table
+import ThirtySixContacts.Turn
 import DirectedContacts.Core
 import DirectedContacts.Examples
 import DirectedContacts.General
@@ -6492,4 +6505,27 @@ open DirectedContacts
 #print axioms Examples.ck_formula
 #print axioms Examples.ck_eleven
 #print axioms Examples.count_from_the_occurrence
+end
+
+section
+#print axioms ThirtySixContacts.cone_mean
+#print axioms ThirtySixContacts.gap_formula
+#print axioms ThirtySixContacts.gap_list
+#print axioms ThirtySixContacts.win_lose
+#print axioms ThirtySixContacts.two_sets
+#print axioms ThirtySixContacts.centre_formula
+#print axioms ThirtySixContacts.beat_eq
+#print axioms ThirtySixContacts.both_ge
+#print axioms ThirtySixContacts.quarter_bound
+#print axioms ThirtySixContacts.deletion_bound
+#print axioms ThirtySixContacts.four_rows
+#print axioms ThirtySixContacts.triangle_loss
+#print axioms ThirtySixContacts.turn_le
+#print axioms ThirtySixContacts.local_scores
+#print axioms ThirtySixContacts.inequality_one
+#print axioms ThirtySixContacts.thirty_six
+#print axioms ThirtySixContacts.PP_ge
+#print axioms ThirtySixContacts.turn_region
+#print axioms ThirtySixContacts.turn_point
+#print axioms ThirtySixContacts.turn_not_trivial
 end

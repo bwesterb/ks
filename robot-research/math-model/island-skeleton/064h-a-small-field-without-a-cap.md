@@ -1,5 +1,9 @@
 # A deletion colouring sees the whole field up to two square roots
 
+**Update.** [064i](064i-one-square-root.md) reduces the bound
+to **one square root in every case** and proves equality of
+the fields when there are no private rays. It uses this note.
+
 Let X be a ray-critical uncolourable family of at most 31 distinct
 real rays in dimension three. Use its full perpendicularity graph
 and all geometric bases. For any set S of rays put

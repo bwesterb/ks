@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EvenBases.Dodecahedron
+import EvenBases.Examples
+import EvenBases.High
+import EvenBases.Once
+import EvenBases.Rigid
+import EvenBases.Rotation
+import EvenBases.Star
+import EvenBases.Statement
 import TwentySevenExtra.Block
 import TwentySevenExtra.Choices
 import TwentySevenExtra.Drop
@@ -11321,4 +11329,41 @@ open TwentySevenExtra
 #print TwentySevenExtra.Calculations
 #print TwentySevenExtra.Crossing
 #print TwentySevenExtra.AngleRecords
+end
+
+section
+#print axioms EvenBases.rotationExample
+#print axioms EvenBases.axis
+#print axioms EvenBases.shift
+#print axioms EvenBases.gap
+#print axioms EvenBases.Unit.card_star
+#print axioms EvenBases.Unit.tight
+#print axioms EvenBases.Unit.split
+#print axioms EvenBases.le_card
+#print axioms EvenBases.eq_card
+#print axioms EvenBases.eight_mul
+#print axioms EvenBases.sixteen_mul
+#print axioms EvenBases.rowsThrough31
+#print axioms EvenBases.twiceThrough29
+#print axioms EvenBases.Placed.step
+#print axioms EvenBases.d_pos
+#print axioms EvenBases.Placed.pairs_ne
+#print axioms EvenBases.turns
+#print axioms EvenBases.noFurther
+#print axioms EvenBases.EvenFamily.add
+#print axioms EvenBases.outside
+#print axioms EvenBases.even_support
+#print axioms EvenBases.deficiency
+#print axioms EvenBases.unique29
+#print axioms EvenBases.not_ks
+#print axioms EvenBases.corollary29
+#print axioms EvenBases.shape31
+#print axioms EvenBases.two_twenties
+#print axioms EvenBases.unique31
+#print axioms EvenBases.through31
+#print axioms EvenBases.Examples.exists_family
+#print axioms EvenBases.Examples.relation
+#print axioms EvenBases.Examples.coloured
+#print axioms EvenBases.Dodecahedron.ev_zero
+#print axioms EvenBases.Dodecahedron.exists_twenty
 end

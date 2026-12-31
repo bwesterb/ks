@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ModularRank.Density
+import ModularRank.Examples
+import ModularRank.Kernel
+import ModularRank.Lifts
+import ModularRank.Main
+import ModularRank.Normals
+import ModularRank.Planes
+import ModularRank.Rank
+import ModularRank.Sparse
+import ModularRank.Statement
+import ModularRank.Ternary
 import FiveLabels.Angles
 import FiveLabels.Bridge
 import FiveLabels.Core
@@ -11788,4 +11799,29 @@ open FiveLabels
 #print axioms Examples.ck_coordinates
 #print axioms Examples.a29
 #print axioms Examples.critical_needed
+end
+
+section
+#print axioms ModularRank.densityInequality
+#print axioms ModularRank.densityTwo
+#print axioms ModularRank.fiveLess
+#print axioms ModularRank.twoChoices
+#print axioms ModularRank.signedStructure
+#print axioms ModularRank.ternaryRank
+#print axioms ModularRank.sparseIdentities
+#print axioms ModularRank.primeBound
+#print axioms ModularRank.primeDependence
+#print axioms ModularRank.row_bound
+#print axioms ModularRank.exists_normal_ray
+#print axioms ModularRank.Crossed.false
+#print axioms ModularRank.descent
+#print axioms ModularRank.four_odd
+#print axioms ModularRank.Lifts.seven_table
+#print axioms ModularRank.Lifts.avg_three
+#print axioms ModularRank.Examples.family_met
+#print axioms ModularRank.Examples.dependent
+#print axioms ModularRank.Examples.one_base
+#print axioms ModularRank.Examples.diagonals
+#print axioms ModularRank.Examples.two_possible
+#print axioms ModularRank.Examples.seven_attained
 end

@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineTriples.Bounds
+import NineTriples.Chart
+import NineTriples.Contradiction
+import NineTriples.Critical
+import NineTriples.Data
+import NineTriples.Examples
+import NineTriples.Field
+import NineTriples.Main
+import NineTriples.Patterns
+import NineTriples.Placements
+import NineTriples.Statement
+import NineTriples.Two
 import ModularRank.Density
 import ModularRank.Examples
 import ModularRank.Kernel
@@ -11824,4 +11836,44 @@ section
 #print axioms ModularRank.Examples.diagonals
 #print axioms ModularRank.Examples.two_possible
 #print axioms ModularRank.Examples.seven_attained
+end
+
+section
+open NineTriples
+#print axioms NineTriples.no_choice
+#print axioms bases_eq
+#print axioms graph_adj
+#print axioms graph_edges
+#print axioms triangles
+#print axioms covered
+#print axioms never_one
+#print axioms base_needed
+#print axioms edge_needed
+#print axioms others_free
+#print axioms Case.exact
+#print axioms goodR
+#print axioms goodS
+#print axioms rootR
+#print axioms rootS
+#print axioms roots
+#print axioms cos_XD
+#print axioms eliminate
+#print axioms exists_std
+#print axioms at_most_two
+#print axioms two_placements
+#print axioms nine_bases
+#print axioms base_kinds
+#print axioms nine_least
+#print axioms three_full_least
+#print axioms third_bound
+#print axioms Pattern.bounds
+#print axioms Pattern.m0_ne_f0
+#print axioms Pattern.m1_ne_g0
+#print axioms Pattern.m1_ne_barB
+#print axioms Pattern.m0_ne_barB
+#print axioms Pattern.HA_ne_HC
+#print axioms pattern_exists
+#print axioms pattern_exists'
+#print axioms third_sharp
+#print axioms third_needs
 end

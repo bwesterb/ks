@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourTrees.Examples
+import FourTrees.Groups
+import FourTrees.Main
+import FourTrees.Statement
+import FourTrees.Steer
+import FourTrees.Three
+import FourTrees.Walks
 import ThirtyContacts.Count
 import ThirtyContacts.Exact
 import ThirtyContacts.Examples
@@ -11100,4 +11107,35 @@ section
 #print axioms ThirtyContacts.Examples.clean
 #print axioms ThirtyContacts.Examples.nine_separate
 #print axioms ThirtyContacts.Examples.nine_count
+end
+
+section
+open FourTrees
+#print axioms steers
+#print axioms count_groups
+#print axioms meets
+#print axioms Tight.away
+#print axioms Tight.delta_zero
+#print axioms Tight.leaf
+#print axioms Tight.inner
+#print axioms Tight.trimmed_euler
+#print axioms Tight.count
+#print axioms frames_add_free
+#print axioms frames_le_seven
+#print axioms frames_le_six
+#print axioms tight
+#print axioms four_trees
+#print axioms four_trees_29
+#print axioms four_trees_30_critical
+#print axioms four_trees_30
+#print axioms fewer_bases
+#print axioms count_of_four
+#print axioms turns_29
+#print axioms turns_30
+#print axioms irrational_turns
+#print axioms from_searches
+#print axioms Examples.exists_overFive
+#print axioms Examples.text_step_fails
+#print axioms Examples.tight_example
+#print axioms Examples.seven_not_enough
 end

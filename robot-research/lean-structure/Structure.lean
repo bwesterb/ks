@@ -63,6 +63,41 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RingsOfTransfers.Examples
+import RingsOfTransfers.Main
+import RingsOfTransfers.Pentagon
+import RingsOfTransfers.Rings
+import RingsOfTransfers.Signs
+import RingsOfTransfers.Statement
+import RingsOfTransfers.Touch
+import RingsOfTransfers.Walk
+import TouchingIslands.Count
+import TouchingIslands.Examples
+import TouchingIslands.Graph
+import TouchingIslands.Main
+import TouchingIslands.Space
+import TouchingIslands.Statement
+import TouchingIslands.Tangent
+import TouchingIslands.Three
+import TouchingIslands.Touch
+import TouchingIslands.Triple
+import TouchingIslands.Vec
+import ProjectedSigns.Checker
+import ProjectedSigns.Eleven
+import ProjectedSigns.Examples
+import ProjectedSigns.Five
+import ProjectedSigns.General
+import ProjectedSigns.Main
+import ProjectedSigns.Order
+import ProjectedSigns.OrderStatement
+import ProjectedSigns.Perturb
+import ProjectedSigns.QuadrantSigns
+import ProjectedSigns.Rules
+import ProjectedSigns.Signs
+import ProjectedSigns.Sound
+import ProjectedSigns.Statement
+import ProjectedSigns.Sweep
+import ProjectedSigns.Systems
 import TenDetermine.CaseData
 import TenDetermine.CaseExample
 import TenDetermine.Cases
@@ -7673,4 +7708,96 @@ open TenDetermine
 #print axioms Controls.peres_ten
 #print axioms CaseExample.case_exists
 #print axioms CaseExample.case_refuted
+end
+
+section
+open ProjectedSigns
+#print axioms walk_identity
+#print axioms walk_sign
+#print axioms walk_ne
+#print axioms blockers
+#print axioms blocker_ne
+#print axioms blocker_rank
+#print axioms row_both_signs
+#print axioms same_side
+#print axioms triangle
+#print axioms quarter_opposite
+#print axioms quarter_same
+#print axioms four_directions
+#print axioms three_neighbours
+#print axioms three_coefficients
+#print axioms neighbours_ne
+#print axioms initial_active
+#print axioms initial_horizontal
+#print axioms full_positive
+#print axioms IsPair.positive
+#print axioms IsPair.short
+#print axioms contact_opposite
+#print axioms short_positive
+#print axioms partner_unique
+#print axioms perturbation
+#print axioms plane_quarter
+#print axioms plane_triangle
+#print axioms plane_four
+#print axioms order_signs
+#print axioms order_signs_tie
+#print axioms check_sound
+#print axioms system_not_refuted
+#print axioms five_order
+#print axioms five_order_ray
+#print axioms not_four
+#print axioms untouched_count
+#print axioms eleven_bases_four
+#print axioms Examples.none_real
+#print axioms Examples.ck_not_refuted
+#print axioms Examples.different_needed
+#print axioms Examples.active_needed
+#print axioms Examples.ties_occur
+#print axioms General.walk
+#print axioms General.three
+#print axioms General.four
+#print axioms Systems.ck_every_pole
+#print axioms Systems.peres_every_pole
+end
+
+section
+open TouchingIslands
+#print axioms single_failure
+#print axioms islands_eq
+#print axioms island_closure
+#print axioms no_circles
+#print axioms ties_facts
+#print axioms formula_one
+#print axioms count_exact
+#print axioms at_border
+#print axioms exchange
+#print axioms touching
+#print axioms no_normal
+#print axioms at_most_two
+#print axioms tangent_test
+#print axioms one_direction
+#print axioms at_most_three
+#print axioms exactly_three
+#print axioms three_ray_test
+#print axioms caps_meet_two
+#print axioms repeated_bases
+#print axioms Examples.ck_system
+#print axioms Examples.ck_touch
+#print axioms Examples.weak_test_false
+end
+
+section
+open RingsOfTransfers
+#print axioms ring_of_walk
+#print axioms steps
+#print axioms ring_of_islands
+#print axioms thirteen_rays
+#print axioms turning_cost
+#print axioms touch_iff
+#print axioms touch_test_ring
+#print axioms circuit
+#print axioms rho_unique
+#print axioms more_than_25
+#print axioms Examples.pentagon_sharp
+#print axioms Examples.two_steps
 end

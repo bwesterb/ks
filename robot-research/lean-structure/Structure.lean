@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LoopSeries.Component
+import LoopSeries.Exact
+import LoopSeries.Examples
+import LoopSeries.Expand
+import LoopSeries.Loops
+import LoopSeries.Main
+import LoopSeries.Open
+import LoopSeries.Plane
+import LoopSeries.Positive
+import LoopSeries.Private
+import LoopSeries.Ring
+import LoopSeries.Space
+import LoopSeries.Statement
+import LoopSeries.Thirds
 import SelectionCode.Code
 import SelectionCode.Colour
 import SelectionCode.Cut
@@ -11540,4 +11554,46 @@ open SelectionCode
 #print axioms Examples.mates_dependent
 #print axioms Examples.seventeen_exist
 #print axioms Examples.both_values
+end
+
+section
+open LoopSeries
+#print axioms exact_formula
+#print axioms siteFactor_values
+#print axioms rayFactor_values
+#print axioms Z_eq_zero_iff
+#print axioms Z_pos_of_without
+#print axioms thirds_admissible
+#print axioms proj_admissible
+#print axioms exists_generic
+#print axioms colouring_iff
+#print axioms uncolourable_iff
+#print axioms signed_sum_zero_iff
+#print axioms Z_thirds
+#print axioms connectedThrough_iff
+#print axioms sum_comp
+#print axioms separate
+#print axioms negative_loop
+#print axioms odd_even_sites
+#print axioms odd_sites_two
+#print axioms critical_loop
+#print axioms coefficient_eq
+#print axioms coefficient_ratio
+#print axioms pair_coefficient
+#print axioms local_identity
+#print axioms read_any
+#print axioms private_loop
+#print axioms private_loop_angles
+#print axioms private_loop_four
+#print axioms private_loop_mate_of
+#print axioms private_loop_mate_two
+#print axioms private_loop_mate_three
+#print axioms odd_ring_general
+#print axioms odd_ring
+#print axioms odd_ring_sharp
+#print axioms Examples.peres_critical
+#print axioms Examples.peres_loop
+#print axioms Examples.peres_private
+#print axioms Examples.even_ring
+#print axioms Examples.one_basis
 end

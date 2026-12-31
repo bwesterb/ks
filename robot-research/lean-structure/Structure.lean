@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RepairPaths.Angles
+import RepairPaths.Basic
+import RepairPaths.Examples
+import RepairPaths.Frame
+import RepairPaths.Main
+import RepairPaths.Private
+import RepairPaths.Repair
+import RepairPaths.Return
+import RepairPaths.Short
+import RepairPaths.Statement
 import EvenBases.Dodecahedron
 import EvenBases.Examples
 import EvenBases.High
@@ -11366,4 +11376,38 @@ section
 #print axioms EvenBases.Examples.coloured
 #print axioms EvenBases.Dodecahedron.ev_zero
 #print axioms EvenBases.Dodecahedron.exists_twenty
+end
+
+section
+open RepairPaths
+#print axioms repair_fails_iff
+#print axioms exists_step
+#print axioms IsStep.missed
+#print axioms Path.equation
+#print axioms Path.equation_one
+#print axioms Path.ends_ne
+#print axioms Path.Shortest.option_once
+#print axioms Path.Shortest.base_once
+#print axioms Path.Shortest.len_le
+#print axioms cap_positive
+#print axioms oneMissed_of_cap
+#print axioms OneMissed.exists_shortest
+#print axioms OneMissed.sum_le_sides
+#print axioms OneMissed.sides_add_three
+#print axioms OneMissed.three_more
+#print axioms OneMissed.equality
+#print axioms OneMissed.extra_pairs
+#print axioms OneMissed.link_pentagon
+#print axioms OneMissed.nine
+#print axioms OneMissed.away_add_shared
+#print axioms OneMissed.twelve
+#print axioms OneMissed.twelve_two
+#print axioms Path.returning_two
+#print axioms Path.returning_angle
+#print axioms Path.returning_cap
+#print axioms Path.returning_third
+#print axioms not_all_three
+#print axioms Examples.peres
+#print axioms Examples.peres_sharp
+#print axioms Examples.missed_needed
 end

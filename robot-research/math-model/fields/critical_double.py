@@ -67,5 +67,16 @@ def main(exe):
     assert not check_output([exe],text=True,input=data)
 
 
+def twenty_one(exe):
+    # 049zzo. The order-15 source additionally checks all common normals.
+    for n in (13,15):
+        k=21-n
+        data=geng("-qf",k)+"END\n"+encode(graphs(n)[0])
+        assert not check_output([exe,str(k)],text=True,input=data)
+
+
 if __name__=="__main__":
-    main(sys.argv[1])
+    if sys.argv[2:]==["--21"]:
+        twenty_one(sys.argv[1])
+    else:
+        main(sys.argv[1])

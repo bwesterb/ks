@@ -8,7 +8,7 @@
 #include <string>
 #include <vector>
 #include "../squared_intervals.hpp"
-// 049zzn. Search for a minimal failure after every single deletion.
+// 049zzn and 049zzo. Search for a minimal failure after every single deletion.
 namespace common {
 using std::popcount;
 using std::countr_zero;
@@ -66,8 +66,31 @@ struct Solve{
  U fit[4][256],req[4];
  U avail[11][11];
  int idx[10];
+ // The thirteen-ray symmetries act on the masks in the order-21 run.
+ int sym[32][256]{},nSym=0;
+ int a[24]{};
+ void autos(int l,m taken){
+   if(l==n){
+      assert(nSym<32);
+      for(int q=0;q<num;++q){
+         m h=0;
+         each(i,masks[q])h|=bit(a[i]);
+         int j=int(find(masks,masks+num,h)-masks);
+         assert(j<num);sym[nSym][q]=j;
+      }
+      ++nSym;return;
+   }
+   each(i,old&~taken){
+      if(popcount(g[i])!=popcount(g[l]))continue;
+      bool ok=true;
+      for(int j=0;j<l;j++)if((g[i]>>a[j]&1)!=(g[l]>>j&1)){ok=false;break;}
+      if(ok){a[l]=i;autos(l+1,taken|bit(i));}
+   }
+ }
+
  // Enumerate all possible old neighbourhoods, including empty ones.
  void supports(m s,m reach,m next){
+   if(N==21&&popcount(s)>2)return;
    assert(num<256);
    int t=num++;
    masks[t]=s;nb[t]=reach;
@@ -98,7 +121,7 @@ struct Solve{
    for(int i=0;i<N;++i)cout<<" "<<g[i];
    cout<<endl;
  }
- void go(const Outer& a,int j){
+ void go(const Outer& a,int j,m fix){
    ++nodes;
    if(j==k){evaluate();return;}
    int p=a.before[j],lo=p<0?0:idx[p];
@@ -107,6 +130,12 @@ struct Solve{
      if(x<lo)continue;
      idx[j]=x;
      bool ok=true;
+     m next=fix;
+     each(i,fix){
+       if(sym[i][x]<x){ok=false;break;}
+       if(sym[i][x]>x)next^=bit(i);
+     }
+     if(!ok)continue;
      for(int l=j+1;l<k;l++){
        int z=(a.h[j]>>l&1)+2*bool(a.h[j]&a.h[l]);
        if(!avail[j+1][l].meet(avail[j][l],fit[z][x])){ok=false;break;}
@@ -114,7 +143,7 @@ struct Solve{
      if(!ok)continue;
      g[n+j]=(a.h[j]<<n)|masks[x];
      each(i,masks[x])g[i]|=bit(n+j);
-     go(a,j+1);
+     go(a,j+1,next);
      each(i,masks[x])g[i]^=bit(n+j);
    }
  }
@@ -123,16 +152,17 @@ struct Solve{
    for(int i=0;i<n;++i)for(int j=0;j<n;++j)
       if(i!=j&&!(g[i]&g[j]))adj[i]|=bit(j);
    num=0;supports(0,0,old);
+   if(N==21&&n==13){autos(0,0);assert(nSym==24);}
    // Compatibility of two neighbourhoods, with bits for adjacency
    // and for a common neighbour in the new graph respectively.
    for(int i=0;i<num;i++)for(int j=0;j<num;j++){
       int t=popcount(masks[i]&masks[j]);if(t>=2)continue;
-      int b=bool(nb[i]&masks[j]);
+      int b=bool(nb[i]&masks[j])||(N==21&&n==13&&popcount(masks[i])==2&&popcount(masks[j])==2);
       for(int s=0;s<4;s++)if(!((s&1)&&b)&&!((s&2)&&t))fit[s][i].add(j);
    }
    for(auto&a:L)if(a.k==k){
       for(int i=0;i<k;i++)avail[0][i]=req[min(3,a.deg[i])];
-      go(a,0);
+      go(a,0,bit(nSym)-1);
    }
  }
 };
@@ -240,12 +270,12 @@ int main(int argc,char**argv){
    d4::status();
  }else{
    int k=std::stoi(argv[1]);
-   assert(1<=k&&k<=7);
+   assert(1<=k&&k<=8);
    while(std::cin>>f&&f!="END")d2::L.emplace_back(f);
    int n;
    while(std::cin>>n){
      d2::Solve s{};
-     assert(n>=13&&n+k<=20);
+     assert((n>=13&&n+k<=20)||((n==13||n==15)&&n+k==21));
      s.n=n;s.k=k;
      for(int i=0;i<n;++i)std::cin>>s.g[i];
      s.run();

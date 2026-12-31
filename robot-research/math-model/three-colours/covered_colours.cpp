@@ -1,4 +1,4 @@
-// Read the graph list from low_degree_mates --list 17.
+// Read the graph list from low_degree_mates --list 18.
 // Send only graphs without a proper three-colouring that survive the filter.
 #include "../squared_intervals.hpp"
 #include <bit>
@@ -23,14 +23,14 @@ bool proper(const Mask* g, Mask todo, Mask a=0, Mask b=0, Mask c=0) {
 int main() {
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
-    int seen[18]{},fail[18]{},left[18]{};
+    int seen[19]{},fail[19]{},left[19]{};
     std::string line;
     while(std::getline(std::cin,line)) {
         std::istringstream input(line);
-        Mask g[17],x;
+        Mask g[18],x;
         int n=0;
         while(input>>x){
-            assert(n<17);
+            assert(n<18);
             g[n++]=x;
         }
         assert(n>=3);
@@ -44,6 +44,6 @@ int main() {
         }
     }
     assert(std::cin.eof());
-    for(int n=3;n<=17;n++)
+    for(int n=3;n<=18;n++)
         std::cerr<<n<<" "<<seen[n]<<" "<<fail[n]<<" "<<left[n]<<"\n";
 }

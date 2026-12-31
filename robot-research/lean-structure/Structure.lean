@@ -63,6 +63,60 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SingleBit.Chain
+import SingleBit.Examples
+import SingleBit.Lists
+import SingleBit.Main
+import SingleBit.Minimal
+import SingleBit.Statement
+import SingleBit.Tab_s25C0
+import SingleBit.Tab_s25P0
+import SingleBit.Tab_s25P1
+import SingleBit.Tab_s25S0
+import SingleBit.Tab_s25S1
+import SingleBit.Tab_s25T0
+import SingleBit.Tab_s26C0
+import SingleBit.Tab_s26C1
+import SingleBit.Tab_s26C10
+import SingleBit.Tab_s26C11
+import SingleBit.Tab_s26C12
+import SingleBit.Tab_s26C13
+import SingleBit.Tab_s26C14
+import SingleBit.Tab_s26C15
+import SingleBit.Tab_s26C16
+import SingleBit.Tab_s26C17
+import SingleBit.Tab_s26C18
+import SingleBit.Tab_s26C19
+import SingleBit.Tab_s26C2
+import SingleBit.Tab_s26C20
+import SingleBit.Tab_s26C21
+import SingleBit.Tab_s26C22
+import SingleBit.Tab_s26C23
+import SingleBit.Tab_s26C24
+import SingleBit.Tab_s26C25
+import SingleBit.Tab_s26C26
+import SingleBit.Tab_s26C27
+import SingleBit.Tab_s26C3
+import SingleBit.Tab_s26C4
+import SingleBit.Tab_s26C5
+import SingleBit.Tab_s26C6
+import SingleBit.Tab_s26C7
+import SingleBit.Tab_s26C8
+import SingleBit.Tab_s26C9
+import SingleBit.Tab_s26P0
+import SingleBit.Tab_s26S0
+import SingleBit.Tab_s26S1
+import SingleBit.Tab_s26S2
+import SingleBit.Tab_s26T0
+import SingleBit.Tab_s26T1
+import SingleBit.Tab_s26T2
+import SingleBit.Tab_s26T3
+import SingleBit.Tab_s26T4
+import SingleBit.Tab_s26T5
+import SingleBit.Tab_s26T6
+import SingleBit.Tab_s26T7
+import SingleBit.Tab_s26T8
+import SingleBit.Tab_s26T9
 import NineContacts.Examples
 import NineContacts.Main
 import NineContacts.Statement
@@ -12720,4 +12774,36 @@ open NineContacts
 #print axioms NineContacts.Examples.attained
 #print axioms NineContacts.Examples.exact_values
 #print axioms NineContacts.Examples.three_missing
+end
+
+section
+#print axioms SingleBit.Minimal.even_empty
+#print axioms SingleBit.Minimal.indep
+#print axioms SingleBit.Minimal.connected
+#print axioms SingleBit.card_add_five'
+#print axioms SingleBit.table
+#print axioms SingleBit.rows
+#print axioms SingleBit.shape
+#print axioms SingleBit.chain_sound
+#print axioms SingleBit.no25
+#print axioms SingleBit.no26
+#print axioms SingleBit.three_mem
+#print axioms SingleBit.counts
+#print axioms SingleBit.profiles
+#print axioms SingleBit.only19
+#print axioms SingleBit.noSingle28
+#print axioms SingleBit.noUnitVector28
+#print axioms SingleBit.oneBit28
+#print axioms SingleBit.odd28
+#print axioms SingleBit.eighteenLeft
+#print axioms SingleBit.extensionLemma
+#print axioms SingleBit.deleteOne30
+#print axioms SingleBit.oneBit30
+#print axioms SingleBit.Examples.lone25
+#print axioms SingleBit.Examples.lone26
+#print axioms SingleBit.Examples.not_empty25
+#print axioms SingleBit.Examples.not_empty26
+#print axioms SingleBit.Examples.needs_rays
+#print axioms SingleBit.Examples.nineteen29
+#print axioms SingleBit.Examples.one_basis
 end

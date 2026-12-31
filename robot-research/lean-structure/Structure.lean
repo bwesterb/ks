@@ -63,6 +63,171 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AngleTables.Bridge
+import AngleTables.Centres
+import AngleTables.Checker
+import AngleTables.Estimates
+import AngleTables.Examples
+import AngleTables.Labels
+import AngleTables.Local
+import AngleTables.Main
+import AngleTables.Pack
+import AngleTables.Packed
+import AngleTables.Partial
+import AngleTables.Private
+import AngleTables.Prog
+import AngleTables.Round
+import AngleTables.Rows
+import AngleTables.Run_c0_nnnn
+import AngleTables.Run_c0_nnnn_0
+import AngleTables.Run_c0_nnnn_1
+import AngleTables.Run_c0_nnnn_10
+import AngleTables.Run_c0_nnnn_11
+import AngleTables.Run_c0_nnnn_12
+import AngleTables.Run_c0_nnnn_13
+import AngleTables.Run_c0_nnnn_14
+import AngleTables.Run_c0_nnnn_15
+import AngleTables.Run_c0_nnnn_16
+import AngleTables.Run_c0_nnnn_17
+import AngleTables.Run_c0_nnnn_18
+import AngleTables.Run_c0_nnnn_19
+import AngleTables.Run_c0_nnnn_2
+import AngleTables.Run_c0_nnnn_20
+import AngleTables.Run_c0_nnnn_21
+import AngleTables.Run_c0_nnnn_22
+import AngleTables.Run_c0_nnnn_23
+import AngleTables.Run_c0_nnnn_3
+import AngleTables.Run_c0_nnnn_4
+import AngleTables.Run_c0_nnnn_5
+import AngleTables.Run_c0_nnnn_6
+import AngleTables.Run_c0_nnnn_7
+import AngleTables.Run_c0_nnnn_8
+import AngleTables.Run_c0_nnnn_9
+import AngleTables.Run_c0_p
+import AngleTables.Run_c0_p_0
+import AngleTables.Run_c0_p_1
+import AngleTables.Run_c0_pp
+import AngleTables.Run_c0_pp_0
+import AngleTables.Run_c0_pp_1
+import AngleTables.Run_c0_ppp
+import AngleTables.Run_c0_ppp_0
+import AngleTables.Run_c0_ppp_1
+import AngleTables.Run_c0_ppp_10
+import AngleTables.Run_c0_ppp_11
+import AngleTables.Run_c0_ppp_12
+import AngleTables.Run_c0_ppp_13
+import AngleTables.Run_c0_ppp_14
+import AngleTables.Run_c0_ppp_15
+import AngleTables.Run_c0_ppp_16
+import AngleTables.Run_c0_ppp_17
+import AngleTables.Run_c0_ppp_2
+import AngleTables.Run_c0_ppp_3
+import AngleTables.Run_c0_ppp_4
+import AngleTables.Run_c0_ppp_5
+import AngleTables.Run_c0_ppp_6
+import AngleTables.Run_c0_ppp_7
+import AngleTables.Run_c0_ppp_8
+import AngleTables.Run_c0_ppp_9
+import AngleTables.Run_c0_q
+import AngleTables.Run_c0_q_0
+import AngleTables.Run_c0_q_1
+import AngleTables.Run_c0_qnn
+import AngleTables.Run_c0_qnn_0
+import AngleTables.Run_c0_qnn_1
+import AngleTables.Run_c0_qnn_10
+import AngleTables.Run_c0_qnn_11
+import AngleTables.Run_c0_qnn_12
+import AngleTables.Run_c0_qnn_13
+import AngleTables.Run_c0_qnn_14
+import AngleTables.Run_c0_qnn_15
+import AngleTables.Run_c0_qnn_16
+import AngleTables.Run_c0_qnn_17
+import AngleTables.Run_c0_qnn_18
+import AngleTables.Run_c0_qnn_19
+import AngleTables.Run_c0_qnn_2
+import AngleTables.Run_c0_qnn_3
+import AngleTables.Run_c0_qnn_4
+import AngleTables.Run_c0_qnn_5
+import AngleTables.Run_c0_qnn_6
+import AngleTables.Run_c0_qnn_7
+import AngleTables.Run_c0_qnn_8
+import AngleTables.Run_c0_qnn_9
+import AngleTables.Run_c0_qp
+import AngleTables.Run_c0_qp_0
+import AngleTables.Run_c0_qp_1
+import AngleTables.Run_c0_qq
+import AngleTables.Run_c0_qq_0
+import AngleTables.Run_c0_qq_1
+import AngleTables.Run_c1_nnn
+import AngleTables.Run_c1_nnn_0
+import AngleTables.Run_c1_nnn_1
+import AngleTables.Run_c1_nnn_2
+import AngleTables.Run_c1_nnn_3
+import AngleTables.Run_c1_nnn_4
+import AngleTables.Run_c1_nnn_5
+import AngleTables.Run_c1_nnn_6
+import AngleTables.Run_c1_nnn_7
+import AngleTables.Run_c1_p
+import AngleTables.Run_c1_p_0
+import AngleTables.Run_c1_p_1
+import AngleTables.Run_c1_pp
+import AngleTables.Run_c1_pp_0
+import AngleTables.Run_c1_pp_1
+import AngleTables.Run_c1_q
+import AngleTables.Run_c1_q_0
+import AngleTables.Run_c1_q_1
+import AngleTables.Run_c1_qn
+import AngleTables.Run_c1_qn_0
+import AngleTables.Run_c1_qn_1
+import AngleTables.Run_c1_qn_2
+import AngleTables.Run_p_an
+import AngleTables.Run_p_ar
+import AngleTables.Run_p_bb
+import AngleTables.Run_p_bbn
+import AngleTables.Run_p_bdn
+import AngleTables.Run_p_bdr
+import AngleTables.Run_p_bn
+import AngleTables.Run_p_bnnn
+import AngleTables.Run_p_br
+import AngleTables.Run_p_btn
+import AngleTables.Run_p_btr
+import AngleTables.Run_p_ddb
+import AngleTables.Run_p_dddd
+import AngleTables.Run_p_dddt
+import AngleTables.Run_p_ddn
+import AngleTables.Run_p_ddr
+import AngleTables.Run_p_ddtt
+import AngleTables.Run_p_dttt
+import AngleTables.Run_p_nn
+import AngleTables.Run_p_nnnnn
+import AngleTables.Run_p_rn
+import AngleTables.Run_p_rr
+import AngleTables.Run_p_tdb
+import AngleTables.Run_p_tdn
+import AngleTables.Run_p_tdr
+import AngleTables.Run_p_ttb
+import AngleTables.Run_p_ttn
+import AngleTables.Run_p_ttr
+import AngleTables.Run_p_tttt
+import AngleTables.Run_q_bnn
+import AngleTables.Run_q_bnr
+import AngleTables.Run_q_bnr_0
+import AngleTables.Run_q_bnr_1
+import AngleTables.Run_q_brr
+import AngleTables.Sound
+import AngleTables.TabData
+import AngleTables.Tables
+import AngleTables.Tasks
+import TwoAxes.Chart
+import TwoAxes.Degree
+import TwoAxes.Examples
+import TwoAxes.Few
+import TwoAxes.Formula
+import TwoAxes.Local
+import TwoAxes.Main
+import TwoAxes.Motion
+import TwoAxes.Odd
+import TwoAxes.Statement
 import ExceptionalProducts.Basic
 import ExceptionalProducts.CK31
 import ExceptionalProducts.CKData
@@ -4011,4 +4176,33 @@ open ExceptionalProducts
 #print axioms cosField_quadratic
 #print axioms ck_meets_c
 #print axioms needed_needed
+end
+
+section
+#print axioms TwoAxes.exists_chart
+#print axioms TwoAxes.ncard_boundary
+#print axioms TwoAxes.hasOddWalk_iff
+#print axioms TwoAxes.connected_odd
+#print axioms TwoAxes.no_collision_degree
+#print axioms TwoAxes.smallest_degree
+#print axioms TwoAxes.smallest_components
+#print axioms TwoAxes.Examples.ck_met
+#print axioms TwoAxes.Examples.smallest_met
+#print axioms TwoAxes.Examples.neighbours_needed
+end
+
+section
+#print axioms AngleTables.private_rows
+#print axioms AngleTables.centre_table_of
+#print axioms AngleTables.restBounds
+#print axioms AngleTables.localBounds
+#print axioms AngleTables.extraPairs
+#print axioms AngleTables.line_six
+#print axioms AngleTables.piece_sound
+#print axioms AngleTables.cov_sound
+#print axioms AngleTables.private_task
+#print axioms AngleTables.centre_task
+#print axioms AngleTables.frame_exists
+#print axioms AngleTables.row2_not_void
+#print axioms AngleTables.refuses
 end

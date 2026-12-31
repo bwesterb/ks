@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ForcedOne24.Cells
+import ForcedOne24.Cuts
+import ForcedOne24.Examples
+import ForcedOne24.Main
+import ForcedOne24.Pairs
+import ForcedOne24.Perp
+import ForcedOne24.Statement
+import ForcedOne24.Wings
 import Specialize.Examples1
 import Specialize.Examples2
 import Specialize.Extend
@@ -10013,4 +10021,36 @@ section
 #print axioms Specialize.Examples.axes_none
 #print axioms Specialize.parts_two
 #print axioms Specialize.parts_three
+end
+
+section
+open ForcedOne24
+#print axioms third_horizontal
+#print axioms three_labels
+#print axioms seventeen
+#print axioms five_contexts
+#print axioms exists_crossed
+#print axioms perpendicular_zeros
+#print axioms two_bases
+#print axioms Crossed.counts
+#print axioms Selection.colouring
+#print axioms covered_or
+#print axioms exists_wing_cover
+#print axioms high_contacts
+#print axioms full_wing
+#print axioms forcedOneNeeds_iff
+#print axioms oneNeeds_24_of
+#print axioms forcedOneNeeds_24_of
+#print axioms Searches.forcedOneNeeds_24
+#print axioms Searches.perpendicular_zeros
+#print axioms zero_possible
+#print axioms two_vertex_cut
+#print axioms four_edge_cut
+#print axioms Examples.not_forcedOneNeeds_26
+#print axioms Examples.least_number
+#print axioms Examples.perpendicular_exists
+#print axioms Examples.orth_needed
+#print axioms Examples.wing_cover_25
+#print axioms Examples.cuts_system
+#print axioms Examples.clifton_side
 end

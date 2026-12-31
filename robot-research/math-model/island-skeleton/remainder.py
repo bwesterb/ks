@@ -14,9 +14,9 @@ def bits(x):
 
 
 def decode(s):
-    """Short graph6, simple undirected graphs on at most 12 vertices."""
+    """Short graph6, simple undirected graphs on at most 20 vertices."""
     n = s[0]-63
-    assert 3 <= n <= 12
+    assert 3 <= n <= 20
     data = iter(((c-63) >> i) & 1 for c in s[1:] for i in reversed(range(6)))
     g = {1 << i: 0 for i in range(n)}
     for y in g:
@@ -69,7 +69,7 @@ def different(g, a, b):
     return any(g[x] & (g[y] | y) for x in bits(a) for y in bits(b))
 
 
-def signs(g, normals):
+def signs(g, normals, cyclic=False):
     """Necessary dot and determinant signs. All added normals are distinct."""
     g = g.copy()
     extra = []
@@ -79,7 +79,11 @@ def signs(g, normals):
         extra.append(h)
         for u in bits(endpoints):
             g[u] |= h
+    return consistent(g, extra, cyclic)
 
+
+def consistent(g, positive, cyclic=True):
+    """Orient the specified rays with positive mutual dot products."""
     index, equations = {}, {}
 
     def add(row):
@@ -97,7 +101,7 @@ def signs(g, normals):
     def det(x,y,p):
         return sign((x,y,p))
 
-    for x,y in combinations(extra,2):
+    for x,y in combinations(positive,2):
         if not add(sign(x|y)):
             return False
     for x,y in combinations(g,2):
@@ -112,6 +116,11 @@ def signs(g, normals):
                 dot = 0 if p == q else sign(p|q)
                 if not add(1 ^ dot ^ det(x,y,p) ^ det(y,x,q)):
                     return False
+    if cyclic:
+        for b in triangles(g):
+            x,y,z = bits(b)
+            if not add(det(x,y,z) ^ det(y,z,x)) or not add(det(x,y,z) ^ det(z,x,y)):
+                return False
     return True
 
 

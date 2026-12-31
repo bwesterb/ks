@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightOutsiders.Checker
+import EightOutsiders.Examples
+import EightOutsiders.Main
+import EightOutsiders.Reduce
+import EightOutsiders.Statement
+import EightOutsiders.Trees
 import ElevenRays.Coordinates
 import ElevenRays.Cycles
 import ElevenRays.Descent
@@ -10407,4 +10413,18 @@ section
 #print axioms ElevenRays.Examples.different_needed
 #print axioms ElevenRays.Examples.lists
 #print axioms ElevenRays.Examples.omit_met
+end
+
+section
+open EightOutsiders
+#print axioms EightOutsiders.main
+#print axioms EightOutsiders.consequence
+#print axioms EightOutsiders.forRays
+#print axioms EightOutsiders.Examples.sharp
+#print axioms EightOutsiders.Examples.four_cycle_needed
+#print axioms EightOutsiders.Examples.one_neighbour_needed
+#print axioms EightOutsiders.no_triangle
+#print axioms EightOutsiders.one_triangle
+#print axioms EightOutsiders.disjoint_triangles
+#print axioms EightOutsiders.joined_triangles
 end

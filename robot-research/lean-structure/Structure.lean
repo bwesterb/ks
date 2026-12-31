@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OrdinaryStars.Arrows
+import OrdinaryStars.Band
+import OrdinaryStars.Basic
+import OrdinaryStars.Cases
+import OrdinaryStars.CostAny
+import OrdinaryStars.CostStars
+import OrdinaryStars.Examples
+import OrdinaryStars.Extra
+import OrdinaryStars.General
+import OrdinaryStars.Main
+import OrdinaryStars.Places
+import OrdinaryStars.Range
+import OrdinaryStars.Statement
+import OrdinaryStars.Total
 import ElevenThrough28.All
 import ElevenThrough28.Budget
 import ElevenThrough28.Cases
@@ -5510,4 +5524,38 @@ section
 #print axioms ElevenThrough28.Examples.bound_needed
 #print axioms ElevenThrough28.Examples.pent_met
 #print axioms ElevenThrough28.Examples.noTransverse_bites
+end
+
+section
+#print axioms OrdinaryStars.Stars.load_eq
+#print axioms OrdinaryStars.Stars.arrow
+#print axioms OrdinaryStars.Stars.hi_le
+#print axioms OrdinaryStars.Stars.s_le
+#print axioms OrdinaryStars.Stars.values
+#print axioms OrdinaryStars.Stars.big
+#print axioms OrdinaryStars.Stars.bigs_le
+#print axioms OrdinaryStars.Stars.sum_H
+#print axioms OrdinaryStars.Stars.ineq
+#print axioms OrdinaryStars.Stars.ineq_text
+#print axioms OrdinaryStars.Stars.range
+#print axioms OrdinaryStars.Stars.ones_ge
+#print axioms OrdinaryStars.band_le
+#print axioms OrdinaryStars.wloss_restore
+#print axioms OrdinaryStars.cost_any
+#print axioms OrdinaryStars.Stars.cost_high
+#print axioms OrdinaryStars.Stars.cost_two
+#print axioms OrdinaryStars.Stars.total_raw
+#print axioms OrdinaryStars.Stars.U_eq
+#print axioms OrdinaryStars.Stars.private_total
+#print axioms OrdinaryStars.Stars.absurd_caps
+#print axioms OrdinaryStars.exists_stars
+#print axioms OrdinaryStars.atMostTwo29
+#print axioms OrdinaryStars.atMostTwoBoth
+#print axioms OrdinaryStars.no_stars_caps
+#print axioms OrdinaryStars.twofold29
+#print axioms OrdinaryStars.ineq_link
+#print axioms OrdinaryStars.Examples.peres
+#print axioms OrdinaryStars.Examples.margins
+#print axioms OrdinaryStars.Examples.forced_needed
+#print axioms OrdinaryStars.Examples.cost_real
 end

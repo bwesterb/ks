@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and fourteen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and fifteen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -159,6 +159,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SevenFrames/` | **seven bases cannot all be linked**: with no direction in common, a right angle between every two, and no further base made from three of them. If one pair may share a direction, only one pattern is left. The enumeration is checked in Lean as well; no hypothesis; about 25 minutes to build ([057e](../math-model/frame-cliques/057e-seven-dense-frames.md), sections 1 to 3) |
 | `ThreeForced/` | a system with **exactly 11 bases** on at most 31 directions: a base that shares no direction with another one has a direction with **at least two right angles outside the base**. Two hypotheses: a forced 1 needs 23 directions, and ten bases cannot force two directions with a cosine of at most 1/3 to be 1 together ([055d](../math-model/pentagon-types/055d-three-forced-winners.md), [055f](../math-model/pentagon-types/055f-cubic-through-thirty-one.md)) |
 | `ElevenThrough28/` | **at most 28 directions with at most 11 bases always have a colouring**; more strongly, an uncolourable system with at most 11 bases has at least 29 directions that lie in a base. The search over 1,197 graphs is checked in Lean. One hypothesis: the four limits on right angles between seven, eight and nine bases (057g, 057h, 057i, 057k) ([056p](../math-model/base-types/056p-eleven-bases-through-twenty-eight.md)) |
+| `OrdinaryStars/` | a system with exactly **12 bases** on 29 or 30 directions from which no direction can be left out: **at most two directions lie in three bases**, and none in more. The hypotheses are four computer searches from the earlier texts (047c, 056e, 056n, 056q) ([056s](../math-model/base-types/056s-three-stars-and-an-ordinary-centre.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

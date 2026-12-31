@@ -126,6 +126,7 @@ class Caps:
         degrees = Counter({s: 0 for s in islands})
         counts = Counter()
         hits = defaultdict(set)
+        links = {s: set() for s in islands}
         for s, t in combinations(islands, 2):
             changed = s ^ t
             valences = [(g[x] & changed).bit_count() for x in bits(changed)]
@@ -148,9 +149,30 @@ class Caps:
             a = next(z for z in bits(mask) if g[z] & mask)
             b = next(bits(g[a] & mask))
             hits[a, b, sides[a][0]*sides[b][0]].update((s, t))
+            assert not same and switches == 1
+            links[s].add(t)
+            links[t].add(s)
             degrees[s] += 1
             degrees[t] += 1
             counts[same, switches, max(orders[z] for z in bits(changed))] += 1
+        components = Counter()
+        while links:
+            root = next(iter(links))
+            stack, seen = [root], {root}
+            while stack:
+                for s in links[stack.pop()]:
+                    if s not in seen:
+                        seen.add(s)
+                        stack.append(s)
+            assert len({islands[s] for s in seen}) == len(seen)
+            assert sum(len(links[s]) for s in seen) == 2*(len(seen)-1)
+            assert max(len(links[s]) for s in seen) <= 2
+            components[len(seen)] += 1
+            for s in seen:
+                del links[s]
+        print('paths by number of islands', components)
+        assert components == {'ck31': {1:30, 2:4, 7:2},
+                              'peres33': {1:4, 5:12}}[self.name]
         print('pairs', counts)
         print('sites', Counter((len(s),len({islands[t] for t in s})) for s in hits.values()))
         print('degrees', Counter(degrees.values()))

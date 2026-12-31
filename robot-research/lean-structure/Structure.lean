@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AnyDeletion.Chain
+import AnyDeletion.Eleven
+import AnyDeletion.Examples
+import AnyDeletion.Labels
+import AnyDeletion.Main
+import AnyDeletion.Many
+import AnyDeletion.One
+import AnyDeletion.Overlap
+import AnyDeletion.Signs
+import AnyDeletion.Single
+import AnyDeletion.Statement
+import AnyDeletion.Twelve
+import AnyDeletion.Two
 import OneOffPlanes.Core
 import OneOffPlanes.Examples
 import OneOffPlanes.Field
@@ -10125,4 +10138,18 @@ open OneOffPlanes
 #print axioms Examples.smallest_exists
 #print axioms Examples.motion_needs_smallest
 #print axioms Examples.field_needs_smallest
+end
+
+section
+#print axioms AnyDeletion.twelve
+#print axioms AnyDeletion.outside_normals
+#print axioms AnyDeletion.no_plane
+#print axioms AnyDeletion.through_thirty
+#print axioms AnyDeletion.through_thirtyone
+#print axioms AnyDeletion.leavesTwenty_of_searches
+#print axioms AnyDeletion.signs_one_root
+#print axioms AnyDeletion.signs_of_single
+#print axioms AnyDeletion.signs_degree
+#print axioms AnyDeletion.instance_exists
+#print axioms AnyDeletion.degree_four_without_deletion
 end

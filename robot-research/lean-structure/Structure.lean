@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SevenAndThree.Checks
+import SevenAndThree.Cover
+import SevenAndThree.Data
+import SevenAndThree.Examples
+import SevenAndThree.Fail
+import SevenAndThree.Main
+import SevenAndThree.Masks
+import SevenAndThree.Repair
+import SevenAndThree.Rigid
+import SevenAndThree.Ring
+import SevenAndThree.Shapes
+import SevenAndThree.Statement
+import SevenAndThree.Triples
 import TightFrame.Comb
 import TightFrame.Conf
 import TightFrame.Examples
@@ -11186,4 +11199,38 @@ open TightFrame
 #print axioms Examples.nearMiss_edges
 #print axioms Examples.nearMiss_not_embeddable
 #print axioms Examples.axes
+end
+
+section
+#print axioms SevenAndThree.repair
+#print axioms SevenAndThree.fail_cases
+#print axioms SevenAndThree.Pattern.unique
+#print axioms SevenAndThree.one_contact
+#print axioms SevenAndThree.price
+#print axioms SevenAndThree.triples_ok
+#print axioms SevenAndThree.cover_le
+#print axioms SevenAndThree.ev_zero
+#print axioms SevenAndThree.edge_dot
+#print axioms SevenAndThree.pal_edge
+#print axioms SevenAndThree.pal_hit
+#print axioms SevenAndThree.pal_diff
+#print axioms SevenAndThree.shapes_two
+#print axioms SevenAndThree.shapes_one
+#print axioms SevenAndThree.shapes_own
+#print axioms SevenAndThree.shapes_alone
+#print axioms SevenAndThree.shapes_new
+#print axioms SevenAndThree.shapes_single
+#print axioms SevenAndThree.hint1_ok
+#print axioms SevenAndThree.hint2_ok
+#print axioms SevenAndThree.noSquare
+#print axioms SevenAndThree.Config.exists_shape
+#print axioms SevenAndThree.config_of
+#print axioms SevenAndThree.Config.fail_le
+#print axioms SevenAndThree.four_of_shown
+#print axioms SevenAndThree.pole_of_shown
+#print axioms SevenAndThree.fourColourings
+#print axioms SevenAndThree.fourWithPole
+#print axioms SevenAndThree.fourteenBases
+#print axioms SevenAndThree.Examples.exists_seven
+#print axioms SevenAndThree.Examples.five_fail
 end

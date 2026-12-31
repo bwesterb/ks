@@ -63,6 +63,29 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoTerminals.CertFour
+import TwoTerminals.CertFourData
+import TwoTerminals.Chain
+import TwoTerminals.Classes
+import TwoTerminals.Classified
+import TwoTerminals.Dag
+import TwoTerminals.Examples
+import TwoTerminals.FiveBases
+import TwoTerminals.FiveMain
+import TwoTerminals.Four
+import TwoTerminals.Gen
+import TwoTerminals.Hand
+import TwoTerminals.HandFour
+import TwoTerminals.Lists
+import TwoTerminals.Main
+import TwoTerminals.Patterns
+import TwoTerminals.Places
+import TwoTerminals.Root
+import TwoTerminals.Sharp
+import TwoTerminals.Sources
+import TwoTerminals.Statement
+import TwoTerminals.Table
+import TwoTerminals.TableData
 import OddRings.Bridge
 import OddRings.Equality
 import OddRings.Examples
@@ -4498,4 +4521,33 @@ open OddRings
 #print axioms zero_turns
 #print axioms three_quarters
 #print axioms isRing_iff
+end
+
+section
+#print axioms TwoTerminals.thresholds
+#print axioms TwoTerminals.one_base
+#print axioms TwoTerminals.two_bases
+#print axioms TwoTerminals.three_bases
+#print axioms TwoTerminals.four_bases
+#print axioms TwoTerminals.uncolourable_pairs
+#print axioms TwoTerminals.root_unique
+#print axioms TwoTerminals.p4_root
+#print axioms TwoTerminals.sharp_two
+#print axioms TwoTerminals.sharp_three
+#print axioms TwoTerminals.sharp_four
+#print axioms TwoTerminals.sharp_of_zero
+#print axioms TwoTerminals.Blk.lt_645
+#print axioms TwoTerminals.forced_start
+#print axioms TwoTerminals.classification
+#print axioms TwoTerminals.two_reduced
+#print axioms TwoTerminals.necessary_patterns
+#print axioms TwoTerminals.pattern_start
+#print axioms TwoTerminals.five_bases
+#print axioms TwoTerminals.five_bases_sqrt_two
+#print axioms TwoTerminals.uncolourable_five
+#print axioms TwoTerminals.uncolourable_five_angle
+#print axioms TwoTerminals.Examples.three_fifths
+#print axioms TwoTerminals.Examples.not_below
+#print axioms TwoTerminals.Examples.hypotheses_met
+#print axioms TwoTerminals.Examples.three_reduced_fail
 end

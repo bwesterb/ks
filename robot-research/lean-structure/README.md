@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last ninety-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last ninety-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -140,6 +140,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwoMoreLines/` | eleven bases on 29 directions: **two of the seven arrangements left are impossible**, a row of five bases and two rows of three. It also proves the count of extra right angles in 040d without the assumption that `ManyMates/` needed. Two hypotheses remain, the limits of 32 and 30 right angles between nine bases that share no direction (057f, 057i), which come from computer searches ([056h](../math-model/base-types/056h-four-centre-path.md), [056i](../math-model/base-types/056i-two-pairs-of-centres.md)) |
 | `EssentialBases/` | a base that can't be left out: **at least seven other bases share no direction with it**, for at most 32 directions or at most 12 bases. With only six, the system contains the 33 directions of Peres or a system of 39 directions built from the cube root of 2, with that base as its axes. No hypothesis left, the search runs in the kernel; about 8 minutes to build ([056d](../math-model/base-types/056d-essential-basis-at-six.md)) |
 | `OddRings/` | the price of an odd ring of right angles: turn at each direction from its one neighbour to the other, then **the turns add up to more than 180° × √2, about 254.6°**, whatever the length. For each length the regular ring is cheapest, and it is the only one that is that cheap. No hypothesis ([060d](../math-model/holonomy/060d-odd-rings.md)) |
+| `TwoTerminals/` | two directions that must both be 1 while a few bases are coloured: how close together is close enough? **Always possible below 70.5° for two bases, 63.4° for three, 56.1° for four**, and each of these is exact; below 46.3° it is possible for five. So in an uncolourable list two directions missed together by at most five bases are more than 46.3° apart. No hypothesis ([027f](../math-model/zero-arcs/027f-two-terminals.md), [027g](../math-model/zero-arcs/027g-five-contexts.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

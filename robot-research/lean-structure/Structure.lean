@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixPaths.Examples
+import SixPaths.Labels
+import SixPaths.Main
+import SixPaths.Many
+import SixPaths.Overlap
+import SixPaths.Path
+import SixPaths.Rings
+import SixPaths.Space
+import SixPaths.Statement
+import SixPaths.StatementSpace
+import SixPaths.Transport
 import ActiveProblem.Classify
 import ActiveProblem.Control
 import ActiveProblem.ControlData
@@ -6883,4 +6894,30 @@ open ActiveProblem
 #print axioms no_heights
 #print axioms no_form
 #print axioms ck_pair_sharp
+end
+
+section
+#print axioms SixPaths.path_test
+#print axioms SixPaths.path_iff
+#print axioms SixPaths.next_disjoint
+#print axioms SixPaths.paths_of_labels
+#print axioms SixPaths.many
+#print axioms SixPaths.many_iff
+#print axioms SixPaths.le_degree
+#print axioms SixPaths.one_le
+#print axioms SixPaths.two_cycles
+#print axioms SixPaths.different_pairs
+#print axioms SixPaths.overlap
+#print axioms SixPaths.six_paths
+#print axioms SixPaths.four_labels
+#print axioms SixPaths.each_slot
+#print axioms SixPaths.critical_degree
+#print axioms SixPaths.section_three
+#print axioms SixPaths.return_iff
+#print axioms SixPaths.simultaneous
+#print axioms SixPaths.transport
+#print axioms SixPaths.Examples.ck_six
+#print axioms SixPaths.Examples.ck_section_three
+#print axioms SixPaths.Examples.no_path
+#print axioms SixPaths.Examples.square_needed
 end

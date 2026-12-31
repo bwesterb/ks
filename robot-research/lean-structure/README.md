@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and forty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and forty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -187,6 +187,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `BlockedCandidates/` | **right angles needed at 12 bases.** If no direction is in more than two of the 12 bases and none can be left out, an uncolourable list needs at least 25 right angles outside the bases on 29 directions and 27 on 30, apart from the listed exceptions with one fewer. This rests on four named estimates about regions of the sphere, which are not proved in Lean. The same statement with five more exceptions is proved without them ([056r](../math-model/base-types/056r-blocked-candidates.md)) |
 | `LensEstimate/` | **exactly eleven bases need at least 38 linked pairs of bases.** How much two caps on the sphere overlap after a turn, and how often a direction wins its own base while a linked direction beats it. Two hypotheses: `LocalNumbers`, inequalities between functions of a few angles, which a program checks, and `SharingCase`, the case where two bases share a direction. Bases without a shared direction need only the first ([057z](../math-model/turn-count/057z-thirty-eight-contacts.md)) |
 | `ActiveProblem/` | **12 bases on 29 directions, one direction in three of them: it needs a shared partner.** At least one other direction in those three bases must itself be in two bases. The step from such a system to a finite problem, with a complete list of its shapes. Hypotheses: three searches, and two earlier results on 12 bases that also rest on searches ([056ba](../math-model/base-types/056ba-isolated-threefold.md), [056bb](../math-model/base-types/056bb-disconnected-ordinary-rays.md), [056bd](../math-model/base-types/056bd-an-ordinary-mate-is-needed.md)) |
+| `SixPaths/` | **six chains in every uncolourable system.** Colour the directions with four colours, for example by the octants of three random axes. For each of the six pairs of colours there is a chain of right angles, alternating between the two colours, that shows why no choice within those two colours works; the six chains share no right angle. A chain exists exactly when no choice works, and the number of chains with separate lists of bases is exactly the number of bases every choice must miss. If all but one direction can have three colours, there are at least three odd rings through that direction. No hypothesis ([060h](../math-model/holonomy/060h-six-alternating-paths.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

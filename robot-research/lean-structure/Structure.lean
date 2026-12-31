@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AbsoluteDegree.Chart
+import AbsoluteDegree.Count
+import AbsoluteDegree.Examples
+import AbsoluteDegree.Graph
+import AbsoluteDegree.Main
+import AbsoluteDegree.Place
+import AbsoluteDegree.Statement
+import SmallDegreeZeros.Eliminate
+import SmallDegreeZeros.Examples
+import SmallDegreeZeros.Limit
+import SmallDegreeZeros.Main
+import SmallDegreeZeros.Minimum
+import SmallDegreeZeros.Statement
 import TwoBaseMatrix.Examples
 import TwoBaseMatrix.Forms
 import TwoBaseMatrix.Main
@@ -10508,4 +10521,29 @@ open TwoBaseMatrix
 #print axioms Examples.impossible_ex
 #print axioms Examples.orientation_needed
 #print axioms Examples.coplanar_case
+end
+
+section
+#print axioms SmallDegreeZeros.quadratic_theorem
+#print axioms SmallDegreeZeros.quadratic_isolated_theorem
+#print axioms SmallDegreeZeros.general_theorem
+#print axioms SmallDegreeZeros.approx
+#print axioms SmallDegreeZeros.isolated
+#print axioms SmallDegreeZeros.eliminate
+#print axioms SmallDegreeZeros.singular_isolated
+#print axioms SmallDegreeZeros.flexible_zero_can_be_transcendental
+end
+
+section
+#print axioms AbsoluteDegree.chart_theorem
+#print axioms AbsoluteDegree.variables_theorem
+#print axioms AbsoluteDegree.degree_theorem
+#print axioms AbsoluteDegree.degree_37
+#print axioms AbsoluteDegree.cosine_theorem
+#print axioms AbsoluteDegree.isolated_theorem
+#print axioms AbsoluteDegree.placements
+#print axioms AbsoluteDegree.exists_good
+#print axioms AbsoluteDegree.hypotheses_met
+#print axioms AbsoluteDegree.small_field
+#print axioms AbsoluteDegree.not_always
 end

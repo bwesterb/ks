@@ -11,7 +11,11 @@
 using namespace std;
 
 using Frame = array<int,3>;
+#ifdef NINE_LABELS
+constexpr int M = NINE_LABELS, R = NINE_COLOURINGS;
+#else
 constexpr int M = 201, R = 307;
+#endif
 unsigned char ok[M][M][M];
 unsigned block[3][9];
 

@@ -49,6 +49,7 @@ void disjoint_signs() {
             third[i][j][k/32]|=Bits(1)<<(k%32);
 }
 
+#ifndef CONTACT_SIGN_LIBRARY
 struct Cost {
     int first,second;
     void add(int *row,int sign) const {
@@ -339,3 +340,4 @@ int main() {
     cerr<<"Passed to Python "<<kept<<'\n';
     assert(kept==2282);
 }
+#endif

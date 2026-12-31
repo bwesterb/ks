@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveClasses.Classes
+import FiveClasses.Colour
+import FiveClasses.Examples
+import FiveClasses.Form
+import FiveClasses.FourLabels
+import FiveClasses.Independence
+import FiveClasses.Main
+import FiveClasses.Metric
+import FiveClasses.Model
+import FiveClasses.Parity
+import FiveClasses.Statement
 import IntegralTurns.Algebra
 import IntegralTurns.Colour
 import IntegralTurns.Dyadic
@@ -10997,4 +11008,24 @@ open IntegralTurns
 #print axioms Examples.ck_ring
 #print axioms Examples.all_integral
 #print axioms Examples.twelve_controls
+end
+
+section
+open FiveClasses
+#print axioms five_normClasses
+#print axioms five_of_cover
+#print axioms not_1236
+#print axioms five_turnClasses
+#print axioms five_other_classes
+#print axioms four_irrationalTurnClasses
+#print axioms angles_independent
+#print axioms le_turnRank
+#print axioms four_le_turnRank
+#print axioms Model.ordinary
+#print axioms Par.last_rule
+#print axioms Examples.ck_turnClasses
+#print axioms Examples.ck_normClasses
+#print axioms Examples.ck_irrationalTurnClasses
+#print axioms Examples.ck_turnRank
+#print axioms Examples.axes_one
 end

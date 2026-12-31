@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SevenApart30.Budget
+import SevenApart30.Centre
+import SevenApart30.Counts
+import SevenApart30.Examples
+import SevenApart30.Frame
+import SevenApart30.General
+import SevenApart30.Groups
+import SevenApart30.Main
+import SevenApart30.Moves
+import SevenApart30.Seven
+import SevenApart30.SevenMain
+import SevenApart30.Star
+import SevenApart30.Statement
+import SevenApart30.Table
 import LastPattern.Eight
 import LastPattern.Examples
 import LastPattern.Forms
@@ -4659,4 +4673,41 @@ section
 #print axioms LastPattern.lineSixAtMost35_of
 #print axioms LastPattern.Examples.line4_colourable
 #print axioms LastPattern.Examples.search_needs_conditions
+end
+
+section
+#print axioms SevenApart30.blocked_of
+#print axioms SevenApart30.weights_of
+#print axioms SevenApart30.planes_of
+#print axioms SevenApart30.table_six
+#print axioms SevenApart30.words_six
+#print axioms SevenApart30.paired_card
+#print axioms SevenApart30.six_of
+#print axioms SevenApart30.seven_remain
+#print axioms SevenApart30.seven_away
+#print axioms SevenApart30.base_sum
+#print axioms SevenApart30.square_sum
+#print axioms SevenApart30.pair_bound
+#print axioms SevenApart30.seven_multiplicities
+#print axioms SevenApart30.twelve_bullet
+#print axioms SevenApart30.thirteen_bullet
+#print axioms SevenApart30.fourteen_bullet
+#print axioms SevenApart30.table_seven
+#print axioms SevenApart30.words_seven
+#print axioms SevenApart30.Centre.escape
+#print axioms SevenApart30.Centre.contact
+#print axioms SevenApart30.Centre.five
+#print axioms SevenApart30.Centre.star
+#print axioms SevenApart30.Centre.form
+#print axioms SevenApart30.three_cases
+#print axioms SevenApart30.private_ray
+#print axioms SevenApart30.eight_left
+#print axioms SevenApart30.shared_paths
+#print axioms SevenApart30.outside_neighbour
+#print axioms SevenApart30.private_large
+#print axioms SevenApart30.Examples.order_needed
+#print axioms SevenApart30.Examples.conditions_met
+#print axioms SevenApart30.Examples.forms_needed
+#print axioms SevenApart30.Examples.five_needed
+#print axioms SevenApart30.Examples.contact_needed
 end

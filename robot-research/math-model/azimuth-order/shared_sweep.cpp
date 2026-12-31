@@ -265,6 +265,7 @@ struct Extended:Search{
         return true;
     }
 };
+#ifndef KS_NO_SWEEP_MAIN
 static Extended st;
 void run(const Frame& f,Params d){
     Counts& c=stats[f.pairs];
@@ -346,3 +347,4 @@ int main(){
     }
     return stats[1].remain||stats[2].remain;
 }
+#endif

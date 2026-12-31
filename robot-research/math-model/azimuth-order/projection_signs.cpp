@@ -7,7 +7,11 @@
 
 using namespace std;
 using Z = uint64_t;
+#ifdef KS_ELEVEN_HORIZONTALS
+constexpr int H = 31, X = 40, V = 43;
+#else
 constexpr int H = 32, X = 40, V = 43;
+#endif
 constexpr int E = 256, W = E/64;
 constexpr Z bit(int i) { return Z(1) << i; }
 int low(Z m) { return __builtin_ctzll(m); }

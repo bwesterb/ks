@@ -63,6 +63,37 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FrameRings.Circles
+import FrameRings.Controls
+import FrameRings.Examples
+import FrameRings.Frames
+import FrameRings.GraphLemma
+import FrameRings.Links
+import FrameRings.Main
+import FrameRings.Rings
+import FrameRings.Space
+import FrameRings.Statement
+import SevenPairs.Cert
+import SevenPairs.Closure
+import SevenPairs.Examples
+import SevenPairs.Graphs
+import SevenPairs.Main
+import SevenPairs.Patterns
+import SevenPairs.Runs
+import SevenPairs.Search
+import SevenPairs.Seven
+import SevenPairs.Statement
+import SevenPairs.Terminals
+import LowMates.Cover
+import LowMates.Data
+import LowMates.Examples
+import LowMates.Extend
+import LowMates.General
+import LowMates.Kernel
+import LowMates.Main
+import LowMates.Pairs
+import LowMates.Sizes
+import LowMates.Statement
 import AngleTables.Bridge
 import AngleTables.Centres
 import AngleTables.Checker
@@ -4205,4 +4236,92 @@ section
 #print axioms AngleTables.frame_exists
 #print axioms AngleTables.row2_not_void
 #print axioms AngleTables.refuses
+end
+
+section
+open LowMates LowMates.Examples
+#print axioms extends_iff
+#print axioms zero_of_low
+#print axioms lowMates_25
+#print axioms exists_mate_four
+#print axioms exists_mate_exactly_four
+#print axioms exists_cover
+#print axioms IsCover.covered
+#print axioms IsCover.degree
+#print axioms IsCover.private_row
+#print axioms IsCover.private_contact
+#print axioms IsCover.counts
+#print axioms LeastOne.degree
+#print axioms LeastOne.counts
+#print axioms degree_four_24
+#print axioms degree_four_mate
+#print axioms ex25
+#print axioms not_coverSearch_25
+#print axioms ex47
+#print axioms not_lowMatesNeed_48
+#print axioms pairsSearch_21
+#print axioms lowMates_25_top
+#print axioms lowMates_23
+end
+
+section
+#print axioms SevenPairs.three_graphs
+#print axioms SevenPairs.large11
+#print axioms SevenPairs.run_sound
+#print axioms SevenPairs.Outside.shows
+#print axioms SevenPairs.piece_independent
+#print axioms SevenPairs.piece_normal
+#print axioms SevenPairs.piece_pattern
+#print axioms SevenPairs.bases_others
+#print axioms SevenPairs.not_fourteen
+#print axioms SevenPairs.piece_sixteen
+#print axioms SevenPairs.nothing_outside_fifteen
+#print axioms SevenPairs.reached_least
+#print axioms SevenPairs.exists_order
+#print axioms SevenPairs.recover
+#print axioms SevenPairs.recover_fifteen
+#print axioms SevenPairs.any_fifteen
+#print axioms SevenPairs.any_nine
+#print axioms SevenPairs.table
+#print axioms SevenPairs.counts
+#print axioms SevenPairs.seven_forbidden
+#print axioms SevenPairs.known
+#print axioms SevenPairs.cosines_fifteen
+#print axioms SevenPairs.Examples.critical_exists
+#print axioms SevenPairs.Examples.no_six
+#print axioms SevenPairs.Examples.needs_critical
+#print axioms SevenPairs.Examples.noPlacement_applies
+#print axioms SevenPairs.Examples.bound_needed
+end
+
+section
+#print axioms FrameRings.exists_consistent
+#print axioms FrameRings.exists_consistent_iff
+#print axioms FrameRings.extend_fixed
+#print axioms FrameRings.all_but_two
+#print axioms FrameRings.closed_walks
+#print axioms FrameRings.frameTough_of_two_edges
+#print axioms FrameRings.frameTough_of_noCut
+#print axioms FrameRings.exists_frame_cycle
+#print axioms FrameRings.exists_rayFrame_cycle
+#print axioms FrameRings.colourable_iff
+#print axioms FrameRings.ring_of_shortest
+#print axioms FrameRings.ring_of_incidence
+#print axioms FrameRings.isKS_iff_cycles
+#print axioms FrameRings.ring_of_two_edges
+#print axioms FrameRings.hasRings_of_smallest
+#print axioms FrameRings.hasRings_41
+#print axioms FrameRings.hasRings_38
+#print axioms FrameRings.easy_bound
+#print axioms FrameRings.exists_shortest
+#print axioms FrameRings.frame_eq_of_sameFrame
+#print axioms FrameRings.common_unique
+#print axioms FrameRings.circles_apart
+#print axioms FrameRings.circles_near
+#print axioms FrameRings.Examples.exists_system
+#print axioms FrameRings.Examples.half_sharp
+#print axioms FrameRings.Examples.easy_sharp
+#print axioms FrameRings.Examples.four_slots
+#print axioms FrameRings.Examples.cut_point
+#print axioms FrameRings.turning_add
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last eighty-eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last ninety-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -133,6 +133,9 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ExceptionalProducts/` | uneven right angles: the three products of coordinates have three different sizes, seen from three axes at right angles. On at most 30 rays that are all needed, **every choice of axes from the system or outside it has such a right angle**, and at 31 only Conway and Kochen's system in its own axes has none; if they all lie outside the bases there are **at least two**. No hypothesis there; that one square root then suffices for the coordinates rests on the search `ForcedZeroRule` ([050b](../math-model/powers/050b-exceptional-products.md), [050c](../math-model/powers/050c-exceptions-outside-bases.md)) |
 | `TwoAxes/` | keep the rays off the planes of two axes fixed and turn those two axes: **the coordinates of the whole system then need only a bounded number of extra roots**; in a smallest system at most a field of degree 4 times the number of parts left. If the part left is connected with an odd ring, one square root is enough. No hypothesis ([049g](../math-model/fields/049g-turning-two-axes.md)) |
 | `AngleTables/` | the two tables of angles of 042c, proved with exact arithmetic; so the theorem of `MarkedComparisons/` **no longer has a hypothesis**: eleven bases on 29 rays, no ray in three of them, at most one other shared ray in a base next to it: at least 37, 36 or 35 right angles in no base ([042c](../math-model/three-bowties/042c-marked-comparisons.md)) |
+| `LowMates/` | a direction forced to be 1 while all its base partners have at most three right angles: **that takes at least 25 rays**, from four finite searches that are named hypotheses. With partners of at most four right angles and exactly 24 rays the direction lies in at most three bases ([051g](../math-model/connectivity/051g-low-degree-mates.md), [051k](../math-model/connectivity/051k-degree-four.md)) |
+| `SevenPairs/` | take a system without a superfluous ray and place all but 15 of its rays, so that every base is hit: **the angles of the other 15 then follow one by one**, each fixed by right angles to two rays already placed. Any 9 rays without a whole base always follow, with no search at all. The case of 15 rests on two finite searches, which are named hypotheses ([059](../math-model/pair-components/059-seven-pairs.md)) |
+| `FrameRings/` | **a smallest system always has a ring of bases that moves all three axes round**, however the axes of neighbouring bases are matched; and a graph without weak spots is colourable exactly if some matching has no such ring. That the ring turns by more than 180° still rests on one named hypothesis, `HalfTurn` ([060](../math-model/holonomy/060-frame-rings.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

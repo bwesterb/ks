@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightPattern.Check
+import EightPattern.Examples
+import EightPattern.Finite
+import EightPattern.Load
+import EightPattern.Main
+import EightPattern.Pilot
+import EightPattern.Reduction
+import EightPattern.Sound
+import EightPattern.Statement
+import EightPattern.Strict
 import FourBlockers.Arc
 import FourBlockers.Check
 import FourBlockers.Count
@@ -9849,4 +9859,17 @@ section
 #print axioms FourBlockers.contacts_needed
 #print axioms FourBlockers.third_contact_needed
 #print axioms FourBlockers.eight_needed
+end
+
+section
+#print axioms EightPattern.eightUnique
+#print axioms EightPattern.eightUnique_of_tree
+#print axioms EightPattern.nineTenTheorem
+#print axioms EightPattern.contactBound_nine_30
+#print axioms EightPattern.excluded_of
+#print axioms EightPattern.chk_sound
+#print axioms EightPattern.shown_isShown
+#print axioms EightPattern.changed_closed
+#print axioms EightPattern.strict_closed
+#print axioms EightPattern.part_zero
 end

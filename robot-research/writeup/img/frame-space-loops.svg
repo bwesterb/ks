@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The space of bases, with the loops of one and two directions</title>
+<rect width="940" height="430" rx="10" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Every point in this shape is one position of a base; every direction is a loop</text>
+<path d="M165.4 106.2L228.1 114.5L272.4 166.0L272.4 230.4L228.1 270.2L165.4 261.9L121.2 210.4L121.2 145.9Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M57.6 193.6L76.2 134.0L102.6 114.3L121.2 145.9L121.2 210.4L102.6 270.0L76.2 289.7L57.6 258.0Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253.8 290.0L227.4 309.7L164.6 317.8L101.9 309.5L76.2 289.7L102.6 270.0L165.4 261.9L228.1 270.2Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M253.8 134.3L272.4 166.0L228.1 114.5Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272.4 230.4L253.8 290.0L228.1 270.2Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M102.6 114.3L165.4 106.2L121.2 145.9Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121.2 210.4L165.4 261.9L102.6 270.0Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M193.6 232.9L198.2 135.5" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191.2 282.9L193.6 232.9" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208.8 278.1L208.8 213.6L164.6 162.1L101.9 153.8L57.6 193.6L57.6 258.0L101.9 309.5L164.6 317.8Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M272.4 166.0L253.8 134.3L227.4 154.0L208.8 213.6L208.8 278.1L227.4 309.7L253.8 290.0L272.4 230.4Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.9 153.8L164.6 162.1L227.4 154.0L253.8 134.3L228.1 114.5L165.4 106.2L102.6 114.3L76.2 134.0Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227.4 154.0L164.6 162.1L208.8 213.6Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M208.8 278.1L164.6 317.8L227.4 309.7Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.9 153.8L76.2 134.0L57.6 193.6Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.9 309.5L57.6 258.0L76.2 289.7Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="165.0" y="70.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="600">one direction</text>
+<text x="38.0" y="362.0" font-size="12.5" fill="#191919" text-anchor="start">All bases that contain it. Leave through</text>
+<text x="38.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start">a face, come back through the opposite</text>
+<text x="38.0" y="400.0" font-size="12.5" fill="#191919" text-anchor="start">one: after a turn of 90° you’re back.</text>
+<path d="M470.4 106.2L533.1 114.5L577.4 166.0L577.4 230.4L533.1 270.2L470.4 261.9L426.2 210.4L426.2 145.9Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M362.6 193.6L381.2 134.0L407.6 114.3L426.2 145.9L426.2 210.4L407.6 270.0L381.2 289.7L362.6 258.0Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M558.8 290.0L532.4 309.7L469.6 317.8L406.9 309.5L381.2 289.7L407.6 270.0L470.4 261.9L533.1 270.2Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M558.8 134.3L577.4 166.0L533.1 114.5Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M577.4 230.4L558.8 290.0L533.1 270.2Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M407.6 114.3L470.4 106.2L426.2 145.9Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426.2 210.4L470.4 261.9L407.6 270.0Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M498.6 232.9L503.2 135.5" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M496.2 282.9L498.6 232.9" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.0 240.8L532.6 234.2" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M431.6 287.0L520.0 240.8" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="497.7" cy="252.4" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<path d="M513.8 278.1L513.8 213.6L469.6 162.1L406.9 153.8L362.6 193.6L362.6 258.0L406.9 309.5L469.6 317.8Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M577.4 166.0L558.8 134.3L532.4 154.0L513.8 213.6L513.8 278.1L532.4 309.7L558.8 290.0L577.4 230.4Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M406.9 153.8L469.6 162.1L532.4 154.0L558.8 134.3L533.1 114.5L470.4 106.2L407.6 114.3L381.2 134.0Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M532.4 154.0L469.6 162.1L513.8 213.6Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M513.8 278.1L469.6 317.8L532.4 309.7Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M406.9 153.8L381.2 134.0L362.6 193.6Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M406.9 309.5L362.6 258.0L381.2 289.7Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470.0" y="70.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="600">two at a right angle</text>
+<text x="343.0" y="362.0" font-size="12.5" fill="#191919" text-anchor="start">The loops cross in exactly one point: the</text>
+<text x="343.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start">base that contains both directions.</text>
+<path d="M775.4 106.2L838.1 114.5L882.4 166.0L882.4 230.4L838.1 270.2L775.4 261.9L731.2 210.4L731.2 145.9Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M667.6 193.6L686.2 134.0L712.6 114.3L731.2 145.9L731.2 210.4L712.6 270.0L686.2 289.7L667.6 258.0Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M863.8 290.0L837.4 309.7L774.6 317.8L711.9 309.5L686.2 289.7L712.6 270.0L775.4 261.9L838.1 270.2Z" fill="#fbfbfb" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M863.8 134.3L882.4 166.0L838.1 114.5Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M882.4 230.4L863.8 290.0L838.1 270.2Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M712.6 114.3L775.4 106.2L731.2 145.9Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M731.2 210.4L775.4 261.9L712.6 270.0Z" fill="#f1f1f1" stroke="#e7e7e7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M803.6 232.9L808.2 135.5" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M801.2 282.9L803.6 232.9" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M743.2 288.0L746.8 129.0" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M743.1 292.0L743.2 288.0" fill="none" stroke="#00b894" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818.8 278.1L818.8 213.6L774.6 162.1L711.9 153.8L667.6 193.6L667.6 258.0L711.9 309.5L774.6 317.8Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M882.4 166.0L863.8 134.3L837.4 154.0L818.8 213.6L818.8 278.1L837.4 309.7L863.8 290.0L882.4 230.4Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M711.9 153.8L774.6 162.1L837.4 154.0L863.8 134.3L838.1 114.5L775.4 106.2L712.6 114.3L686.2 134.0Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M837.4 154.0L774.6 162.1L818.8 213.6Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818.8 278.1L774.6 317.8L837.4 309.7Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M711.9 153.8L686.2 134.0L667.6 193.6Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M711.9 309.5L667.6 258.0L686.2 289.7Z" fill="none" stroke="#c2c2c2" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="775.0" y="70.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="600">two not at a right angle</text>
+<text x="648.0" y="362.0" font-size="12.5" fill="#191919" text-anchor="start">The loops never meet. These two directions</text>
+<text x="648.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start">are 34° apart, and so are the loops at</text>
+<text x="648.0" y="400.0" font-size="12.5" fill="#191919" text-anchor="start">their closest.</text>
+</svg>

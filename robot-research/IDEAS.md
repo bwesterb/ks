@@ -173,6 +173,8 @@ Arguments without enumeration
 | Which flat structures fit in space | **classified** up to 13 shared rays (022): four bad pieces; all but one of 479 with 12 and 13 bases on 29 rays fit, so this alone excludes nothing | [R41][r41] |
 | At least twelve rays off any three planes at right angles | **theorem** with a computation (math-model 047, 047b), for every system; exactly twelve only if it contains Conway-Kochen or Peres; so at most 30 rays need thirteen, and the right angles at a base add up to at most n − 10 | [R42][r42] |
 | Pairs of joined bases, by two averages | **theorem** by hand (045, 045b), proved in Lean: at least 35 pairs with at most 13 bases on 29 rays; saves nothing in the search | [R42][r42] |
+| A ring of bases that moves all three axes round | **theorem** by hand (math-model 060, in Lean): every smallest system has one; it turns by more than 180 degrees (060b, by hand); no bound from it yet | [R43][r43] |
+| Covering, seen in the space of bases | the same bound as on the sphere, 9 bases, and the same islands; no set of directions does better, by a preprint of others | [R43][r43] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |
 | Regions of the sphere where one base fails | convex, touch in points at most; **no bound**, also not with lower bounds on angles | [R33][r33], [R38][r38] |
@@ -256,6 +258,7 @@ The notebook
 | [R40][r40] | 30 | one group for space and colours |
 | [R41][r41] | 30 | thirteen structures left: at most one ray in three bases, 32 to 38 extra right angles, quarter turns |
 | [R42][r42] | 30 | nine structures left; twelve rays off three planes; joined bases; rings of six |
+| [R43][r43] | 31 | the space of all bases: directions as loops, the 45 degree colouring as a tube, rings that move the axes |
 
 New work: add a file for the round and a line in the tables above, and
 the same in the lists `IDEAS` and `ROUNDS` of `writeup/figures/indexes.py`,
@@ -303,3 +306,4 @@ which draw the two figures on this page.
 [r40]: notebook/40-one-group.md
 [r41]: notebook/41-thirteen-structures-left.md
 [r42]: notebook/42-nine-structures-left.md
+[r43]: notebook/43-the-space-of-bases.md

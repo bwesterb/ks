@@ -1,7 +1,7 @@
 Forty-second round (30 December): nine structures left
 ======================================================
 
-[index](../IDEAS.md) | [previous](41-thirteen-structures-left.md)
+[index](../IDEAS.md) | [previous](41-thirteen-structures-left.md) | [next](43-the-space-of-bases.md)
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 

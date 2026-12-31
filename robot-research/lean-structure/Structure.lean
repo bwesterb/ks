@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeContacts.Consequences
+import ThreeContacts.Count
+import ThreeContacts.Examples
+import ThreeContacts.Fields
+import ThreeContacts.LooseBase
+import ThreeContacts.Main
+import ThreeContacts.Poly
+import ThreeContacts.Rot
+import ThreeContacts.Sharp
+import ThreeContacts.Statement
+import ThreeContacts.Vec
 import EightPattern.Check
 import EightPattern.Examples
 import EightPattern.Finite
@@ -9872,4 +9883,24 @@ section
 #print axioms EightPattern.changed_closed
 #print axioms EightPattern.strict_closed
 #print axioms EightPattern.part_zero
+end
+
+section
+open ThreeContacts
+#print axioms loose_base
+#print axioms loose_base_card
+#print axioms eight
+#print axioms eight_complex
+#print axioms sharp_base
+#print axioms sharp_loose
+#print axioms sharp_gram
+#print axioms gram_exists
+#print axioms shared_ray
+#print axioms repeated
+#print axioms three_contacts
+#print axioms no_motion
+#print axioms base_cut
+#print axioms field_degree
+#print axioms infinite_placements
+#print axioms infinite_rotations
 end

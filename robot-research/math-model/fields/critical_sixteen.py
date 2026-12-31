@@ -246,7 +246,7 @@ def root_fields(K,w):
         yield N,conv
 
 
-def orient(g,V,a,b,u,v):
+def orient(g,V,a,b,u,v,size=16):
     K=g.K
     x,y=V[a],V[b]
     p,q,r=g.dot(x,x),g.dot(x,y),g.dot(y,y)
@@ -260,7 +260,7 @@ def orient(g,V,a,b,u,v):
     det=p*r-q*q
     assert k*k*w==A*s/p/K.convert(yy.dot(n,n))
     R=[]
-    for z in V[:16]:
+    for z in V[:size]:
         d=g.dot(x,z)
         e=g.dot(y,z)
         alpha=(r*d-q*e)/det

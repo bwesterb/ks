@@ -1,6 +1,6 @@
-# Can all three good poles miss one basis at 29 rays?
+# Can all three good poles miss one basis at 29 or 30 rays?
 
-Take 29 distinct real rays in dimension three covered by exactly
+Take 29 or 30 distinct real rays in dimension three covered by exactly
 twelve geometric bases. Impose all right angles and bases.
 Suppose the family is KS-uncolourable. By
 [085](085-three-perpendicular-poles.md) there is an orthogonal
@@ -19,8 +19,10 @@ three different failures, or two equal and one different.
 
 ## 1. Choose the missed basis as coordinate axes
 
-By [066f](../flat-cycles/066f-three-interior-edges.md) the family
-is ray-critical and flat. There are seven ordinary rays, each in
+By [056x](../base-types/056x-twelve-through-thirty.md) the family
+is ray-critical because deleting any ray removes at least one
+basis. By [056ay](../base-types/056ay-ten-bases-away-from-every-ray.md)
+it is flat. With N rays there are 36−N ordinary rays, each in
 two bases. Every other ray is private, in one basis.
 
 Suppose all three failures are the same basis F. By 085d §2,
@@ -54,7 +56,7 @@ Normals in different planes have one common nonzero coordinate.
 Take all four possible octant triples for each of the
 11−Σsᵢ interior bases. No two interiors of one basis can be
 in the same octant. If f normals were each used twice, exactly
-7−f pairs of interior occurrences must be identified, in equal
+36−N−f pairs of interior occurrences must be identified, in equal
 octants and different bases. Use [056av](../base-types/056av-ordinary-interiors.md),
 including the triangle and square tests in the graph on bases.
 Two sides of the same plane cannot share an interior. Distinct
@@ -76,6 +78,7 @@ directory with assertions enabled and a C++20 compiler supporting
 128-bit unsigned integers and the GNU vector extension.
 
     python3 -B rooted.py 0
+    python3 -B rooted.py 0 --order 30
 
 The Python stage takes one representative of each list of basis
 words marked with the normal identifications. It uses permutations
@@ -101,24 +104,28 @@ twelve are the only triangles in this initial graph. Further
 perpendicularities can only join two interiors in different
 octants, or an interior to a normal with the necessary projection
 sign. Use the search of 056av §§2–3 to hit all independent
-transversals of the initial graph by such pairs. Apply
+transversals of the initial graph by such pairs. At N = 29 also apply
 [066i](../flat-cycles/066i-ordinary-extra-matching.md) on any
 extra pair of ordinary rays, requiring k ≤ 3 at each end. Use
 the minimum of two extra neighbours at every ordinary ray with
-no ordinary mates as in that proof. These tests are on the
+no ordinary mates as in that proof. Both strengthenings are
+disabled at N = 30. These tests are on the
 given system with all twelve geometric bases.
 
 There are 35 word lists. The numbers after the initial triangle
 and square tests are as follows.
 
-| Side counts | Forms |
-|---:|---:|
-| (3,3,3) | 586,652 |
-| (3,3,4) | 432,570 |
-| (3,3,5) | 21,252 |
-| (3,4,4) | 52,224 |
-| Total | 1,092,698 |
+| Side counts | Forms at 29 | Forms at 30 |
+|---:|---:|---:|
+| (3,3,3) | 586,652 | 350,131 |
+| (3,3,4) | 432,570 | 269,497 |
+| (3,3,5) | 21,252 | 16,580 |
+| (3,4,4) | 52,224 | 33,337 |
+| Total | 1,092,698 | 669,545 |
 
-The last search used 1,293,158,285 rows in 24,446,163 search
-nodes with zero unresolved leaves. Use the extra option
-**--emit** to output just the initial forms.
+| N | Rows | Search nodes | Unresolved leaves |
+|---:|---:|---:|---:|
+| 29 | 1,293,158,285 | 24,446,163 | 0 |
+| 30 | 1,803,514,523 | 352,025,743 | 0 |
+
+Use the extra option **--emit** to output just the initial forms.

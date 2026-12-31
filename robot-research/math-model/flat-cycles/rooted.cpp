@@ -212,7 +212,8 @@ int main(int argc,char** argv){
     ios::sync_with_stdio(false);cin.tie(nullptr);
     assert(argc==3);
     int pattern=stoi(argv[1]),order=stoi(argv[2]);
-    assert((pattern==0||pattern==33||pattern==41) && order==29);
+    assert((pattern==0 && order==30) ||
+           ((pattern==0||pattern==33||pattern==41) && order==29));
     long long total=0;
     for(;;){
         Record R(pattern,order);

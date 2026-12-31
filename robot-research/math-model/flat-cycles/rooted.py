@@ -117,9 +117,13 @@ def main():
         raise SystemExit('Use assertions')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('pattern',type=int,choices=SIZES)
+    parser.add_argument('--order',type=int,choices=(29,30),default=29)
     parser.add_argument('--emit',action='store_true',help='only output the initial forms')
     args = parser.parse_args()
     p = args.pattern
+    if args.order==30 and p:
+        parser.error('Only pattern 0 is checked at 30 rays')
+    expected = 669545 if args.order==30 else SIZES[p][1]
     with tempfile.TemporaryDirectory() as td:
         work = Path(td)
         subprocess.run([os.environ.get('CXX','g++'),'-O3','-march=native','-std=c++20',
@@ -128,9 +132,9 @@ def main():
             emit(p,f)
             f.seek(0)
             with (work/'data').open('w+',encoding='ascii') as data:
-                subprocess.run([work/'rooted',str(p),'29'],stdin=f,stdout=data,check=True)
+                subprocess.run([work/'rooted',str(p),str(args.order)],stdin=f,stdout=data,check=True)
                 data.seek(0)
-                assert sum(1 for _ in data)==SIZES[p][1]
+                assert sum(1 for _ in data)==expected
                 data.seek(0)
                 if args.emit:
                     for line in data:

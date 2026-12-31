@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty-six folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty-seven folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -171,6 +171,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ThirtySevenContacts/` | **at least 37 contacts on at most 30 directions**: contacts supplied by the same right angle are counted together in the average. Four hypotheses: two bounds with numbers only, calculated by C++ programs (the one of `ThirtyFiveContacts/` and one for right angles that supply several contacts), and two statements on systems with few extra right angles ([063c](../math-model/winner-contact/063c-repeated-right-angles.md)) |
 | `TwelveThroughThirty/` | **every uncolourable system of at most 30 directions has at least 12 bases.** The arguments by hand that reduce this to finite searches are proved. Hypotheses: the three searches of 056k, 056l and 056m, and eight earlier results that rest on calculations ([056x](../math-model/base-types/056x-twelve-through-thirty.md), [056k](../math-model/base-types/056k-thirty-ray-path.md), [056l](../math-model/base-types/056l-one-centre-pair.md), [056m](../math-model/base-types/056m-three-separate-bowties.md)) |
 | `SmallCuts/` | **where a system of at most 31 directions, in which none can be left out, can be cut in two.** A cut of at most three right angles has exactly three, and one side is a single direction or a base whose three directions lie in no other base. When two directions cut the system, there are at least 29 directions, two parts, and a table of what each part can force. The possible cuts of four right angles are listed. Hypotheses: forcing a 0 needs 20 directions, forcing a 1 needs 23 ([054b](../math-model/small-cuts/054b-two-vertex-cuts.md), [054c](../math-model/small-cuts/054c-three-and-four-edge-cuts.md)) |
+| `WindingNumber/` | **rings of right angles wind little round every viewpoint.** Take an uncolourable system with `T` bases and a viewpoint at a right angle to none of its directions. Then rings of right angles can be chosen that visit each direction at least as often as it occurs in bases, and that together wind at most `T` − 1 times round the viewpoint. If no such rings exist, a colouring follows. Also the version for one direction that cannot be 0, with one single ring when five bases are left. No hypothesis; Gallai's theorem of 1958 on graphs is proved here too ([051n](../math-model/connectivity/051n-winding-number.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

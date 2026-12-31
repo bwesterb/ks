@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import WindingNumber.Compare
+import WindingNumber.Contract
+import WindingNumber.Examples
+import WindingNumber.Graph
+import WindingNumber.Main
+import WindingNumber.Pole
+import WindingNumber.Rays
+import WindingNumber.Slots
+import WindingNumber.Statement
+import WindingNumber.Winding
 import SmallCuts.Angle
 import SmallCuts.Basics
 import SmallCuts.Clifton
@@ -6166,4 +6176,45 @@ section
 #print axioms SmallCuts.Examples.shapes_real
 #print axioms SmallCuts.Examples.system
 #print axioms SmallCuts.Examples.critical_needed
+end
+
+section
+open WindingNumber
+#print axioms gallai
+#print axioms gallai_flow
+#print axioms gallai_order
+#print axioms gallai_dual
+#print axioms dual_below
+#print axioms gallai_exact
+#print axioms cover_of_flow
+#print axioms along_cut
+#print axioms winding_eq
+#print axioms any_order
+#print axioms order_witness
+#print axioms dual_colours
+#print axioms quarter_turn
+#print axioms pole_cover
+#print axioms pole_witness
+#print axioms price_winding
+#print axioms ks_pole
+#print axioms ks_pole_old
+#print axioms slot_cover
+#print axioms slot_witness
+#print axioms slots_from_pole
+#print axioms zero_from_slots
+#print axioms slot_edgePrice
+#print axioms forced_ray
+#print axioms one_cycle
+#print axioms five_contacts
+#print axioms forced_ray_five
+#print axioms moves_iff_count
+#print axioms lonely_ray
+#print axioms six_outside
+#print axioms old_from_new
+#print axioms old_bound
+#print axioms Examples.pentagon
+#print axioms Examples.lonely
+#print axioms Examples.not_obtainable
+#print axioms Examples.ck_least
+#print axioms Examples.five_met
 end

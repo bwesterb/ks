@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last seventy-three folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last seventy-four folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -118,6 +118,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `HighReflections/` | a sharper version of that minimum when some rays lie in three or more bases: with 13 or 14 bases **one to three more right angles** are needed, and one more with 12 bases on 30 rays if a ray lies in four. The smallest numbers per number of such rays are listed. No hypothesis left; the proof differs from the text ([048e](../math-model/frame-budget/048e-high-ray-reflections.md)) |
 | `MarkedComparisons/` | eleven bases, no ray in more than two, every shared ray joined to at most one other in its bases: **at least 37, 36, 35 right angles in no base** on 29 rays if 0, 1, 2 bases have two shared rays, 36 and 35 on 30 rays. Rests on `RestBounds`, a table of angles checked only numerically so far ([042c](../math-model/three-bowties/042c-marked-comparisons.md)) |
 | `ManyMates/` | the same eleven bases without that condition: **at least 64 right angles on 29 rays and 65 on 30**, no hypothesis left. The sharper minimum for each of the six remaining patterns (31 to 34 right angles in no base) rests on `PrivateRest`, part of the same table ([040d](../math-model/turn-count/040d-multiple-centre-mates.md)) |
+| `OneSide/` | at most 31 rays, none of which can be left out: remove any ray v and all rays at a right angle to it; what is left has at most three parts, and **one part has at least 15 rays**, at least 23 together with v and its neighbours. Rests on three searches, on 15, 16 and 17 rays ([051b](../math-model/connectivity/051b-twenty-three-on-one-side.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

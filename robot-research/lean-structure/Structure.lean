@@ -63,6 +63,48 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneSide.Basic
+import OneSide.Board
+import OneSide.Boards
+import OneSide.Bridge
+import OneSide.Combine
+import OneSide.Count
+import OneSide.Examples
+import OneSide.Fifteen
+import OneSide.Final
+import OneSide.FiveSix
+import OneSide.Graphs
+import OneSide.Link
+import OneSide.Lists
+import OneSide.Machine
+import OneSide.Main
+import OneSide.Pars
+import OneSide.Q_c3_0
+import OneSide.Q_c3_1
+import OneSide.Q_c4a_0
+import OneSide.Q_c4c_0
+import OneSide.Q_c4d_0
+import OneSide.Q_c4d_1
+import OneSide.Q_c4e_0
+import OneSide.Q_c4e_1
+import OneSide.Q_c4t_0
+import OneSide.Q_c5_0
+import OneSide.Q_c5_1
+import OneSide.Q_c5_2
+import OneSide.Q_c5_3
+import OneSide.Q_c5_4
+import OneSide.Q_c6o_0
+import OneSide.Q_c6o_1
+import OneSide.Q_c6o_2
+import OneSide.Q_c6o_3
+import OneSide.Q_c6t_0
+import OneSide.Q_c6t_1
+import OneSide.Q_c6t_2
+import OneSide.Q_c6t_3
+import OneSide.Q_c6z_0
+import OneSide.Sound
+import OneSide.Statement
+import OneSide.Ups
 import ManyMates.Bridge
 import ManyMates.Cases
 import ManyMates.Checker
@@ -3242,4 +3284,19 @@ open ManyMates
 #print axioms extra_plain
 #print axioms lines_plain
 #print axioms total_unconditional
+end
+
+section
+#print axioms OneSide.component_triangle
+#print axioms OneSide.exists_forcing
+#print axioms OneSide.components_of_twenty
+#print axioms OneSide.Machine.hasList
+#print axioms OneSide.smallSides
+#print axioms OneSide.twenty_three_on_one_side_of
+#print axioms OneSide.twenty_three_on_one_side'
+#print axioms OneSide.twenty_three_on_one_side
+#print axioms OneSide.forcing_unique
+#print axioms OneSide.Examples.exists_side
+#print axioms OneSide.Examples.critical_needed
+#print axioms OneSide.Examples.geo_needed
 end

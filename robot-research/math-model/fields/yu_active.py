@@ -17,8 +17,9 @@ def rational_data():
 def main():
     args=sys.argv[1:]
     core=args[:1]==["--core"]
-    bounds=range(6,9) if core else range(3,8)
-    orders=list(map(int,args[core:])) or list(bounds)
+    erase=args[:1]==["--delete"]
+    bounds=range(7,9) if erase else range(6,9) if core else range(3,8)
+    orders=list(map(int,args[core or erase:])) or list(bounds)
     assert all(n in bounds for n in orders)
     with tempfile.TemporaryDirectory() as work:
         base=Path(work)
@@ -33,8 +34,8 @@ def main():
         subprocess.run(build+[here/"yu_active.cpp","-o",exe],check=True)
         stream=seed_data()+rational_data()+words
         for n in orders:
-            print("Core test" if core else "Active positions",n,flush=True)
-            cmd=[exe,str(n)]+(["--core"] if core else [])
+            print("Deletion test" if erase else "Core test" if core else "Active positions",n,flush=True)
+            cmd=[exe,str(n)]+(args[:1] if core or erase else [])
             subprocess.run(cmd,input=stream,check=True)
 
 

@@ -5,6 +5,7 @@
 long long tested[2],invalid[2];
 int maxPairs[2][13];
 bool allowed[25][25][25];
+bool deletion=false;
 
 // Discriminant of a triangle with three known labels.
 bool rational(int i,int j,int k){
@@ -50,6 +51,7 @@ void options(){
 m hit[25],unit=bit(24)-1;
 
 void terminal(m req,m ban){
+    if(deletion&&popcount(req)>4)return;
     if(!tri_check())return;
     ++attempted;
     if(popcount(req)>=4)for(auto [a,b,c]:ck)if((req&c)==m(c)&&
@@ -124,13 +126,29 @@ bool use_pattern(){
    covered=0;
    for(int i=0;i<n;++i)covered|=M[i];
    for(int i=0;i<nt;++i)covered|=T[i];
-   if(core&&n==7){
+   if(deletion&&n==8){
+      if(popcount(covered)!=7)return false;
+   }else if(core&&n==7){
       if(popcount(covered)!=6)return false;
    }else if(covered!=full)return false;
    options();
    return true;
 }
 bool use_types(){
+   if(deletion){
+      if(n==7)return generated==1||generated==2||generated==3||generated==5||generated==6;
+      if(generated<n)return false;
+      // Try generation using only the seven active positions.
+      m done=0;
+      for(;;){
+         m last=done;
+         each(i,covered^done)if(popcount(adj[i]&done)+kind[i]>=2)done|=bit(i);
+         if(done==last)break;
+      }
+      if(done&&popcount(done)!=4)return false;
+      each(i,covered)if(popcount(adj[i])+kind[i]<3)return false;
+      return true;
+   }
    if(!core)return true;
    // For the first two tests a nonempty proper subset of the six
    // active vertices is placed, or the seventh vertex is needed.
@@ -145,6 +163,7 @@ bool use_types(){
    return true;
 }
 bool affordable(m req){
+   if(deletion)return popcount(req)<=4;
    if(core&&n==7)return popcount(req)<=5;
    return popcount(req)+n<=18;
 }
@@ -152,9 +171,10 @@ void finish(m done,m req,m ban){loose(generated,done,req,ban,!generated);}
 
 int main(int argc,char** argv){
     ios::sync_with_stdio(false);cin.tie(nullptr);
-    assert(argc==2||(argc==3&&string(argv[2])=="--core"));
-    core=argc==3;
-    n=atoi(argv[1]);assert(core?(6<=n&&n<=8):(3<=n&&n<=7));full=bit(n)-1;
+    deletion=argc==3&&string(argv[2])=="--delete";
+    core=argc==3&&string(argv[2])=="--core";
+    assert(argc==2||deletion||core);
+    n=atoi(argv[1]);assert(deletion?(7<=n&&n<=8):core?(6<=n&&n<=8):(3<=n&&n<=7));full=bit(n)-1;
     init();
     for(int i=0;i<25;++i)for(int j=0;j<25;++j)
        if(!dot(coord[i].v,coord[j].v))forbidden[i]|=bit(j);

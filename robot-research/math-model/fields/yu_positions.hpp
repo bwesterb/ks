@@ -22,7 +22,11 @@ using W=__int128_t;
 constexpr m bit(int i){return m(1)<<i;}
 constexpr m Y=bit(13)-1,Z=bit(25)-1,C=Z^Y;
 #define each(i,S) for(m _##i=(S); _##i; _##i&=_##i-1) if(int i=countr_zero(_##i); true)
+#ifdef KS_COORDINATES_ONLY
+constexpr int Kmax=14;
+#else
 constexpr int Kmax=10;
+#endif
 int n;
 m full,adj[Kmax],M[Kmax],T[Kmax];
 int nt;
@@ -120,6 +124,7 @@ m support[Kmax];
 long long attempted,nodes,skipped,structures;
 int generated;
 
+#ifndef KS_COORDINATES_ONLY
 // The caller supplies four hooks to restrict the search and use its leaves.
 bool use_pattern();
 bool use_types();
@@ -216,3 +221,5 @@ void graphs(const string& s){
        if(use_pattern())type(0);
     }
 }
+
+#endif

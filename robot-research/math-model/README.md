@@ -72,6 +72,8 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [054c, three- and four-edge cuts](small-cuts/054c-three-and-four-edge-cuts.md) proves **every three-edge cut isolates a ray or a basis** through 31 rays. A four-edge cut has a side with at most nine rays and gives a two-vertex cut or a three-edge cut around a base if both sides have at least four rays.
 * [055, deleting a pentagon](pentagon-types/055-pentagon-deletions-at-eleven-bases.md) proves **any pentagon has connected complement** in a ray-critical system with eleven geometric bases. Through six bases every pentagon has a colouring selecting exactly one of its members.
 * [056, deleting a basis](base-types/056-six-after-deleting-a-basis.md) proves at least **six required bases avoid every orthogonal frame** at arbitrary order, sharp on Peres 33. Consequently Σ r(x)² ≤ T(T−4).
+* [056b, boundary types after deleting a basis](base-types/056b-deleted-basis-types.md) gives a four-state test per removed ray, incidence costs and all the resulting types for Conway–Kochen 31 and Peres 33.
+* [056c, six remaining bases with three interior triples](base-types/056c-a-rigid-cubic-example.md) gives a **rigid real 39-ray KS example over ℚ(∛2)** with a two-case proof. All 16 bases and all 39 extra pairs are individually essential.
 
 ## Forcing a zero
 

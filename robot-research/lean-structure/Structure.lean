@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharedRaySix.Classify
+import SharedRaySix.Core
+import SharedRaySix.Examples
+import SharedRaySix.Forms
+import SharedRaySix.Integer
+import SharedRaySix.Labels
+import SharedRaySix.Main
+import SharedRaySix.Seventh
+import SharedRaySix.Shapes
+import SharedRaySix.Statement
+import SharedRaySix.Steps
 import OrdinaryMatching.Check
 import OrdinaryMatching.Counts
 import OrdinaryMatching.Data
@@ -12939,4 +12950,18 @@ section
 #print axioms OrdinaryMatching.Control.colouring_needed
 #print axioms OrdinaryMatching.Control.long_end
 #print axioms OrdinaryMatching.Control.small_load
+end
+
+section
+#print axioms SharedRaySix.at_most_four
+#print axioms SharedRaySix.classification
+#print axioms SharedRaySix.realised
+#print axioms SharedRaySix.rigidity
+#print axioms SharedRaySix.no_seventh
+#print axioms SharedRaySix.at_most_three
+#print axioms SharedRaySix.seven_bases
+#print axioms SharedRaySix.first_no_triple
+#print axioms SharedRaySix.first_no_triple'
+#print axioms SharedRaySix.triple_needed
+#print axioms SharedRaySix.attained
 end

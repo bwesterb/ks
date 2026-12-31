@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharpContacts.Colour
+import SharpContacts.Examples
+import SharpContacts.Main
+import SharpContacts.Outside
+import SharpContacts.Reduce
+import SharpContacts.Statement
 import OneCopy.Axis
 import OneCopy.Descriptions
 import OneCopy.Examples
@@ -12650,4 +12656,34 @@ open OneCopy
 #print axioms fact_one_needs_bodies
 #print axioms weights_sharp
 #print axioms unit_count
+end
+
+section
+#print axioms SharpContacts.card_without
+#print axioms SharpContacts.sum_without
+#print axioms SharpContacts.average
+#print axioms SharpContacts.matching
+#print axioms SharpContacts.disjoint_pairs
+#print axioms SharpContacts.mixed_off
+#print axioms SharpContacts.mixed_le
+#print axioms SharpContacts.anchor_le
+#print axioms SharpContacts.marked_of
+#print axioms SharpContacts.mixed_small
+#print axioms SharpContacts.Partial.dropped
+#print axioms SharpContacts.Partial.test
+#print axioms SharpContacts.good_all
+#print axioms SharpContacts.size_le
+#print axioms SharpContacts.graph_colour
+#print axioms SharpContacts.no_graph
+#print axioms SharpContacts.eight
+#print axioms SharpContacts.nine
+#print axioms SharpContacts.step
+#print axioms SharpContacts.ten
+#print axioms SharpContacts.eleven_twelve
+#print axioms SharpContacts.upper
+#print axioms SharpContacts.Examples.attained
+#print axioms SharpContacts.Examples.sharpPairs
+#print axioms SharpContacts.Examples.sharpPairs'
+#print axioms SharpContacts.Examples.exists_shared
+#print axioms SharpContacts.Examples.anchor_needs
 end

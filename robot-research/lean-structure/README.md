@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and forty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and forty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -190,6 +190,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SixPaths/` | **six chains in every uncolourable system.** Colour the directions with four colours, for example by the octants of three random axes. For each of the six pairs of colours there is a chain of right angles, alternating between the two colours, that shows why no choice within those two colours works; the six chains share no right angle. A chain exists exactly when no choice works, and the number of chains with separate lists of bases is exactly the number of bases every choice must miss. If all but one direction can have three colours, there are at least three odd rings through that direction. No hypothesis ([060h](../math-model/holonomy/060h-six-alternating-paths.md)) |
 | `SixNeighbours/` | **a direction that can't be 0 has at least six neighbours, up to 35 directions,** when exactly five bases avoid it and its neighbours, those bases use 13 directions, and the two directions that occur twice lie together in one of them. Six can't be improved there. No hypothesis ([051q](../math-model/connectivity/051q-five-neighbours.md)) |
 | `CubicArrows/` | **following forced choices backwards.** A direction in one base with a single right angle outside it points at that neighbour. If none of the directions can be left out, at most T − 10 of the T bases lead to one direction, mutual pairs of bases form trees of at most T − 9 bases, and at that size the other nine bases force every free place to 0. Counts of bases need no hypothesis; counts of directions use five earlier results ([056bh](../math-model/base-types/056bh-cubic-arrows.md)) |
+| `FiveMoreRays/` | **adding five directions to a small system still forces no 1.** Four known systems of 20 or 21 directions each limit which directions can be 0. Add any five real directions to one of them, and every single direction can still be 0. No hypothesis for these four theorems, but the build takes about an hour. What follows for all systems up to 25 directions assumes earlier searches (`Searches`) and that the smallest system in which two directions can't both be 0 is unique (`OnlyOneTwoZeros`) ([051h](../math-model/connectivity/051h-five-more-rays.md), [051i](../math-model/connectivity/051i-plane-extensions.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

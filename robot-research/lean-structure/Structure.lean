@@ -63,6 +63,71 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveMoreRays.Bits
+import FiveMoreRays.Chunk
+import FiveMoreRays.Consequences
+import FiveMoreRays.Data
+import FiveMoreRays.Examples
+import FiveMoreRays.Facts
+import FiveMoreRays.Geo
+import FiveMoreRays.Leaf
+import FiveMoreRays.Machine
+import FiveMoreRays.Main
+import FiveMoreRays.Numbers
+import FiveMoreRays.Pairs
+import FiveMoreRays.Push
+import FiveMoreRays.Reduce
+import FiveMoreRays.Reduce2
+import FiveMoreRays.RunA
+import FiveMoreRays.RunA0
+import FiveMoreRays.RunA1
+import FiveMoreRays.RunA2
+import FiveMoreRays.RunA3
+import FiveMoreRays.RunA4
+import FiveMoreRays.RunA5
+import FiveMoreRays.RunA6
+import FiveMoreRays.RunA7
+import FiveMoreRays.RunA8
+import FiveMoreRays.RunA9
+import FiveMoreRays.RunB
+import FiveMoreRays.RunB0
+import FiveMoreRays.RunB1
+import FiveMoreRays.RunB2
+import FiveMoreRays.RunB3
+import FiveMoreRays.RunB4
+import FiveMoreRays.RunB5
+import FiveMoreRays.RunB6
+import FiveMoreRays.RunC
+import FiveMoreRays.RunC0
+import FiveMoreRays.RunC1
+import FiveMoreRays.RunC2
+import FiveMoreRays.RunC3
+import FiveMoreRays.RunC4
+import FiveMoreRays.RunC5
+import FiveMoreRays.RunC6
+import FiveMoreRays.RunD
+import FiveMoreRays.RunD0
+import FiveMoreRays.RunD1
+import FiveMoreRays.RunD10
+import FiveMoreRays.RunD11
+import FiveMoreRays.RunD12
+import FiveMoreRays.RunD13
+import FiveMoreRays.RunD14
+import FiveMoreRays.RunD2
+import FiveMoreRays.RunD3
+import FiveMoreRays.RunD4
+import FiveMoreRays.RunD5
+import FiveMoreRays.RunD6
+import FiveMoreRays.RunD7
+import FiveMoreRays.RunD8
+import FiveMoreRays.RunD9
+import FiveMoreRays.Search
+import FiveMoreRays.Start
+import FiveMoreRays.State
+import FiveMoreRays.Statement
+import FiveMoreRays.Systems
+import FiveMoreRays.Tables
+import FiveMoreRays.Tests
 import CubicArrows.Data
 import CubicArrows.Equal
 import CubicArrows.Examples
@@ -7129,4 +7194,27 @@ section
 #print axioms CubicArrows.Examples.good40
 #print axioms CubicArrows.Examples.x40_isKS
 #print axioms CubicArrows.Examples.critical_needed
+end
+
+section
+open FiveMoreRays
+#print axioms five_A
+#print axioms five_B
+#print axioms five_C
+#print axioms five_D
+#print axioms forced_zero_extends
+#print axioms no_zero_on_twenty
+#print axioms no_zero_on_twentyone
+#print axioms neighbours_need_22
+#print axioms planes_stay_free
+#print axioms Least.not_three
+#print axioms Least.not_four
+#print axioms Least.not_five
+#print axioms not_with_31_four
+#print axioms met
+#print axioms Machine.fact1
+#print axioms Machine.second_row
+#print axioms Machine.fact2_eight
+#print axioms Machine.fact2_seven
+#print axioms forced_met
 end

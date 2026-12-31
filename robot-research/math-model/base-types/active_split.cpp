@@ -16,12 +16,12 @@ cosine::Test tester;
 struct Right {
     Half& h;
     Option& x;
-    Line miss[2048]{},flags[11]{};
-    int cost[2048]{};
+    Line miss[4096]{},flags[12]{};
+    int cost[4096]{};
 
     Right(Half& h,Option& x) : h(h), x(x) {
         // miss[s] records the right choices avoiding the slots of s.
-        assert(h.size<=11 && x.sets.size()<=63);
+        assert(h.size<=12 && x.sets.size()<=63);
         miss[0]=(Line(1)<<x.sets.size())-1;
         for(int i=0;i<int(x.sets.size());i++)
             for(Mask v=x.sets[i];v;v&=v-1) flags[first(v)]|=Line(1)<<i;
@@ -46,7 +46,7 @@ struct Search {
     Right& R;
     int offset,pole,rr[24],k[24],limit[24],partner[24]{};
     Mask active,required,ord,dead;
-    Mask g[24]{},extra[24]{},ban[13]{},out[13]{},rev[11]{};
+    Mask g[24]{},extra[24]{},ban[13]{},out[13]{},rev[12]{};
     Pattern onside[13]{},allA=0;
     bool valid=true;
 
@@ -77,6 +77,27 @@ struct Search {
                 Mask pair=g[z]&active;
                 assert(size_of(pair)==2 && (pair&bit(i)));
                 partner[i]=first(pair^bit(i))+1;
+            }
+        }
+        if(size_of(dead)==4) {
+            // 056bf. One of the four inactive slots is an ordinary mate of X.
+            int q1=0,q2=0;
+            for(Mask r=dead;r;r&=r-1) {
+                int d=size_of(g[first(r)]&ord);
+                if(d==1) q1++;
+                if(d==2) q2++;
+            }
+            if(q1+2*q2<2 || q2>1 || q1+q2>2) {
+                valid=false;
+                return;
+            }
+            for(Mask r=ord;r;r&=r-1)
+                if(!partner[first(r)]) limit[first(r)]=2;
+            // A pair carrying two ordinary rays determines the ordinary mate.
+            if(q2) for(Mask r=dead;r;r&=r-1) {
+                Mask pair=g[first(r)]&active;
+                if(size_of(pair&ord)==1)
+                    for(Mask v=pair;v;v&=v-1) limit[first(v)]--;
             }
         }
         for(Mask r=active;r;r&=r-1) if(!legal(first(r))) valid=false;
@@ -157,6 +178,17 @@ struct Search {
 
     void test() {
         if(!minimal()) return;
+        if(size_of(dead)==4) {
+            int high=0;
+            for(Mask r=dead;r;r&=r-1) {
+                Mask pair=g[first(r)]&active;
+                if(size_of(pair&ord)==1) {
+                    int i=first(pair),j=first(pair^bit(i));
+                    if(k[i]+rr[i]==6 || k[j]+rr[j]==6) high++;
+                }
+            }
+            if(high>1) return;
+        }
         summary.minimal++;
         if(!least()) return;
         summary.terminal++;
@@ -288,17 +320,18 @@ int main(int argc,char** argv) {
     return 2;
 #endif
     if(argc!=4) return 2;
-    Half h[10];
-    for(int i=0;i<10;i++) {
+    Half h[11];
+    int left=atoi(argv[1]),right=atoi(argv[2]),d=atoi(argv[3]);
+    assert(left>=0 && left<7 && right>=7 && right<=10 && d>=2 && d<=4);
+    assert(right<10 || (d==4 && (left==3 || left==4)));
+    for(int i=0;i<=right;i++) {
         h[i].read(cin);
         assert(h[i].index==i);
     }
-    int left=atoi(argv[1]),right=atoi(argv[2]),d=atoi(argv[3]);
-    assert(left>=0 && left<7 && right>=7 && right<10 && d>=2 && d<=3);
     auto& a=h[left];
     auto& b=h[right];
-    Generate(a).all();
-    Generate(b).all();
+    Generate(a,d==4).all();
+    Generate(b,d==4).all();
     for(int p=0;p<=d;p++) {
         for(auto& y:b.options[d-p]) {
             Right R(b,y);

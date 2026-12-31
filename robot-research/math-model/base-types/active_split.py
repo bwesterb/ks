@@ -1,4 +1,4 @@
-"""056bd. Generate and verify the disconnected shapes in the active problem."""
+"""056bd, 056bf. Generate and verify the disconnected shapes in the active problem."""
 from collections import Counter
 from pathlib import Path
 import runpy
@@ -16,9 +16,10 @@ STAR=((0,3,4),(1,5,6),(2,7,8),(0,1,2))
 FIVE=((0,4,5),(0,1,6),(1,2,7),(2,3,8),(3,9,10))
 FORK=((0,1,2),(0,3,4),(1,5,6),(2,7,8),(3,9,10))
 HALVES=((THREE,TWO),(STAR,ONE),(FOUR,ONE),(FIVE,),(FORK,),(TWO,TWO,ONE),(THREE,ONE,ONE),
-        (TWO,TWO),(THREE,ONE),(TWO,ONE,ONE))
+        (TWO,TWO),(THREE,ONE),(TWO,ONE,ONE),(ONE,ONE,ONE,ONE))
 PAIRS={29:((0,7),(1,7),(2,7),(0,8),(3,9),(4,9),(1,8),(2,8)),
-       30:((5,7),(0,9),(1,9),(2,9),(6,8))}
+       30:((5,7),(0,9),(1,9),(2,9),(6,8)),
+       'four':((4,10),(3,10),(1,9),(0,9),(2,9),(6,8))}
 
 
 def shape(k):
@@ -33,8 +34,12 @@ def shape(k):
 
 def verify():
     for n,pairs in PAIRS.items():
-        expected = {tuple(sorted(g)) for g in flat['graphs'](9,34-n)
-                    if sum(len(c)>1 for c in g)>1}
+        if n=='four':
+            expected = {tuple(sorted(g)) for g in flat['graphs'](9,4)
+                        if sum(len(c)==1 for c in g)>=2}
+        else:
+            expected = {tuple(sorted(g)) for g in flat['graphs'](9,34-n)
+                        if sum(len(c)>1 for c in g)>1}
         seen = set()
         for a,b in pairs:
             graph = []
@@ -53,11 +58,12 @@ def stream():
 
 
 if __name__ == '__main__':
-    if not __debug__ or len(sys.argv)!=3 or sys.argv[2] not in ('29','30'):
+    if not __debug__ or len(sys.argv)!=3 or sys.argv[2] not in ('29','30','four'):
         raise SystemExit('Run python3 -B active_split.py /tmp/split 29')
     verify()
     data = ''.join(stream())
-    for a,b in PAIRS[int(sys.argv[2])]:
-        for p in (2,3):
+    mode = 'four' if sys.argv[2]=='four' else int(sys.argv[2])
+    for a,b in PAIRS[mode]:
+        for p in ((4,) if mode=='four' else (2,3)):
             subprocess.run([sys.argv[1],str(a),str(b),str(p)],
                            input=data,text=True,check=True)

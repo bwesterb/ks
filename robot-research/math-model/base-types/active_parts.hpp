@@ -43,7 +43,7 @@ struct Half {
     int index=0, shared=0, bases=0, size=0;
     Mask all=0, ordinary=0, required=0, frame[5]{};
     Graph mates{};
-    std::vector<Option> options[4];
+    std::vector<Option> options[5];
     std::vector<Move> group;
     std::vector<Mask> choices;
 
@@ -68,7 +68,7 @@ struct Half {
     void read(std::istream& in) {
         in>>index>>shared>>bases;
         size=3*bases-shared;
-        assert(in && bases>=4 && bases<=5 && shared>=1 && shared<=4 && size<=13);
+        assert(in && bases>=4 && bases<=5 && shared>=0 && shared<=4 && size<=13);
         all=bit(size)-1;
         ordinary=bit(shared)-1;
         required=all^ordinary;
@@ -95,6 +95,7 @@ struct Generate {
     Graph g,extra{};
     int k[13],limit[13],rank[13][13]{};
     Mask dead;
+    bool four;
     std::vector<std::pair<int,int>> pairs;
     struct Automorphism {
         Move move;
@@ -108,7 +109,7 @@ struct Generate {
     std::vector<Selection> valid;
     int chosen[80];
 
-    explicit Generate(Half& h) : h(h), g(h.mates) {}
+    Generate(Half& h, bool four) : h(h), g(h.mates), four(four) {}
 
     Mask forbidden(int i) const {
         Mask bad=g[i]|bit(i);
@@ -192,6 +193,7 @@ struct Generate {
         for(int i=0;i<h.size;i++) {
             k[i]=size_of(h.mates[i]&h.ordinary);
             limit[i]=4-(i<h.shared)+!!(g[i]&p);
+            if(four && i<h.shared && !(g[i]&p)) limit[i]=2;
             if(p&bit(i)) continue;
             for(int j=0;j<i;j++) if(!((p|forbidden(i))&bit(j))) {
                 rank[i][j]=rank[j][i]=pairs.size();
@@ -221,7 +223,10 @@ struct Generate {
 
     void all() {
         for(Mask p=0;p<=h.all;p++)
-            if(!(p&h.ordinary) && size_of(p)<=3) start(p);
+            if(!(p&h.ordinary) && size_of(p)<=(four?4:3)) {
+                if(h.index==10 && (size_of(p)<2 || size_of(p)>3)) continue;
+                start(p);
+            }
     }
 };
 #endif

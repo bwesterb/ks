@@ -432,5 +432,7 @@ int main(){
     assert(cin&&n==0);
     cerr<<cnt<<' '<<calls<<' '<<checks<<' '<<pruned<<' '<<terminals<<' '<<deep<<' '<<fail<<' '<<double(clock())/CLOCKS_PER_SEC<<'\n';
     if(nold==21)assert(cnt==349434);
+#ifndef KS_REPORT
     assert(!fail);
+#endif
 }

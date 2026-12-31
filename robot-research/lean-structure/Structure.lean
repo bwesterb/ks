@@ -63,6 +63,29 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EqualPairs.Chart
+import EqualPairs.Chart10
+import EqualPairs.Chart11
+import EqualPairs.Chart16
+import EqualPairs.Chart5
+import EqualPairs.Chart6
+import EqualPairs.Chart7
+import EqualPairs.Chart8
+import EqualPairs.Chart9
+import EqualPairs.Checks
+import EqualPairs.Data
+import EqualPairs.Eight
+import EqualPairs.Examples
+import EqualPairs.Exist
+import EqualPairs.Extend
+import EqualPairs.Field
+import EqualPairs.Main
+import EqualPairs.Odd
+import EqualPairs.OddData
+import EqualPairs.OddStatement
+import EqualPairs.Rigid
+import EqualPairs.Shape
+import EqualPairs.Statement
 import Tetrahedra.Colour
 import Tetrahedra.Copy
 import Tetrahedra.Data
@@ -13153,4 +13176,35 @@ section
 #print axioms Tetrahedra.Examples.six_occurs
 #print axioms Tetrahedra.Examples.needs_separated
 #print axioms Tetrahedra.Examples.each_extra_occurs
+end
+
+section
+#print axioms EqualPairs.eightExist
+#print axioms EqualPairs.eightRigid
+#print axioms EqualPairs.root_one
+#print axioms EqualPairs.sixteen
+#print axioms EqualPairs.oneShape
+#print axioms EqualPairs.distinct
+#print axioms EqualPairs.sixMore
+#print axioms EqualPairs.covers28
+#print axioms EqualPairs.three_up
+#print axioms EqualPairs.twoColumns
+#print axioms EqualPairs.twoBits
+#print axioms EqualPairs.kernelSeparates
+#print axioms EqualPairs.triples
+#print axioms EqualPairs.threeIsProper
+#print axioms EqualPairs.threeOneOne
+#print axioms EqualPairs.reduction
+#print axioms EqualPairs.fewerConditions
+#print axioms EqualPairs.affineHull
+#print axioms EqualPairs.parity
+#print axioms EqualPairs.fiveSharp
+#print axioms EqualPairs.fiveSuffice
+#print axioms EqualPairs.oddThrough18
+#print axioms EqualPairs.placed_self
+#print axioms EqualPairs.terminals_deleted
+#print axioms EqualPairs.terminals_equal
+#print axioms EqualPairs.two_roots
+#print axioms EqualPairs.free_cover
+#print axioms EqualPairs.not_two
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -167,6 +167,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `MarkovOrbit/` | **systems from one family**: choose axes so that all directions off the three coordinate planes belong to one orbit of the side moves. Then at least 31 directions are needed, 31 or 32 always contain the 31 of Conway and Kochen, and 33 contain those or their 33. The search is checked in Lean. No hypothesis ([061b](../math-model/frame-skeleton/061b-the-markov-orbit.md)) |
 | `CommonMate/` | **two directions v, z that are neither equal nor at a right angle**: the bases through v, plus those through z, plus the larger of their two loads, are at most the number of all bases minus 4, plus 0, 1 or 2 for how their common perpendicular shares bases with them. The load of a direction counts, over all its neighbours, the bases that contain the neighbour but not the direction. Also the exact cost at a direction in three bases when there are twelve bases. No hypothesis ([056y](../math-model/base-types/056y-the-cost-of-a-common-mate.md)) |
 | `SwitchCycles/` | **rings of right angles seen from any point**: look along any direction at a right angle to no direction of the system. In an uncolourable system closed rings of right angles visit every direction at least as often as it lies in a base, and the excess of their turns over 90° each adds up to at most (number of bases − 4) quarter turns. So one ring has at least 3k + 4 directions, where k ≥ 1 is its own excess in quarter turns. If no such rings exist, a colouring is given explicitly. Also for a direction of the system itself that leaves five bases untouched. No hypothesis ([051m](../math-model/connectivity/051m-cycles-of-quadrant-switches.md)) |
+| `ExceptionalTurn/` | **two bases and the nine angles between their directions**: at most one of the nine turns is special (a value below 1/3), and the values below 1 lie on one matching of the two bases. This limits how often a pair of bases can be rewarded in the averages. No hypothesis. Also: eleven bases on at least 29 directions, all the bases there are, have **at least 36 contacts**, with one hypothesis, a list of seven local estimates that a program checks ([057u](../math-model/turn-count/057u-exceptional-permutation.md), [057v](../math-model/turn-count/057v-thirty-six-contacts.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

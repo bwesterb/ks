@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExceptionalTurn.Contacts
+import ExceptionalTurn.Count
+import ExceptionalTurn.Entries
+import ExceptionalTurn.Examples
+import ExceptionalTurn.General
+import ExceptionalTurn.Harmonic
+import ExceptionalTurn.Later
+import ExceptionalTurn.Main
+import ExceptionalTurn.Normal
+import ExceptionalTurn.Pay
+import ExceptionalTurn.Rays
+import ExceptionalTurn.Repeat
+import ExceptionalTurn.Reward
+import ExceptionalTurn.Statement
+import ExceptionalTurn.Thirty
+import ExceptionalTurn.Weights
 import SwitchCycles.Angle
 import SwitchCycles.Assign
 import SwitchCycles.Board
@@ -5993,4 +6009,38 @@ section
 #print axioms SwitchCycles.Examples.ck_thirteen
 #print axioms SwitchCycles.Examples.bound_fails
 #print axioms SwitchCycles.Examples.five_met
+end
+
+section
+#print axioms ExceptionalTurn.part_one
+#print axioms ExceptionalTurn.part_two
+#print axioms ExceptionalTurn.part_two_sharp
+#print axioms ExceptionalTurn.part_three
+#print axioms ExceptionalTurn.sharp_weights
+#print axioms ExceptionalTurn.examples
+#print axioms ExceptionalTurn.turn_count
+#print axioms ExceptionalTurn.turn_count_max
+#print axioms ExceptionalTurn.term_le_max
+#print axioms ExceptionalTurn.one_turn
+#print axioms ExceptionalTurn.harmonic_count
+#print axioms ExceptionalTurn.rule_count
+#print axioms ExceptionalTurn.other_ge_psi
+#print axioms ExceptionalTurn.F_lt_psi
+#print axioms ExceptionalTurn.other_sharp
+#print axioms ExceptionalTurn.rule_example
+#print axioms ExceptionalTurn.JK_four
+#print axioms ExceptionalTurn.D_four
+#print axioms ExceptionalTurn.nine_count
+#print axioms ExceptionalTurn.once_needed
+#print axioms ExceptionalTurn.third_sharp
+#print axioms ExceptionalTurn.cond_needed
+#print axioms ExceptionalTurn.duplicates
+#print axioms ExceptionalTurn.b_le_four
+#print axioms ExceptionalTurn.summand_qE
+#print axioms ExceptionalTurn.payments
+#print axioms ExceptionalTurn.total_score
+#print axioms ExceptionalTurn.inequality_general
+#print axioms ExceptionalTurn.inequality_one
+#print axioms ExceptionalTurn.thirty_six
+#print axioms ExceptionalTurn.thirtySix_repeats
 end

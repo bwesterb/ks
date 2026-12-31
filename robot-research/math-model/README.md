@@ -84,6 +84,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [056d, classifying an essential basis at six](base-types/056d-essential-basis-at-six.md) forces **Peres 33 or the cubic 39** when an essential basis leaves exactly six listed bases. Thus at least seven must remain through order 32, or for T ≤ 12. At any order at most one listed basis can attain six.
 * [057, implication and equality](type-costs/057-implication-and-equality.md) gives sharp **2, 3 and 6** base costs for incompatibility, implication and equality of two nonorthogonal rays. [057b, classification at six](type-costs/057b-six-base-equality.md) forces two Clifton gadgets with a shared mate and seventeen rays.
 * [057c, one- and two-terminal table](type-costs/057c-one-and-two-terminal-table.md) gives both listed and geometric base costs or bounds for every type, with exact witnesses, and connects forcing to the cost of a simultaneous zero.
+* [058, deleting a closed neighbourhood](neighbourhood-types/058-deleting-a-closed-neighbourhood.md) gives the exact type at a ray after **any subset of its neighbours** is deleted. At eleven geometric bases the unique extra neighbours of private degree-three rays must all be distinct, with only private neighbours of their own.
 
 ## Forcing a zero
 

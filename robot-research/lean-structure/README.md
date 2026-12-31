@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -180,6 +180,9 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `DirectedContacts/` | **bases that can be left out when a direction is forbidden to be 1.** A base with a direction from which nothing leads on to another base changes nothing: leave it out and the direction is still forbidden. This may be repeated, but at least nine bases always stay. So with twelve bases at most one or two can go. Also: at most two of nine such bases have only a single lead to the others. No hypothesis ([056ac](../math-model/base-types/056ac-directed-contacts.md); its remark on 056ab is not part of it) |
 | `ThirtySixContacts/` | **eleven bases without a shared direction need at least 36 linked pairs of bases.** The step from a few numbers to the theorem: how often a direction wins its own base but loses to a linked one, for any number of links. One hypothesis, `TurnLocal`: an inequality between real numbers for two links at one direction, which a program checks with intervals ([057v](../math-model/turn-count/057v-thirty-six-contacts.md)) |
 | `TwoHighStars/` | **twelve bases on 29 or 30 directions: at most one direction is in three bases.** The part by hand: every system with two such directions, not at a right angle, gives one of the graphs that the search goes through. Hypotheses: that search itself, and at least fifteen directions off the planes of every frame (047f); for the last sentence also the two searches and the table of 056n, 056q and 056s ([056v](../math-model/base-types/056v-two-nonorthogonal-high-stars.md)) |
+| `OneLowPair/` | **twelve bases, a direction in three of them: at most one of the other bases is weakly linked.** On 29 or 30 directions, and under the two conditions of the text on its partners, at most one base with two directions left has one of them with a single link. Hypotheses: two earlier results that need searches, 056v and a count of 057k ([056ab](../math-model/base-types/056ab-one-low-pair.md)) |
+| `FifthNeighbour/` | **five bases on thirteen directions need five neighbours.** If a direction cannot be 0 and exactly five bases contain neither it nor a neighbour of it, and these consist of thirteen directions, then it has at least five neighbours. For systems of any size. With an example that has six. No hypothesis ([051p](../math-model/connectivity/051p-two-repeated-rays.md)) |
+| `NegativeSixth/` | **an average over all directions that may be subtracted.** Mistakes of an uncolourable system hardly overlap, so a certain sum over all its bases stays small; proved for any number of bases, also with shared directions. For eleven bases: at least 39 linked pairs. Hypotheses: two estimates at one base, checked by a program with intervals, and the case with a shared direction from 057y ([057za](../math-model/turn-count/057za-negative-sixth-harmonic.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

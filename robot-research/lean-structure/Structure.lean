@@ -63,6 +63,37 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NegativeSixth.Constant
+import NegativeSixth.Count
+import NegativeSixth.Examples
+import NegativeSixth.Final
+import NegativeSixth.Integral
+import NegativeSixth.Main
+import NegativeSixth.Moment
+import NegativeSixth.Product
+import NegativeSixth.Statement
+import NegativeSixth.Symmetry
+import NegativeSixth.Vector
+import FifthNeighbour.Angles
+import FifthNeighbour.Completion
+import FifthNeighbour.Conf
+import FifthNeighbour.Cubic
+import FifthNeighbour.Examples
+import FifthNeighbour.Extra
+import FifthNeighbour.Main
+import FifthNeighbour.Quadratic
+import FifthNeighbour.RightAngles
+import FifthNeighbour.Selections
+import FifthNeighbour.Shape
+import FifthNeighbour.Statement
+import FifthNeighbour.TwoLines
+import OneLowPair.Core
+import OneLowPair.Count
+import OneLowPair.Examples
+import OneLowPair.Local
+import OneLowPair.Main
+import OneLowPair.Seven
+import OneLowPair.Statement
 import TwoHighStars.Cases
 import TwoHighStars.Control
 import TwoHighStars.Data
@@ -6565,4 +6596,95 @@ open TwoHighStars
 #print Interiors
 #print NotTwoApart
 #print AtMostOne
+end
+
+section
+open OneLowPair
+#print axioms rule_B
+#print axioms gap_loss
+#print axioms mate_extra
+#print axioms leaf
+#print axioms stars
+#print axioms losses
+#print axioms split
+#print axioms forest
+#print axioms outer_contact
+#print axioms drop_two
+#print axioms Setting.M_ge
+#print axioms Setting.missing_three
+#print axioms Setting.seven
+#print axioms Setting.eight
+#print axioms Setting.in_pair
+#print axioms Setting.in_full
+#print axioms Setting.two_active
+#print axioms Setting.core
+#print axioms Setting.one_low
+#print axioms Setting.one_dirLow
+#print axioms Setting.directed_eq
+#print axioms Setting.two_side_rays
+#print axioms Setting.two_contacts
+#print axioms Setting.private_contacts
+#print axioms setting_of
+#print axioms one_low_pair
+#print axioms Examples.uncolourable_needed
+#print axioms Examples.twelve_needed
+#print axioms Examples.forest_five
+end
+
+section
+open FifthNeighbour
+#print axioms fifth_neighbour
+#print axioms ks_fifth_neighbour
+#print axioms fourteen_rays
+#print axioms busy_neighbour
+#print axioms exactly_five
+#print axioms five_horizontals
+#print axioms busy_horizontal
+#print axioms exists_conf
+#print axioms Conf.shapes
+#print axioms Conf.out_slope
+#print axioms Conf.inn_slope
+#print axioms Conf.together_right
+#print axioms Conf.apart_right
+#print axioms Conf.together_heights
+#print axioms Conf.apart_heights
+#print axioms completion
+#print axioms sector
+#print axioms products
+#print axioms quadratic
+#print axioms parity
+#print axioms cubic
+#print axioms Conf.not_together
+#print axioms Conf.not_apart
+#print axioms Examples.first_shape
+#print axioms Examples.second_shape
+#print axioms Examples.hypotheses_met
+#print axioms Examples.six_occur
+#print axioms Examples.angles_first
+#print axioms Examples.angles_second
+#print axioms Examples.both_needed
+end
+
+section
+#print axioms NegativeSixth.section_two
+#print axioms NegativeSixth.section_one
+#print axioms NegativeSixth.section_three
+#print axioms NegativeSixth.five_exact
+#print axioms NegativeSixth.moment_of
+#print axioms NegativeSixth.inequalityThree
+#print axioms NegativeSixth.payments
+#print axioms NegativeSixth.rewards_le
+#print axioms NegativeSixth.sum_prices
+#print axioms NegativeSixth.EE_bound
+#print axioms NegativeSixth.total
+#print axioms NegativeSixth.selection_any
+#print axioms NegativeSixth.disjointCase
+#print axioms NegativeSixth.thirtyNine
+#print axioms NegativeSixth.Examples.identity_one
+#print axioms NegativeSixth.Examples.identity_thirds
+#print axioms NegativeSixth.Examples.rows_needed
+#print axioms NegativeSixth.Examples.quarter_crude
+#print axioms NegativeSixth.Examples.ck_moment
+#print axioms NegativeSixth.Examples.local_zero
+#print axioms NegativeSixth.Examples.local_two
 end

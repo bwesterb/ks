@@ -63,6 +63,28 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineRequired.Arc
+import NineRequired.Average
+import NineRequired.Checker
+import NineRequired.Conf
+import NineRequired.Count
+import NineRequired.Examples
+import NineRequired.FourPairs
+import NineRequired.General
+import NineRequired.Grid
+import NineRequired.Main
+import NineRequired.Planar
+import NineRequired.Rows
+import NineRequired.Search
+import NineRequired.Select
+import NineRequired.Shape
+import NineRequired.SignCheck
+import NineRequired.SignComplete
+import NineRequired.SignComplete2
+import NineRequired.SignSound
+import NineRequired.SignTables
+import NineRequired.Statement
+import NineRequired.Tables
 import ThreeExtraEnds.Avoid
 import ThreeExtraEnds.Choice
 import ThreeExtraEnds.Core
@@ -2983,4 +3005,32 @@ section
 #print axioms ThreeExtraEnds.textForm_of
 #print axioms ThreeExtraEnds.Examples.ck_ends
 #print axioms ThreeExtraEnds.Examples.needs_uncolourable
+end
+
+section
+#print axioms NineRequired.select
+#print axioms NineRequired.average
+#print axioms NineRequired.Data.OK.isTable
+#print axioms NineRequired.table3_ok
+#print axioms NineRequired.table4_ok
+#print axioms NineRequired.table5_ok
+#print axioms NineRequired.SignModel.refute_sound
+#print axioms NineRequired.no_A
+#print axioms NineRequired.no_B
+#print axioms NineRequired.no_C
+#print axioms NineRequired.no_D
+#print axioms NineRequired.no_four
+#print axioms NineRequired.count
+#print axioms NineRequired.not_forces
+#print axioms NineRequired.basePrice_nine
+#print axioms NineRequired.exists_choice
+#print axioms NineRequired.members_le
+#print axioms NineRequired.eleven_flat
+#print axioms NineRequired.through_le
+#print axioms NineRequired.exists_choice_through
+#print axioms NineRequired.Examples.met
+#print axioms NineRequired.Examples.not_23
+#print axioms NineRequired.Examples.bases_needed
+#print axioms NineRequired.Examples.search_finds
+#print axioms NineRequired.Examples.table_refuses
 end

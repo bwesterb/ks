@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CrossedStars.Data
+import CrossedStars.Equality
+import CrossedStars.Examples
+import CrossedStars.Frame
+import CrossedStars.Logs
+import CrossedStars.Main
+import CrossedStars.Moves
+import CrossedStars.Nine
+import CrossedStars.Stars
+import CrossedStars.Statement
+import CrossedStars.Touch
 import SignedOrders.Check
 import SignedOrders.Examples
 import SignedOrders.Main
@@ -13312,4 +13323,30 @@ section
 #print axioms SignedOrders.Refusals.no9
 #print axioms SignedOrders.Refusals.no10
 #print axioms SignedOrders.Refusals.no11
+end
+
+section
+#print axioms CrossedStars.Crossed.name_injective
+#print axioms CrossedStars.Crossed.old_card
+#print axioms CrossedStars.exists_frame
+#print axioms CrossedStars.Frame.touch_iff
+#print axioms CrossedStars.K_leaf
+#print axioms CrossedStars.four_blocks
+#print axioms CrossedStars.K_le
+#print axioms CrossedStars.sixteen
+#print axioms CrossedStars.fifteen
+#print axioms CrossedStars.centres45
+#print axioms CrossedStars.best
+#print axioms CrossedStars.cap_eq
+#print axioms CrossedStars.count
+#print axioms CrossedStars.nine_of_twelve
+#print axioms CrossedStars.nine_sub
+#print axioms CrossedStars.good_all
+#print axioms CrossedStars.forced
+#print axioms CrossedStars.through30
+#print axioms CrossedStars.ck_crossed
+#print axioms CrossedStars.ck_K
+#print axioms CrossedStars.ck_nine
+#print axioms CrossedStars.y15_crossed
+#print axioms CrossedStars.y15_K
 end

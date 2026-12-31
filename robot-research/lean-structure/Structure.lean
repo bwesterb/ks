@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoThreefold.Count
+import TwoThreefold.Examples
+import TwoThreefold.General
+import TwoThreefold.Graph
+import TwoThreefold.Main
+import TwoThreefold.Place
+import TwoThreefold.Statement
+import TwoThreefold.System
+import TwoThreefold.Table
 import ThirteenHoles.Check
 import ThirteenHoles.Contacts
 import ThirteenHoles.Direct
@@ -4783,4 +4792,33 @@ section
 #print axioms ThirteenHoles.Examples.pairs_needed
 #print axioms ThirteenHoles.Examples.open28
 #print axioms ThirteenHoles.Examples.conclusion_fails
+end
+
+section
+#print axioms TwoThreefold.placed_of
+#print axioms TwoThreefold.touched_card
+#print axioms TwoThreefold.touched_pair
+#print axioms TwoThreefold.load_bound
+#print axioms TwoThreefold.pair_load_bound
+#print axioms TwoThreefold.sides_add_free
+#print axioms TwoThreefold.groups_of
+#print axioms TwoThreefold.private_extra
+#print axioms TwoThreefold.normal_extra
+#print axioms TwoThreefold.Placed.one_normal
+#print axioms TwoThreefold.Placed.one_side
+#print axioms TwoThreefold.Placed.side_words
+#print axioms TwoThreefold.Placed.triple_words
+#print axioms TwoThreefold.Placed.blocked_octant
+#print axioms TwoThreefold.Placed.card_rays
+#print axioms TwoThreefold.Form.count
+#print axioms TwoThreefold.Twelve.form_of
+#print axioms TwoThreefold.Twelve.no_base_331
+#print axioms TwoThreefold.Twelve.threefold_apart
+#print axioms TwoThreefold.Twelve.seven_is_322
+#print axioms TwoThreefold.Twelve.base_total
+#print axioms TwoThreefold.side_of_many
+#print axioms TwoThreefold.words_of
+#print axioms TwoThreefold.Twelve.at_most_four
+#print axioms TwoThreefold.Examples.geometry_met
+#print axioms TwoThreefold.Examples.order_needed
 end

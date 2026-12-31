@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveLabels.Angles
+import FiveLabels.Bridge
+import FiveLabels.Core
+import FiveLabels.Examples
+import FiveLabels.Five
+import FiveLabels.FourAngles
+import FiveLabels.Main
+import FiveLabels.Numbers
+import FiveLabels.Residue
+import FiveLabels.Six
+import FiveLabels.Statement
 import Dodecahedral.Colours
 import Dodecahedral.Examples
 import Dodecahedral.Linear
@@ -11748,4 +11759,33 @@ section
 #print axioms Dodecahedral.angle
 #print axioms Dodecahedral.other_root
 #print axioms Dodecahedral.not_zero
+end
+
+section
+open FiveLabels
+#print axioms pattern
+#print axioms table
+#print axioms wcd_index
+#print axioms bd_index
+#print axioms acc_index
+#print axioms connected
+#print axioms Ang.add
+#print axioms Ang.unique
+#print axioms dependent
+#print axioms irrational_at_one
+#print axioms rank_one
+#print axioms exists_wholeCoordinates
+#print axioms turnRank_eq_sum
+#print axioms Par8.no_six
+#print axioms five_of_four
+#print axioms fifth_label
+#print axioms four_angles
+#print axioms not_four
+#print axioms small_labels
+#print axioms Examples.ck_critical
+#print axioms Examples.ck_pattern
+#print axioms Examples.ck_four_angles
+#print axioms Examples.ck_coordinates
+#print axioms Examples.a29
+#print axioms Examples.critical_needed
 end

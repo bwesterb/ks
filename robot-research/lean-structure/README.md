@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and fifty-one folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and fifty-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -296,6 +296,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `HigherCounts/` | **at least 28 or 29 extra pairs** on seven of the hardest arrangements of twelve bases on 29 rays ([066h](../math-model/flat-cycles/066h-seven-patterns.md)): 28 on three of them and 29 on two others follow without assuming any price; the last two (28 and 29) use five prices that are named hypotheses. The results of other texts that this rests on are named hypotheses too |
 | `TwoPartitions/` | **the same rays cut into bases in two ways**: thirty rays that split into ten bases, and in another way into ten others, in three patterns, each with its placement and with 192, 168 and 144 colourings ([057zzas](../math-model/even-bases/057zzas-two-partitions.md)); and such sets of 3m rays for every m from 9 on ([057zzat](../math-model/even-bases/057zzat-all-partition-sizes.md)). That fewer than nine bases never works, and that there are only three patterns, rests on two searches that are named hypotheses. Also two exclusions from [057zzau](../math-model/even-bases/057zzau-all-even-patterns.md) |
 | `Dodecahedral/` | **a dodecahedron of bases**: thirty rays, one per edge of a dodecahedron, with a basis at each of the twenty vertices ([057zzal](../math-model/even-bases/057zzal-dodecahedral-frames.md)). It can be placed in space with exactly those bases and exactly sixty right angles, and every placement is this one up to rotation and swapping opposite labels; the two labellings are not congruent. The twenty bases have rank 19 in characteristic two, where only their full sum vanishes, and 20 over every other field. There are 36 colourings and 60 colourings with three colours. Nothing is assumed. |
+| `FiveLabels/` | **systems with exactly five kinds of lengths** ([081c](../math-model/turn-fields/081c-equality-at-five-classes.md), [081d](../math-model/turn-fields/081d-equality-at-four-angles.md)): take a KS system in which every ray is needed and all squared cosines are rational. If its turns have exactly five square classes, there is only one possible pattern of labels, bases and coordinates. If the angles have the least possible rational rank, four, the classes are 1, 2, 3, 6 and a number that is 5 modulo 24. Conway and Kochen's 31 rays are an example, with a = 5; with one superfluous ray the pattern can fail. No outside result is assumed. |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

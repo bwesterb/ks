@@ -63,6 +63,29 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import VirtualContact.Bounds
+import VirtualContact.Budget
+import VirtualContact.Costs
+import VirtualContact.Count
+import VirtualContact.Cut
+import VirtualContact.Examples
+import VirtualContact.Far
+import VirtualContact.Main
+import VirtualContact.One1
+import VirtualContact.OneDef
+import VirtualContact.Price
+import VirtualContact.Reduce
+import VirtualContact.RunANN
+import VirtualContact.RunANNN
+import VirtualContact.RunBNN
+import VirtualContact.RunNNN
+import VirtualContact.RunNNNN
+import VirtualContact.Statement
+import VirtualContact.Terminal
+import VirtualContact.Total
+import VirtualContact.Turn
+import VirtualContact.TwentySeven
+import VirtualContact.Unmarked
 import OrdinaryInteriors.Control
 import OrdinaryInteriors.Data
 import OrdinaryInteriors.Examples
@@ -9451,4 +9474,26 @@ open OrdinaryInteriors
 #print axioms Control.rules_met₀
 #print axioms Control.rules_met₁
 #print axioms Control.colouring_needed
+end
+
+section
+#print axioms VirtualContact.any_ten
+#print axioms VirtualContact.all_ten
+#print axioms VirtualContact.forcedPair_27
+#print axioms VirtualContact.noCubicBase_30
+#print axioms VirtualContact.connected_31
+#print axioms VirtualContact.list_27
+#print axioms VirtualContact.all_28
+#print axioms VirtualContact.far_four
+#print axioms VirtualContact.Pair.reduce
+#print axioms VirtualContact.total27
+#print axioms VirtualContact.terminal_turn
+#print axioms VirtualContact.core_term
+#print axioms VirtualContact.core_all
+#print axioms VirtualContact.forced_mass
+#print axioms VirtualContact.forced_mass_w
+#print axioms VirtualContact.Examples.ten_exist
+#print axioms VirtualContact.Examples.needs_forced
+#print axioms VirtualContact.Examples.not_both
+#print axioms VirtualContact.Examples.needs_two
 end

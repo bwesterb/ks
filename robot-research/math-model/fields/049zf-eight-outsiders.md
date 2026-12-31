@@ -20,7 +20,7 @@ where two rays have a unique common perpendicular. Here Q is
 any set closed under taking the common perpendicular of two
 members when that perpendicular is in the system.
 
-The proof is by hand. The jump from eight to nine **does**
+The proof for eight is by hand. The jump from eight to nine **does**
 matter for the stated universal extension of colourings. Take
 three disjoint outside triangles, each of their nine vertices
 having its own private neighbour in the independent set Q,
@@ -250,3 +250,92 @@ All cases use at most two omissions. With five or fewer
 vertices the only two-triangle case has a common vertex and
 no further vertices. Selecting the common vertex suffices
 with one omission. With fewer than three vertices H is empty.
+
+
+## 6. Nine vertices and three omissions
+
+Here is a separate small **computer-assisted** extension.
+Through nine outside vertices there is a set S of at most
+three vertices of Q such that every colouring of Q avoiding S
+extends. The example in the introduction shows sharpness.
+
+More strongly, suppose a family of colourings of Q can omit
+any two or fewer vertices together and **none** of those
+colourings extends. If there are nine outside vertices, all
+the following conclusions hold.
+
+* Each outside vertex has a support in Q, and this support
+  is selected in some member of the family. At least six
+  distinct supports occur.
+* H has three or four triangles. Each matched edge has
+  an endpoint on one of them.
+* When H has three triangles, the supports on different
+  roles are distinct. A role is one edge of M, or one
+  vertex not on M.
+
+The reduction in §1 must retain all nine vertices, since
+otherwise two omissions suffice. Use the same graph H and
+matching M. A selection of supports gives a bit on each role,
+with the bit zero if a support is absent. Temporarily allow all
+these bits to vary independently.
+
+For a fixed bit string, try each independent set T meeting
+every triangle of H. Require a one on the role of each edge
+of M missed by T and a zero on the role of each member of T
+on an H triangle. These tests are necessary and sufficient
+for some T to work. A successful T can be trimmed as in §1.
+For necessity use the actual set selected on H.
+
+Call a set of roles safe if every bit string zero on those
+roles passes. A safe set of size at most three always exists.
+Taking the supports on its roles gives the first assertion.
+A safe set of size at most two contradicts the assumption
+that none of the given colourings extends. In the remaining
+cases **each role lies on a safe triple**. Thus a role whose
+support is absent or never selected would allow an extension
+by omitting the supports on the other two roles. Also any
+two roles in one safe triple must have distinct supports.
+
+Use the [checker](nine_outsiders.py) in this directory.
+
+```sh
+python3 -B nine_outsiders.py
+```
+
+Generate H by [047](../interior/047-twelve-interior-rays.md).
+Across the graphs on nine vertices of minimum degree two
+there are 337 graph and matching pairs, counting labelled
+matchings on each representative. The minimum size of a safe
+set is one, two or three on respectively 106, 199 and 32
+pairs. The last 32 have the following counts.
+
+| Triangles in H | No matched edge | One | Two | Three |
+|---:|---:|---:|---:|---:|
+| 3 | 6 | 11 | 9 | 4 |
+| 4 | 1 | 1 | 0 | 0 |
+
+The checker verifies the matched-edge condition. To check for
+repeated supports, exclude pairs of roles on a common safe
+triple, pairs having a common neighbour in H and pairs joined
+by an H edge. Indeed a shared support on an edge would put the
+two vertices in the same role. The only case with any pairs
+left is the entry with four triangles and one matched edge.
+There are at most two possible repetitions among its eight
+roles. This proves all assertions.
+
+**Field consequence.** For real rays, if Q is given by
+coordinates over a field F, each component of H has coordinates
+over at most a quadratic extension of F. Every component has
+a triangle by the matched-edge condition. Its three labels
+are distinct pairwise nonperpendicular rays in Q, since a
+repeat or a perpendicular pair would give a four-cycle. For
+labels \(p,q,r\) solve for the first vertex x on \(p^\perp\)
+by
+
+\[
+      (x\cdot q)(x\cdot r)-(x\cdot x)(q\cdot r)=0 .
+\]
+
+This quadratic is nonzero at \(p\times q\). Each next vertex
+is obtained by crossing one already placed neighbour with its
+support in Q. Thus each component needs only its first root.

@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TenAway.Examples
+import TenAway.Main
+import TenAway.Statement
 import FourTrees.Examples
 import FourTrees.Groups
 import FourTrees.Main
@@ -11138,4 +11141,23 @@ open FourTrees
 #print axioms Examples.text_step_fails
 #print axioms Examples.tight_example
 #print axioms Examples.seven_not_enough
+end
+
+section
+open TenAway
+#print axioms flat_thirty
+#print axioms six_ordinary
+#print axioms mul_add_ten
+#print axioms rule_of_ten
+#print axioms thirty
+#print axioms twenty_seven_listed
+#print axioms numExtra_eq
+#print axioms twenty_seven
+#print axioms twentySeven
+#print axioms earlier_of
+#print axioms rule_of_ten'
+#print axioms twentySeven'
+#print axioms four_trees_30
+#print axioms single_ray
+#print IntegralTurns.TwentySeven
 end

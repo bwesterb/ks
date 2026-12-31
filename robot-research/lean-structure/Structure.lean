@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AngularRecords.Cert15
+import AngularRecords.Cert16
+import AngularRecords.Check
+import AngularRecords.Examples
+import AngularRecords.Lift
+import AngularRecords.Main
+import AngularRecords.Reduction
+import AngularRecords.Share
+import AngularRecords.Statement
+import AngularRecords.Text
 import SplitSlots.Check
 import SplitSlots.Compare
 import SplitSlots.Core
@@ -7261,4 +7271,36 @@ section
 #print axioms SplitSlots.Examples.ck_prescribed
 #print axioms SplitSlots.Examples.ck_full
 #print axioms SplitSlots.Examples.met
+end
+
+section
+open AngularRecords
+#print axioms exists_records
+#print axioms Records.turns
+#print axioms Records.overlap_le
+#print axioms Arm.upper
+#print axioms Records.lower
+#print axioms lead
+#print axioms opposite
+#print axioms pairShare
+#print axioms text_R
+#print axioms no_revolution
+#print axioms equal_scan
+#print axioms reduce_plane
+#print axioms one_full_of_check
+#print axioms finiteCheck_fifteen
+#print axioms finiteCheck_sixteen
+#print axioms select
+#print axioms one_full_triple_sixteen
+#print axioms one_full_triple
+#print axioms not_forces
+#print axioms two_full
+#print axioms seventeen_pairs
+#print axioms seventeen
+#print axioms not_finiteCheck_seventeen
+#print axioms eighteen
+#print axioms seventeen_needed
+#print axioms forces_eighteen
+#print axioms least_eighteen
+#print axioms not_basePrice_19
 end

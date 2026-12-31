@@ -63,6 +63,21 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Pentagons.BoxCheck
+import Pentagons.BoxSound
+import Pentagons.Cells
+import Pentagons.Discharge
+import Pentagons.Eleven
+import Pentagons.Examples
+import Pentagons.Flat
+import Pentagons.Formula
+import Pentagons.Global
+import Pentagons.Local
+import Pentagons.Main
+import Pentagons.Statement
+import Pentagons.Systems
+import Pentagons.Three
+import Pentagons.Triangle
 import CubicSystem.Boundary
 import CubicSystem.BoundaryStatement
 import CubicSystem.Central
@@ -3596,4 +3611,29 @@ open CubicSystem
 #print axioms Examples.private_example
 #print axioms Examples.single_needed
 #print axioms Examples.uncol_needed
+end
+
+section
+open Pentagons
+#print axioms section_one
+#print axioms section_two
+#print axioms total_identity
+#print axioms total_four
+#print axioms total_flat
+#print axioms total_six
+#print axioms pentagon_iff_hole
+#print axioms critical_pentagons
+#print axioms eleven_flat
+#print axioms eleven_bases
+#print axioms eleven_critical
+#print axioms walls_ge
+#print axioms three_rays
+#print axioms third_ray
+#print axioms odd_cycle_from_eight
+#print axioms odd_cycle
+#print axioms thirteen
+#print axioms Examples.sharp
+#print axioms Examples.four_needed
+#print axioms Examples.eight_basis
+#print axioms Examples.refuses
 end

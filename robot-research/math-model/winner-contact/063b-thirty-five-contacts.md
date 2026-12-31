@@ -157,7 +157,7 @@ edges, including the symmetric case α = β = π/4.
 
 ## 3. Integer verification
 
-Run [frame.cpp](frame.cpp) in this directory, allowing about
+Run [frame.cpp](frame.cpp) with [grid.hpp](grid.hpp) in this directory, allowing about
 0.8 GB of memory.
 
     g++ -std=c++20 -O3 -march=native frame.cpp -o /tmp/ks-frame

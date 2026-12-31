@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OddRings.Bridge
+import OddRings.Equality
+import OddRings.Examples
+import OddRings.Main
+import OddRings.Move
+import OddRings.Negative
+import OddRings.Overlap
+import OddRings.Path
+import OddRings.Regular
+import OddRings.Rotation
+import OddRings.Scalar
+import OddRings.Space
+import OddRings.Statement
 import EssentialBases.Coordinates
 import EssentialBases.Examples
 import EssentialBases.Extend
@@ -4447,4 +4460,42 @@ section
 #print axioms EssentialBases.Examples.two_sharp
 #print axioms EssentialBases.Examples.needs_uncolourable
 #print axioms EssentialBases.Examples.cubic_attains
+end
+
+section
+open OddRings
+#print axioms bounds_nonneg
+#print axioms bounds
+#print axioms bound_one
+#print axioms total_gt
+#print axioms exists_small
+#print axioms negative_product
+#print axioms negative_product_strict
+#print axioms product_invariant
+#print axioms regular_attains
+#print axioms exists_regular
+#print axioms equality_one
+#print axioms equality_two
+#print axioms equality_three
+#print axioms regular_unique
+#print axioms infimum
+#print axioms best_gt
+#print axioms best_lt
+#print axioms best_anti
+#print axioms best_limit
+#print axioms half_concave
+#print axioms quarter_turn
+#print axioms quarter_turn_any
+#print axioms regroup
+#print axioms overlap
+#print axioms overlap_price
+#print axioms three_exact
+#print axioms five_nonneg
+#print axioms negative_exists
+#print axioms nine_sharp
+#print axioms even_fails
+#print axioms positive_less
+#print axioms zero_turns
+#print axioms three_quarters
+#print axioms isRing_iff
 end

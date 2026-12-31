@@ -107,7 +107,7 @@ The exception for two turns matters.  With only short turns, one ring is certain
 | 060b | least total found by minimising: 180.00° | proved: `HalfTurn/` |
 | 060c | program run; own sampling gives the same range | proved: `HalfTurn/`, except one row of its table |
 | 060d | own minimising for rings of 5, 7 and 9 | proved: `OddRings/` |
-| 060f | the choice of turns tried in full; no plane through two directions blocks all rings in Conway-Kochen and Peres | in progress |
+| 060f | the choice of turns tried in full; no plane through two directions blocks all rings in Conway-Kochen and Peres | proved: `TwoRings/` |
 | near and far | own program, same counts | not done |
 
 **Not proved.**  The space of bases gives no better bound than the sphere so far.  What would help is a proof that many rings of section 5, without common parts, are always there; two are.

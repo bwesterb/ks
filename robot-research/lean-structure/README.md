@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last ninety-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last ninety-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -142,6 +142,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OddRings/` | the price of an odd ring of right angles: turn at each direction from its one neighbour to the other, then **the turns add up to more than 180° × √2, about 254.6°**, whatever the length. For each length the regular ring is cheapest, and it is the only one that is that cheap. No hypothesis ([060d](../math-model/holonomy/060d-odd-rings.md)) |
 | `TwoTerminals/` | two directions that must both be 1 while a few bases are coloured: how close together is close enough? **Always possible below 70.5° for two bases, 63.4° for three, 56.1° for four**, and each of these is exact; below 46.3° it is possible for five. So in an uncolourable list two directions missed together by at most five bases are more than 46.3° apart. No hypothesis ([027f](../math-model/zero-arcs/027f-two-terminals.md), [027g](../math-model/zero-arcs/027g-five-contexts.md)) |
 | `HalfTurn/` | the hypothesis of `FrameRings/`, proved: a ring of bases that moves all three axes round **turns by more than 180° in total**, by a short proof with quaternions; and exactly which turns reach 180°. For rings of five different directions with turns of at most 45°: which ones can move the axes, which must, and the exact range of the total, between 190.5° and 190.9°. No hypothesis ([060b](../math-model/holonomy/060b-half-turn.md), [060c](../math-model/holonomy/060c-cycling-pentagons.md)) |
+| `TwoRings/` | **every finite uncolourable system has two rings of at least five bases that share no direction and no base**, and the axes can be matched so that both move all three axes round. The turns are the shortest ones, chosen in advance, except for at most two neighbouring turns on each ring at a place of your choice; every turn is less than 90° and each total more than 180°. For the two rings by themselves, a polygon of m bases has exactly (2^m − (−1)^m)/3 matchings of the kind counted in the text. Not claimed: two rings with only shortest turns. No hypothesis ([060f](../math-model/holonomy/060f-two-disjoint-rings.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

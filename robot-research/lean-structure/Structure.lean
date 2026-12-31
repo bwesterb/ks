@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoRings.Cores
+import TwoRings.Cut
+import TwoRings.Examples
+import TwoRings.Incidence
+import TwoRings.Lift
+import TwoRings.Main
+import TwoRings.Polygons
+import TwoRings.Simple
+import TwoRings.Statement
+import TwoRings.Suppress
+import TwoRings.Switch
 import HalfTurn.Bound
 import HalfTurn.Bridge
 import HalfTurn.Counts
@@ -4603,4 +4614,22 @@ section
 #print axioms HalfTurn.peres_counts
 #print axioms HalfTurn.ck_assignments
 #print axioms HalfTurn.peres_assignments
+end
+
+section
+#print axioms TwoRings.two_rings_shortest
+#print axioms TwoRings.two_disjoint_rings
+#print axioms TwoRings.cycle_off_plane
+#print axioms TwoRings.cycle_off_two
+#print axioms TwoRings.exists_core_off
+#print axioms TwoRings.two_disjoint_cycles
+#print axioms TwoRings.two_incidence_cycles
+#print axioms TwoRings.switch_two
+#print axioms TwoRings.IsPolygon.count
+#print axioms TwoRings.path_simple
+#print axioms TwoRings.turn_simple
+#print axioms TwoRings.no_common_arc
+#print axioms TwoRings.Examples.exists_system
+#print axioms TwoRings.Examples.six_not_enough
+#print axioms TwoRings.Examples.two_needed
 end

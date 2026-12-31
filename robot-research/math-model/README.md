@@ -221,6 +221,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [057zr, equality at ten](large-stars/057zr-active-restrictions-at-ten.md) shows that the case of only ten common nonorthogonal rays would require at least eighteen active rays in every contradiction at either direction.
 * [057zt, eleven rays in common](large-stars/057zt-active-restrictions-at-eleven.md) extends the active contradiction bound to eleven common nonorthogonal rays, forcing at least six occupied leaves at either direction.
 * [058, deleting a closed neighbourhood](neighbourhood-types/058-deleting-a-closed-neighbourhood.md) gives the exact type at a ray after **any subset of its neighbours** is deleted. At eleven geometric bases the unique extra neighbours of private degree-three rays must all be distinct, with only private neighbours of their own.
+* [068, who can be one](deletions/068-who-can-be-one.md) gives three relations between deletion colourings. Every ray of Conway–Kochen 31 can be selected after at least **23 different deletions**. A ray-critical **61-ray integer example** has one ray that can never be selected after a single deletion.
 
 ## Forcing a zero
 

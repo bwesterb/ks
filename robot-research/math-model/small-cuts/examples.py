@@ -1,6 +1,6 @@
 """Verify the small real boundary types. All arithmetic is exact."""
 from itertools import combinations
-from boundary import boundary, triangles, bad11, implies
+from boundary import boundary, triangles, bad11, clifton, implies
 
 
 def integer_graph(v):
@@ -55,6 +55,8 @@ def clifton_extensions():
     E,F,D=(0,-1,1),(2,1,1),(-2,1,1)
     c,d=(0,1,0),(0,0,1)
     u,v,w,q=(-1,0,1),(1,-1,0),(-1,0,-1),(1,1,0)
+    assert integer_graph([A,B,c,d,q,w,v,u])==clifton
+    assert boundary(clifton,(0,1))=={0,1,2}
     assert integer_graph([F,A,w,q,d,c,v,u,E,B])==implies
     assert boundary(implies,(1,0))=={0,2,3}
     for V,(graph,terminals) in zip([[(1,-2,1),F,w,q,v,c,d,E,A,u,B],

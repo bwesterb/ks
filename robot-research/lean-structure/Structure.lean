@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoMoreLines.Contacts
+import TwoMoreLines.Examples
+import TwoMoreLines.High
+import TwoMoreLines.HighRuns
+import TwoMoreLines.Lines
+import TwoMoreLines.Main
+import TwoMoreLines.Private
+import TwoMoreLines.Rest
+import TwoMoreLines.Statement
+import TwoMoreLines.Types
 import EightMargin.Cases
 import EightMargin.CheckerN
 import EightMargin.Conf
@@ -4360,4 +4370,25 @@ section
 #print axioms EightMargin.normal_needed
 #print axioms EightMargin.search_finds
 #print axioms EightMargin.tables_refuse
+end
+
+section
+open TwoMoreLines
+#print axioms noTwoPairs
+#print axioms noPath
+#print axioms noLines
+#print axioms five_lines
+#print axioms extra_le_32
+#print axioms extra_le_34
+#print axioms extraPairs
+#print axioms target_count
+#print axioms centre_near_mate
+#print axioms Cut.extra_le
+#print axioms Labelled.extra_le
+#print axioms Labelled.card_rays
+#print axioms Examples.line3_colourable
+#print axioms Examples.line5_colourable
+#print axioms Examples.disjoint_met
+#print axioms Examples.contactBound_two
+#print axioms Examples.contactBound_nine
 end

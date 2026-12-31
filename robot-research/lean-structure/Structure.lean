@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoGrams.Apply
+import TwoGrams.Completion
+import TwoGrams.Examples
+import TwoGrams.Far
+import TwoGrams.Isolated
+import TwoGrams.Motions
+import TwoGrams.Near
+import TwoGrams.Order
+import TwoGrams.Rows
+import TwoGrams.Speed
+import TwoGrams.Statement
+import TwoGrams.Twist
 import TwelveUnknown.Angles
 import TwelveUnknown.Bridge
 import TwelveUnknown.Completion
@@ -10892,4 +10904,49 @@ open TwelveUnknown
 #print axioms TwelveUnknown.Examples.loose_pair_exists
 #print axioms TwelveUnknown.Examples.outgoing_projection
 #print axioms TwelveUnknown.Examples.incoming_not_projection
+end
+
+section
+#print axioms TwoGrams.fullRank_iff
+#print axioms TwoGrams.exists_twist
+#print axioms TwoGrams.Twist.unique
+#print axioms TwoGrams.Twist.same
+#print axioms TwoGrams.Twist.axis
+#print axioms TwoGrams.Twist.edge
+#print axioms TwoGrams.Family.signs
+#print axioms TwoGrams.one_rotation
+#print axioms TwoGrams.far
+#print axioms TwoGrams.far_rays
+#print axioms TwoGrams.far_signs
+#print axioms TwoGrams.far_iff
+#print axioms TwoGrams.not_fullRank_of_congruent
+#print axioms TwoGrams.exists_signs
+#print axioms TwoGrams.angular_edge
+#print axioms TwoGrams.no_relation
+#print axioms TwoGrams.motions
+#print axioms TwoGrams.no_speed
+#print axioms TwoGrams.ten_columns
+#print axioms TwoGrams.exists_minor
+#print axioms TwoGrams.det_eq
+#print axioms TwoGrams.order_ten
+#print axioms TwoGrams.axis_edge
+#print axioms TwoGrams.three_edges
+#print axioms TwoGrams.isolated
+#print axioms TwoGrams.second_base
+#print axioms TwoGrams.near
+#print axioms TwoGrams.near_31
+#print axioms TwoGrams.rank_six
+#print axioms TwoGrams.start_six
+#print axioms TwoGrams.second_zero
+#print axioms TwoGrams.ten_completed
+#print axioms TwoGrams.order_completed
+#print axioms TwoGrams.order_bisectors
+#print axioms TwoGrams.far_zero
+#print axioms TwoGrams.family_of_covered
+#print axioms TwoGrams.family_exists
+#print axioms TwoGrams.ring_family
+#print axioms TwoGrams.ring_placement
+#print axioms TwoGrams.ring_not_same
+#print axioms TwoGrams.ring_ranks
+#print axioms TwoGrams.cut_fails
 end

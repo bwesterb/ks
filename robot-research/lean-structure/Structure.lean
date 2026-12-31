@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Dodecahedral.Colours
+import Dodecahedral.Examples
+import Dodecahedral.Linear
+import Dodecahedral.Model
+import Dodecahedral.Pentagon
+import Dodecahedral.Rank
+import Dodecahedral.Statement
+import Dodecahedral.Unique
 import TwoPartitions.Counts
 import TwoPartitions.Examples
 import TwoPartitions.Exclude
@@ -11711,4 +11719,33 @@ section
 #print axioms TwoPartitions.Examples.size_nine
 #print axioms TwoPartitions.Examples.size_2027
 #print axioms TwoPartitions.Examples.one_only
+end
+
+section
+#print axioms Dodecahedral.theArrangement
+#print axioms Dodecahedral.dot_zero
+#print axioms Dodecahedral.counts
+#print axioms Dodecahedral.zeroOne_eq
+#print axioms Dodecahedral.colours_card
+#print axioms Dodecahedral.ranks
+#print axioms Dodecahedral.dependence
+#print axioms Dodecahedral.six_numbers
+#print axioms Dodecahedral.six_equal
+#print axioms Dodecahedral.all_equal
+#print axioms Dodecahedral.planar
+#print axioms Dodecahedral.Un.corner
+#print axioms Dodecahedral.Un.pentagon
+#print axioms Dodecahedral.Un.between
+#print axioms Dodecahedral.Un.forced
+#print axioms Dodecahedral.opposite
+#print axioms Dodecahedral.congruent
+#print axioms Dodecahedral.inv_scale
+#print axioms Dodecahedral.rotation
+#print axioms Dodecahedral.unique
+#print axioms Dodecahedral.placement_antipode
+#print axioms Dodecahedral.twoClasses
+#print axioms Dodecahedral.no_extra
+#print axioms Dodecahedral.angle
+#print axioms Dodecahedral.other_root
+#print axioms Dodecahedral.not_zero
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and fifty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and fifty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -295,6 +295,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `LoopSeries/` | **counting colourings by rings**: an exact sum over the rings and branching networks in the graph of rays and bases that is zero exactly when there is no colouring, for uniform weights and for squared cosines with any viewpoint ([083](../math-model/loop-series/083-counting-by-rings.md)). In a system where no ray can be missed, every ray lies in a connected piece with a negative contribution, and one odd ring of length l contributes at most cos(π/l)^l. At a ray in one basis and with at most four other neighbours, such a piece exists through a neighbour that can be 1 after deleting the ray ([083b](../math-model/loop-series/083b-reading-the-deletions.md)). Nothing is assumed |
 | `HigherCounts/` | **at least 28 or 29 extra pairs** on seven of the hardest arrangements of twelve bases on 29 rays ([066h](../math-model/flat-cycles/066h-seven-patterns.md)): 28 on three of them and 29 on two others follow without assuming any price; the last two (28 and 29) use five prices that are named hypotheses. The results of other texts that this rests on are named hypotheses too |
 | `TwoPartitions/` | **the same rays cut into bases in two ways**: thirty rays that split into ten bases, and in another way into ten others, in three patterns, each with its placement and with 192, 168 and 144 colourings ([057zzas](../math-model/even-bases/057zzas-two-partitions.md)); and such sets of 3m rays for every m from 9 on ([057zzat](../math-model/even-bases/057zzat-all-partition-sizes.md)). That fewer than nine bases never works, and that there are only three patterns, rests on two searches that are named hypotheses. Also two exclusions from [057zzau](../math-model/even-bases/057zzau-all-even-patterns.md) |
+| `Dodecahedral/` | **a dodecahedron of bases**: thirty rays, one per edge of a dodecahedron, with a basis at each of the twenty vertices ([057zzal](../math-model/even-bases/057zzal-dodecahedral-frames.md)). It can be placed in space with exactly those bases and exactly sixty right angles, and every placement is this one up to rotation and swapping opposite labels; the two labellings are not congruent. The twenty bases have rank 19 in characteristic two, where only their full sum vanishes, and 20 over every other field. There are 36 colourings and 60 colourings with three colours. Nothing is assumed. |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

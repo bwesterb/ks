@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 370" width="940" height="370" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Two steps of the shorter proof: a maximum over all frames, and the sine below its tangent</title>
+<rect width="940" height="370" rx="10" fill="#ffffff"/>
+<text x="235.0" y="34.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">1. Take the best frame</text>
+<text x="705.0" y="34.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">2. The sine lies below its tangent</text>
+<path d="M225.0 215.0L225.0 85.0" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="225.0" y="73.0" font-size="17" fill="#257de0" text-anchor="middle" font-weight="600">x</text>
+<path d="M225.0 215.0L365.0 235.0" fill="none" stroke="#191919" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="381.0" y="240.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">a</text>
+<path d="M225.0 215.0L130.0 290.0" fill="none" stroke="#191919" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116.0" y="302.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">b</text>
+<path d="M243.0 138.7L246.3 139.9L249.5 141.2L252.7 142.6L255.8 144.1L258.9 145.7L262.0 147.4L264.9 149.1L267.9 151.0L270.7 153.0L273.5 155.1L276.3 157.3L278.9 159.5L281.5 161.9L284.0 164.3L286.4 166.8L288.7 169.3L290.9 172.0L293.0 174.7L295.0 177.4L297.0 180.2L298.8 183.1L300.5 186.0L302.1 188.9L303.5 191.9L304.9 194.9L306.1 198.0L307.3 201.0L308.3 204.1L309.1 207.2L309.9 210.4" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M212.8 145.8L210.6 148.3L208.4 150.8L206.2 153.4L204.1 156.2L202.0 159.0L199.9 161.9L197.9 164.8L195.9 167.9L194.0 171.0L192.1 174.2L190.2 177.4L188.4 180.7L186.7 184.1L185.0 187.5L183.4 190.9L181.8 194.4L180.3 197.9L178.8 201.4L177.5 204.9L176.2 208.5L174.9 212.0L173.8 215.6L172.7 219.2L171.7 222.8L170.8 226.3L169.9 229.8L169.2 233.4L168.5 236.9L167.9 240.3L167.4 243.7" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40.0" y="326.0" font-size="13" fill="#191919" text-anchor="start">At the maximum both small turns (orange) change nothing</text>
+<text x="40.0" y="346.0" font-size="13" fill="#191919" text-anchor="start">to first order. That makes x special.</text>
+<path d="M520.0 275.0L880.0 275.0" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.0 275.0L524.0 269.2L528.0 263.5L532.0 257.8L536.0 252.0L540.0 246.3L544.0 240.7L548.0 235.1L552.0 229.5L556.0 224.0L560.0 218.6L564.0 213.2L568.0 207.9L572.0 202.7L576.0 197.5L580.0 192.5L584.0 187.6L588.0 182.7L592.0 178.0L596.0 173.4L600.0 168.9L604.0 164.6L608.0 160.4L612.0 156.3L616.0 152.4L620.0 148.6L624.0 145.0L628.0 141.5L632.0 138.2L636.0 135.1L640.0 132.1L644.0 129.3L648.0 126.7L652.0 124.3L656.0 122.0L660.0 120.0L664.0 118.1L668.0 116.4L672.0 114.9L676.0 113.6L680.0 112.5L684.0 111.6L688.0 110.9L692.0 110.4L696.0 110.1L700.0 110.0L704.0 110.1L708.0 110.4L712.0 110.9L716.0 111.6L720.0 112.5L724.0 113.6L728.0 114.9L732.0 116.4L736.0 118.1L740.0 120.0L744.0 122.0L748.0 124.3L752.0 126.7L756.0 129.3L760.0 132.1L764.0 135.1L768.0 138.2L772.0 141.5L776.0 145.0L780.0 148.6L784.0 152.4L788.0 156.3L792.0 160.4L796.0 164.6L800.0 168.9L804.0 173.4L808.0 178.0L812.0 182.7L816.0 187.6L820.0 192.5L824.0 197.5L828.0 202.7L832.0 207.9L836.0 213.2L840.0 218.6L844.0 224.0L848.0 229.5L852.0 235.1L856.0 240.7L860.0 246.3L864.0 252.0L868.0 257.8L872.0 263.5L876.0 269.2L880.0 275.0" fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M522.3 223.5L732.0 60.4" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="634.6" cy="136.2" r="6" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="634.6" y="293.0" font-size="15" fill="#191919" text-anchor="middle">φ</text>
+<text x="880.0" y="293.0" font-size="15" fill="#191919" text-anchor="middle">π</text>
+<text x="520.0" y="326.0" font-size="13" fill="#191919" text-anchor="start">With the inequality of the two means, this shows that two</text>
+<text x="520.0" y="346.0" font-size="13" fill="#191919" text-anchor="start">selected rays of the star are never at a right angle.</text>
+</svg>

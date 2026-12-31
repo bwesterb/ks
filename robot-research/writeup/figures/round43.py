@@ -205,4 +205,23 @@ def stopped_too_early():
     f.text(24, 330, 'Height: bases that are still possible at 30 directions.', 13.5); f.save()
 
 
-ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early]
+def by_a_maximum():
+    """for-math-model 10: the two steps that replace the curves: turning at a maximum, and sin below its tangent"""
+    f = Fig('by-a-maximum', 940, 370, 'Two steps of the shorter proof: a maximum over all frames, and the sine below its tangent')
+    f.text(235, 34, '1. Take the best frame', 16, INK, 'middle', bold=True); f.text(705, 34, '2. The sine lies below its tangent', 16, INK, 'middle', bold=True)
+    o = (225, 215); X, A, B = (225, 85), (365, 235), (130, 290)
+    for q, n, c, d in ((X, 'x', BLUE, (0, -12)), (A, 'a', INK, (16, 5)), (B, 'b', INK, (-14, 12))):
+        f.line(o, q, c, 3.5); f.text(q[0] + d[0], q[1] + d[1], n, 17, c, 'middle', bold=True)
+    mix = lambda P, t: (o[0] + .62 * (math.cos(t) * (X[0] - o[0]) + math.sin(t) * (P[0] - o[0])), o[1] + .62 * (math.cos(t) * (X[1] - o[1]) + math.sin(t) * (P[1] - o[1])))
+    for P in (A, B): f.poly([mix(P, rad(12 + 66 * i / 30)) for i in range(31)], stroke=ORANGE, sw=2.5)
+    f.lines(40, 326, ['At the maximum both small turns (orange) change nothing', 'to first order. That makes x special.'], size=13, dy=20)
+    x0, y0, w, h = 520, 275, 360, 165; ph = 1.0; S = lambda y, v: (x0 + w * y / pi, y0 - h * v)
+    f.line((x0, y0), (x0 + w, y0), '#8a8a8a', 1); f.poly([S(pi * i / 90, math.sin(pi * i / 90)) for i in range(91)], stroke=BLUE, sw=3.5)
+    T = lambda y: math.sin(ph) + math.cos(ph) * (y - ph); lo, hi = .02, 1.85
+    assert all(T(pi * i / 900) >= math.sin(pi * i / 900) - 1e-12 for i in range(901))
+    f.line(S(lo, T(lo)), S(hi, T(hi)), ORANGE, 2.5); f.dot(S(ph, math.sin(ph)), 6, INK); f.text(S(ph, 0)[0], y0 + 18, 'φ', 15, INK, 'middle'); f.text(x0 + w, y0 + 18, 'π', 15, INK, 'middle')
+    f.lines(520, 326, ['With the inequality of the two means, this shows that two', 'selected rays of the star are never at a right angle.'], size=13, dy=20)
+    f.save()
+
+
+ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early, by_a_maximum]

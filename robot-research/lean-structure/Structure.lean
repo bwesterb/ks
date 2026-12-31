@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TightFrame.Comb
+import TightFrame.Conf
+import TightFrame.Examples
+import TightFrame.Geometry
+import TightFrame.Main
+import TightFrame.Split
+import TightFrame.Statement
+import TightFrame.Sums
 import TenAway.Examples
 import TenAway.Main
 import TenAway.Statement
@@ -11160,4 +11168,22 @@ open TenAway
 #print axioms four_trees_30
 #print axioms single_ray
 #print IntegralTurns.TwentySeven
+end
+
+section
+open TightFrame
+#print axioms signed_sum
+#print axioms sum_weight
+#print axioms sum_nonpos_of_weight
+#print axioms directed_sum
+#print axioms triple_products
+#print axioms orient
+#print axioms IsPlacement.conf
+#print axioms cyc_false
+#print axioms spl_false
+#print axioms not_isPlacement
+#print axioms Examples.nearMiss_g6
+#print axioms Examples.nearMiss_edges
+#print axioms Examples.nearMiss_not_embeddable
+#print axioms Examples.axes
 end

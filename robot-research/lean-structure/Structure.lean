@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SelectedAfterDeletion.Active
+import SelectedAfterDeletion.Arith
+import SelectedAfterDeletion.Bound
+import SelectedAfterDeletion.Count
+import SelectedAfterDeletion.Examples
+import SelectedAfterDeletion.Exchange
+import SelectedAfterDeletion.Main
+import SelectedAfterDeletion.Prices
+import SelectedAfterDeletion.Random
+import SelectedAfterDeletion.Statement
 import NineTriples.Bounds
 import NineTriples.Chart
 import NineTriples.Contradiction
@@ -11876,4 +11886,32 @@ open NineTriples
 #print axioms pattern_exists'
 #print axioms third_sharp
 #print axioms third_needs
+end
+
+section
+open SelectedAfterDeletion
+#print axioms exact_repetitions
+#print axioms swap
+#print axioms swap_iff
+#print axioms never_one
+#print axioms both_forced
+#print axioms degree_three
+#print axioms priced_A
+#print axioms priced_B
+#print axioms twice
+#print axioms average
+#print axioms base_price
+#print axioms total
+#print axioms active_count
+#print axioms private_slots
+#print axioms inside
+#print axioms few_bases
+#print axioms no_numbers
+#print axioms nine_avoid
+#print axioms more_than
+#print axioms deletions
+#print axioms deletions_31
+#print axioms every_ray_can_be_one
+#print axioms Examples.ck_control
+#print axioms Examples.sixty_one
 end

@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FrameCover.Closed
+import FrameCover.Count
+import FrameCover.Examples
+import FrameCover.Exists
+import FrameCover.Frames
+import FrameCover.Local
+import FrameCover.Main
+import FrameCover.Rows
+import FrameCover.RowsCK
+import FrameCover.RowsPeres
+import FrameCover.Single
+import FrameCover.Spin
+import FrameCover.Statement
+import FrameCover.Sys
+import FrameCover.Table
+import FrameCover.Volume
 import OrdinaryStars.Arrows
 import OrdinaryStars.Band
 import OrdinaryStars.Basic
@@ -5558,4 +5574,33 @@ section
 #print axioms OrdinaryStars.Examples.margins
 #print axioms OrdinaryStars.Examples.forced_needed
 #print axioms OrdinaryStars.Examples.cost_real
+end
+
+section
+open FrameCover
+#print axioms item1
+#print axioms item2
+#print axioms δ_gt
+#print axioms item3
+#print axioms b_num
+#print axioms b_eq
+#print axioms exists_uniform
+#print axioms covering'
+#print axioms covering_25
+#print axioms pole_tests
+#print axioms pole_general
+#print axioms exists_selection
+#print axioms K_small
+#print axioms weights
+#print axioms spin_all
+#print axioms double_cover
+#print axioms sh_slice
+#print axioms sharp
+#print axioms uncolourable_needed
+#print axioms Rows.ck_uncol
+#print axioms Rows.pe_uncol
+#print axioms Rows.row1
+#print axioms Rows.row2
+#print axioms Rows.row3
+#print axioms Rows.row4
 end

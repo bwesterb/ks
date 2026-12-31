@@ -336,6 +336,7 @@ The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three 
 ## Search at 29 and 30 rays
 
 * [032, flat search costs](flat-cost/032-flat-search-cost.md) compares the incidence census, initial colouring clauses and limited solver runs. The 12- and 13-base flat families shrink from 479 to 246 patterns while the number of literal occurrences grows by 9.4%.
+* [032b, which slow cases survive](flat-cost/032b-which-slow-cases-survive.md) checks the combined multiplicity rules against the archived timing trials. At 29 rays and 13 bases they remove 5,463 of 9,388 structures. **Every timeout survives** there and at 14 bases.
 * [029, compatible covers](lower-extras/029-open-pairs.md) rejects 3,185 of 7,506 sampled partial graphs by testing which remaining pairs can jointly block their colourings. The note includes a solver hook and paired measurements.
 * [029b, unequal degrees](lower-extras/029b-unequal-bases.md) improves the lower bound of 013 on 419 of the 479 patterns and 201 of the 246. The proof uses the sum of absolute degree differences along the edges of the graph of bases.
 * [029c, forcing and choosing extra edges](lower-extras/029c-forced-pairs.md) proves some open edges impossible and suggests which ones to branch on. The modified solver took 45–46% less CPU time on 28 test cubes in two paired runs against the original.

@@ -151,6 +151,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [057z, thirty-eight contacts](turn-count/057z-thirty-eight-contacts.md) strengthens the bound at eleven geometric bases to **38 contacts at any order**. It uses overlap between caps centred at body diagonals. Equality requires disjoint bases.
 * [057za, a negative sixth harmonic](turn-count/057za-negative-sixth-harmonic.md) proves **39 contacts at eleven geometric bases**. For any number of required bases the excess probability of errors bounds the degree-six moment above. This permits subtracting a sixth harmonic, leaving a sum of products of squared entries of frame rotations.
 * [057zb, savings with sharing](turn-count/057zb-forty-with-sharing.md) gives **40 on 32 rays and 41 or 42 on 31** at eleven geometric bases, according as the two shared rays on 31 are in a common basis or apart. It also bounds their extra degrees at equality.
+* [057zc, no cubic ray at 39 contacts](turn-count/057zc-no-cubic-at-thirty-nine.md) proves that at eleven geometric bases and 39 contacts, every covered ray has at least two extra neighbours and the sum of the excesses over four extra neighbours is at most three.
 * [058, deleting a closed neighbourhood](neighbourhood-types/058-deleting-a-closed-neighbourhood.md) gives the exact type at a ray after **any subset of its neighbours** is deleted. At eleven geometric bases the unique extra neighbours of private degree-three rays must all be distinct, with only private neighbours of their own.
 
 ## Forcing a zero

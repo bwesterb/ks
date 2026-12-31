@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CompleteSeven.Colour
+import CompleteSeven.Data
+import CompleteSeven.Examples
+import CompleteSeven.Fixed
+import CompleteSeven.Main
+import CompleteSeven.Outside
+import CompleteSeven.Statement
 import ThreePoles.Classes
 import ThreePoles.Examples
 import ThreePoles.Main
@@ -12370,4 +12377,28 @@ section
 #print axioms ThreePoles.Examples.ck_frame'
 #print axioms ThreePoles.Examples.ck_pattern
 #print axioms ThreePoles.Examples.one_base
+end
+
+section
+#print axioms CompleteSeven.sup_le
+#print axioms CompleteSeven.anchor_two
+#print axioms CompleteSeven.isolated
+#print axioms CompleteSeven.three_threes
+#print axioms CompleteSeven.fixed_two
+#print axioms CompleteSeven.fixed_mixed
+#print axioms CompleteSeven.two_anchors
+#print axioms CompleteSeven.degree_bound
+#print axioms CompleteSeven.degree_three
+#print axioms CompleteSeven.card_newBases
+#print axioms CompleteSeven.Test.known
+#print axioms CompleteSeven.Test.colouring
+#print axioms CompleteSeven.step_ahead
+#print axioms CompleteSeven.degree_of
+#print axioms CompleteSeven.marked
+#print axioms CompleteSeven.noCompleteSeven
+#print axioms CompleteSeven.atMostTwenty
+#print axioms CompleteSeven.Examples.seven_alone
+#print axioms CompleteSeven.Examples.degree_sharp
+#print axioms CompleteSeven.Examples.degree_needs
+#print axioms CompleteSeven.Examples.dropping
 end

@@ -63,6 +63,88 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ElevenThrough28.All
+import ElevenThrough28.Budget
+import ElevenThrough28.Cases
+import ElevenThrough28.Certs
+import ElevenThrough28.Checker
+import ElevenThrough28.Chk10
+import ElevenThrough28.Chk11
+import ElevenThrough28.Chk12
+import ElevenThrough28.Chk13
+import ElevenThrough28.Chk14
+import ElevenThrough28.Chk15
+import ElevenThrough28.Chk16
+import ElevenThrough28.Chk5
+import ElevenThrough28.Chk6
+import ElevenThrough28.Chk7
+import ElevenThrough28.Chk8
+import ElevenThrough28.Chk9
+import ElevenThrough28.Costs
+import ElevenThrough28.Enum
+import ElevenThrough28.Examples
+import ElevenThrough28.Ext0_0
+import ElevenThrough28.Ext10_0
+import ElevenThrough28.Ext10_120
+import ElevenThrough28.Ext10_180
+import ElevenThrough28.Ext10_60
+import ElevenThrough28.Ext11_0
+import ElevenThrough28.Ext11_120
+import ElevenThrough28.Ext11_180
+import ElevenThrough28.Ext11_240
+import ElevenThrough28.Ext11_60
+import ElevenThrough28.Ext12_0
+import ElevenThrough28.Ext12_120
+import ElevenThrough28.Ext12_180
+import ElevenThrough28.Ext12_60
+import ElevenThrough28.Ext13_0
+import ElevenThrough28.Ext13_120
+import ElevenThrough28.Ext13_60
+import ElevenThrough28.Ext14_0
+import ElevenThrough28.Ext15_0
+import ElevenThrough28.Ext1_0
+import ElevenThrough28.Ext2_0
+import ElevenThrough28.Ext3_0
+import ElevenThrough28.Ext4_0
+import ElevenThrough28.Ext5_0
+import ElevenThrough28.Ext6_0
+import ElevenThrough28.Ext7_0
+import ElevenThrough28.Ext8_0
+import ElevenThrough28.Ext8_60
+import ElevenThrough28.Ext9_0
+import ElevenThrough28.Ext9_120
+import ElevenThrough28.Ext9_60
+import ElevenThrough28.General
+import ElevenThrough28.Graphs
+import ElevenThrough28.Lab
+import ElevenThrough28.Main
+import ElevenThrough28.Number
+import ElevenThrough28.Pentagon
+import ElevenThrough28.Sound
+import ElevenThrough28.Sound2
+import ElevenThrough28.Sound3
+import ElevenThrough28.Statement
+import ElevenThrough28.System
+import ThreeForced.Centre
+import ThreeForced.Centres
+import ThreeForced.Contacts
+import ThreeForced.Count
+import ThreeForced.Delete
+import ThreeForced.Examples
+import ThreeForced.Main
+import ThreeForced.Octant
+import ThreeForced.Restrict
+import ThreeForced.Sector
+import ThreeForced.Statement
+import ThreeForced.Strips
+import ThreeForced.System
+import ThreeForced.Table
+import ThreeForced.TableData
+import ThreeForced.Thirty
+import ThreeForced.ThirtyOne
+import ThreeForced.Three
+import ThreeForced.Total
+import ThreeForced.Winners
 import SevenFrames.Arrange
 import SevenFrames.CasesA
 import SevenFrames.CasesB
@@ -5396,4 +5478,36 @@ open SevenFrames
 #print axioms seven_without_contact
 #print axioms five_linked
 #print axioms six_linked_mixed
+end
+
+section
+#print axioms ThreeForced.main_055d
+#print axioms ThreeForced.main_055f
+#print axioms ThreeForced.deleted_impossible
+#print axioms ThreeForced.two_extra
+#print axioms ThreeForced.rest_of_private
+#print axioms ThreeForced.exists_deleted
+#print axioms ThreeForced.three_winners
+#print axioms ThreeForced.count_main_of
+#print axioms ThreeForced.centres_lt
+#print axioms ThreeForced.cover_false
+#print axioms ThreeForced.cover_one
+#print axioms ThreeForced.three_ok
+#print axioms ThreeForced.third_sharp
+end
+
+section
+#print axioms ElevenThrough28.colourable28
+#print axioms ElevenThrough28.covered29
+#print axioms ElevenThrough28.all_graphs
+#print axioms ElevenThrough28.graphOk_sound
+#print axioms ElevenThrough28.no_centres
+#print axioms ElevenThrough28.pentagon
+#print axioms ElevenThrough28.six_loose
+#print axioms ElevenThrough28.total_count
+#print axioms ElevenThrough28.centres_le_four
+#print axioms ElevenThrough28.twelve_bases
+#print axioms ElevenThrough28.Examples.bound_needed
+#print axioms ElevenThrough28.Examples.pent_met
+#print axioms ElevenThrough28.Examples.noTransverse_bites
 end

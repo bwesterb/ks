@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twelve folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and fourteen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -157,6 +157,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `NineCuts/` | nine bases that force a direction to 0 hang together: the graph on them stays connected without any one of them, and every split is crossed by two right angles with four different ends. Two directions with a cosine of at least 7/8 can both be 1 over any six bases; at 45° some six bases prevent it and no five do. Every direction is forced to 0 by some list of 9 to 13 bases. No hypothesis ([027h](../math-model/zero-arcs/027h-nine-context-cuts.md), [027i](../math-model/zero-arcs/027i-composing-pair-obstructions.md)) |
 | `PentagonCut/` | take the five directions of a ring of right angles out of a system from which no direction can be left out: with exactly 11 bases the rest **stays connected**; with 12 bases also, on at most 30 directions. One search hypothesis for 11 bases; five hypotheses for 12, one of which also covers estimates made by hand ([055](../math-model/pentagon-types/055-pentagon-deletions-at-eleven-bases.md), [055b](../math-model/pentagon-types/055b-twelve-bases-and-a-clifton-gadget.md), [055c](../math-model/pentagon-types/055c-ten-bases-cannot-force-a-clifton-pair.md)) |
 | `SevenFrames/` | **seven bases cannot all be linked**: with no direction in common, a right angle between every two, and no further base made from three of them. If one pair may share a direction, only one pattern is left. The enumeration is checked in Lean as well; no hypothesis; about 25 minutes to build ([057e](../math-model/frame-cliques/057e-seven-dense-frames.md), sections 1 to 3) |
+| `ThreeForced/` | a system with **exactly 11 bases** on at most 31 directions: a base that shares no direction with another one has a direction with **at least two right angles outside the base**. Two hypotheses: a forced 1 needs 23 directions, and ten bases cannot force two directions with a cosine of at most 1/3 to be 1 together ([055d](../math-model/pentagon-types/055d-three-forced-winners.md), [055f](../math-model/pentagon-types/055f-cubic-through-thirty-one.md)) |
+| `ElevenThrough28/` | **at most 28 directions with at most 11 bases always have a colouring**; more strongly, an uncolourable system with at most 11 bases has at least 29 directions that lie in a base. The search over 1,197 graphs is checked in Lean. One hypothesis: the four limits on right angles between seven, eight and nine bases (057g, 057h, 057i, 057k) ([056p](../math-model/base-types/056p-eleven-bases-through-twenty-eight.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

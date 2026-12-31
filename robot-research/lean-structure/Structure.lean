@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThirtyContacts.Count
+import ThirtyContacts.Exact
+import ThirtyContacts.Examples
+import ThirtyContacts.Main
+import ThirtyContacts.Signs
+import ThirtyContacts.Statement
 import EightHinges.Bridge
 import EightHinges.Contacts
 import EightHinges.Count
@@ -11060,4 +11066,38 @@ open EightHinges
 #print axioms Examples.prism_family
 #print axioms Examples.moving_exists
 #print axioms Examples.moving_few
+end
+
+section
+#print axioms ThirtyContacts.contact_nonzero
+#print axioms ThirtyContacts.row_negative
+#print axioms ThirtyContacts.cofactor_sign
+#print axioms ThirtyContacts.path_product
+#print axioms ThirtyContacts.four_dots
+#print axioms ThirtyContacts.signs_of_real
+#print axioms ThirtyContacts.no_rays
+#print axioms ThirtyContacts.SignEquations.mono
+#print axioms ThirtyContacts.refuted
+#print axioms ThirtyContacts.Nine.one
+#print axioms ThirtyContacts.count
+#print axioms ThirtyContacts.twice_meeting
+#print axioms ThirtyContacts.sum_excess
+#print axioms ThirtyContacts.meeting_ge
+#print axioms ThirtyContacts.three_repeats_le
+#print axioms ThirtyContacts.no_three_repeats
+#print axioms ThirtyContacts.no_external
+#print axioms ThirtyContacts.normal_form
+#print axioms ThirtyContacts.no_first
+#print axioms ThirtyContacts.no_second
+#print axioms ThirtyContacts.nine_of_rays
+#print axioms ThirtyContacts.contacts_disjoint
+#print axioms ThirtyContacts.atMostThirty
+#print axioms ThirtyContacts.Examples.five_ok
+#print axioms ThirtyContacts.Examples.five_no_signs
+#print axioms ThirtyContacts.Examples.five_no_rays
+#print axioms ThirtyContacts.Examples.pair_rays
+#print axioms ThirtyContacts.Examples.pair_signs
+#print axioms ThirtyContacts.Examples.clean
+#print axioms ThirtyContacts.Examples.nine_separate
+#print axioms ThirtyContacts.Examples.nine_count
 end

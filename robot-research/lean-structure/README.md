@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and thirty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and thirty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -280,6 +280,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `IntegralTurns/` | go from base to base through shared directions until you are back: such a **ring** always has two turns, not next to each other, whose angle is not a rational multiple of π. A system without a colouring has at least 2T + E − n + 3 of them (T bases, E right angles in no base, n directions); **if every turn is a rational multiple of π, there are no rings and three colours are enough** ([080](../math-model/turn-fields/080-integral-turns-in-every-ring.md)). Nothing is assumed, except for "at least 24 with twelve bases", which has three earlier results as hypotheses |
 | `FiveClasses/` | systems whose directions have whole-number coordinates (the same as: all squared cosines are rational): strip the squares off the squared lengths, then **at least five different numbers are left**. Conway and Kochen's 31 directions have exactly five: 1, 2, 3, 5, 6; the numbers 1, 2, 3, 6 are not enough. And at least **four** of the angles between bases that share a direction are independent of each other and of π ([081](../math-model/turn-fields/081-five-norm-classes.md), [081b](../math-model/turn-fields/081b-four-independent-angles.md)). Nothing is assumed |
 | `EightHinges/` | a system that can bend without breaking its right angles bends at **hinges**: directions at which an angle between two neighbours changes. Through 31 directions there are **at least eight hinges** ([079b](../math-model/hinges/079b-at-least-eight-hinges.md)), and at the hinges the squared cosines already carry all the freedom of the placement ([079](../math-model/hinges/079-the-rays-with-changing-angles.md)). Two earlier results found by computer (how many directions it takes to force a 0 or a 1) are named hypotheses; the reconstruction from the hinges assumes nothing |
+| `ThirtyContacts/` | **signs along right angles**: for any graph of right angles, all the equations that the signs of the cosines must obey; if they have no solution, the graph does not fit in space (nothing assumed). With it: nine bases have **at most 30 right angles** between bases that share no direction, and 30 only if no two of the nine share one ([056bp21](../math-model/base-types/056bp21-thirty-contacts.md)); two computer searches and two earlier results are named hypotheses here |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

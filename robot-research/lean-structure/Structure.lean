@@ -63,6 +63,24 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixResidual.Certs
+import SixResidual.Criterion
+import SixResidual.Examples
+import SixResidual.Few
+import SixResidual.Main
+import SixResidual.Multiplicities
+import SixResidual.Octants
+import SixResidual.Patterns
+import SixResidual.Peres
+import SixResidual.Profiles
+import SixResidual.Reduction
+import SixResidual.Search
+import SixResidual.SearchSide
+import SixResidual.SearchTriple
+import SixResidual.Solve
+import SixResidual.Sound
+import SixResidual.Statement
+import SixResidual.World
 import TypeCosts.Costs
 import TypeCosts.Equality
 import TypeCosts.Examples
@@ -3870,4 +3888,50 @@ open TypeCosts
 #print axioms seventh_forces
 #print axioms six_met
 #print axioms two_without_noSquare
+end
+
+section
+open SixResidual
+#print axioms six_residual
+#print axioms six_residual_lines
+#print axioms less_than_six
+#print axioms four_residual
+#print axioms not_selectable
+#print axioms closed_octant
+#print axioms blockers
+#print axioms interior_triples
+#print axioms residual_card
+#print axioms main_one
+#print axioms main_listed
+#print axioms main_pair
+#print axioms main_squares
+#print axioms main_twelve_bases
+#print axioms main_thirteen_bases
+#print axioms main_ks
+#print axioms listed_card
+#print axioms pair_other
+#print axioms six_left_other
+#print axioms table
+#print axioms table_proved
+#print axioms three_triples
+#print axioms Peres.sharp
+#print axioms Peres.sharp_thirteen
+#print axioms Peres.side_bases
+#print axioms Examples.six_sharp
+#print axioms Examples.needs_uncolourable
+#print axioms Examples.selection_can_fail
+#print axioms Examples.words_exist
+#print axioms SixSearch.side.none
+#print axioms SixSearch.triple.none
+#print axioms SixSearch.world_of_family
+#print axioms threePatterns
+#print axioms at_least_six
+#print axioms at_least_six_lines
+#print axioms frame_multiplicities
+#print axioms listed_multiplicities
+#print axioms pair_multiplicities
+#print axioms square_multiplicities
+#print axioms twelve_bases
+#print axioms thirteen_bases
+#print axioms ks_at_least_six
 end

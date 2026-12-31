@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SplitSlots.Check
+import SplitSlots.Compare
+import SplitSlots.Core
+import SplitSlots.Examples
+import SplitSlots.Incidence
+import SplitSlots.Kernel
+import SplitSlots.Main
+import SplitSlots.Rings
+import SplitSlots.Sharp
+import SplitSlots.Statement
+import SplitSlots.Uses
 import FiveMoreRays.Bits
 import FiveMoreRays.Chunk
 import FiveMoreRays.Consequences
@@ -7217,4 +7228,37 @@ open FiveMoreRays
 #print axioms Machine.fact2_eight
 #print axioms Machine.fact2_seven
 #print axioms forced_met
+end
+
+section
+#print axioms SplitSlots.kernel
+#print axioms SplitSlots.resolve
+#print axioms SplitSlots.resolve_iff
+#print axioms SplitSlots.noOddRing_iff
+#print axioms SplitSlots.noOddRing_of_cycles
+#print axioms SplitSlots.split
+#print axioms SplitSlots.split_at
+#print axioms SplitSlots.split_two_full
+#print axioms SplitSlots.split_disjoint_full
+#print axioms SplitSlots.split_three_full
+#print axioms SplitSlots.noOddRing_iff_of_three
+#print axioms SplitSlots.rays_split
+#print axioms SplitSlots.rays_split_at
+#print axioms SplitSlots.rays_two_full
+#print axioms SplitSlots.rays_disjoint_full
+#print axioms SplitSlots.rays_three_full
+#print axioms SplitSlots.rays_odd_ring
+#print axioms SplitSlots.forces_iff_slots
+#print axioms SplitSlots.slot_needs_contact
+#print axioms SplitSlots.nine_seven
+#print axioms SplitSlots.ks_slots
+#print axioms SplitSlots.representatives
+#print axioms SplitSlots.Sharp.three_full
+#print axioms SplitSlots.Sharp.has_ring
+#print axioms SplitSlots.Examples.ring_needed
+#print axioms SplitSlots.Examples.separate_needed
+#print axioms SplitSlots.Examples.same_everywhere
+#print axioms SplitSlots.Examples.ck_prescribed
+#print axioms SplitSlots.Examples.ck_full
+#print axioms SplitSlots.Examples.met
 end

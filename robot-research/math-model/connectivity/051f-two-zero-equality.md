@@ -1,16 +1,17 @@
-# Testing uniqueness at the two-zero threshold
+# Uniqueness at the two-zero threshold
 
-**Status.** The 20-ray threshold of
-[051c](051c-sharp-two-zeros.md) is proved. The additional
-uniqueness claim here is conditional on the complete order-18
-enumeration passing the two-label test below. A preliminary list
-of 478 interval survivors passes. That list is incomplete.
-
-**Claim under test.** Every system of 20 real rays forbidding 00
+**Theorem, computer-assisted.** Every system of 20 real rays forbidding 00
 on two specified rays is congruent, including the marked pair, to
 the example of 051c. Its full geometric constraint graph therefore
 has a unique forbidden 00 pair. The common perpendicular of that
 pair is perpendicular to a third ray of the system.
+
+The 20-ray threshold is proved in
+[051c](051c-sharp-two-zeros.md). The finite verification is
+completed in [056bi](../base-types/056bi-two-zero-cost.md),
+using the two actual terminals to restrict the order-18
+context search. Every one of the eleven basis requirements
+and five extra perpendicular pairs is necessary.
 
 ## An 18-variable test
 
@@ -46,7 +47,7 @@ above. The graph generation and minimality tests require just
 the triangle list, matching, absence of squares, and the specified
 deletion properties. The interval tests require only the imposed
 edges, so they also allow extra right angles with v. In particular
-one must retain the raw depth-34 survivors **before** any later
+one must retain the raw search survivors **before** any later
 filter assuming each variable has nonzero inner product with v.
 
 Assign the pair contexts to two nonempty groups, up to swapping
@@ -61,9 +62,11 @@ is already the common perpendicular.
 For each assignment add the two terminals, perpendicular to the
 endpoints in their respective groups. Leave any further relations
 unspecified. Test the resulting graph at interval depth one.
-On the preliminary 478 representatives, six assignments remain
-before this test and one afterwards. The surviving graph agrees
-with the example of 051c. The checker uses a graph isomorphism
+By 056bi the search splits at four retained pair contexts.
+For at most four, 6,024 assignments give just one survivor.
+For more, the two-terminal capacity test and the interval
+test rule out all cases. The surviving graph agrees with
+the example of 051c. The checker uses a graph isomorphism
 with an extra marked vertex attached just to the terminals, so
 that the unordered pair is preserved.
 
@@ -99,12 +102,11 @@ unconditional.
 
 ## Verification
 
-The function `two_labels` in
-[four_horizontal.py](four_horizontal.py) checks the finite
-condition. Its input consists of the retained order-18 graphs
-with a formal horizontal normal per pair and the state last.
-The same input and the command in
-[051g](051g-low-degree-mates.md) check both claims. The target
-graph uses the integer coordinates from
-[051e](051e-integer-forced-zero.md), related to 051c by an
-explicit similarity.
+Run the commands of [056bi §5](../base-types/056bi-two-zero-cost.md).
+For the portion with at most four pairs, its checker uses the
+function `two_labels` in
+[four_horizontal.py](four_horizontal.py). Its input consists
+of the retained order-18 graphs with a formal horizontal normal
+per pair and the state last. The target graph uses the integer
+coordinates from [051e](051e-integer-forced-zero.md), related
+to 051c by an explicit similarity.

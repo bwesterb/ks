@@ -15,8 +15,7 @@ through u in which **both** mates are shared.
 r ≤ 2 or r = 3 and c = 0.
 
 This finite result is independent of the order-18 enumeration.
-If the tests of [051f](051f-two-zero-equality.md),
-[051g](051g-low-degree-mates.md) and [051j](051j-five-horizontal.md)
+If the tests of [051g](051g-low-degree-mates.md) and [051j](051j-five-horizontal.md)
 succeed on the full enumeration, both hypotheses necessarily hold
 in every 24-ray system forcing a one. This would restrict what
 remains to be checked at order 24. A [25-ray integer example](../../experiments/forced-rays/always-1-on-25.txt)

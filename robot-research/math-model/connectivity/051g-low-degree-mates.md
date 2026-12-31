@@ -11,8 +11,9 @@ four.
 **Further claim under test.** Every specified ray can receive zero
 on at most 23 real rays. That would raise the forced-one lower
 bound from 23 to 24. The extra step needs the complete order-18
-context enumeration to pass [051f](051f-two-zero-equality.md)
-and the four-horizontal test below. A preliminary list of 478
+context enumeration to pass the four-horizontal test below.
+The two-terminal test of [051f](051f-two-zero-equality.md)
+is now proved separately. A preliminary list of 478
 order-18 representatives passes. The exact matching search and
 the smaller active cases are independent of this pending check.
 
@@ -121,8 +122,8 @@ At least three distinct horizontal labels must occur on the
 retained pairs. Otherwise with just one label it is forced
 one on at most 19 rays. With two labels those labels forbid
 00 on the chosen active subset together with themselves.
-At size 17 this is impossible by 051c. At size 18 the claim
-of 051f would make v, their common perpendicular, perpendicular
+At size 17 this is impossible by 051c. At size 18 the theorem
+of 051f makes v, their common perpendicular, perpendicular
 to a third ray in the active subset, a contradiction.
 
 ### Four-horizontal test

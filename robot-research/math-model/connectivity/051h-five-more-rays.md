@@ -5,8 +5,9 @@
 
 * Any 20-ray system forcing a zero. This is the unique pointed
   system of [051e](051e-integer-forced-zero.md).
-* The explicit 20-ray two-terminal system of
-  [051c](051c-sharp-two-zeros.md), in the integer representation
+* Any 20-ray system forbidding 00 at two terminals. By
+  [051f](051f-two-zero-equality.md) this is the unique example
+  of [051c](051c-sharp-two-zeros.md), in the integer representation
   of 051e with the last ray omitted.
 
 Add at most five arbitrary real rays. In the resulting system
@@ -15,9 +16,9 @@ geometric bases and perpendicular pairs are imposed.
 
 In particular, a system forcing a one on at most 25 rays cannot
 already force a zero on a subset of 20. The theorem is independent
-of the pending order-18 enumeration. If the uniqueness test of
-[051f](051f-two-zero-equality.md) succeeds, the second exclusion
-will apply to every 20-ray system forbidding 00.
+of the pending general order-18 enumeration. The two-terminal
+uniqueness result uses the restricted search of
+[056bi](../base-types/056bi-two-zero-cost.md).
 
 The point of the reduction is that new rays initially have no
 coordinate restrictions. Either a colouring extends directly,

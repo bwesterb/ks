@@ -16,8 +16,7 @@ after adjoining at most five arbitrary real rays.
 
 The second case covers systems of order up to 26.
 
-**Conditional consequence.** Assume the two-terminal uniqueness
-test of [051f](051f-two-zero-equality.md) succeeds. In a system
+**Consequence using [051f](051f-two-zero-equality.md).** In a system
 forcing a one on at most 25 rays, no subsystem of at most 21 rays
 can force a zero. In particular every neighbour of a forced one
 requires at least 22 rays to force its zero. For order at most 24
@@ -34,7 +33,7 @@ inclusion-minimal set of neighbours with this property. They lie
 in a plane and constitute an irredundant requirement in the sense
 of 053. Its size must be two, three or four.
 
-* Two requires exactly twenty rays after deletion. Under 051f
+* Two requires exactly twenty rays after deletion. By 051f
   these form the explicit example of
   [051c](051c-sharp-two-zeros.md). Apply
   [051h](051h-five-more-rays.md).

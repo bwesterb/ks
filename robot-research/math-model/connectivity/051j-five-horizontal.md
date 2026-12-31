@@ -1,8 +1,8 @@
 # Five horizontal rays at order 24
 
 **Conditional result.** Assume the order-18 context enumeration
-passes the tests of [051f](051f-two-zero-equality.md),
-[051g](051g-low-degree-mates.md) and this note. Then in a system of
+passes the tests of [051g](051g-low-degree-mates.md)
+and this note. Then in a system of
 24 real rays forcing u to one, **every neighbour of u has degree at
 most four**, and some mate in a base through u has degree exactly
 four. Every neighbour has degree at least three. In particular

@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import HeightSupports.Bounds
+import HeightSupports.Examples
+import HeightSupports.Intervals
+import HeightSupports.Main
+import HeightSupports.Moving
+import HeightSupports.Records
+import HeightSupports.Statement
 import TwelveEquality.Arrange
 import TwelveEquality.Cert1335
 import TwelveEquality.Cert1344
@@ -6383,4 +6390,60 @@ open TwelveEquality
 #print axioms Examples.needs_uncolourable
 #print axioms Examples.ck_no_peres
 #print axioms Examples.peres_no_ck
+end
+
+section
+open HeightSupports
+#print axioms HeightSupports.main_interval
+#print axioms HeightSupports.support_interval
+#print axioms HeightSupports.support_interval_active
+#print axioms HeightSupports.span_bound
+#print axioms HeightSupports.pair_bound
+#print axioms HeightSupports.perp_bound
+#print axioms HeightSupports.forbidSize_anti
+#print axioms HeightSupports.forceSize_anti
+#print axioms HeightSupports.can_meet
+#print axioms HeightSupports.two_le_forbidSize
+#print axioms HeightSupports.three_le_forceSize
+#print axioms HeightSupports.ten_le
+#print axioms HeightSupports.mate_support
+#print axioms HeightSupports.one_less
+#print axioms HeightSupports.sizes_le
+#print axioms HeightSupports.mem_visit
+#print axioms HeightSupports.pivot
+#print axioms HeightSupports.rest_iff_maximal
+#print axioms HeightSupports.visit_maximal
+#print axioms HeightSupports.mem_propagate
+#print axioms HeightSupports.on_exact
+#print axioms HeightSupports.off_exact
+#print axioms HeightSupports.omit_outside
+#print axioms HeightSupports.forbid_read
+#print axioms HeightSupports.force_read
+#print axioms HeightSupports.all_supports
+#print axioms HeightSupports.base_sum
+#print axioms HeightSupports.pair_sum
+#print axioms HeightSupports.path_rule
+#print axioms HeightSupports.sound
+#print axioms HeightSupports.narrow_sound
+#print axioms HeightSupports.no_realisation
+#print axioms HeightSupports.cost_ge
+#print axioms HeightSupports.ends_from_supports
+#print axioms HeightSupports.needs_edge
+#print axioms HeightSupports.loadF_le
+#print axioms HeightSupports.mate_case
+#print axioms HeightSupports.extra_case
+#print axioms HeightSupports.reduced_bound
+#print axioms HeightSupports.reduced_twelve
+#print axioms HeightSupports.ordinary_count
+#print axioms HeightSupports.four_active
+#print axioms HeightSupports.once_away
+#print axioms HeightSupports.slots_eq_load
+#print axioms HeightSupports.slots_count
+#print axioms HeightSupports.upper_sharp
+#print axioms HeightSupports.lower_sharp
+#print axioms HeightSupports.active_needed
+#print axioms HeightSupports.inactive_zero
+#print axioms HeightSupports.omit_needs_member
+#print axioms HeightSupports.five_ring
+#print axioms HeightSupports.four_joined
 end

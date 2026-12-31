@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourPairContexts.ControlData
+import FourPairContexts.Examples
+import FourPairContexts.Main
+import FourPairContexts.Shapes
+import FourPairContexts.Statement
+import FourPairContexts.Table
 import ForcedOne24.Cells
 import ForcedOne24.Cuts
 import ForcedOne24.Examples
@@ -10053,4 +10059,19 @@ open ForcedOne24
 #print axioms Examples.wing_cover_25
 #print axioms Examples.cuts_system
 #print axioms Examples.clifton_side
+end
+
+section
+open FourPairContexts
+#print axioms table
+#print axioms repeated_count
+#print axioms one_ordinary_general
+#print axioms cut_two
+#print axioms ActiveProblem.cut_full
+#print axioms no_triple
+#print axioms exists_form
+#print axioms at_most_two_extra
+#print axioms at_most_two_extra'
+#print axioms rules_met
+#print axioms numbers_needed
 end

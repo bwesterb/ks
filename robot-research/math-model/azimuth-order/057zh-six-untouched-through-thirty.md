@@ -68,8 +68,15 @@ done
 | q | Order records | Forms with p = 0 | p = 1 | p = 2 | To last checker | Interval leaves | Unresolved |
 |---:|---:|---:|---:|---:|---:|---:|---:|
 | 3 | 58723 | 200828818 | 77652875 | 12826332 | 47304 | 263846 | 0 |
-| 4 | 89233 | 123027536 | 44725660 | 3797248 | 479 | 969 | 0 |
-| 5 | 50596 | 6055016 | 2033124 | 36488 | 0 | 0 | 0 |
+| 4 | 89233 | 124145914 | 44725660 | 3797248 | 479 | 969 | 0 |
+| 5 | 50596 | 8739237 | 2367448 | 38818 | 0 | 0 | 0 |
+
+The counts at q = 4,5 include the correction in
+[review 009](../../for-math-model/009-three-mistakes-in-the-searches.md).
+During the paired choices a side with both anchors already
+present can add one basis without adding a ray. Thus the bound
+on t+30−n must wait until the paired choices are complete.
+The later single choices cannot increase that quantity.
 
 For q = 3 the table sums 32 parts. The command
 `/tmp/ks-more 3 i 32` with integer i from 0 through 31 checks the

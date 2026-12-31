@@ -372,8 +372,11 @@ void singles(int i,int n,int t,int md,int mr,int nh){
 }
 // Distribute sides at the paired horizontals.
 void paired(int i,int n,int t,int md,int mr){
-    if(n>30||t+30-n<max(12,9+f.q))return;
+    if(n>30)return;
     if(i==2*f.q){
+        // A side with both anchors already present adds one basis
+        // and no new ray. Apply the bound only after those choices.
+        if(t+30-n<max(12,9+f.q))return;
         singles(f.ordinary,n,t,md,mr,0);return;
     }
     int av=f.anchors[i]&~d.same;

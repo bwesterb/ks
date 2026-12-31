@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ForcedCosts.Contacts
+import ForcedCosts.Core
+import ForcedCosts.Degree
+import ForcedCosts.Examples
+import ForcedCosts.Loose
+import ForcedCosts.Main
+import ForcedCosts.Nine
+import ForcedCosts.Statement
+import ForcedCosts.Ten
+import ForcedCosts.Tree
+import ForcedCosts.Triangle
+import ForcedCosts.Twenty
+import ForcedCosts.Variant
 import TwoSidedRepairs.Circle
 import TwoSidedRepairs.Count
 import TwoSidedRepairs.Cover
@@ -7372,4 +7385,168 @@ section
 #print axioms TwoSidedRepairs.Examples.forbid_needed
 #print axioms TwoSidedRepairs.Examples.inequality_met
 #print axioms TwoSidedRepairs.Examples.Omega_refused
+end
+
+section
+#print axioms ForcedCosts.ns
+#print axioms ForcedCosts.bow
+#print axioms ForcedCosts.adj_in
+#print axioms ForcedCosts.third_in
+#print axioms ForcedCosts.cover_eq
+#print axioms ForcedCosts.cover_finite
+#print axioms ForcedCosts.mem_rayset
+#print axioms ForcedCosts.mem_cover
+#print axioms ForcedCosts.not_cover
+#print axioms ForcedCosts.sum_mult
+#print axioms ForcedCosts.mult_lift
+#print axioms ForcedCosts.never_mult
+#print axioms ForcedCosts.add_ray
+#print axioms ForcedCosts.Never.hit
+#print axioms ForcedCosts.allOne_of
+#print axioms ForcedCosts.one_card
+#print axioms ForcedCosts.one_deg
+#print axioms ForcedCosts.le_degIn
+#print axioms ForcedCosts.lift_bases
+#print axioms ForcedCosts.card_sub
+#print axioms ForcedCosts.mult_sub
+#print axioms ForcedCosts.sub_rays
+#print axioms ForcedCosts.sub_covered
+#print axioms ForcedCosts.sub_colours
+#print axioms ForcedCosts.sub_card
+#print axioms ForcedCosts.two_zeros_upTo
+#print axioms ForcedCosts.small_free
+#print axioms ForcedCosts.three_five
+#print axioms ForcedCosts.nineBases_iff
+#print axioms ForcedCosts.ZeroBases.mono
+#print axioms ForcedCosts.NineBases.upTo
+#print axioms ForcedCosts.NineBasesUpTo.mono
+#print axioms ForcedCosts.mem_nb
+#print axioms ForcedCosts.frame_one
+#print axioms ForcedCosts.meets_once
+#print axioms ForcedCosts.nine_perp'
+#print axioms ForcedCosts.cover_lift
+#print axioms ForcedCosts.exists_third
+#print axioms ForcedCosts.Never.lift
+#print axioms ForcedCosts.nine_perp
+#print axioms ForcedCosts.mem_mates
+#print axioms ForcedCosts.mem_far
+#print axioms ForcedCosts.card_rayset
+#print axioms ForcedCosts.sum_rayset
+#print axioms ForcedCosts.mult_erase_mem
+#print axioms ForcedCosts.Ten.forces
+#print axioms ForcedCosts.Ten.mem
+#print axioms ForcedCosts.Ten.nb_mult
+#print axioms ForcedCosts.Ten.mate_mult
+#print axioms ForcedCosts.Ten.card_mates
+#print axioms ForcedCosts.Ten.sum_star
+#print axioms ForcedCosts.Ten.star_sub
+#print axioms ForcedCosts.Ten.gone
+#print axioms ForcedCosts.Ten.geo_erase
+#print axioms ForcedCosts.Ten.card_erase
+#print axioms ForcedCosts.Ten.ncard_erase
+#print axioms ForcedCosts.Ten.far_mult
+#print axioms ForcedCosts.Ten.forbids
+#print axioms ForcedCosts.Ten.far_card
+#print axioms ForcedCosts.Ten.far_out
+#print axioms ForcedCosts.Ten.far_disjoint
+#print axioms ForcedCosts.Ten.rest_card
+#print axioms ForcedCosts.Ten.rest_sum
+#print axioms ForcedCosts.Ten.sum_far
+#print axioms ForcedCosts.Ten.le_three
+#print axioms ForcedCosts.Ten.count
+#print axioms ForcedCosts.Ten.one_base
+#print axioms ForcedCosts.ten_one
+#print axioms ForcedCosts.tenRays
+#print axioms ForcedCosts.eq_of_two
+#print axioms ForcedCosts.four_free
+#print axioms ForcedCosts.geo_of
+#print axioms ForcedCosts.pred_24
+#print axioms ForcedCosts.pair_22
+#print axioms ForcedCosts.lost
+#print axioms ForcedCosts.tree_22
+#print axioms ForcedCosts.tree_lost
+#print axioms ForcedCosts.tree_rays_all
+#print axioms ForcedCosts.tree_of_two
+#print axioms ForcedCosts.component_eq
+#print axioms ForcedCosts.component_star
+#print axioms ForcedCosts.LooseBase.slot
+#print axioms ForcedCosts.LooseBase.disjoint
+#print axioms ForcedCosts.arrow_disjoint
+#print axioms ForcedCosts.arrows_one
+#print axioms ForcedCosts.two_into
+#print axioms ForcedCosts.no_two_loose
+#print axioms ForcedCosts.two_into_twelve
+#print axioms ForcedCosts.not_both_loose
+#print axioms ForcedCosts.targets_apart
+#print axioms ForcedCosts.loose_irrefl
+#print axioms ForcedCosts.loose_into
+#print axioms ForcedCosts.loose_path
+#print axioms ForcedCosts.star_size
+#print axioms ForcedCosts.three_lost
+#print axioms ForcedCosts.same_target_disjoint
+#print axioms ForcedCosts.lost_part
+#print axioms ForcedCosts.triangle_loose
+#print axioms ForcedCosts.dropBase_ok
+#print axioms ForcedCosts.tri_all
+#print axioms ForcedCosts.only_pair
+#print axioms ForcedCosts.at21_symm'
+#print axioms ForcedCosts.tri_of
+#print axioms ForcedCosts.orth_move
+#print axioms ForcedCosts.col_move
+#print axioms ForcedCosts.unique_pair
+#print axioms ForcedCosts.two_free_ten
+#print axioms ForcedCosts.small_free_ten
+#print axioms ForcedCosts.ten_perp'
+#print axioms ForcedCosts.ten_perp
+#print axioms ForcedCosts.two_of_forbid
+#print axioms ForcedCosts.mem_nbIn
+#print axioms ForcedCosts.zero_degree
+#print axioms ForcedCosts.single_base
+#print axioms ForcedCosts.right_retained
+#print axioms ForcedCosts.contacts_23
+#print axioms ForcedCosts.two_common
+#print axioms ForcedCosts.excess_le
+#print axioms ForcedCosts.contacts_crossed
+#print axioms ForcedCosts.expand_base
+#print axioms ForcedCosts.three_terms
+#print axioms ForcedCosts.one_pole
+#print axioms ForcedCosts.Ten.pole_base
+#print axioms ForcedCosts.Ten.pole_forbids
+#print axioms ForcedCosts.Ten.pole_pairs
+#print axioms ForcedCosts.Ten.blocker_far
+#print axioms ForcedCosts.Ten.mate_active
+#print axioms ForcedCosts.Ten.mate_pair
+#print axioms ForcedCosts.Ten.lacks
+#print axioms ForcedCosts.Ten.exceptional_of
+#print axioms ForcedCosts.Ten.pole_contacts
+#print axioms ForcedCosts.Ten.eligible
+#print axioms ForcedCosts.Ten.one_single
+#print axioms ForcedCosts.ten_one_variant
+#print axioms ForcedCosts.tenRays_variant
+#print axioms ForcedCosts.inputs_037
+#print axioms ForcedCosts.nine_perp_mate
+#print axioms ForcedCosts.ten_bases_one
+#print axioms ForcedCosts.trees
+#print axioms ForcedCosts.no_two_mutual
+#print axioms ForcedCosts.one_mutual_end
+#print axioms ForcedCosts.three_share
+#print axioms ForcedCosts.no_large_tree
+#print axioms ForcedCosts.predecessors_loose
+#print axioms ForcedCosts.two_targets_in_one
+#print axioms ForcedCosts.loose_arrows
+#print axioms ForcedCosts.pair_21
+#print axioms ForcedCosts.trees_bi
+#print axioms ForcedCosts.twelve_29
+#print axioms ForcedCosts.Examples.rays20
+#print axioms ForcedCosts.Examples.eleven_facts
+#print axioms ForcedCosts.Examples.eleven_base
+#print axioms ForcedCosts.Examples.eleven_forbid
+#print axioms ForcedCosts.Examples.eleven_needed
+#print axioms ForcedCosts.Examples.unique_holds
+#print axioms ForcedCosts.Examples.eleven21_facts
+#print axioms ForcedCosts.Examples.degree_three
+#print axioms ForcedCosts.Examples.not_zeroBases
+#print axioms ForcedCosts.Examples.two_mutual_41
+#print axioms ForcedCosts.Examples.path_not_star
+#print axioms ForcedCosts.Examples.star_holds
 end

@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExtremeEights.Averaging
+import ExtremeEights.Examples
+import ExtremeEights.Four
+import ExtremeEights.Main
+import ExtremeEights.Restore
+import ExtremeEights.Signs
+import ExtremeEights.Statement
 import CoveredGraphs.Examples
 import CoveredGraphs.Fast
 import CoveredGraphs.Main
@@ -12456,4 +12463,37 @@ section
 #print axioms CoveredGraphs.Examples.squareFree_12
 #print axioms CoveredGraphs.Examples.covered_12
 #print axioms CoveredGraphs.Examples.none_four
+end
+
+section
+open ExtremeEights
+#print axioms averaging
+#print axioms simple_bound
+#print axioms mem_links_univ
+#print axioms card_meet
+#print axioms Test.extend
+#print axioms reduce
+#print axioms by_search
+#print axioms slot_equation
+#print axioms slot_roots
+#print axioms product_signs
+#print axioms product_test
+#print axioms same_target
+#print axioms apart_targets
+#print axioms old_two
+#print axioms some_selection
+#print axioms four_more8
+#print axioms graph_colour
+#print axioms averages_of
+#print axioms contacts_links
+#print axioms counted
+#print axioms fourAfterEight
+#print axioms ranges34
+#print axioms noEight
+#print axioms touching26
+#print axioms nineThirty
+#print axioms averages
+#print axioms all_bounds
+#print axioms Examples.exists_31
+#print axioms Examples.wt_self
 end

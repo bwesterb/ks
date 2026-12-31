@@ -63,6 +63,77 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourLoose.Approx
+import FourLoose.Bits
+import FourLoose.Canon
+import FourLoose.CanonData
+import FourLoose.CaseAll
+import FourLoose.CaseII
+import FourLoose.Cert0_0
+import FourLoose.Cert0_1
+import FourLoose.Cert0_10
+import FourLoose.Cert0_11
+import FourLoose.Cert0_12
+import FourLoose.Cert0_13
+import FourLoose.Cert0_14
+import FourLoose.Cert0_15
+import FourLoose.Cert0_2
+import FourLoose.Cert0_3
+import FourLoose.Cert0_4
+import FourLoose.Cert0_5
+import FourLoose.Cert0_6
+import FourLoose.Cert0_7
+import FourLoose.Cert0_8
+import FourLoose.Cert0_9
+import FourLoose.Cert1_0
+import FourLoose.Cert1_1
+import FourLoose.Cert1_10
+import FourLoose.Cert1_11
+import FourLoose.Cert1_12
+import FourLoose.Cert1_13
+import FourLoose.Cert1_14
+import FourLoose.Cert1_15
+import FourLoose.Cert1_2
+import FourLoose.Cert1_3
+import FourLoose.Cert1_4
+import FourLoose.Cert1_5
+import FourLoose.Cert1_6
+import FourLoose.Cert1_7
+import FourLoose.Cert1_8
+import FourLoose.Cert1_9
+import FourLoose.CertAll
+import FourLoose.Config
+import FourLoose.Contacts
+import FourLoose.Controls
+import FourLoose.Cover
+import FourLoose.Dfs
+import FourLoose.Examples
+import FourLoose.Family
+import FourLoose.GenData
+import FourLoose.Generic
+import FourLoose.Graphs
+import FourLoose.Main
+import FourLoose.Need
+import FourLoose.Numeric
+import FourLoose.PartI
+import FourLoose.Poly
+import FourLoose.PolyData
+import FourLoose.Reduce
+import FourLoose.Rows0
+import FourLoose.Rows1
+import FourLoose.Space
+import FourLoose.Statement
+import FourLoose.Tab0
+import FourLoose.Tab1
+import FourLoose.Three
+import FourLoose.Types
+import FourLoose.Types0
+import FourLoose.Types1
+import FourLoose.Types2
+import FourLoose.Types3
+import FourLoose.Types4
+import FourLoose.Types5
+import FourLoose.TypesDef
 import FrameCover.Closed
 import FrameCover.Count
 import FrameCover.Examples
@@ -5603,4 +5674,23 @@ open FrameCover
 #print axioms Rows.row2
 #print axioms Rows.row3
 #print axioms Rows.row4
+end
+
+section
+open FourLoose
+#print axioms one_parameter
+#print axioms failure_needs
+#print axioms split_same
+#print axioms pattern
+#print axioms fail_block
+#print axioms graph_zero
+#print axioms cover_generic
+#print axioms cover_root
+#print axioms cover_test
+#print axioms the_theorem
+#print axioms at_most_three
+#print axioms the_theorem_of
+#print axioms at_most_three_of
+#print axioms Examples.hypotheses_met
+#print axioms Examples.three_forbidden
 end

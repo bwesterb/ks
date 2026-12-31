@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and sixteen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventeen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -161,6 +161,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ElevenThrough28/` | **at most 28 directions with at most 11 bases always have a colouring**; more strongly, an uncolourable system with at most 11 bases has at least 29 directions that lie in a base. The search over 1,197 graphs is checked in Lean. One hypothesis: the four limits on right angles between seven, eight and nine bases (057g, 057h, 057i, 057k) ([056p](../math-model/base-types/056p-eleven-bases-through-twenty-eight.md)) |
 | `OrdinaryStars/` | a system with exactly **12 bases** on 29 or 30 directions from which no direction can be left out: **at most two directions lie in three bases**, and none in more. The hypotheses are four computer searches from the earlier texts (047c, 056e, 056n, 056q) ([056s](../math-model/base-types/056s-three-stars-and-an-ordinary-centre.md)) |
 | `FrameCover/` | **covering the space of bases**: for every choice of axes in general position an uncolourable system has a direction more than 45° from all three axes. A fixed direction is that far from random axes with chance 3/√2 − 2 (12.13%), and is the only such one with chance at most 1 − 3√2 log 2/π (6.39%); being the only one takes at least three bases through it, spread over more than 11.95°. Also the version with one fixed axis. No hypothesis ([062](../math-model/frame-cover/062-three-missing-labels.md), [062b](../math-model/frame-cover/062b-spinning-a-frame.md)) |
+| `FourLoose/` | **14 bases on 29 directions, each direction in at most two of them: with four or more bases that share no direction a colouring always exists.** So an uncolourable list of this kind has at most three such bases. The ten other bases can be placed in space in a one-parameter family, and that family is checked in Lean. No hypothesis; about an hour to build ([046d](../math-model/four-loose/046d-four-loose-bases.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

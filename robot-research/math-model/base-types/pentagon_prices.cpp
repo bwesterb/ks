@@ -210,6 +210,7 @@ void visit(const vector<int>& ids,int u,int v,int depth) {
     for(int a:{0,1}) for(int b:{0,1}) visit(left,2*u+a,2*v+b,depth+1);
 }
 
+#ifndef KS_PENTAGON_LIBRARY
 int main() {
     m.init();
     for(int c:{1,2}) {
@@ -229,3 +230,4 @@ int main() {
         assert(accumulate(seen.begin(),seen.end(),0)==(c==1 ? 497 : 25));
     }
 }
+#endif

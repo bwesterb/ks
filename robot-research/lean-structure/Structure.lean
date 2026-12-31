@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SphericalMixtures.Average
+import SphericalMixtures.Check
+import SphericalMixtures.Core
+import SphericalMixtures.Defect
+import SphericalMixtures.Examples
+import SphericalMixtures.HullData
+import SphericalMixtures.Main
+import SphericalMixtures.Nine
+import SphericalMixtures.Rules
+import SphericalMixtures.Sharp
+import SphericalMixtures.Statement
+import SphericalMixtures.Strict
+import SphericalMixtures.Table
 import FivePrices.Bridge
 import FivePrices.Checker
 import FivePrices.DedTab
@@ -12030,4 +12043,68 @@ section
 #print axioms FivePrices.sharp_eleven
 #print axioms FivePrices.sharp_special_twenty
 #print axioms FivePrices.need_deductions
+end
+
+section
+#print axioms SphericalMixtures.one_le_mean
+#print axioms SphericalMixtures.conflicts_eq_one
+#print axioms SphericalMixtures.mean_eq_one
+#print axioms SphericalMixtures.average_mul
+#print axioms SphericalMixtures.usable_near
+#print axioms SphericalMixtures.usable_affine
+#print axioms SphericalMixtures.exists_pole
+#print axioms SphericalMixtures.coupling_list
+#print axioms SphericalMixtures.coupling
+#print axioms SphericalMixtures.rules_of_mixture
+#print axioms SphericalMixtures.plane_bound
+#print axioms SphericalMixtures.terminals
+#print axioms SphericalMixtures.pair_third
+#print axioms SphericalMixtures.pentagon_bound
+#print axioms SphericalMixtures.Data.tree_sound
+#print axioms SphericalMixtures.Data.mixture_of_holds
+#print axioms SphericalMixtures.Data.mixture
+#print axioms SphericalMixtures.datas_ok
+#print axioms SphericalMixtures.datas_listed
+#print axioms SphericalMixtures.datas_small
+#print axioms SphericalMixtures.hull
+#print axioms SphericalMixtures.exactHull
+#print axioms SphericalMixtures.guaranteed_seven
+#print axioms SphericalMixtures.guaranteed_nine
+#print axioms SphericalMixtures.guaranteed_ten
+#print axioms SphericalMixtures.guaranteed_sixteen
+#print axioms SphericalMixtures.eight_rays
+#print axioms SphericalMixtures.eight_covered
+#print axioms SphericalMixtures.eight_sum
+#print axioms SphericalMixtures.eight_sharp
+#print axioms SphericalMixtures.ten_rays
+#print axioms SphericalMixtures.ten_covered
+#print axioms SphericalMixtures.ten_sum
+#print axioms SphericalMixtures.ten_sharp
+#print axioms SphericalMixtures.eleven_rays
+#print axioms SphericalMixtures.eleven_covered
+#print axioms SphericalMixtures.implication
+#print axioms SphericalMixtures.eleven_selects
+#print axioms SphericalMixtures.eleven_sharp
+#print axioms SphericalMixtures.finrank_sym0
+#print axioms SphericalMixtures.finrank_sym0_ge
+#print axioms SphericalMixtures.finrank_variations
+#print axioms SphericalMixtures.defect_zero
+#print axioms SphericalMixtures.defectZero
+#print axioms SphericalMixtures.three_numbers
+#print axioms SphericalMixtures.six_times
+#print axioms SphericalMixtures.one_side
+#print axioms SphericalMixtures.nineCrossings
+#print axioms SphericalMixtures.largest_seven
+#print axioms SphericalMixtures.largest_nine
+#print axioms SphericalMixtures.largest_ten
+#print axioms SphericalMixtures.largest_sixteen
+#print axioms SphericalMixtures.table
+#print axioms SphericalMixtures.needs_seven
+#print axioms SphericalMixtures.needs_eleven
+#print axioms SphericalMixtures.needs_nine
+#print axioms SphericalMixtures.pieceTable
+#print axioms SphericalMixtures.oppositeTen
+#print axioms SphericalMixtures.Examples.eleven_defect
+#print axioms SphericalMixtures.Examples.uncolourable_needed
+#print axioms SphericalMixtures.Examples.pentagon_needed
 end

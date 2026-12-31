@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoHighStars.Cases
+import TwoHighStars.Control
+import TwoHighStars.Data
+import TwoHighStars.Examples
+import TwoHighStars.Frame
+import TwoHighStars.Main
+import TwoHighStars.Pair
+import TwoHighStars.Statement
+import TwoHighStars.Table
 import ThirtySixContacts.Centre
 import ThirtySixContacts.Cone
 import ThirtySixContacts.Delete
@@ -6528,4 +6537,32 @@ section
 #print axioms ThirtySixContacts.turn_region
 #print axioms ThirtySixContacts.turn_point
 #print axioms ThirtySixContacts.turn_not_trivial
+end
+
+section
+open TwoHighStars
+#print axioms geo
+#print axioms groups
+#print axioms four_triples
+#print axioms ordinary_extra
+#print axioms rule_B
+#print axioms exists_form
+#print axioms notTwoApart_of
+#print axioms notTwoApart
+#print axioms atMostOne_of
+#print axioms atMostOne
+#print axioms Control.rules
+#print axioms Control.rules_met_A
+#print axioms Control.rules_met_B
+#print axioms Control.rules_met_C
+#print axioms Control.rules_met_D
+#print axioms Control.colouring_needed
+#print axioms geometry_met
+#print notTwoApart
+#print atMostOne
+#print DoubleSearch
+#print NoForm
+#print Interiors
+#print NotTwoApart
+#print AtMostOne
 end

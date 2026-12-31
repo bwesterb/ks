@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -179,6 +179,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `HeightSupports/` | **a few bases that force or forbid a value limit an angle.** Give one direction the value 1. If `k` bases then forbid another direction, or force it to be 1, the angle between the two lies within fixed limits that depend only on `k`. For any number of bases, also when only some of the right angles are used. Also proved: how the search lists these groups of bases, and why its test with intervals is safe. The searches themselves are not part of it. No hypothesis ([056bc](../math-model/base-types/056bc-active-supports.md), sections 1 to 4) |
 | `DirectedContacts/` | **bases that can be left out when a direction is forbidden to be 1.** A base with a direction from which nothing leads on to another base changes nothing: leave it out and the direction is still forbidden. This may be repeated, but at least nine bases always stay. So with twelve bases at most one or two can go. Also: at most two of nine such bases have only a single lead to the others. No hypothesis ([056ac](../math-model/base-types/056ac-directed-contacts.md); its remark on 056ab is not part of it) |
 | `ThirtySixContacts/` | **eleven bases without a shared direction need at least 36 linked pairs of bases.** The step from a few numbers to the theorem: how often a direction wins its own base but loses to a linked one, for any number of links. One hypothesis, `TurnLocal`: an inequality between real numbers for two links at one direction, which a program checks with intervals ([057v](../math-model/turn-count/057v-thirty-six-contacts.md)) |
+| `TwoHighStars/` | **twelve bases on 29 or 30 directions: at most one direction is in three bases.** The part by hand: every system with two such directions, not at a right angle, gives one of the graphs that the search goes through. Hypotheses: that search itself, and at least fifteen directions off the planes of every frame (047f); for the last sentence also the two searches and the table of 056n, 056q and 056s ([056v](../math-model/base-types/056v-two-nonorthogonal-high-stars.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

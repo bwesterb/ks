@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last seventy folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last seventy-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -115,6 +115,9 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `NineRequired/` | **eight bases never force a ray to 0**: any list of at most eight bases that miss a ray v has a choice of one ray per base, no two at a right angle, that leaves v at 0.  So in an uncolourable list of T bases every ray is in at most T − 9 of them, and with **eleven bases every ray is in at most two**.  No hypothesis left; the tables of angles and the sign patterns are checked by the kernel ([027b](../math-model/zero-arcs/027b-eight-contexts.md), [027c](../math-model/zero-arcs/027c-nine-required.md)) |
 | `SevenApart/` | for at most m = 5, 6, 7 bases and any direction v there is a choice of one ray per base, no two at a right angle, whose members all have squared cosine more than 37/400, 1/20, 1/33 with v.  So in an uncolourable list, two rays that are missed together by at most seven bases are **more than 20 degrees apart**: with eleven bases any two rays that lie in two bases each.  No hypothesis left ([027e](../math-model/zero-arcs/027e-propagating-margins.md)) |
 | `QuadrantSwitches/` | a ray v that cannot be 0 (so every ray of a Kochen-Specker system), and the t bases that contain neither v nor a ray at a right angle to it.  Then t ≥ 4; no ray is in more than t − 3 of them; if **t = 5 they contain at least 13 different rays**, at most two of them twice; and at most t − 4 of them have a ray at a right angle to a given ray beside v that has no partner there.  By hand: turn one group of rays past the border of a quarter at a time.  No hypothesis left ([051l](../math-model/connectivity/051l-quadrant-switches.md)) |
+| `HighReflections/` | a sharper version of that minimum when some rays lie in three or more bases: with 13 or 14 bases **one to three more right angles** are needed, and one more with 12 bases on 30 rays if a ray lies in four. The smallest numbers per number of such rays are listed. No hypothesis left; the proof differs from the text ([048e](../math-model/frame-budget/048e-high-ray-reflections.md)) |
+| `MarkedComparisons/` | eleven bases, no ray in more than two, every shared ray joined to at most one other in its bases: **at least 37, 36, 35 right angles in no base** on 29 rays if 0, 1, 2 bases have two shared rays, 36 and 35 on 30 rays. Rests on `RestBounds`, a table of angles checked only numerically so far ([042c](../math-model/three-bowties/042c-marked-comparisons.md)) |
+| `ManyMates/` | the same eleven bases without that condition: **at least 64 right angles on 29 rays and 65 on 30**, no hypothesis left. The sharper minimum for each of the six remaining patterns (31 to 34 right angles in no base) rests on `PrivateRest`, part of the same table ([040d](../math-model/turn-count/040d-multiple-centre-mates.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

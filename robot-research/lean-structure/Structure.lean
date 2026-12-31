@@ -63,6 +63,63 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ManyMates.Bridge
+import ManyMates.Cases
+import ManyMates.Checker
+import ManyMates.Costs
+import ManyMates.Count
+import ManyMates.DedTab
+import ManyMates.Examples
+import ManyMates.Flat
+import ManyMates.Grid
+import ManyMates.Harmonic
+import ManyMates.HighRow
+import ManyMates.Local
+import ManyMates.Main
+import ManyMates.Plain
+import ManyMates.Prog
+import ManyMates.Reserve
+import ManyMates.Run1
+import ManyMates.Run2
+import ManyMates.Run3
+import ManyMates.Run4
+import ManyMates.Run5
+import ManyMates.Run6
+import ManyMates.Run7
+import ManyMates.Run8
+import ManyMates.Runs
+import ManyMates.Sound
+import ManyMates.Split
+import ManyMates.Statement
+import ManyMates.Table
+import ManyMates.Tasks
+import ManyMates.Total
+import MarkedComparisons.Costs
+import MarkedComparisons.Count
+import MarkedComparisons.Examples
+import MarkedComparisons.Local
+import MarkedComparisons.Main
+import MarkedComparisons.Matrix
+import MarkedComparisons.Poly
+import MarkedComparisons.Reserve
+import MarkedComparisons.Statement
+import MarkedComparisons.Tangent
+import MarkedComparisons.Total
+import HighReflections.Cert
+import HighReflections.Eight
+import HighReflections.Erase
+import HighReflections.Examples
+import HighReflections.Fine
+import HighReflections.FineRows
+import HighReflections.Lone
+import HighReflections.Main
+import HighReflections.Offer
+import HighReflections.Paths
+import HighReflections.Price
+import HighReflections.Rings
+import HighReflections.Rows
+import HighReflections.Statement
+import HighReflections.Table
 import QuadrantSwitches.Core
 import QuadrantSwitches.Count
 import QuadrantSwitches.Examples
@@ -3121,4 +3178,68 @@ section
 #print axioms QuadrantSwitches.Examples.sharp_six
 #print axioms QuadrantSwitches.Examples.forced_needed
 #print axioms QuadrantSwitches.Examples.ck_met
+end
+
+section
+#print axioms HighReflections.improved
+#print axioms HighReflections.improved_critical
+#print axioms HighReflections.first_table
+#print axioms HighReflections.offer_inequality
+#print axioms HighReflections.offer_joint_inequality
+#print axioms HighReflections.ordinary_cycles
+#print axioms HighReflections.two_ordinary_rings
+#print axioms HighReflections.mate_paths_theorem
+#print axioms HighReflections.no_eight_theorem
+#print axioms HighReflections.Examples.critical_met
+#print axioms HighReflections.Examples.table_check
+#print axioms HighReflections.Examples.uncolourable_needed_joint
+end
+
+section
+open MarkedComparisons
+#print axioms matrixBound
+#print axioms reserve_inequality
+#print axioms reserve_scaled
+#print axioms cost_private
+#print axioms cost_centre
+#print axioms total_raw
+#print axioms total_count
+#print axioms extraPairs
+#print axioms localBounds
+#print axioms extraPairs_rest
+#print axioms private_one
+#print axioms centre_mate
+#print axioms line_six
+#print axioms sharp_to
+#print axioms needs_orth
+#print axioms ends
+#print axioms margins
+end
+
+section
+open ManyMates
+#print axioms Jp_exact
+#print axioms harmonic_corr
+#print axioms sum_dv_le
+#print axioms cost_private
+#print axioms cost_centre
+#print axioms total_raw
+#print axioms count_main
+#print axioms line_two
+#print axioms extraPairs
+#print axioms complete
+#print axioms edges
+#print axioms total
+#print axioms localBounds
+#print axioms extraPairs_rest
+#print axioms correction_one
+#print axioms ded_sharp
+#print axioms centre_sharp
+#print axioms margins
+#print axioms centreTable
+#print axioms ManyMatesHigh.row_h21
+#print axioms plain_table
+#print axioms extra_plain
+#print axioms lines_plain
+#print axioms total_unconditional
 end

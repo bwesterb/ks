@@ -140,7 +140,7 @@ We ran the programs of all notes in this table and got the numbers in the texts.
 | 031g | the whole search repeated | not yet |
 | 040b | | proved: `TurnsHarmonic/` |
 | 040c | | proved: `TangentTurns/` |
-| 040d, 042c | | in progress |
+| 040d, 042c | | proved up to one table of angles: `ManyMates/`, `MarkedComparisons/`; the totals 64 and 65 without it |
 | 043 | | proved: `PromotedCentres/` |
 | 041c, 041d | bounds sampled; all 15,625 cases of one step of the lemma in section 5 | proved: `FiveLoose/` |
 | 041f, 041g | safe positions tested on all graphs with 5 to 11 bases; the long case distinction **not** read completely | 041g proved; 041f under three named hypotheses |

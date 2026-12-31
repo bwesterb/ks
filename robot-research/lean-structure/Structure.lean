@@ -63,6 +63,35 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import HigherCounts.Averaging
+import HigherCounts.Centre
+import HigherCounts.CentreRows
+import HigherCounts.Checks
+import HigherCounts.Combine
+import HigherCounts.Costs
+import HigherCounts.Count
+import HigherCounts.Data
+import HigherCounts.Examples
+import HigherCounts.Facts
+import HigherCounts.High
+import HigherCounts.HighRuns
+import HigherCounts.HighWin
+import HigherCounts.Main
+import HigherCounts.Part
+import HigherCounts.Prices
+import HigherCounts.Private
+import HigherCounts.Rows
+import HigherCounts.RunQ
+import HigherCounts.RunQ0
+import HigherCounts.RunQp
+import HigherCounts.RunQp0
+import HigherCounts.RunQq
+import HigherCounts.RunQq0
+import HigherCounts.Section3
+import HigherCounts.Special
+import HigherCounts.Split
+import HigherCounts.Statement
+import HigherCounts.System
 import LoopSeries.Component
 import LoopSeries.Exact
 import LoopSeries.Examples
@@ -11596,4 +11625,31 @@ open LoopSeries
 #print axioms Examples.peres_private
 #print axioms Examples.even_ring
 #print axioms Examples.one_basis
+end
+
+section
+#print axioms HigherCounts.table
+#print axioms HigherCounts.rows_total
+#print axioms HigherCounts.left_over
+#print axioms HigherCounts.averaged
+#print axioms HigherCounts.priced
+#print axioms HigherCounts.priced_special
+#print axioms HigherCounts.two_holds
+#print axioms HigherCounts.critical
+#print axioms HigherCounts.two_extra
+#print axioms HigherCounts.redundant
+#print axioms HigherCounts.cases52
+#print axioms HigherCounts.line33
+#print axioms HigherCounts.line41
+#print axioms HigherCounts.line44
+#print axioms HigherCounts.line45
+#print axioms HigherCounts.line51
+#print axioms HigherCounts.line52
+#print axioms HigherCounts.line53
+#print axioms HigherCounts.sevenPatterns
+#print axioms HigherCounts.need_section3
+#print axioms HigherCounts.highRows
+#print axioms HigherCounts.row_zero_two
+#print axioms HigherCounts.row_zero_one
+#print axioms HigherCounts.row_ten
 end

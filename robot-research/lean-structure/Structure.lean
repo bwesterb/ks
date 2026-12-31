@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RaySign.Closing
+import RaySign.Conic
+import RaySign.Core
+import RaySign.Examples
+import RaySign.Germs
+import RaySign.Main
+import RaySign.Nine
+import RaySign.Parity
+import RaySign.Sign
+import RaySign.Slope
+import RaySign.Statement
+import RaySign.Wings
 import FourAngles.Adjoin
 import FourAngles.Angle
 import FourAngles.Cap
@@ -10261,4 +10273,43 @@ open FourAngles
 #print axioms Examples.needs_xy
 #print axioms Examples.cap_needs_room
 #print axioms Examples.clean_exists
+end
+
+section
+open RaySign
+#print axioms signForm_ne
+#print axioms signForm_smul
+#print axioms orient_spec
+#print axioms orient_unique
+#print axioms orient_smul
+#print axioms orient_continuousOn
+#print axioms no_reversal
+#print axioms motion_no_reversal
+#print axioms smallest_no_reversal
+#print axioms no_rational_family
+#print axioms realise
+#print axioms limit_signForm
+#print axioms no_odd
+#print axioms parity_hom
+#print axioms parity
+#print axioms parity_basis
+#print axioms one_more_ray
+#print axioms one_more_ray_free
+#print axioms no_poly
+#print axioms finitely_many_positions
+#print axioms no_rational_component
+#print axioms two_wings
+#print axioms wing_algebraic
+#print axioms three_wings_one
+#print axioms three_wings
+#print axioms no_three_wings
+#print axioms no_two_wings
+#print axioms nine_known
+#print axioms nine_algebraic
+#print axioms nine_stationary
+#print axioms Examples.smallest_exists
+#print axioms Examples.reversal_with_two_neighbours
+#print axioms Examples.needs_smallest
+#print axioms Examples.one_wing_moves
+#print axioms Examples.wings_exist
 end

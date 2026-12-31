@@ -5,9 +5,10 @@
 
 namespace {
 using Clause=array<Mask,3>;
-bool include_signs=false;
+bool include_signs=false, use_order=true, use_logs=false;
 struct Affine {
     ShortGraph& G;
+    static constexpr int max_free=56;
     int h=0;
     Mask wedge[W]{};
     vector<Clause> clauses;
@@ -18,7 +19,7 @@ struct Affine {
     explicit Affine(ShortGraph& g): G(g) {
         wedge[0]=1;
         auto& sys=G.sys;
-        assert(sys.m-sys.rank<=28);
+        assert(sys.m-sys.rank<=max_free);
         for (int i=1; i<=sys.m; i++) {
             if (!sys.used[i]) wedge[i]=bit(++h);
             else for (int j=0; j<i; j++)
@@ -72,7 +73,16 @@ struct Affine {
         }
         if (!S.propagate(G.n,G.bases)) return;
         Order O;
-        if (!O.possible(G.n,S,G.bases)) return;
+        if (use_order && !O.possible(G.n,S,G.bases)) return;
+        if (use_logs) {
+            Bits v{};
+            for (int i=0; i<=G.sys.m; i++)
+                if (popcount(wedge[i]&a)&1) v[i>>6]|=bit(i&63);
+            if (h<=30) assert(v==G.sys.solution(a>>1));
+            Test T;
+            T.relations(S,G,v);
+            if (T.impossible()) return;
+        }
         passed++;
         cout<<line;
         if (include_signs) {
@@ -89,7 +99,7 @@ struct Affine {
         cout<<'\n';
     }
 
-    using Echelon=array<Mask,29>;
+    using Echelon=array<Mask,max_free+1>;
     void visit(Echelon p, const string& line) {
         auto reduce=[&](Mask x) {
             Mask r=0;
@@ -153,8 +163,10 @@ struct Affine {
 };
 }
 
+#ifndef PAIR_LIFT
 int main(int argc, char** argv) {
-    include_signs=argc==2 && string(argv[1])=="signed";
+    use_logs=argc==2 && string(argv[1])=="log-signed";
+    include_signs=use_logs || (argc==2 && string(argv[1])=="signed");
     uint64_t total=0,consistent=0,tried=0,passed=0;
     string s;
     while (cin>>s) {
@@ -170,3 +182,4 @@ int main(int argc, char** argv) {
     cerr<<"lists "<<total<<", paths consistent "<<consistent
         <<", assignments "<<tried<<", passed "<<passed<<'\n';
 }
+#endif

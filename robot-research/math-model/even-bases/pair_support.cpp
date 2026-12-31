@@ -5,6 +5,7 @@ namespace {
 int T, n, k, p;
 U marks;
 Set shapes, partial, leaves;
+uint64_t emitted;
 
 // Both odd rays are installed. Any remaining ray has nonnegative
 // weight, so the mate-excess bounds here can only increase later.
@@ -24,7 +25,13 @@ bool valid(const Node& z) {
 void ordinary(const Node& z) {
     U avail=z.available(T);
     if (!avail) {
-        if (leaves.insert(key(z.g,T,marks)).second) z.emit(n);
+        // The large order-31 profiles may repeat a list after a
+        // cache reset. This only adds work to the later checks.
+        if (leaves.size()==2000000) leaves.clear();
+        if (leaves.insert(key(z.g,T,marks)).second) {
+            emitted++;
+            z.emit(n);
+        }
         return;
     }
     int best=-1, score=100000;
@@ -95,19 +102,29 @@ void high(const Node& z) {
 int main(int argc, char** argv) {
     int lo=argc>1 ? stoi(argv[1]) : 25;
     int hi=argc>2 ? stoi(argv[2]) : 27;
-    assert(lo>=25 && hi<=30);
-    for (p=0; p<=2; p++) for (T=6; T<=24; T+=2)
-    for (k=0; k<=T; k++) {
-        int r=p ? 1 : 3, s=p==2 ? 1 : 3;
-        n=(3*T-r-s+4-2*k)/2;
-        if (n<lo || n>hi || T>n-5 || 4*k+r+s>3*T) continue;
-        shapes.clear();
-        leaves.clear();
-        Node z;
-        marks=bit(r+s)-1;
-        z.add(bit(r)-1);
-        z.add(marks^(bit(r)-1));
-        if (valid(z)) high(z);
-        if (!leaves.empty()) cerr<<n<<' '<<T<<' '<<p<<' '<<k<<' '<<leaves.size()<<'\n';
+    assert(lo>=25 && hi<=31);
+    auto generate=[&](int r,int s) {
+        p=(r==1)+(s==1);
+        for (T=6; T<=26; T+=2) for (k=0; k<=T; k++) {
+            n=(3*T-r-s+4-2*k)/2;
+            if (n<lo || n>hi || T>n-5 || 4*k+r+s>3*T) continue;
+            emitted=0;
+            shapes.clear();
+            leaves.clear();
+            Node z;
+            marks=bit(r+s)-1;
+            z.add(bit(r)-1);
+            z.add(marks^(bit(r)-1));
+            if (valid(z)) high(z);
+            if (emitted) cerr<<n<<' '<<T<<' '<<r<<' '<<s<<' '<<k<<' '<<emitted<<'\n';
+        }
+    };
+    if (hi<=30) {
+        // Preserve the deterministic numbering of the charts in 057zzbd.
+        generate(3,3);
+        generate(1,3);
+        generate(1,1);
+    } else {
+        for (int r=1; r<=5; r+=2) for (int s=r; s<=5; s+=2) generate(r,s);
     }
 }

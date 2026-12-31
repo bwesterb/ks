@@ -63,6 +63,29 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveOnAPlane.Blocks
+import FiveOnAPlane.Box
+import FiveOnAPlane.Count
+import FiveOnAPlane.DataSeven
+import FiveOnAPlane.DataSix
+import FiveOnAPlane.ExampleFive
+import FiveOnAPlane.ExampleSeven
+import FiveOnAPlane.ExampleSix
+import FiveOnAPlane.Examples
+import FiveOnAPlane.FieldFive
+import FiveOnAPlane.FieldSeven
+import FiveOnAPlane.FieldSevenData
+import FiveOnAPlane.Five
+import FiveOnAPlane.Main
+import FiveOnAPlane.Quintic
+import FiveOnAPlane.RigidSeven
+import FiveOnAPlane.Seven
+import FiveOnAPlane.SevenTable
+import FiveOnAPlane.SixChecks
+import FiveOnAPlane.Statement
+import FiveOnAPlane.StatementSeven
+import FiveOnAPlane.StatementSix
+import FiveOnAPlane.Types
 import RealEmbeddings.Algebraic
 import RealEmbeddings.Embed
 import RealEmbeddings.Examples
@@ -3373,4 +3396,69 @@ open RealEmbeddings
 #print axioms Examples.embedding_needs_ks
 #print axioms Examples.row_needs_connected
 #print axioms Examples.rational_row_not_enough
+end
+
+section
+#print axioms FiveOnAPlane.raysFive_rays
+#print axioms FiveOnAPlane.raysFive_pairs
+#print axioms FiveOnAPlane.raysFive_irredundant
+#print axioms FiveOnAPlane.raysFive_pairsFull
+#print axioms FiveOnAPlane.raysFive_count
+#print axioms FiveOnAPlane.raysFive_missing
+#print axioms FiveOnAPlane.text_coordinates
+#print axioms FiveOnAPlane.text_algebra
+#print axioms FiveOnAPlane.rigid13
+#print axioms FiveOnAPlane.raysFive_field
+#print axioms FiveOnAPlane.field13
+#print axioms FiveOnAPlane.sqrt13_not_rat
+#print axioms FiveOnAPlane.count
+#print axioms FiveOnAPlane.five_or
+#print axioms FiveOnAPlane.five_marked
+#print axioms FiveOnAPlane.six_up
+#print axioms FiveOnAPlane.five_exactly
+#print axioms FiveOnAPlane.two_equations
+#print axioms FiveOnAPlane.quintic_unique
+#print axioms FiveOnAPlane.Y7_bounds
+#print axioms FiveOnAPlane.forced7
+#print axioms FiveOnAPlane.rigid7
+#print axioms FiveOnAPlane.kept_pairs
+#print axioms FiveOnAPlane.one_with_seven
+#print axioms FiveOnAPlane.seven_graph
+#print axioms FiveOnAPlane.seven_marked
+#print axioms FiveOnAPlane.eight_up
+#print axioms FiveOnAPlane.box_exists
+#print axioms FiveOnAPlane.box_table
+#print axioms FiveOnAPlane.isTable7
+#print axioms FiveOnAPlane.raysSeven_rays
+#print axioms FiveOnAPlane.raysSeven_pairs
+#print axioms FiveOnAPlane.raysSeven_plane
+#print axioms FiveOnAPlane.raysSeven_irredundant
+#print axioms FiveOnAPlane.raysSeven_pairsFull
+#print axioms FiveOnAPlane.raysSeven_count
+#print axioms FiveOnAPlane.no_symmetry
+#print axioms FiveOnAPlane.raysSeven_different
+#print axioms FiveOnAPlane.same_type_other_angle
+#print axioms FiveOnAPlane.irreducibleQ
+#print axioms FiveOnAPlane.degree5
+#print axioms FiveOnAPlane.norm7
+#print axioms FiveOnAPlane.disc7_not_square
+#print axioms FiveOnAPlane.degree2
+#print axioms FiveOnAPlane.degree10
+#print axioms FiveOnAPlane.field7_eq
+#print axioms FiveOnAPlane.field7_degree
+#print axioms FiveOnAPlane.raysSeven_field
+#print axioms FiveOnAPlane.seven_exactly
+#print axioms FiveOnAPlane.eight_needs
+#print axioms FiveOnAPlane.seven_field
+#print axioms FiveOnAPlane.isTable6'
+#print axioms FiveOnAPlane.ex6_near
+#print axioms FiveOnAPlane.raysSix_rays
+#print axioms FiveOnAPlane.raysSix_count
+#print axioms FiveOnAPlane.raysSix_types
+#print axioms FiveOnAPlane.six_types
+#print axioms FiveOnAPlane.six_exactly
+#print axioms FiveOnAPlane.Examples.not_in_a_plane
+#print axioms FiveOnAPlane.Examples.met
+#print axioms FiveOnAPlane.Examples.seven_needs_last_pair
+#print axioms FiveOnAPlane.Examples.box_rejects
 end

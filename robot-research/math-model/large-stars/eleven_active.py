@@ -126,18 +126,23 @@ def add_leaves(g, n, y, events):
     return q
 
 
-def all_old(exe, g, n, y, F, counts):
-    """All eleven members of F are old. Try one simultaneous choice
-    first, then all subsets of the extra leaf contexts.
-    """
-    state = State(g, exe, n)
+def possible_leaves(state, g, n, y, F):
+    """Potential new leaves in contexts with represented members of F."""
     possible = [(x,) for x in F if x not in state.matched]
     for x, z in combinations(F, 2):
         if g[x] & g[z] & ((1 << n)-1) or (x,z) in state.known:
             continue
         possible.append((x,z))
     tests = {e:add_leaves(g, n, y, [e]) for e in possible}
-    live = state.test(tests, 1)
+    return state.test(tests, 1)
+
+
+def all_old(exe, g, n, y, F, counts):
+    """All members of F are old. Try one simultaneous choice
+    first, then all subsets of the extra leaf contexts.
+    """
+    state = State(g, exe, n)
+    live = possible_leaves(state, g, n, y, F)
     if state.witness(y, live):
         counts['uniform'] += 1
         return
@@ -226,6 +231,11 @@ def one_new(exe, g, n, y, F, counts):
     state = State(g, exe, n)
     # No new Y-leaf in a context with old members of F alone.
     assert not sixteen.survivors(exe, old.outside(g, n, y, state), 1)
+    place_last(exe, g, n, y, F, counts, state)
+
+
+def place_last(exe, g, n, y, F, counts, state):
+    """All active contexts avoiding Y and z are represented."""
     tests = {e:drawing(g, n, y, [e])[0] for e in incidence(state, y, F)}
     live = state.test(tests, 1)
     for event in sorted(live):

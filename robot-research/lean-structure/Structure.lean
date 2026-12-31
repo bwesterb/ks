@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import QuarticMaximum.Examples
+import QuarticMaximum.Main
+import QuarticMaximum.Statement
 import NoMatchingPartition.Contacts
 import NoMatchingPartition.Critical
 import NoMatchingPartition.Examples
@@ -10573,4 +10576,21 @@ open NoMatchingPartition
 #print axioms Examples.critical_exists
 #print axioms Examples.two_contacts
 #print axioms Examples.three_contacts
+end
+
+section
+open QuarticMaximum
+#print axioms maximum_step_onTurns
+#print axioms maximum_step
+#print axioms maximiser_im4
+#print axioms maximiser_nonneg
+#print axioms exists_maximiser
+#print axioms exists_axis
+#print axioms re4_turn
+#print axioms pencil
+#print axioms invisible
+#print axioms r4_isQuartic
+#print axioms mono_isQuartic
+#print axioms step_fails_without_maximum
+#print axioms standard_not_maximiser
 end

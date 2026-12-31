@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and ten folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -254,6 +254,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OneOffPlanes/` | if a smallest system can move, **at least two directions in every connected moving group leave every fixed plane** ([072d](../math-model/rigid-pieces/072d-one-ray-off-the-planes.md)). With only one direction outside such planes, the coordinates of the group have degree at most four over the numbers of the planes. Nothing is assumed beyond the system having the fewest possible directions. Not included: the closing remark of section 2 on which contact gives degree four |
 | `AnyDeletion/` | **one colouring rebuilds the whole system**, for any system in which no direction can be left out. Leave out a direction, colour the rest, and take the 1s and that direction: repeatedly adding common perpendiculars gives at least 12 directions, and the signs of the products cost at most one square root ([064j](../math-model/island-skeleton/064j-twelve-from-any-deletion.md), [064k](../math-model/island-skeleton/064k-signs-after-any-deletion.md)). This is proved with nothing assumed. That it gives all directions through 30, and all or exactly 13 at 31, assumes the outcomes of the searches of 059c and 059d |
 | `OppositeSlots/` | in a closed ring of six right angles, complete each pair of neighbours to a base. **At most one of the three opposite pairs of third directions is at a right angle** ([060m](../math-model/holonomy/060m-opposite-slots.md)). If all twelve directions are different, they have at most one right angle outside the six bases, and it gives exactly Clifton's eight directions. An example shows that this one can occur. Nothing is assumed |
+| `TwentyFiveExtra/` | with twelve bases on 29 directions, at least 25 right angles lie outside the bases ([056t](../math-model/base-types/056t-twenty-five-extra-pairs.md)): **only part of this proof**. Proved with nothing assumed: section 4 (the probability estimate), inequalities (2) and (3) of [056r](../math-model/base-types/056r-blocked-candidates.md), and that at least 25 lie outside, or 24 with one of 16 listed combinations. The full statement assumes section 3 of 056r and that twelve listed combinations cannot occur; the second assumption is the main step of 056t itself |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

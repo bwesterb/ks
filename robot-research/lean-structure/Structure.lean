@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwentyFiveExtra.Checks
+import TwentyFiveExtra.Cone
+import TwentyFiveExtra.Examples
+import TwentyFiveExtra.Grid
+import TwentyFiveExtra.Main
+import TwentyFiveExtra.MarkArc
+import TwentyFiveExtra.MarkTab
+import TwentyFiveExtra.Pent
+import TwentyFiveExtra.Plane
+import TwentyFiveExtra.Ring
+import TwentyFiveExtra.RingCost
+import TwentyFiveExtra.Rows
+import TwentyFiveExtra.Statement
 import OppositeSlots.Core
 import OppositeSlots.Examples
 import OppositeSlots.Main
@@ -10180,4 +10193,22 @@ open OppositeSlots
 #print axioms OppositeSlots.Examples.none_occurs
 #print axioms OppositeSlots.Examples.different_needed
 #print axioms OppositeSlots.Examples.short_occurs
+end
+
+section
+open TwentyFiveExtra
+#print axioms section_four
+#print axioms five_unit
+#print axioms paired_marks
+#print axioms second_with_rings
+#print axioms second_inequality
+#print axioms unconditional
+#print axioms twenty_nine
+#print axioms thirty_six
+#print axioms twenty_five_or_row
+#print axioms twenty_five
+#print axioms Examples.ring_met
+#print axioms Examples.closing_needed
+#print axioms Examples.five_needed
+#print axioms Examples.check_can_fail
 end

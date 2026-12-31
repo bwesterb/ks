@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ForcedTwentyEight.Budget
+import ForcedTwentyEight.Case
+import ForcedTwentyEight.Charge
+import ForcedTwentyEight.Count
+import ForcedTwentyEight.Cover
+import ForcedTwentyEight.Examples
+import ForcedTwentyEight.Main
+import ForcedTwentyEight.Sep
+import ForcedTwentyEight.Seven
+import ForcedTwentyEight.Statement
+import ForcedTwentyEight.Terminal
 import SignedWinners.Count
 import SignedWinners.Examples
 import SignedWinners.Main
@@ -9716,4 +9727,34 @@ section
 #print axioms SignedWinners.three_ok
 #print axioms SignedWinners.sign_needed
 #print axioms SignedWinners.third_sharp
+end
+
+section
+#print axioms ForcedTwentyEight.atLeast29
+#print axioms ForcedTwentyEight.forcedPair_28
+#print axioms ForcedTwentyEight.noCubicBase_31
+#print axioms ForcedTwentyEight.connected_32
+#print axioms ForcedTwentyEight.forcedPair_all
+#print axioms ForcedTwentyEight.tenBases
+#print axioms ForcedTwentyEight.twelveConnected
+#print axioms ForcedTwentyEight.no_pair
+#print axioms ForcedTwentyEight.no_three
+#print axioms ForcedTwentyEight.no_common
+#print axioms ForcedTwentyEight.no_separate
+#print axioms ForcedTwentyEight.budget_missing
+#print axioms ForcedTwentyEight.total
+#print axioms ForcedTwentyEight.charge_shared
+#print axioms ForcedTwentyEight.terminal_shared
+#print axioms ForcedTwentyEight.free
+#print axioms ForcedTwentyEight.three_contacts
+#print axioms ForcedTwentyEight.right_angle
+#print axioms ForcedTwentyEight.no_perp
+#print axioms ForcedTwentyEight.Two.no_cover
+#print axioms ForcedTwentyEight.Two.orth_of_two
+#print axioms ForcedTwentyEight.Two.three_extra
+#print axioms ForcedTwentyEight.Two.cross
+#print axioms ForcedTwentyEight.Examples.needs_forced
+#print axioms ForcedTwentyEight.Examples.not_both
+#print axioms ForcedTwentyEight.Examples.contact_y
+#print axioms ForcedTwentyEight.Examples.missing_y
 end

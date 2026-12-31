@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CubicSystem.Boundary
+import CubicSystem.BoundaryStatement
+import CubicSystem.Central
+import CubicSystem.Examples
+import CubicSystem.Field
+import CubicSystem.Main
+import CubicSystem.Mask
+import CubicSystem.Model
+import CubicSystem.Rigidity
+import CubicSystem.Statement
+import CubicSystem.System
 import SharedPair.Base
 import SharedPair.Both
 import SharedPair.Common
@@ -3552,4 +3563,37 @@ section
 #print axioms SharedPair.sameSingles
 #print axioms SharedPair.twoRays_of_sole
 #print axioms SharedPair.twoRays_of_search
+end
+
+section
+open CubicSystem
+#print axioms cubic_system
+#print axioms cubic_rigid
+#print axioms cubic_field
+#print axioms rigid_exists
+#print axioms criterion
+#print axioms private_rays
+#print axioms consequences
+#print axioms minpoly_t
+#print axioms Places.classify
+#print axioms placeable_iff
+#print axioms embedding_congruent
+#print axioms all_essential
+#print axioms central_rows
+#print axioms central_count
+#print axioms six_left
+#print axioms slopes
+#print axioms right_angles
+#print axioms Boundary.extends_iff
+#print axioms Boundary.can_be_zero
+#print axioms Boundary.planes
+#print axioms Boundary.table
+#print axioms Boundary.two_clean
+#print axioms Boundary.three_clean
+#print axioms Boundary.one_shared
+#print axioms Boundary.private_one
+#print axioms Examples.not_rational
+#print axioms Examples.private_example
+#print axioms Examples.single_needed
+#print axioms Examples.uncol_needed
 end

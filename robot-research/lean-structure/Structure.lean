@@ -63,6 +63,29 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import IslandAreas.Area
+import IslandAreas.Cert12
+import IslandAreas.Cert13
+import IslandAreas.Cert14
+import IslandAreas.Cert15
+import IslandAreas.Cert16
+import IslandAreas.Cert17
+import IslandAreas.Examples
+import IslandAreas.Main
+import IslandAreas.Moments
+import IslandAreas.Statement
+import SixUntouched.Chain
+import SixUntouched.Consequences
+import SixUntouched.Cut
+import SixUntouched.Examples
+import SixUntouched.External
+import SixUntouched.Family
+import SixUntouched.Main
+import SixUntouched.Normalise
+import SixUntouched.Numbers
+import SixUntouched.Reduce
+import SixUntouched.Ring
+import SixUntouched.Statement
 import SixPairs.Contacts
 import SixPairs.Examples
 import SixPairs.General
@@ -8400,4 +8423,75 @@ section
 #print axioms SixPairs.Examples.five_reached
 #print axioms SixPairs.Examples.forces_needed
 #print axioms SixPairs.Examples.both_zero_met
+end
+
+section
+#print axioms SixUntouched.everyPlane
+#print axioms SixUntouched.loadBound
+#print axioms SixUntouched.pairBound
+#print axioms SixUntouched.pair_apart
+#print axioms SixUntouched.one_fourfold
+#print axioms SixUntouched.others_three
+#print axioms SixUntouched.six_critical
+#print axioms SixUntouched.not_five
+#print axioms SixUntouched.external
+#print axioms SixUntouched.absent_order
+#print axioms SixUntouched.five_absent
+#print axioms SixUntouched.near_mates
+#print axioms SixUntouched.few_horizontals
+#print axioms SixUntouched.label_unique
+#print axioms SixUntouched.untouched_axis
+#print axioms SixUntouched.interior_count
+#print axioms SixUntouched.sides_le
+#print axioms SixUntouched.seven_sides
+#print axioms SixUntouched.label_occurs
+#print axioms SixUntouched.essential_seven
+#print axioms SixUntouched.private_frame
+#print axioms SixUntouched.tight_pair
+#print axioms SixUntouched.same_group
+#print axioms SixUntouched.turn_unique
+#print axioms SixUntouched.chain_rays
+#print axioms SixUntouched.exists_good
+#print axioms SixUntouched.places
+#print axioms SixUntouched.dots
+#print axioms SixUntouched.chain
+#print axioms SixUntouched.degree_pair
+#print axioms SixUntouched.extra_of
+#print axioms SixUntouched.three_le
+#print axioms SixUntouched.Cuttable.zero_kept
+#print axioms SixUntouched.Cuttable.cost
+#print axioms SixUntouched.Examples.ck_four
+#print axioms SixUntouched.Examples.everyPlane_not_31
+#print axioms SixUntouched.Examples.loadBound_not_31
+#print axioms SixUntouched.Examples.sides_not_31
+#print axioms SixUntouched.Examples.ck_absent
+end
+
+section
+#print axioms IslandAreas.loadFacts
+#print axioms IslandAreas.loadMax
+#print axioms IslandAreas.sharper
+#print axioms IslandAreas.table
+#print axioms IslandAreas.islandTable
+#print axioms IslandAreas.thirtyRays
+#print axioms IslandAreas.thirtyKS
+#print axioms IslandAreas.textExamples
+#print axioms IslandAreas.apart
+#print axioms IslandAreas.moreRays
+#print axioms IslandAreas.firstMoment
+#print axioms IslandAreas.secondMoment
+#print axioms IslandAreas.twoFailures
+#print axioms IslandAreas.firstMomentNegative
+#print axioms IslandAreas.area_of
+#print axioms IslandAreas.chord_of
+#print axioms IslandAreas.level_of
+#print axioms IslandAreas.same_eq
+#print axioms IslandAreas.moment
+#print axioms IslandAreas.Examples.peres13
+#print axioms IslandAreas.Examples.peres14
+#print axioms IslandAreas.Examples.peres15
+#print axioms IslandAreas.Examples.peres16
+#print axioms IslandAreas.Examples.ck17
+#print axioms IslandAreas.Examples.copies12
+#print axioms IslandAreas.Examples.bad_fails
 end

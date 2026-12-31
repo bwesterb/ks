@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventy folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventy-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -215,6 +215,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OneFailure/` | a selection that misses exactly one base, plus any one direction of that base, **recovers the whole system** by adding every direction at a right angle to two known ones ([064](../math-model/island-skeleton/064-one-failure-generators.md)). Proved for smallest systems with at most 16 directions outside the selection; for all of at most 30 directions under the four search hypotheses of `TenDetermine`. When the selection alone is enough, and what the obstacle looks like otherwise. Conway-Kochen has 66 such selections and each is enough alone |
 | `IslandField/` | with positive orientations, as for an island: the angles between the selected directions determine all angles **up to one square root** ([064b](../math-model/island-skeleton/064b-the-field-from-an-island.md)). At most two completions. For three single blockers the number under the root is 0 exactly when they are projections of one direction; it is not 0 for a selection in a system of 36 directions |
 | `SixPairs/` | with at most nine listed bases, **two directions that occur at least six times together can always both be 0**; if nine bases make a direction impossible as 1, any two directions at a right angle to it occur at most five times in them ([056by](../math-model/base-types/056by-six-pairs-in-two-planes.md)). For any number of directions. No hypothesis |
+| `SixUntouched/` | up to 30 directions, uncolourable: **every direction, in the system or not, has at least six bases without a direction at a right angle to it** ([057zh](../math-model/azimuth-order/057zh-six-untouched-through-thirty.md)); two directions lie together in at most T − 6 of the T bases ([057zg](../math-model/azimuth-order/057zg-two-ray-multiplicities.md)). The search is the hypothesis `SixSearch`: it is what the program `more_sweep.cpp` shows after the correction of its line 375 (as written it leaves out cases with four or five bases); earlier searches are hypotheses too. False at 31: Conway-Kochen has a direction with four |
+| `IslandAreas/` | uncolourable with at most 30 directions and 12 to 17 bases: **the least share of the sphere of viewpoints with exactly one mistake**, 57% for 12 bases to 2% for 17, and at least 29, 23, 18, 12, 7, 2 islands ([039b](../math-model/islands/039b-more-bases.md)). No hypothesis |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

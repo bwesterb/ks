@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PathSigns.Autos
+import PathSigns.Checker
+import PathSigns.Examples
+import PathSigns.Power
+import PathSigns.Rank
+import PathSigns.Rays
+import PathSigns.Reorient
+import PathSigns.Sample
+import PathSigns.Sound
+import PathSigns.Statement
 import SevenAndThree.Checks
 import SevenAndThree.Cover
 import SevenAndThree.Data
@@ -11233,4 +11243,41 @@ section
 #print axioms SevenAndThree.fourteenBases
 #print axioms SevenAndThree.Examples.exists_seven
 #print axioms SevenAndThree.Examples.five_fail
+end
+
+section
+#print axioms PathSigns.parity_system
+#print axioms PathSigns.parity_sound
+#print axioms PathSigns.signs_sound
+#print axioms PathSigns.sizes_sound
+#print axioms PathSigns.check_sound
+#print axioms PathSigns.notEmbeddable_iff
+#print axioms PathSigns.parityAll_sound
+#print axioms PathSigns.checkAll_sound
+#print axioms PathSigns.path_identity
+#print axioms PathSigns.UnitRays.signSystem
+#print axioms PathSigns.UnitRays.edgeTest
+#print axioms PathSigns.UnitRays.sizeSystem
+#print axioms PathSigns.reorient_injective
+#print axioms PathSigns.normal_unique
+#print axioms PathSigns.card_solutions
+#print axioms PathSigns.zero_of_rank
+#print axioms PathSigns.multiple_of_lift
+#print axioms PathSigns.lift_zero
+#print axioms PathSigns.lift_mixed
+#print axioms PathSigns.full_rank
+#print axioms PathSigns.lifted_kernel
+#print axioms PathSigns.before_trans
+#print axioms PathSigns.rigid
+#print axioms PathSigns.card_edge_stabiliser
+#print axioms PathSigns.card_automorphisms
+#print axioms PathSigns.card_normal
+#print axioms PathSigns.automorphism_bounds
+#print axioms PathSigns.accepted
+#print axioms PathSigns.refused_edge
+#print axioms PathSigns.sample25_0_no
+#print axioms PathSigns.sample26_x0_no
+#print axioms PathSigns.sample27_x0_no
+#print axioms PathSigns.sample28_0_no
+#print axioms PathSigns.sample28_x0_no
 end

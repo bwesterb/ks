@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and forty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and forty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -285,6 +285,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TenAway/` | **the rule of ten**: in a system without a colouring on at most 30 directions, at least ten bases miss any given direction; so with twelve bases on 30 directions, none left out, no direction is in more than two bases, and at least 27 right angles lie outside the bases ([056ay](../math-model/base-types/056ay-ten-bases-away-from-every-ray.md)). Derived from its four computer searches and earlier results, all named hypotheses |
 | `TightFrame/` | **our nearest miss with 30 directions does not fit in space**, by hand ([057zzak](../math-model/tight-frames/057zzak-directed-octahedron.md)): add and subtract whole bases until most directions cancel; the six that are left must be spread perfectly evenly, and that cannot be. It covers every system of 22 bases built in the same way. The step of adding and subtracting bases is stated for any system and any dimension. Nothing is assumed |
 | `SevenAndThree/` | **seven bases all linked to each other leave room for three more**: the arrangement of seven disjoint bases with a right angle between every two exists, its right angles are exactly those listed, and after adding any three further bases at least four colourings are left ([056bp23](../math-model/base-types/056bp23-seven-with-all-contacts.md), [056bp24](../math-model/base-types/056bp24-seven-and-three.md)). Nothing is assumed for that arrangement; that it is the only one is a named hypothesis, and with it no system without a colouring and with at most fourteen bases contains seven such bases |
+| `PathSigns/` | **the quick test with signs along paths is correct**: a path of four rays with right angles between neighbours gives an exact relation between its ends, so the signs satisfy equations modulo two and the sizes satisfy products, and a graph where these contradict each other does not fit in space ([057zzaj](../math-model/path-signs/057zzaj-signs-and-rank.md)). Nothing is assumed. The library checks 87 sample graphs. With tables that are too large to store here (42 MB, 44 minutes of processor time for order 28) Lean has checked in the same way **each of the 155,613 stored candidates on 25 to 28 rays**. That the search found every candidate is not proved here |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

@@ -63,6 +63,26 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OnePair.Big146
+import OnePair.Big207
+import OnePair.Big212
+import OnePair.Big278
+import OnePair.Checks
+import OnePair.Closure
+import OnePair.Component
+import OnePair.Data
+import OnePair.Examples
+import OnePair.Few
+import OnePair.Fifteen
+import OnePair.Fifteen2
+import OnePair.Machine
+import OnePair.Main
+import OnePair.Pairs
+import OnePair.Reduce
+import OnePair.Sixteen
+import OnePair.Small
+import OnePair.Sound
+import OnePair.Statement
 import LinearRelations.Cosines
 import LinearRelations.Examples
 import LinearRelations.Flex
@@ -3671,4 +3691,22 @@ section
 #print axioms LinearRelations.Examples.smallest_with_frame
 #print axioms LinearRelations.Examples.needs_smallest
 #print axioms LinearRelations.Examples.ten_not_enough
+end
+
+section
+#print axioms OnePair.small_side
+#print axioms OnePair.eighteen_of_few
+#print axioms OnePair.eighteen_component'
+#print axioms OnePair.fifteen_pairs
+#print axioms OnePair.sixteen_both
+#print axioms OnePair.prescribedAt17_of_pairs
+#print axioms OnePair.horizontalPairs
+#print axioms OnePair.eighteen_component
+#print axioms OnePair.connected_active
+#print axioms OnePair.Examples.attained
+#print axioms OnePair.Examples.none_false_at_17
+#print axioms OnePair.Examples.orth_forbid
+#print axioms OnePair.Examples.exists_component
+#print axioms OnePair.Examples.sign_needed
+#print axioms OnePair.Examples.outs_length
 end

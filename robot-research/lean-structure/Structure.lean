@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import IntegralTurns.Algebra
+import IntegralTurns.Colour
+import IntegralTurns.Dyadic
+import IntegralTurns.Euler
+import IntegralTurns.Examples
+import IntegralTurns.Forest
+import IntegralTurns.General
+import IntegralTurns.Main
+import IntegralTurns.Rings
+import IntegralTurns.Space
+import IntegralTurns.Statement
+import IntegralTurns.Table
+import IntegralTurns.Tables
 import TwoGrams.Apply
 import TwoGrams.Completion
 import TwoGrams.Examples
@@ -10949,4 +10962,39 @@ section
 #print axioms TwoGrams.ring_not_same
 #print axioms TwoGrams.ring_ranks
 #print axioms TwoGrams.cut_fails
+end
+
+section
+open IntegralTurns
+#print axioms chain_height
+#print axioms System.two_turns
+#print axioms System.forest
+#print axioms System.same_tree
+#print axioms extend_place
+#print axioms integral_iff_cos
+#print axioms ring_five
+#print axioms ring_two_turns
+#print axioms cycle_two_turns
+#print axioms exists_kept
+#print axioms kept_forest
+#print axioms formula_one
+#print axioms inequality_two
+#print axioms independent_turns
+#print axioms positive_iff
+#print axioms ks_two_pivots
+#print axioms ks_three_trees
+#print axioms ks_count
+#print axioms turn_irrational
+#print axioms ks_count_irrational
+#print axioms rational_turns_forest
+#print axioms twelve_29
+#print axioms needed_of_twelve
+#print axioms twelve_30
+#print axioms twelve_equality
+#print axioms Examples.ck_table
+#print axioms Examples.peres_table
+#print axioms Examples.one_base
+#print axioms Examples.ck_ring
+#print axioms Examples.all_integral
+#print axioms Examples.twelve_controls
 end

@@ -8,7 +8,8 @@ two bases. A private ray occurs once, an ordinary ray twice.
 
 **Theorem, computer-assisted.** For every basis of three
 ordinary rays there must be **another ordinary ray
-nonorthogonal to all three**.
+nonorthogonal to all three**. Through order 29 there
+must be **at least two** such ordinary rays.
 
 At order 29 this excludes
 [flat12 lines 12 and 14](../flat-data/flat12.txt#L12).
@@ -19,8 +20,12 @@ of degree three and its three neighbours. **An edge must
 remain.** Indeed the two bases containing the ordinary ray
 from the theorem are both disjoint from the chosen basis.
 
-With 29 or 30 covered rays this removes two tree shapes each.
-If no edge
+Through order 29 at least two edges remain. This excludes
+[lines 1, 3, 9, 10, 11, 13 and 20](../flat-data/flat12.txt)
+in addition to 12 and 14.
+
+With 29 or 30 covered rays the first bound alone removes two
+tree shapes each. If no edge
 remains, every further edge is from one of the three neighbours
 to a new vertex. A triangle forbids joining two neighbours,
 and a square forbids two of them using the same new vertex.
@@ -57,7 +62,7 @@ from [057zh](../azimuth-order/057zh-six-untouched-through-thirty.md)
 since 8−sᵢ bases are untouched at axis i. All other equations
 count rays and occurrences. Since s ≤ 6 this gives p ≥ 27−N.
 A counterexample
-to the theorem would have p = 0 and hence N ≥ 27.
+would have p = 0 and N ≥ 27, or p = 1 and 26 ≤ N ≤ 29.
 
 ## 2. Forms and geometric tests
 
@@ -134,7 +139,8 @@ and a C++20 compiler supporting the GNU vector extension.
 The argument is p and an optional second argument selects
 one order. For the two smaller orders also run
 `python3 -B ordinary_frame.py 0 27` and
-`python3 -B ordinary_frame.py 0 28`.
+`python3 -B ordinary_frame.py 0 28`. For p = 1 use
+`python3 -B ordinary_frame.py 1 N` with N from 26 through 29.
 
 | Order | p | Initial forms | Nodes | Unresolved leaves |
 |---:|---:|---:|---:|---:|
@@ -142,3 +148,7 @@ one order. For the two smaller orders also run
 | 28 | 0 | 9 | 487,302 | 0 |
 | 29 | 0 | 25 | 7,831,252 | 0 |
 | 30 | 0 | 72 | 238,875,761 | 0 |
+| 26 | 1 | 16 | 3,508 | 0 |
+| 27 | 1 | 134 | 174,868 | 0 |
+| 28 | 1 | 557 | 4,123,112 | 0 |
+| 29 | 1 | 1,628 | 100,083,839 | 0 |

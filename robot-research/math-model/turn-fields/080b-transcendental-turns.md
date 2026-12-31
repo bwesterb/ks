@@ -8,8 +8,9 @@ note are measured in radians. All rays are real.
 nonconsecutive turns θ each transcendental over ℚ(π)**.
 Every KS family has at least **2T + E − n + 3** such turns,
 and at least one original basis contains two different
-pivots with such turns. The 24-turn conclusion in 080 §3
-therefore applies also to this stronger test.
+pivots with such turns. The 25–27 comparison bounds of
+[080c](080c-leaves-of-three-trees.md) therefore apply
+also to this stronger test.
 
 This means each indicated θ and π are algebraically independent.
 The different θ need not be independent of one another, or

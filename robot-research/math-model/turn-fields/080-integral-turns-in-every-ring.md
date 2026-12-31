@@ -136,6 +136,9 @@ where rₓ is basis multiplicity. Thus every shared ray has
 its private rays. Either one ray contributes both or two
 rays each contribute one.
 
+[080c](080c-leaves-of-three-trees.md) rules out this equality
+case and proves **t ≥ 4**, with at least **25** comparisons.
+
 ## 4. At 2
 
 Take any valuation extending the one at 2, extending it

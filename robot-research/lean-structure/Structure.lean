@@ -63,6 +63,49 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExcludedRows.Box
+import ExcludedRows.BoxSound
+import ExcludedRows.Chain
+import ExcludedRows.ChainCharge
+import ExcludedRows.Data
+import ExcludedRows.Deduct
+import ExcludedRows.Enum
+import ExcludedRows.Examples
+import ExcludedRows.Fast
+import ExcludedRows.FirstChecks
+import ExcludedRows.FirstRows
+import ExcludedRows.FirstRowsB
+import ExcludedRows.FirstRuns
+import ExcludedRows.Geo
+import ExcludedRows.LabTools
+import ExcludedRows.LeafData
+import ExcludedRows.LeafOne
+import ExcludedRows.LeafOneB
+import ExcludedRows.LeafSum
+import ExcludedRows.LeafTwo
+import ExcludedRows.LeafTwoB
+import ExcludedRows.Line
+import ExcludedRows.Main
+import ExcludedRows.Nums
+import ExcludedRows.Paths
+import ExcludedRows.Ring
+import ExcludedRows.RowChecks
+import ExcludedRows.Rows
+import ExcludedRows.Runs0
+import ExcludedRows.Runs1
+import ExcludedRows.Runs2
+import ExcludedRows.Runs3
+import ExcludedRows.Runs4
+import ExcludedRows.Runs5
+import ExcludedRows.Runs6
+import ExcludedRows.Runs7
+import ExcludedRows.Runs8
+import ExcludedRows.SecondChecks
+import ExcludedRows.Section
+import ExcludedRows.Statement
+import ExcludedRows.Strict
+import ExcludedRows.Sum
+import ExcludedRows.Ticks
 import RepairPaths.Angles
 import RepairPaths.Basic
 import RepairPaths.Examples
@@ -11410,4 +11453,15 @@ open RepairPaths
 #print axioms Examples.peres
 #print axioms Examples.peres_sharp
 #print axioms Examples.missed_needed
+end
+
+section
+open ExcludedRows
+#print axioms line_two
+#print axioms only_rest
+#print axioms rows_excluded
+#print axioms twenty_five_or_rest
+#print axioms twenty_five
+#print axioms Examples.exception_needed
+#print axioms Examples.square_can_fail
 end

@@ -1,4 +1,4 @@
-// 048c,d. Input consists of short graph6 records from nauty geng.
+// 048c,d,f. Input consists of short graph6 records from nauty geng.
 // A set of rays, or of vertices in the input graph, fits in one word.
 #include "../squared_intervals.hpp"
 #include <algorithm>
@@ -258,7 +258,7 @@ void build(Mask auxiliary) {
     initial.fill(0);
     EACH(b,bases) EACH(i,slots[b]) initial[i]|=slots[b]^bit(i);
     if (ceiling==13) {
-        assert(n==23 || n==24);
+        assert(n>=23 && n<=25);
         for (int i=0;i<n;i++) for (int j=0;j<i;j++) {
             if (count_bits(initial[i]&initial[j])>1) return;
         }

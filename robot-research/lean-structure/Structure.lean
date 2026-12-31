@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import WiderMargin.Contacts
+import WiderMargin.Count
+import WiderMargin.Examples
+import WiderMargin.Main
+import WiderMargin.Rows
+import WiderMargin.Statement
+import WiderMargin.Strip
 import BalancedCuts.Basics
 import BalancedCuts.Count
 import BalancedCuts.Cut
@@ -12279,4 +12286,39 @@ section
 #print axioms BalancedCuts.Examples.cut_exists
 #print axioms BalancedCuts.Examples.exception
 #print axioms BalancedCuts.Examples.equal_seventeen
+end
+
+section
+#print axioms WiderMargin.score
+#print axioms WiderMargin.strip
+#print axioms WiderMargin.le_28
+#print axioms WiderMargin.le_26
+#print axioms WiderMargin.le_25
+#print axioms WiderMargin.le_24
+#print axioms WiderMargin.at_26
+#print axioms WiderMargin.of_two_low
+#print axioms WiderMargin.select
+#print axioms WiderMargin.rows
+#print axioms WiderMargin.free_rows
+#print axioms WiderMargin.seven_low
+#print axioms WiderMargin.free_six
+#print axioms WiderMargin.two_low
+#print axioms WiderMargin.wide_margin
+#print axioms WiderMargin.sin_wide
+#print axioms WiderMargin.wide_cap
+#print axioms WiderMargin.wide_angle
+#print axioms WiderMargin.wide_example
+#print axioms WiderMargin.twelve
+#print axioms WiderMargin.contexts_wide
+#print axioms WiderMargin.nine_wide
+#print axioms WiderMargin.table60_ok
+#print axioms WiderMargin.Examples.one_free
+#print axioms WiderMargin.Examples.only_one
+#print axioms WiderMargin.Examples.twenty_six_pairs
+#print axioms WiderMargin.Examples.two119_sharp
+#print axioms WiderMargin.Examples.sixty463_sharp
+#print axioms WiderMargin.Examples.four464_ends
+#print axioms WiderMargin.Examples.table60_sharp
+#print axioms WiderMargin.Examples.wrong_edge
+#print axioms WiderMargin.Examples.not_quarter
 end

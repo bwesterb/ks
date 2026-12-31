@@ -1,8 +1,11 @@
 // 056bp29. Necessary conditions in negative logarithms of absolute
 // nonzero entries of transition matrices. See 057f and the note.
 #pragma once
-struct Filter {
-    static constexpr int MAX=132;
+// Four missing pairs at size nine have 164 log variables.
+// Five missing pairs have 169. Use a larger workspace in 056bp32.
+template<int Size>struct LogFilter {
+    static_assert(Size==8 || Size==9);
+    static constexpr int MAX=Size==8?132:176;
     struct Slot{
         int sign=0,a=0,b=0;
     };
@@ -15,17 +18,17 @@ struct Filter {
         int64_t t[MAX];
         void add(const Word& a,int s){for(int i:a.w)t[i]+=s;}
     };
-    Slot mat[8][8][3][3];
+    Slot mat[Size][Size][3][3];
     int d,n;
     bool pivot[MAX];
     Row basis[MAX];
     int mate[MAX];
     int64_t q[MAX][MAX];
     int free;
-    int sign[8][8];
+    int sign[Size][Size];
     long long pass[3]{};
     void setup(int m){
-        n=m;d=0;
+        assert(m<=Size);n=m;d=0;
         mate[0]=0;
         for(int i=0;i<n;i++)for(int j=i+1;j<n;j++){
             int t=sign[i][j];
@@ -189,4 +192,5 @@ struct Filter {
         return true;
     }
 };
+using Filter=LogFilter<8>;
 Filter check6,check7,check8;

@@ -1,4 +1,7 @@
-// 056bp30. Four simultaneous replacements of a complete five.
+// 056bp30, 056bp32. Three or four simultaneous replacements
+// of a complete five. Three with no duplicate targets (argument 3)
+// yield eight-base sources for further extension. Four allowing
+// duplicate targets (argument 4) test the raw pair count J=32.
 constexpr int N=5;
 #include "replacement_sources.hpp"
 
@@ -10,6 +13,7 @@ struct Nine : Engine{
         int m[5];
     };
     struct Edge{int target,z,pass=0;};
+    int size=4;
     vector<Vertex> vs;
     vector<vector<Edge>> ed;
     long long edges=0,fours=0,ordered=0,first=0,left=0;
@@ -33,10 +37,14 @@ struct Nine : Engine{
     }
     void join(const Alt& a,const Alt& b,int A,int B,int z,int u,int v)override{
         int x=a.x,y=b.x,t=z/32;
-        // A shared ray may not be used, nor may the partners contact
-        // the same slot of any third basis.
-        if(u<432&&(b.a[x]==(u-288)/48||t/3==(u-288)/16%3||t%3==b.b[x]))return;
-        if(v<432&&(a.a[y]==(v-288)/48||t%3==(v-288)/16%3||t/3==a.b[y]))return;
+        // For partners sharing a ray, a contact with a third
+        // basis uses that ray precisely when the two targets agree.
+        auto good=[&](int mat,int oldSlot,int newSlot,bool common){
+            if(mat>=432)return true;
+            bool used=oldSlot==(mat-288)/48;
+            return (allow_duplicates||!used)&&used==(newSlot==(mat-288)/16%3)&&used==common;
+        };
+        if(!good(u,b.a[x],t/3,t%3==b.b[x])||!good(v,a.a[y],t%3,t/3==a.b[y]))return;
         Pattern g=f;
         for(int i=0;i<5;i++)if(i!=x&&i!=y){
             g.slot[i][x]=a.a[i]; g.slot[x][i]=a.b[i];
@@ -91,6 +99,15 @@ struct Nine : Engine{
     }
     void check(){
         ++fours;
+        if(size==3){
+            if(!transversal(7))return;
+            ++ordered;
+            if(!triple(0,1,2))return;
+            ++first;
+            for(int i=0;i<8;i++)for(int j=i+1;j<8;j++)cout<<check8.sign[i][j]<<' ';
+            cout<<'\n';
+            return;
+        }
         for(int mask:{7,11,13,14,15})if(!transversal(mask))return;
         ++ordered;
         if(!triple(0,1,2))return;
@@ -118,8 +135,8 @@ struct Nine : Engine{
         }
     }
     void grow(int k){
-        if(k==4){check();return;}
-        for(auto& e:ed[id[k-1]])if(vs[e.target].x<=k+1){
+        if(k==size){check();return;}
+        for(auto& e:ed[id[k-1]])if(vs[e.target].x<=k+5-size){
             id[k]=e.target;arc[k-1][k]=&e;
             attach(k,k-2);
         }
@@ -127,15 +144,19 @@ struct Nine : Engine{
     void finish_pairs()override{
         for(auto& row:ed)
             sort(row.begin(),row.end(),[](auto& a,auto& b){return a.target<b.target;});
-        for(int a=0;a<int(vs.size());a++)if(vs[a].x<=1){id[0]=a;grow(1);}
+        for(int a=0;a<int(vs.size());a++)if(vs[a].x<=5-size){id[0]=a;grow(1);}
         vs.clear();
     }
 };
-int main(){
+int main(int argc,char** argv){
     Nine e;
-    // No ninth basis candidate may survive all four triples.
+    if(argc>1){
+        assert(argc==2&&(string(argv[1])=="3"||string(argv[1])=="4"));
+        e.size=argv[1][0]-'0';
+        e.allow_duplicates=e.size==4;
+    }
     run(e);
-    cerr<<"edges "<<e.edges<<" quartets "<<e.fours<<" ordered "<<e.ordered
+    cerr<<"edges "<<e.edges<<" cliques "<<e.fours<<" ordered "<<e.ordered
         <<" first "<<e.first<<" left "<<e.left<<'\n';
-    assert(e.left==0);
+    if(argc==1)assert(e.left==0);
 }

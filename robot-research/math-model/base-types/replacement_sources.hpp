@@ -96,13 +96,14 @@ bool passes(int first,int second,int last){
 Filter check5;
 // The two drivers differ in how they process signed candidates.
 // A five-base source is chosen maximal over all transversals, and
-// no two disjoint basis-pairs may witness the same ray contact.
+// initially duplicate witnesses of a contact are ruled out there.
 map<pair<unsigned,int>,string> code;
 struct Engine{
     Pattern f;
     vector<Alt> alt[N];
     long long roots=0,tests=0,assign=0,passes1=0,passes2=0,tests2=0,unique1=0;
     string current;
+    bool allow_duplicates=N==6;
     virtual void record(Alt&){}
     virtual void begin_pairs(){}
     virtual void join(const Alt&,const Alt&,int,int,int,int,int)=0;
@@ -140,7 +141,7 @@ struct Engine{
                 bool ok=true;
                 for(int l=0;l<N;l++)if(l!=x){
                     bool used=f.slot[x][l]==u;
-                    if(N==5&&used)ok=false;
+                    if(!allow_duplicates&&used)ok=false;
                     if(used!=(r.b[l]==v)||used!=(r.a[l]==f.slot[l][x]))ok=false;
                 }
                 if(!ok)continue;

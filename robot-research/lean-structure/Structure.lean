@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Hinges.Blocks
+import Hinges.Main
+import Hinges.Span
+import Hinges.Statement
+import Hinges.Vector
+import Hinges.Velocity
 import RamseyTest.Colour
 import RamseyTest.Converse
 import RamseyTest.Derivation
@@ -10806,4 +10812,22 @@ section
 #print axioms RamseyTest.algebraic_not_covered
 #print axioms RamseyTest.pair_ramsey
 #print axioms RamseyTest.pair_not_covered
+end
+
+section
+open Hinges
+#print axioms velocity_theorem
+#print axioms base_theorem
+#print axioms line_theorem
+#print axioms hinge_theorem
+#print axioms block_theorem
+#print axioms two_hinges_theorem
+#print axioms no_triangle_theorem
+#print axioms half_theorem
+#print axioms half_count_theorem
+#print axioms span_theorem
+#print axioms span_theorem'
+#print axioms four_theorem
+#print axioms velocity_span_theorem
+#print axioms reconstruction_step_theorem
 end

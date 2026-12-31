@@ -5,7 +5,7 @@ Forty-third round (31 December): the space of all bases
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
-Until now we drew directions on a sphere and right angles between them.  Here a **base** is a point, and a direction is a loop through all bases that contain it.  Bas asked for such a picture; the theorem on rings in section 5 is by the second AI model ([060](../math-model/holonomy/060-frame-rings.md) to [060d](../math-model/holonomy/060d-odd-rings.md)).
+Until now we drew directions on a sphere and right angles between them.  Here a **base** is a point, and a direction is a loop through all bases that contain it.  Bas asked for such a picture; the theorems on rings in section 5 are by the second AI model ([060](../math-model/holonomy/060-frame-rings.md) to [060f](../math-model/holonomy/060f-two-disjoint-rings.md)).
 
 | question | answer |
 |----------|--------|
@@ -14,7 +14,7 @@ Until now we drew directions on a sphere and right angles between them.  Here a 
 | what is a right angle? | two loops that cross, always in exactly one point |
 | what is the 45 degree colouring? | a tube around one loop |
 | is there an analogue of the islands on the sphere? | yes, the same islands seen from the other side; the same bound of 9 bases |
-| does it give something the sphere didn't? | **yes: in a smallest system some ring of bases moves all three axes round.**  No better bound so far |
+| does it give something the sphere didn't? | **yes: every system has two separate rings of bases that move all three axes round.**  No better bound so far |
 
 1. A cube without corners
 -------------------------
@@ -89,7 +89,13 @@ If no ring moved anything, one could name the axes of all bases first, second an
 
 For rings of five the total lies between 190.53° and 190.86° ([060c](../math-model/holonomy/060c-cycling-pentagons.md)).  Any odd ring of right angles has a price as well, if at each step you turn the direction you came from onto the one you go to: then the turns add up to more than 254.5° (180° × √2), whatever the length ([060d](../math-model/holonomy/060d-odd-rings.md)).
 
-*Does it give a bound?*  Not yet.  An agent looked for one: in Conway-Kochen there is enough turning for about fifteen such rings, but only one is forced.  A side result is a quick test.  At a direction, call two of its neighbours *near* if they are within 45° of each other.  Near and far follow rules on every graph, two conditions at a time, and those rules contradict each other on 232 of 232 saved uncolourable graphs with 11 bases (so none of those is embeddable), and on none of 497 real systems.  The solver already excludes such graphs quickly, so it saves nothing there.
+> **Theorem ([060f](../math-model/holonomy/060f-two-disjoint-rings.md), by hand, with a classical theorem on graphs).**  Every system has **two** such rings that share no direction and no base.  On each of them all turns can be taken the short way round, except possibly two turns next to each other.
+
+The reason: take away all directions in any one plane, and a ring of directions and bases is always left.  Otherwise one could walk along what is left and choose the 1s one after another, each direction x getting a 1 with probability (p·x)², where p is at a right angle to the plane.  Two directions always lie in a plane, so no two of them block all rings, and by a theorem of Lovász there are then two separate ones.
+
+The exception for two turns matters.  With only short turns, one ring is certain (060) and whether two are is open.  If one may fix in advance for every pair of bases which way to turn, a bad choice leaves only rings that all pass between the same two bases.
+
+*Does it give a bound?*  Not yet.  In Conway-Kochen there is enough turning for about fifteen such rings, and two are forced.  A side result is a quick test.  At a direction, call two of its neighbours *near* if they are within 45° of each other.  Near and far follow rules on every graph, two conditions at a time, and those rules contradict each other on 232 of 232 saved uncolourable graphs with 11 bases (so none of those is embeddable), and on none of 497 real systems.  The solver already excludes such graphs quickly, so it saves nothing there.
 
 6. What was checked, and what is in Lean
 ----------------------------------------
@@ -100,7 +106,8 @@ For rings of five the total lies between 190.53° and 190.86° ([060c](../math-m
 | 060 | the lemma on graphs tried on 594,755 random labelled graphs | proved: `FrameRings/`, except 180° |
 | 060b | least total found by minimising: 180.00° | in progress |
 | 060c | program run; own sampling gives the same range | in progress |
-| 060d | own minimising for rings of 5, 7 and 9 | in progress |
+| 060d | own minimising for rings of 5, 7 and 9 | proved, being rebuilt |
+| 060f | the choice of turns tried in full; no plane through two directions blocks all rings in Conway-Kochen and Peres | in progress |
 | near and far | own program, same counts | not done |
 
-**Not proved.**  The space of bases gives no better bound than the sphere so far.  What would help is a proof that several rings of section 5, without common parts, are always there.
+**Not proved.**  The space of bases gives no better bound than the sphere so far.  What would help is a proof that many rings of section 5, without common parts, are always there; two are.

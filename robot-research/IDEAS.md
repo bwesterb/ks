@@ -173,7 +173,7 @@ Arguments without enumeration
 | Which flat structures fit in space | **classified** up to 13 shared rays (022): four bad pieces; all but one of 479 with 12 and 13 bases on 29 rays fit, so this alone excludes nothing | [R41][r41] |
 | At least twelve rays off any three planes at right angles | **theorem** with a computation (math-model 047, 047b), for every system; exactly twelve only if it contains Conway-Kochen or Peres; so at most 30 rays need thirteen, and the right angles at a base add up to at most n − 10 | [R42][r42] |
 | Pairs of joined bases, by two averages | **theorem** by hand (045, 045b), proved in Lean: at least 35 pairs with at most 13 bases on 29 rays; saves nothing in the search | [R42][r42] |
-| A ring of bases that moves all three axes round | **theorem** by hand (math-model 060, in Lean): every smallest system has one; it turns by more than 180 degrees (060b, by hand); no bound from it yet | [R43][r43] |
+| A ring of bases that moves all three axes round | **theorem** by hand (math-model 060, in Lean): every smallest system has one; it turns by more than 180 degrees (060b, by hand); every system has two separate ones (060f, by hand); no bound from it yet | [R43][r43] |
 | Covering, seen in the space of bases | the same bound as on the sphere, 9 bases, and the same islands; no set of directions does better, by a preprint of others | [R43][r43] |
 | Two swaps in a row | no: guards stop them, and chains run into themselves along rings of 5, 7 and 9 | [R33][r33], [R35][r35] |
 | Every ray forced to 0 at once | equivalent to no colouring; the graph alone allows 11 bases | [R33][r33] |

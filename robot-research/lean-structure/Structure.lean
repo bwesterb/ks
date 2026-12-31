@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ListedSigns.Examples
+import ListedSigns.Main
+import ListedSigns.Statement
+import ListedSigns.Tables
 import ExcludedRows.Box
 import ExcludedRows.BoxSound
 import ExcludedRows.Chain
@@ -11464,4 +11468,15 @@ open ExcludedRows
 #print axioms twenty_five
 #print axioms Examples.exception_needed
 #print axioms Examples.square_can_fail
+end
+
+section
+#print axioms ListedSigns.found_refutes
+#print axioms ListedSigns.highFamily
+#print axioms ListedSigns.noFourfold
+#print axioms ListedSigns.always_twice
+#print axioms ListedSigns.part_parity
+#print axioms ListedSigns.part_check
+#print axioms ListedSigns.example_family
+#print axioms ListedSigns.not_complete_nil
 end

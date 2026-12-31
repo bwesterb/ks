@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and forty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and forty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -290,6 +290,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `EvenBases/` | **bases in which every direction occurs an even number of times**: one rotation by a ninth of a turn, applied to three rays, gives 27 rays with exactly 54 right angles and 18 bases, each ray in two of them ([057zzan](../math-model/even-bases/057zzan-moving-twenty-seven.md)); the counts that leave only 18 bases on 27 rays or 20 on 30 ([057zzam](../math-model/even-bases/057zzam-minimum-even-bases.md), [057zzap](../math-model/even-bases/057zzap-no-even-merges.md)). Nothing is assumed for these. With the two searches as named hypotheses: every system without a colouring on at most 29 rays has bases that are independent modulo two |
 | `RepairPaths/` | **why a repair fails**: take a colouring in which some bases have no 1 and one ray lies in all of those, and give that ray the 1. This fails if and only if a chain of forced choices runs between two rays that kept their 1, with an exact equation for its two ends ([075](../math-model/repair-average/075-repairs-by-projection.md)). If only one base has no 1 and all three of its rays need chains, at least three more bases are disjoint from it than the chains use; so **with twelve bases, when all three of its rays are shared, one of the chains has a single step** ([075c](../math-model/repair-average/075c-counting-the-private-ends.md)). Nothing is assumed |
 | `ExcludedRows/` | **part of the step to 25 extra right angles** with twelve bases ([056t](../math-model/base-types/056t-twenty-five-extra-pairs.md)): of the two arrangements where 24 seemed possible, one is excluded completely, and in the other only two small groups of cases are left. That those groups cannot occur is a named hypothesis |
+| `ListedSigns/` | **two lists of graphs settled by signs**: a general way to use the sign test of `PathSigns/` on a list of graphs, applied to [057zzap](../math-model/even-bases/057zzap-no-even-merges.md): in an even family of bases on at most 31 rays every ray lies in exactly two of them. The kernel has checked that none of the 8,205 and 92,008 graphs in the two lists can be placed; those tables (21 MB) are not stored here. That the lists are complete is a named hypothesis |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

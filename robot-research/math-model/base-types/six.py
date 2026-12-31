@@ -46,13 +46,21 @@ def graphs(extra):
     yield from incidences(contexts)
 
 
-def incidences(contexts):
+def incidences(contexts, minimum=0, maximum=None):
+    side = {j: int(t[0]) ^ int(t[1]) for j, t in enumerate(contexts) if len(t) == 2}
     at = [[j for j, t in enumerate(contexts) if str(c) in t] for c in range(4)]
     sym = list(symmetries(contexts))
     seen = set()
     for blocks in product(*(partitions(q) for q in at)):
         vertices = [(c, t) for c, part in enumerate(blocks) for t in part]
         n = len(vertices)
+        if n < minimum or (maximum is not None and n > maximum):
+            continue
+        # A given interior has at most one neighbour in a coordinate
+        # plane, hence occurs at most once in a side edge of each label.
+        if any(len({side[j] for j in t if j in side}) < sum(j in side for j in t)
+               for _, t in vertices if len(t) > 1):
+            continue
         bases = [{i for i, (_, t) in enumerate(vertices) if j in t}
                  for j in range(len(contexts))]
         if any(len(x & y) > 1 for x, y in combinations(bases, 2)):

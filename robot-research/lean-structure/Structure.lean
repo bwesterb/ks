@@ -63,6 +63,35 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineTransfer.Control
+import NineTransfer.ControlData
+import NineTransfer.Count
+import NineTransfer.Examples
+import NineTransfer.FormOf
+import NineTransfer.Main
+import NineTransfer.Names
+import NineTransfer.Statement
+import ThreeWings.Control
+import ThreeWings.Data
+import ThreeWings.Examples
+import ThreeWings.Frame
+import ThreeWings.General
+import ThreeWings.Main
+import ThreeWings.Numbers
+import ThreeWings.Projection
+import ThreeWings.Sources
+import ThreeWings.Statement
+import FourPairs.Count
+import FourPairs.Examples
+import FourPairs.Finite
+import FourPairs.General
+import FourPairs.Main
+import FourPairs.Nogood
+import FourPairs.Poly
+import FourPairs.Space
+import FourPairs.Statement
+import FourPairs.Tables
+import FourPairs.Tree
 import RingsOfTransfers.Examples
 import RingsOfTransfers.Main
 import RingsOfTransfers.Pentagon
@@ -7800,4 +7829,86 @@ open RingsOfTransfers
 #print axioms more_than_25
 #print axioms Examples.pentagon_sharp
 #print axioms Examples.two_steps
+end
+
+section
+#print axioms FourPairs.at_most_three
+#print axioms FourPairs.at_most_four
+#print axioms FourPairs.no_arrangement
+#print axioms FourPairs.four_partitions
+#print axioms FourPairs.NG.sound
+#print axioms FourPairs.Nine.numbers
+#print axioms FourPairs.two_horizontals
+#print axioms FourPairs.pairs_le
+#print axioms FourPairs.neighbour_le
+#print axioms FourPairs.Examples.nine_needed
+#print axioms FourPairs.Examples.three_reached
+#print axioms FourPairs.Examples.forces_needed
+#print axioms FourPairs.Examples.row_needed
+#print axioms FourPairs.Examples.checker_refuses
+end
+
+section
+#print axioms ThreeWings.not_three_wings
+#print axioms ThreeWings.not_three_wings'
+#print axioms ThreeWings.no_star
+#print axioms ThreeWings.Star.form
+#print axioms ThreeWings.Rules.numbers
+#print axioms ThreeWings.spread
+#print axioms ThreeWings.axes_steps
+#print axioms ThreeWings.axes_bound
+#print axioms ThreeWings.five_twice
+#print axioms ThreeWings.sources
+#print axioms ThreeWings.one_source
+#print axioms ThreeWings.private_active
+#print axioms ThreeWings.ordinary_active
+#print axioms ThreeWings.signed_diff
+#print axioms ThreeWings.few_sources
+#print axioms ThreeWings.all_wings
+#print axioms ThreeWings.Control.rules_met
+#print axioms ThreeWings.Control.colouring_needed
+#print axioms ThreeWings.geometry_met
+end
+
+section
+open NineTransfer
+#print axioms reach_card
+#print axioms mem_reach_inter
+#print axioms reach_union
+#print axioms pair_general
+#print axioms pair_plane
+#print axioms one_general
+#print axioms slot_general
+#print axioms union_size
+#print axioms pair_bound
+#print axioms pair_bound_plane
+#print axioms one_bound
+#print axioms slot_bound
+#print axioms Split.triangle
+#print axioms Split.square
+#print axioms Split.form
+#print axioms thin
+#print axioms exists_split
+#print axioms slots_count
+#print axioms two_inactive
+#print axioms two_le_contexts
+#print axioms cover_ge
+#print axioms twofold_le_five
+#print axioms exists_form_five
+#print axioms exists_form_four
+#print axioms at_most_three
+#print axioms rays_ge
+#print axioms equality_profile
+#print axioms contexts_le_four
+#print axioms thirteen_twentynine
+#print axioms thirteen_thirty
+#print axioms fourteen
+#print axioms five_or_more
+#print axioms without_searches
+#print axioms profile_mates
+#print axioms split_four_rules_met
+#print axioms split_four_numbers_needed
+#print axioms ck_plane_sharp
+#print axioms ck_slot_sharp
+#print axioms ck_mates_fail
 end

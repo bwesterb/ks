@@ -1,0 +1,163 @@
+import ThreeWings.Statement
+import TwoThreefold.Count
+import TwoHighStars.Table
+import CommonMate.Statement
+
+/-!
+# The numbers of section 1 of math-model 056ad, for every form
+-/
+
+open Classical
+open TwoThreefold
+open CommonMate hiding excess
+open TwoHighStars (sharedMates sideRays)
+open SixResidual (times)
+
+namespace ThreeWings
+
+open Place
+
+variable {V : Type} [Fintype V] {G : SimpleGraph V} {place : V → Place} {p : Fin 3 → V} {l : Fin 3 → V → ℝ} {H m : ℕ}
+
+/-- Every base without an axis is untouched by the axis `i` or a side of label `i`. -/
+lemma sides_add_free (P : Placed G place p l) (i : Fin 3) : (sides G place p i).card + (free G (p i)).card = (rest G p).card := by
+  rw [← Finset.card_union_of_disjoint]
+  · congr 1; ext t
+    simp only [Finset.mem_union, rest, Finset.mem_filter, mem_free, sides]
+    constructor
+    · rintro (⟨h1, h2, -⟩ | ⟨h1, h2⟩)
+      · exact ⟨h1, h2⟩
+      · refine ⟨h1, fun j hj => ?_⟩
+        by_cases hji : j = i
+        · subst hji
+          obtain ⟨y, hy, h3⟩ := (mem_touched.1 (touched_of_mem h1 hj)).2
+          exact h2 y hy h3
+        · exact h2 _ hj ((P.axis_adj i _).2 (Or.inl ⟨j, hji, rfl⟩))
+    · rintro ⟨h1, h2⟩
+      by_cases h : ∃ v ∈ t, ∃ s, place v = plane i s
+      · exact Or.inl ⟨h1, h2, h⟩
+      · refine Or.inr ⟨h1, fun v hv a => ?_⟩
+        rcases (P.axis_adj i v).1 a with ⟨j, -, rfl⟩ | hs
+        exacts [h2 j hv, h ⟨v, hv, hs⟩]
+  · rw [Finset.disjoint_left]
+    intro t h1 h2
+    obtain ⟨-, -, v, hv, s, hs⟩ := Finset.mem_filter.1 h1
+    exact (mem_free.1 h2).2 v hv ((P.axis_adj i v).2 (Or.inr ⟨s, hs⟩))
+
+/-- The occurrences of all rays. -/
+lemma sum_mul (G : SimpleGraph V) : ∑ v, mul G v = 3 * (bases G).card := by
+  unfold mul times
+  simp only [Finset.card_filter]
+  rw [Finset.sum_comm, mul_comm, ← smul_eq_mul, ← Finset.sum_const]
+  refine Finset.sum_congr rfl fun t ht => ?_
+  rw [← Finset.card_filter, ← (mem_bases.1 ht).2]
+  congr 1; ext; simp
+
+/-- **The numbers of section 1**: `k(X) = 1 + s₁`, `k(Y) = 2 + s₂`, `k(Z) = 3 + s₃`; `1 ≤ sᵢ ≤ 3`, `H - 1 ≤ s₁`, `g = 8 - ∑ sᵢ`; `34 - N` rays are in two bases;
+`N = 9 + a + n`, `n = 24 - ∑ sᵢ - p`, `n ≥ m` (15 in the text), `p = 33 - N - (∑ sᵢ - a)`.  Here `sᵢ` is the number of sides of label `i`, `g` = `triples`,
+`a` = `numUnpaired`, `n` = `numInner`, `p` = `excess`. -/
+theorem Rules.numbers (F : Rules G place p l H m) :
+    (load G (p 0) = 1 + (sides G place p 0).card ∧ load G (p 1) = 2 + (sides G place p 1).card ∧ load G (p 2) = 3 + (sides G place p 2).card) ∧
+    (∀ i, 1 ≤ (sides G place p i).card ∧ (sides G place p i).card ≤ 3) ∧ H ≤ (sides G place p 0).card + 1 ∧
+    (triples G place).card + ∑ i, (sides G place p i).card = 8 ∧
+    (Finset.univ.filter fun v => mul G v = 2).card + Fintype.card V = 34 ∧
+    Fintype.card V = 9 + numUnpaired G place + numInner place ∧
+    numInner place + excess G place + ∑ i, (sides G place p i).card = 24 ∧ m ≤ numInner place ∧
+    excess G place + Fintype.card V + ∑ i, (sides G place p i).card = 33 + numUnpaired G place := by
+  have P := F.placed
+  have sq : ∀ a b c d, a ≠ c → b ≠ d → G.Adj a b → G.Adj b c → G.Adj c d → ¬G.Adj d a := P.square
+  have c1 := P.card_rays
+  have c2 := P.rest_card
+  have c3 := P.rest_split
+  have c4 := P.occurrences
+  obtain ⟨m0, m1, m2⟩ := F.frame
+  rw [Fin.sum_univ_three, m0, m1, m2] at c1 c2
+  rw [F.twelve] at c2
+  have one : ∀ v, 1 ≤ mul G v := fun v => by
+    by_cases h : v = p 0
+    · rw [h, m0]; norm_num
+    · exact (F.others v h).1
+  have c5 : ∑ v with ∃ q, place v = inner q, mul G v = excess G place + numInner place := by
+    unfold excess numInner
+    rw [Finset.card_eq_sum_ones, ← Finset.sum_add_distrib]
+    exact Finset.sum_congr rfl fun v _ => (Nat.sub_add_cancel (one v)).symm
+  have K : ∀ i, load G (p i) + mul G (p i) = 4 + (sides G place p i).card := fun i => by
+    have a := touched_card P.sq (p i)
+    have b := free_add_touched (G := G) (p i)
+    have c := sides_add_free P i
+    rw [F.twelve] at b; omega
+  have k0 := K 0; have k1 := K 1; have k2 := K 2
+  rw [m0] at k0; rw [m1] at k1; rw [m2] at k2
+  have u0 := F.load_one (p 0); have u1 := F.load_one (p 1); have u2 := F.load_one (p 2)
+  rw [m0] at u0; rw [m1] at u1; rw [m2] at u2
+  have mB : ∀ j, p j ∈ Finset.univ.image p := fun j => Finset.mem_image_of_mem _ (Finset.mem_univ _)
+  have T : ∀ i j, Together G (p i) (p j) := fun i j => ⟨_, P.frame_base, mB i, mB j⟩
+  have A : ∀ {i j : Fin 3}, i ≠ j → G.Adj (p i) (p j) := fun h => P.axes_adj h
+  have g0 := TwoHighStars.load_ge one (p 0)
+  have h0 := F.high_extra
+  have hc := F.count
+  have cX : cost G (p 1) (p 0) = 2 := by unfold cost; rw [ite_eq_left (T 1 0), m0]
+  have cX' : cost G (p 2) (p 0) = 2 := by unfold cost; rw [ite_eq_left (T 2 0), m0]
+  have cY' : cost G (p 2) (p 1) = 1 := by unfold cost; rw [ite_eq_left (T 2 1), m1]
+  have pos_extra : ∀ {v w}, Extra G v w → 1 ≤ cost G v w := fun {v w} h => by unfold cost; rw [ite_eq_right h.2]; exact one w
+  -- `s₂ ≥ 1`
+  have s1 : 1 ≤ (sides G place p 1).card := by
+    by_contra hs
+    have small : ∀ w, G.Adj (p 1) w → w ≠ p 0 → cost G (p 1) w = 0 := fun w hw hn => by
+      have : cost G (p 1) (p 0) + cost G (p 1) w ≤ load G (p 1) := by
+        unfold load
+        rw [← Finset.sum_pair hn.symm]
+        exact Finset.sum_le_sum_of_subset fun a ha => by
+          simp only [Finset.mem_insert, Finset.mem_singleton] at ha
+          rcases ha with rfl | rfl
+          exacts [Finset.mem_filter.2 ⟨Finset.mem_univ _, A (by decide)⟩, Finset.mem_filter.2 ⟨Finset.mem_univ _, hw⟩]
+      omega
+    have z1 : sharedMates G (p 1) ≤ 1 := by
+      refine Finset.card_le_one.2 fun a ha b hb => ?_
+      have : ∀ a ∈ Finset.univ.filter fun w => G.Adj (p 1) w ∧ Together G (p 1) w ∧ 2 ≤ mul G w, a = p 0 := fun a ha => by
+        obtain ⟨-, h1, h2, h3⟩ := Finset.mem_filter.1 ha
+        by_contra hn
+        have := small a h1 hn
+        unfold cost at this; rw [ite_eq_left h2] at this; omega
+      rw [this a ha, this b hb]
+    obtain ⟨w, hw⟩ := Finset.card_pos.1 (F.ordinary_extra (p 1) m1 z1)
+    have hw := (Finset.mem_filter.1 hw).2
+    have := pos_extra hw
+    rw [small w hw.1 (by rintro rfl; exact hw.2 (T 1 0))] at this; omega
+  have s2 : 1 ≤ (sides G place p 2).card := by
+    obtain ⟨w, hw⟩ := Finset.card_pos.1 (F.private_extra (p 2) m2)
+    have hw := (Finset.mem_filter.1 hw).2
+    have h1 := pos_extra hw
+    have : cost G (p 2) (p 0) + (cost G (p 2) (p 1) + cost G (p 2) w) ≤ load G (p 2) := by
+      unfold load
+      have n0 : w ≠ p 0 := by rintro rfl; exact hw.2 (T 2 0)
+      have n1 : w ≠ p 1 := by rintro rfl; exact hw.2 (T 2 1)
+      rw [← Finset.sum_pair n1.symm, ← Finset.sum_insert (by simp [P.inj.ne (show (0 : Fin 3) ≠ 1 by decide), n0.symm])]
+      exact Finset.sum_le_sum_of_subset fun a ha => by
+        simp only [Finset.mem_insert, Finset.mem_singleton] at ha
+        rcases ha with rfl | rfl | rfl
+        exacts [Finset.mem_filter.2 ⟨Finset.mem_univ _, A (by decide)⟩, Finset.mem_filter.2 ⟨Finset.mem_univ _, A (by decide)⟩,
+          Finset.mem_filter.2 ⟨Finset.mem_univ _, hw.1⟩]
+    omega
+  have ord : (Finset.univ.filter fun v => mul G v = 2).card + Fintype.card V = 34 := by
+    have a := sum_mul G
+    rw [F.twelve, ← Finset.add_sum_erase _ _ (Finset.mem_univ (p 0)), m0] at a
+    have b : ∑ v ∈ Finset.univ.erase (p 0), mul G v = (Finset.univ.erase (p 0)).card + ((Finset.univ.erase (p 0)).filter fun v => mul G v = 2).card := by
+      rw [Finset.card_filter, Finset.card_eq_sum_ones, ← Finset.sum_add_distrib]
+      refine Finset.sum_congr rfl fun v hv => ?_
+      have := F.others v (Finset.ne_of_mem_erase hv)
+      split_ifs <;> omega
+    have c : (Finset.univ.erase (p 0)).filter (fun v => mul G v = 2) = Finset.univ.filter fun v => mul G v = 2 := by
+      ext v; simp only [Finset.mem_filter, Finset.mem_erase, Finset.mem_univ, true_and, and_true]
+      exact ⟨fun h => h.2, fun h => ⟨by rintro rfl; omega, h⟩⟩
+    have d := Finset.card_erase_add_one (Finset.mem_univ (p 0))
+    rw [Finset.card_univ] at d
+    rw [c] at b; omega
+  have hm : m ≤ numInner place := F.interiors
+  rw [Fin.sum_univ_three] at *
+  refine ⟨⟨by omega, by omega, by omega⟩, fun i => ?_, by omega, by omega, ord, by omega, by omega, hm, by omega⟩
+  fin_cases i
+  exacts [⟨by change 1 ≤ (sides G place p 0).card; omega, by change (sides G place p 0).card ≤ 3; omega⟩,
+    ⟨s1, by change (sides G place p 1).card ≤ 3; omega⟩, ⟨s2, by change (sides G place p 2).card ≤ 3; omega⟩]
+
+end ThreeWings

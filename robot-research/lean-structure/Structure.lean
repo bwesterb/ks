@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import QuadrantSwitches.Core
+import QuadrantSwitches.Count
+import QuadrantSwitches.Examples
+import QuadrantSwitches.Five
+import QuadrantSwitches.Groups
+import QuadrantSwitches.Main
+import QuadrantSwitches.Path
+import QuadrantSwitches.Plane
+import QuadrantSwitches.Statement
+import QuadrantSwitches.Turns
 import SevenApart.Cert
 import SevenApart.CertData
 import SevenApart.Chain
@@ -3081,4 +3091,34 @@ section
 #print axioms SevenApart.five_fail
 #print axioms SevenApart.square_needed
 #print axioms SevenApart.uncolourable_of_isKS
+end
+
+section
+#print axioms QuadrantSwitches.ks_blocks
+#print axioms QuadrantSwitches.ks_cannotBeZero
+#print axioms QuadrantSwitches.four_selections
+#print axioms QuadrantSwitches.inequality_two
+#print axioms QuadrantSwitches.formula_three
+#print axioms QuadrantSwitches.unpaired_bound
+#print axioms QuadrantSwitches.paired_bound
+#print axioms QuadrantSwitches.multiplicity
+#print axioms QuadrantSwitches.multiplicity_unique
+#print axioms QuadrantSwitches.five_untouched
+#print axioms QuadrantSwitches.own_pair
+#print axioms QuadrantSwitches.five_weights
+#print axioms QuadrantSwitches.four_untouched
+#print axioms QuadrantSwitches.directed_path
+#print axioms QuadrantSwitches.arrows_increase
+#print axioms QuadrantSwitches.ks_summary
+#print axioms QuadrantSwitches.selection
+#print axioms QuadrantSwitches.weights_of_groups
+#print axioms QuadrantSwitches.switch
+#print axioms QuadrantSwitches.path
+#print axioms QuadrantSwitches.three_groups
+#print axioms QuadrantSwitches.top_structure
+#print axioms QuadrantSwitches.used_rays
+#print axioms QuadrantSwitches.Examples.sharp_five
+#print axioms QuadrantSwitches.Examples.sharp_six
+#print axioms QuadrantSwitches.Examples.forced_needed
+#print axioms QuadrantSwitches.Examples.ck_met
 end

@@ -72,9 +72,12 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [054b, two-vertex cuts](small-cuts/054b-two-vertex-cuts.md) shows that in a ray-critical system through 31 rays the small side must be **one of two explicit graphs**, the eight-ray Clifton gadget or a ten-ray implication.
 * [054c, three- and four-edge cuts](small-cuts/054c-three-and-four-edge-cuts.md) proves **every three-edge cut isolates a ray or a basis** through 31 rays. A four-edge cut has a side with at most nine rays and gives a two-vertex cut or a three-edge cut around a base if both sides have at least four rays.
 * [055, deleting a pentagon](pentagon-types/055-pentagon-deletions-at-eleven-bases.md) proves **any pentagon has connected complement** in a ray-critical system with eleven geometric bases. Through six bases every pentagon has a colouring selecting exactly one of its members.
+* [055b, a pentagon cut at twelve bases](pentagon-types/055b-twelve-bases-and-a-clifton-gadget.md) would require a **two-base Clifton gadget versus ten bases forcing both terminals to one**. For an arbitrary pentagon with at most three bases, at most one singleton and one incident pair can fail to extend.
 * [056, deleting a basis](base-types/056-six-after-deleting-a-basis.md) proves at least **six required bases avoid every orthogonal frame** at arbitrary order, sharp on Peres 33. Consequently Σ r(x)² ≤ T(T−4).
 * [056b, boundary types after deleting a basis](base-types/056b-deleted-basis-types.md) gives a four-state test per removed ray, incidence costs and all the resulting types for Conway–Kochen 31 and Peres 33.
 * [056c, six remaining bases with three interior triples](base-types/056c-a-rigid-cubic-example.md) gives a **rigid real 39-ray KS example over ℚ(∛2)** with a two-case proof. All 16 bases and all 39 extra pairs are individually essential.
+* [057, implication and equality](type-costs/057-implication-and-equality.md) gives sharp **2, 3 and 6** base costs for incompatibility, implication and equality of two nonorthogonal rays. [057b, classification at six](type-costs/057b-six-base-equality.md) forces two Clifton gadgets with a shared mate and seventeen rays.
+* [057c, one- and two-terminal table](type-costs/057c-one-and-two-terminal-table.md) gives both listed and geometric base costs or bounds for every type, with exact witnesses, and connects forcing to the cost of a simultaneous zero.
 
 ## Forcing a zero
 

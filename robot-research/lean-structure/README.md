@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and eighty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and eighty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -327,6 +327,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `LineFifty/` | **at least 28 extra right angles on one more arrangement of twelve bases on 29 rays**, number 50 in the [list](../math-model/flat-data/flat12.txt), where [066h](../math-model/flat-cycles/066h-seven-patterns.md) had 27. The gain comes from [066i](../math-model/flat-cycles/066i-ordinary-extra-matching.md): without it exactly three cases stay open. All prices are proved. Named hypotheses are 066i and four earlier results (056x, 057zh, 056bq, 066d) that rest on computer searches |
 | `UsefulAngles/` | **on two of the hardest arrangements of twelve bases on 29 rays, at least six and at least two extra right angles each give a frame with only four or five bases off its coordinate planes** ([086](../math-model/pair-averages/086-counting-useful-right-angles.md)). The counting inequality behind it is proved without hypotheses for every system in which each ray lies in one or two bases. A graph with equality shows that counting alone cannot improve it. The table for 17 arrangements has as named hypotheses the lower bounds for the number of extra right angles, 057zh and [066i](../math-model/flat-cycles/066i-ordinary-extra-matching.md) |
 | `FlexibleEighteen/` | **a smallest obstruction to three colours that can move** ([049zzl](../math-model/fields/049zzl-flexible-at-eighteen.md)): 18 rays with 32 right angles that have no proper three-colouring, do have one after leaving out any ray or any right angle, and whose shape changes continuously. For every degree d ≥ 2 some placement needs numbers of degree d, and some placement needs a transcendental number. Without hypotheses. That fewer than 18 rays never move is a named hypothesis |
+| `SmallestTwoFailures/` | **two obstructions to three colours side by side: 90 families of 30 rays, each with two copies of Yu and Oh's thirteen rays and exactly four rays with only two right angles** ([049zzj](../math-model/fields/049zzj-thirty-rays-two-copies.md)). The 90 families, their count up to rotation and the case where the second copy is a rotated first one are proved without hypotheses. That 30 is the least number, and that no system on at most 31 rays that needs every ray has two such copies, rests on named hypotheses for the computer searches |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

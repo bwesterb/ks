@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SmallestTwoFailures.Count
+import SmallestTwoFailures.Examples
+import SmallestTwoFailures.Failures
+import SmallestTwoFailures.Families
+import SmallestTwoFailures.Lists
+import SmallestTwoFailures.Main
+import SmallestTwoFailures.Position
+import SmallestTwoFailures.Statement
 import FlexibleEighteen.Colour
 import FlexibleEighteen.Even
 import FlexibleEighteen.Examples
@@ -13049,4 +13057,18 @@ open FlexibleEighteen
 #print axioms every_degree
 #print axioms transcendental_point
 #print axioms smallest
+end
+
+section
+#print axioms SmallestTwoFailures.main_families
+#print axioms SmallestTwoFailures.main_ninety
+#print axioms SmallestTwoFailures.main_least
+#print axioms SmallestTwoFailures.main_thirty_one
+#print axioms SmallestTwoFailures.main_no_two_copies
+#print axioms SmallestTwoFailures.main_remains
+#print axioms SmallestTwoFailures.main_remains_covered
+#print axioms SmallestTwoFailures.copy_minimal
+#print axioms SmallestTwoFailures.attained
+#print axioms SmallestTwoFailures.not_covered
+#print axioms SmallestTwoFailures.sharp
 end

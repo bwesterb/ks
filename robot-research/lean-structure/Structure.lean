@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EssentialBases.Coordinates
+import EssentialBases.Examples
+import EssentialBases.Extend
+import EssentialBases.Family
+import EssentialBases.Main
+import EssentialBases.PatternData
+import EssentialBases.Rows
+import EssentialBases.Search
+import EssentialBases.SearchSides
+import EssentialBases.SearchTriples
+import EssentialBases.Six
+import EssentialBases.Solve
+import EssentialBases.Statement
+import EssentialBases.Systems
 import TwoMoreLines.Contacts
 import TwoMoreLines.Examples
 import TwoMoreLines.High
@@ -4391,4 +4405,46 @@ open TwoMoreLines
 #print axioms Examples.disjoint_met
 #print axioms Examples.contactBound_two
 #print axioms Examples.contactBound_nine
+end
+
+section
+#print axioms EssentialBases.Srch.peres.none
+#print axioms EssentialBases.Srch.cubic.none
+#print axioms EssentialBases.equalitySearch
+#print axioms EssentialBases.needed_listed
+#print axioms EssentialBases.peres_needed
+#print axioms EssentialBases.cubic_needed
+#print axioms EssentialBases.contact_of_essential
+#print axioms EssentialBases.kinds_six
+#print axioms EssentialBases.rays_of_system
+#print axioms EssentialBases.copy_of_rays
+#print axioms EssentialBases.Copy.frame
+#print axioms EssentialBases.classification
+#print axioms EssentialBases.contact_iff
+#print axioms EssentialBases.six_away
+#print axioms EssentialBases.essential_six
+#print axioms EssentialBases.essential_six_size
+#print axioms EssentialBases.seven_through_32
+#print axioms EssentialBases.seven_if_twelve
+#print axioms EssentialBases.essential_of_minimal
+#print axioms EssentialBases.essential_of_private
+#print axioms EssentialBases.Copy.surjective
+#print axioms EssentialBases.critical_six
+#print axioms EssentialBases.private_seven
+#print axioms EssentialBases.meeting_sum
+#print axioms EssentialBases.four_untouched
+#print axioms EssentialBases.meeting_thirteen
+#print axioms EssentialBases.essential_of_disjoint
+#print axioms EssentialBases.six_have_many
+#print axioms EssentialBases.at_most_one
+#print axioms EssentialBases.seven_but_one
+#print axioms EssentialBases.essential_multiplicities
+#print axioms EssentialBases.meeting_fourteen
+#print axioms EssentialBases.six_through_thirty
+#print axioms EssentialBases.Examples.peres_attains
+#print axioms EssentialBases.Examples.peres_critical
+#print axioms EssentialBases.Examples.optional_not_essential
+#print axioms EssentialBases.Examples.two_sharp
+#print axioms EssentialBases.Examples.needs_uncolourable
+#print axioms EssentialBases.Examples.cubic_attains
 end

@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ArcCharges.Arc
+import ArcCharges.CertCK
+import ArcCharges.CertCubic
+import ArcCharges.CertPeres
+import ArcCharges.Certificates
+import ArcCharges.Checker
+import ArcCharges.Count
+import ArcCharges.CubicTable
+import ArcCharges.Data
+import ArcCharges.Examples
+import ArcCharges.General
+import ArcCharges.Graph
+import ArcCharges.GraphLoops
+import ArcCharges.Main
+import ArcCharges.Prices
+import ArcCharges.Statement
+import ArcCharges.Words
 import OutsideTwoPlanes.Adjoin
 import OutsideTwoPlanes.Blocks
 import OutsideTwoPlanes.Examples
@@ -8945,4 +8962,53 @@ section
 #print axioms OutsideTwoPlanes.Examples.met
 #print axioms OutsideTwoPlanes.Examples.two_sharp
 #print axioms OutsideTwoPlanes.Examples.uncolourable_needed
+end
+
+section
+open ArcCharges
+#print axioms IsFrame.mem_arc_iff
+#print axioms arc_length
+#print axioms prices
+#print axioms counting
+#print axioms counting_text
+#print axioms bits_split
+#print axioms bit_test
+#print axioms gap_after
+#print axioms sign_test
+#print axioms balance
+#print axioms idle
+#print axioms counting_le
+#print axioms counting_lt
+#print axioms peres_load
+#print axioms peres_bound
+#print axioms peres_idle
+#print axioms peres_cuts
+#print axioms ck_load
+#print axioms ck_bound
+#print axioms cubic_load
+#print axioms cubic_bound
+#print axioms ck_exact
+#print axioms cubic_exact
+#print axioms peres_exact
+#print axioms table
+#print axioms totals
+#print axioms rows_nodup
+#print axioms at_least
+#print axioms word_price
+#print axioms half_lt
+#print axioms allB_price
+#print axioms words_five
+#print axioms fan_price
+#print axioms fan_price_lt
+#print axioms no_realization
+#print axioms no_realization_loops
+#print axioms g29_no_realization
+#print axioms h29_no_realization
+#print axioms Examples.A5_sharp
+#print axioms Examples.A7_sharp
+#print axioms Examples.B5_sharp
+#print axioms Examples.H5_sharp
+#print axioms Examples.three_ring
+#print axioms Examples.needs_spread
+#print axioms Examples.overlap_counts
 end

@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharedInteriors.Application
+import SharedInteriors.Attain
+import SharedInteriors.Data
+import SharedInteriors.Examples
+import SharedInteriors.General
+import SharedInteriors.Lines
+import SharedInteriors.Main
+import SharedInteriors.Pair
+import SharedInteriors.Statement
 import ThirteenThreefold.Cases
 import ThirteenThreefold.Check3
 import ThirteenThreefold.Check4
@@ -9104,4 +9113,50 @@ section
 #print axioms ThirteenThreefold.peres_four
 #print axioms ThirteenThreefold.rules_need_order
 #print axioms ThirteenThreefold.geometry_met
+end
+
+section
+#print axioms SharedInteriors.contact_qq
+#print axioms SharedInteriors.contact_qs
+#print axioms SharedInteriors.contact_tt
+#print axioms SharedInteriors.contact_table
+#print axioms SharedInteriors.direct_products
+#print axioms SharedInteriors.long_of_products
+#print axioms SharedInteriors.shared_long
+#print axioms SharedInteriors.contact_not_direct
+#print axioms SharedInteriors.forced_inequalities
+#print axioms SharedInteriors.forced_coordinate
+#print axioms SharedInteriors.share_unique
+#print axioms SharedInteriors.triangle_common
+#print axioms SharedInteriors.no_ring
+#print axioms SharedInteriors.share_long
+#print axioms SharedInteriors.sum_counts
+#print axioms SharedInteriors.three_direct_pair
+#print axioms SharedInteriors.three_share
+#print axioms SharedInteriors.star_sum
+#print axioms SharedInteriors.path_k
+#print axioms SharedInteriors.path_l
+#print axioms SharedInteriors.centre
+#print axioms SharedInteriors.chain_cases
+#print axioms SharedInteriors.connected_cases
+#print axioms SharedInteriors.connected_sum
+#print axioms SharedInteriors.text_counts
+#print axioms SharedInteriors.intersection_forest
+#print axioms SharedInteriors.shared_interiors
+#print axioms SharedInteriors.three_iff
+#print axioms SharedInteriors.five_always
+#print axioms SharedInteriors.extra_pair_hypotheses
+#print axioms SharedInteriors.extra_pair_shared
+#print axioms SharedInteriors.three_family
+#print axioms SharedInteriors.three_attained
+#print axioms SharedInteriors.star_family
+#print axioms SharedInteriors.star_attained
+#print axioms SharedInteriors.far_family
+#print axioms SharedInteriors.far_attained
+#print axioms SharedInteriors.near_family
+#print axioms SharedInteriors.near_attained
+#print axioms SharedInteriors.bare_family
+#print axioms SharedInteriors.shared_eleven
+#print axioms SharedInteriors.without_shared_rays
+#print axioms SharedInteriors.end_points_exception
 end

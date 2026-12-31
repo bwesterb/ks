@@ -63,6 +63,30 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwelveThroughThirty.Budget
+import TwelveThroughThirty.Edge
+import TwelveThroughThirty.Eight
+import TwelveThroughThirty.Examples
+import TwelveThroughThirty.Family
+import TwelveThroughThirty.Frame
+import TwelveThroughThirty.General
+import TwelveThroughThirty.Main
+import TwelveThroughThirty.Numbers
+import TwelveThroughThirty.Path
+import TwelveThroughThirty.Patterns
+import TwelveThroughThirty.Restore
+import TwelveThroughThirty.Row
+import TwelveThroughThirty.Statement
+import TwelveThroughThirty.Three
+import ThirtySevenContacts.Bins
+import ThirtySevenContacts.Count
+import ThirtySevenContacts.Examples
+import ThirtySevenContacts.Fold
+import ThirtySevenContacts.Joint
+import ThirtySevenContacts.Main
+import ThirtySevenContacts.Rows
+import ThirtySevenContacts.Statement
+import ThirtySevenContacts.Third
 import ExceptionalTurn.Contacts
 import ExceptionalTurn.Count
 import ExceptionalTurn.Entries
@@ -6043,4 +6067,61 @@ section
 #print axioms ExceptionalTurn.inequality_one
 #print axioms ExceptionalTurn.thirty_six
 #print axioms ExceptionalTurn.thirtySix_repeats
+end
+
+section
+open ThirtySevenContacts
+#print axioms joint_average
+#print axioms edge_average
+#print axioms joint_count
+#print axioms winner_high
+#print axioms two_choices
+#print axioms almost_every_pole
+#print axioms frames_row
+#print axioms frames_any
+#print axioms row_contacts
+#print axioms rectangle
+#print axioms row_many
+#print axioms row_table_theorem
+#print axioms any_order_theorem
+#print axioms mates_in_two
+#print axioms shape_36
+#print axioms contacts_from
+#print axioms thirty_seven_two_rows
+#print axioms thirty_seven
+#print axioms thirty_seven_searches
+#print axioms thirty_seven_ks
+#print axioms oneHighRay_of_text
+#print axioms Examples.rect_one
+#print axioms Examples.not_two_zero
+#print axioms Examples.not_height_zero
+#print axioms Examples.not_any_zero
+#print axioms Examples.count_fails
+#print axioms Examples.star_met
+#print axioms Examples.margins
+end
+
+section
+open TwelveThroughThirty
+#print axioms twelve_bases
+#print axioms colouring
+#print axioms reduction
+#print axioms eight_untouched
+#print axioms row_1011
+#print axioms noPath
+#print axioms PathNames.extra_ge
+#print axioms PathNames.extra_le
+#print axioms PathNames.missed_five
+#print axioms PathNames.form
+#print axioms noThree
+#print axioms Separate.missed_le
+#print axioms Separate.good_wing
+#print axioms Separate.form
+#print axioms noEdge
+#print axioms PairNames.missed_le
+#print axioms PairNames.thirty
+#print axioms PairNames.form
+#print axioms missing_sum
+#print axioms placed_swap
+#print axioms placed_sign
 end

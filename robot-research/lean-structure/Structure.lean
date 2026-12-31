@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LastPattern.Eight
+import LastPattern.Examples
+import LastPattern.Forms
+import LastPattern.Main
+import LastPattern.Nine
+import LastPattern.Place
+import LastPattern.Profile
+import LastPattern.Quadrants
+import LastPattern.Rays
+import LastPattern.Rows
+import LastPattern.Statement
 import TwoRings.Cores
 import TwoRings.Cut
 import TwoRings.Examples
@@ -4632,4 +4643,20 @@ section
 #print axioms TwoRings.Examples.exists_system
 #print axioms TwoRings.Examples.six_not_enough
 #print axioms TwoRings.Examples.two_needed
+end
+
+section
+#print axioms LastPattern.noPathAndPoint
+#print axioms LastPattern.noLineFour
+#print axioms LastPattern.reduction
+#print axioms LastPattern.Position.conditions
+#print axioms LastPattern.forms_complete
+#print axioms LastPattern.Named.exists_frame
+#print axioms LastPattern.four_lines
+#print axioms LastPattern.two_lines
+#print axioms LastPattern.triangle_of_centres
+#print axioms LastPattern.line_six_ge
+#print axioms LastPattern.lineSixAtMost35_of
+#print axioms LastPattern.Examples.line4_colourable
+#print axioms LastPattern.Examples.search_needs_conditions
 end

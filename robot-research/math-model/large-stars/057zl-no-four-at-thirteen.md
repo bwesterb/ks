@@ -6,21 +6,21 @@ following bounds on multiplicity in its geometric bases.
 
 | Number of geometric bases | Order | Maximum multiplicity |
 |---:|:---|---:|
-| 12 | through 28 | 2 |
-| 12 | 29 or 30 | 3 |
+| 12 | through 29 | 2 |
+| 12 | 30 | 3 |
 | 13 | through 30 | 3 |
 | 14 | through 30 | 4 |
 | 15 or more | through 30 | 5 |
 
 In particular the bound **r(v) ≤ T−10** holds except possibly
-at twelve bases on 29 or 30 rays. Here T and r(v) count all
+at twelve bases on 30 rays. Here T and r(v) count all
 geometric bases and those through v respectively. No
 criticality assumption or requirement to impose all geometric
 constraints is needed for these conclusions.
 
 By [056x](../base-types/056x-twelve-through-thirty.md)
 one needs at least twelve geometric bases. The additional
-upper bounds to check are at T = 12 through 28, at
+upper bounds to check are at T = 12 through 29, at
 T = 13 without criticality and at T = 14. For T = 14 use
 [057zk §6](057zk-two-large-stars.md). The other rows use
 [027c](../zero-arcs/027c-nine-required.md) and
@@ -107,6 +107,12 @@ The 22,062 signed frames require 19,625,689 nodes. No
 terminal contact graph remains for the interval test.
 
 This excludes the order-28 case.
+
+For order 29, a ray-critical subset again keeps every basis.
+If smaller it is covered by the preceding argument, and if
+of order 29 apply
+[056ag](../base-types/056ag-flatness-at-twenty-nine.md).
+In both cases every ray occurs at most twice.
 
 ## 2. Four occurrences at thirteen bases
 

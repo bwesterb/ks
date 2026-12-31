@@ -63,6 +63,32 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharedPair.Base
+import SharedPair.Both
+import SharedPair.Common
+import SharedPair.Examples
+import SharedPair.Fam
+import SharedPair.Forced
+import SharedPair.Joined
+import SharedPair.Main
+import SharedPair.Nine
+import SharedPair.Parts
+import SharedPair.RowP
+import SharedPair.RowPCheck1
+import SharedPair.RowPCheck2
+import SharedPair.RowPData
+import SharedPair.RowS
+import SharedPair.RowSCheck1
+import SharedPair.RowSData
+import SharedPair.RowW
+import SharedPair.RowWCheck1
+import SharedPair.RowWCheck2
+import SharedPair.RowWData
+import SharedPair.Singles
+import SharedPair.Sole
+import SharedPair.Special
+import SharedPair.Split
+import SharedPair.Statement
 import TwoHoles.Angles
 import TwoHoles.Check
 import TwoHoles.Eleven
@@ -3500,4 +3526,30 @@ section
 #print axioms TwoHoles.second_check
 #print axioms TwoHoles.Examples.met
 #print axioms TwoHoles.Examples.uncolourable_needed
+end
+
+section
+#print axioms SharedPair.noSharedPair_of
+#print axioms SharedPair.threeAlways_of'
+#print axioms SharedPair.threeExtra_of'
+#print axioms SharedPair.threeAlways_of
+#print axioms SharedPair.threeExtra_of
+#print axioms SharedPair.core_of
+#print axioms SharedPair.Least.inside_part
+#print axioms SharedPair.Least.connected
+#print axioms SharedPair.Examples.only_pair_met
+#print axioms SharedPair.Examples.needs_uncolourable
+#print axioms SharedPair.sameNines
+#print axioms SharedPair.five_boundary
+#print axioms SharedPair.soleRay
+#print axioms SharedPair.avoid_both
+#print axioms SharedPair.soleBoundary_of_21
+#print axioms SharedPair.soleBoundary_of_search
+#print axioms SharedPair.common_safe
+#print axioms SharedPair.joint_three
+#print axioms SharedPair.theta
+#print axioms SharedPair.avoid8
+#print axioms SharedPair.sameSingles
+#print axioms SharedPair.twoRays_of_sole
+#print axioms SharedPair.twoRays_of_search
 end

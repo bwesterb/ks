@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FlatTwelve.Control
+import FlatTwelve.Data
+import FlatTwelve.Examples
+import FlatTwelve.Frame
+import FlatTwelve.General
+import FlatTwelve.Main
+import FlatTwelve.Numbers
+import FlatTwelve.Statement
 import FrameCubics.Basic
 import FrameCubics.Examples
 import FrameCubics.Families
@@ -9330,4 +9338,21 @@ open FrameCubics
 #print axioms Examples.zero_cubic
 #print axioms Examples.one_basis
 #print axioms Examples.zonal_example
+end
+
+section
+open FlatTwelve
+#print axioms form_of
+#print axioms load_star
+#print axioms active_star
+#print axioms no_extra_neighbour
+#print axioms no_threefold
+#print axioms flat
+#print axioms flat'
+#print axioms flat_general
+#print axioms Rules.numbers
+#print axioms Rules.support_eq
+#print axioms Control.rules_met₂
+#print axioms Control.rules_met₃
+#print axioms Control.colouring_needed
 end

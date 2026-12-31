@@ -1,4 +1,4 @@
-// 057zzw. At least four forced ones on 24 real rays.
+// 057zzw, 057zzag. At least three forced ones on 24 real rays.
 #define main oldmain
 #include "../connectivity/degree_four.cpp"
 #undef main
@@ -637,6 +637,6 @@ int main(int argc,char**argv){
     assert(argc==1 || argc==3);
     int a=argc>1?stoi(argv[1]):4;
     int b=argc>2?stoi(argv[2]):9;
-    assert(4<=a && a<=b && b<=9);
+    assert(3<=a && a<=b && b<=9);
     for(int f=a;f<=b;f++)classes(f,f,5);
 }

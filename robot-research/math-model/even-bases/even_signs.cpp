@@ -5,7 +5,7 @@
 #include <bitset>
 
 namespace {
-constexpr int unknown=2, N=30;
+constexpr int unknown=2, N=31;
 using Basis=array<int,3>;
 struct Signs {
     int D[N][N];

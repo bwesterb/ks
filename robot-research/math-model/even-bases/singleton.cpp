@@ -1,4 +1,4 @@
-// 057zzba. One odd multiplicity on 25 to 30 covered rays.
+// 057zzba. One odd multiplicity on 25 to 31 covered rays.
 // A vertex is a basis. Each ray installs its entire clique at once.
 #include "frame_profile.hpp"
 
@@ -88,10 +88,11 @@ void high(const Node& z) {
 }
 
 int main(int argc, char** argv) {
+    bool full=argc==2 && string(argv[1])=="support31";
     for (int r : {1,3,5}) for (T=5; T<=25; T+=2)
     for (k=0; k<=T; k++) {
         n=(3*T-r+2-2*k)/2;
-        if (n<25 || n>30 || T>n-5 || 4*k+r>3*T) continue;
+        if (n<25 || n>31 || (n==31)!=full || T>n-5 || 4*k+r>3*T) continue;
         if (k && T<20-2*(r==1)) continue;
         bool exception=r==1 && !k && T==19;
         if (exception!=(argc==2 && string(argv[1])=="exception")) continue;

@@ -126,8 +126,32 @@ class Extension:
                 left = [q for q in candidates if (q & mask).bit_count() == 1]
                 yield from self.match(g, left, matched | (1 << k), k+1)
 
-    def graphs(self):
-        yield from self.match(self.initial, self.old, 0, 0)
+    def two_matchings(self, h, candidates, a, b, start):
+        # 057zzbc. Two further rays, without a basis through both.
+        # Fix both bits to zero. A missing matching is covered by 057zzbb.
+        if b:
+            tag = a | (b << len(self.pairs))
+            yield from self.block_all(h, candidates, a | b, tag)
+        for k in range(start,len(self.pairs)):
+            i,j = self.pairs[k]
+            for v in ([self.n,self.n+1] if a else [self.n]):
+                g = add(h, [(i,j), (i,v), (j,v)])
+                if g is None:
+                    continue
+                mask = (1 << i) | (1 << j)
+                left = [q for q in candidates if (q & mask).bit_count() == 1]
+                x = a | (1 << k) if v == self.n else a
+                y = b | (1 << k) if v != self.n else b
+                yield from self.two_matchings(g, left, x, y, k+1)
+
+    def graphs(self, dual=False):
+        if dual:
+            assert self.n == 29
+            yield from self.two_matchings(self.initial+[0],self.old,0,0,0)
+        elif self.n == 31:
+            yield from self.block_all(self.initial, self.old, 0, 0)
+        else:
+            yield from self.match(self.initial, self.old, 0, 0)
 
 
 if __name__ == '__main__':
@@ -135,7 +159,7 @@ if __name__ == '__main__':
     total = 0
     for line in sys.stdin:
         e = Extension(line)
-        for g in e.graphs():
+        for g in e.graphs(sys.argv[1:] == ['dual']):
             if g not in seen:
                 seen.add(g)
                 print(g)

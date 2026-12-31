@@ -134,10 +134,12 @@ struct Test: StrictLogs {
     }
 };
 
+int maximum=0;
 int check(ShortGraph& G) {
     if (!G.paths()) return 0;
     int h=G.sys.m-G.sys.rank;
-    assert(0<=h && h<=13);
+    assert(0<=h && h<=20);
+    maximum=max(maximum,h);
     Signs S;
     Order O;
     int result=1;
@@ -174,6 +176,7 @@ int main() {
         totals[G.n][k]++;
         if (k==4) cout<<s<<'\n';
     }
+    cerr<<"maximum free signs "<<maximum<<'\n';
     cerr<<"n parity signs order logs open\n";
     for (auto [n,row]:totals) {
         cerr<<n;

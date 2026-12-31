@@ -5,6 +5,7 @@
 
 namespace {
 using Clause=array<Mask,3>;
+bool include_signs=false;
 struct Affine {
     ShortGraph& G;
     int h=0;
@@ -74,6 +75,13 @@ struct Affine {
         if (!O.possible(G.n,S,G.bases)) return;
         passed++;
         cout<<line;
+        if (include_signs) {
+            cout<<' ';
+            for (int i=0; i<G.n; i++) for (int j=0; j<i; j++)
+                cout<<"-0+?"[S.D[i][j]+1];
+            cout<<'\n';
+            return;
+        }
         for (int i=0; i<G.n; i++) for (int j=0; j<i; j++) {
             if ((G.g[i]&bit(j)) || abs(S.D[i][j])==1) continue;
             cout<<' '<<i<<','<<j;
@@ -145,7 +153,8 @@ struct Affine {
 };
 }
 
-int main() {
+int main(int argc, char** argv) {
+    include_signs=argc==2 && string(argv[1])=="signed";
     uint64_t total=0,consistent=0,tried=0,passed=0;
     string s;
     while (cin>>s) {

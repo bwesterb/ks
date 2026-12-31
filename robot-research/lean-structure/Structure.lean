@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OppositeSlots.Core
+import OppositeSlots.Examples
+import OppositeSlots.Main
+import OppositeSlots.Statement
 import AnyDeletion.Chain
 import AnyDeletion.Eleven
 import AnyDeletion.Examples
@@ -10152,4 +10156,28 @@ section
 #print axioms AnyDeletion.signs_degree
 #print axioms AnyDeletion.instance_exists
 #print axioms AnyDeletion.degree_four_without_deletion
+end
+
+section
+open OppositeSlots
+#print axioms OppositeSlots.identity
+#print axioms OppositeSlots.positive
+#print axioms OppositeSlots.smallForcesSmall
+#print axioms OppositeSlots.oneOpposite
+#print axioms OppositeSlots.oneExtra
+#print axioms OppositeSlots.oneExtraPartial
+#print axioms OppositeSlots.extraIsClifton
+#print axioms OppositeSlots.cliftonIsExtra
+#print axioms OppositeSlots.block
+#print axioms OppositeSlots.path
+#print axioms OppositeSlots.frames
+#print axioms OppositeSlots.d_two
+#print axioms OppositeSlots.exists_slots
+#print axioms OppositeSlots.slots_unique
+#print axioms OppositeSlots.short_absent
+#print axioms OppositeSlots.Examples.one_occurs
+#print axioms OppositeSlots.Examples.third_attained
+#print axioms OppositeSlots.Examples.none_occurs
+#print axioms OppositeSlots.Examples.different_needed
+#print axioms OppositeSlots.Examples.short_occurs
 end

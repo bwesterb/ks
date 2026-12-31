@@ -63,6 +63,24 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import HalfTurn.Bound
+import HalfTurn.Bridge
+import HalfTurn.Counts
+import HalfTurn.Equality
+import HalfTurn.Examples
+import HalfTurn.Five
+import HalfTurn.FiveLow
+import HalfTurn.FiveRing
+import HalfTurn.FiveTurn
+import HalfTurn.Loop
+import HalfTurn.Main
+import HalfTurn.Pentagon
+import HalfTurn.Potential
+import HalfTurn.Slope
+import HalfTurn.Step
+import HalfTurn.Strict
+import HalfTurn.Tables
+import HalfTurn.Words
 import TwoTerminals.CertFour
 import TwoTerminals.CertFourData
 import TwoTerminals.Chain
@@ -4550,4 +4568,39 @@ section
 #print axioms TwoTerminals.Examples.not_below
 #print axioms TwoTerminals.Examples.hypotheses_met
 #print axioms TwoTerminals.Examples.three_reduced_fail
+end
+
+section
+#print axioms HalfTurn.within_val
+#print axioms HalfTurn.pi_le_cost
+#print axioms HalfTurn.loop_lt
+#print axioms HalfTurn.equality
+#print axioms HalfTurn.pi_le_turning
+#print axioms HalfTurn.pi_lt_turning
+#print axioms HalfTurn.halfTurn
+#print axioms HalfTurn.ring_half
+#print axioms HalfTurn.rings_of_noCut
+#print axioms HalfTurn.rings_of_smallest
+#print axioms HalfTurn.Examples.split_sharp
+#print axioms HalfTurn.Examples.strict_needs_different
+#print axioms HalfTurn.Examples.needs_pivot
+#print axioms HalfTurn.Examples.needs_all
+#print axioms HalfTurn.cycles_iff
+#print axioms HalfTurn.can_cycle_iff
+#print axioms HalfTurn.must_cycle_iff
+#print axioms HalfTurn.five_bounds
+#print axioms HalfTurn.more_than_190
+#print axioms HalfTurn.exists_ring
+#print axioms HalfTurn.five_pivots
+#print axioms HalfTurn.lower_sharp
+#print axioms HalfTurn.upper_sharp
+#print axioms HalfTurn.not_all_cycle
+#print axioms HalfTurn.turnSum_le
+#print axioms HalfTurn.le_turnSum
+#print axioms HalfTurn.loss_le
+#print axioms HalfTurn.le_loss
+#print axioms HalfTurn.ck_counts
+#print axioms HalfTurn.peres_counts
+#print axioms HalfTurn.ck_assignments
+#print axioms HalfTurn.peres_assignments
 end

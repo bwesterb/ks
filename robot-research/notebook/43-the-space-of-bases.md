@@ -103,9 +103,9 @@ The exception for two turns matters.  With only short turns, one ring is certain
 | | checked by us | Lean |
 |---|---|---|
 | sections 1 to 4 | the figures test straightness of all loops, the saddles, the tube and the 12.1% by computing | not done |
-| 060 | the lemma on graphs tried on 594,755 random labelled graphs | proved: `FrameRings/`, except 180° |
-| 060b | least total found by minimising: 180.00° | in progress |
-| 060c | program run; own sampling gives the same range | in progress |
+| 060 | the lemma on graphs tried on 594,755 random labelled graphs | proved: `FrameRings/` |
+| 060b | least total found by minimising: 180.00° | proved: `HalfTurn/` |
+| 060c | program run; own sampling gives the same range | proved: `HalfTurn/`, except one row of its table |
 | 060d | own minimising for rings of 5, 7 and 9 | proved: `OddRings/` |
 | 060f | the choice of turns tried in full; no plane through two directions blocks all rings in Conway-Kochen and Peres | in progress |
 | near and far | own program, same counts | not done |

@@ -187,6 +187,8 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [057zg, two ray multiplicities](azimuth-order/057zg-two-ray-multiplicities.md) proves **r(x)+r(y) ≤ T−6** for any distinct rays through 30 rays. In particular T = 13 permits at most one fourfold ray.
 * [057zh, six untouched](azimuth-order/057zh-six-untouched-through-thirty.md) proves **every plane misses at least six geometric bases** through thirty real rays. In particular with seven bases off a frame there can be at most one side basis at each of its three planes.
 * [057zi, no fourfold ray at thirteen](large-stars/057zi-thirteen-bases.md) proves **multiplicity at most three throughout** at thirteen geometric bases on at most thirty real rays in a ray-critical system. It checks 130,571 frames without needing angle intervals.
+* [057zj, eight bases off every frame](large-stars/057zj-eight-off-frame.md) proves **any orthogonal frame misses at least eight geometric bases** through thirty rays, including frames with absent axes. Consequently Σ r(x)² ≤ T(T−6).
+* [057zk, two large stars](large-stars/057zk-two-large-stars.md) and [057zl, four occurrences](large-stars/057zl-no-four-at-thirteen.md) show that **r(x)+r(y) ≤ T−7 for distinct rays**. Through thirty rays, every multiplicity is at most three at thirteen bases and four at fourteen, without criticality.
 * [058, deleting a closed neighbourhood](neighbourhood-types/058-deleting-a-closed-neighbourhood.md) gives the exact type at a ray after **any subset of its neighbours** is deleted. At eleven geometric bases the unique extra neighbours of private degree-three rays must all be distinct, with only private neighbours of their own.
 
 ## Forcing a zero

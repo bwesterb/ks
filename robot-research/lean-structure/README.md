@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last ninety-one folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last ninety-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -136,6 +136,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `LowMates/` | a direction forced to be 1 while all its base partners have at most three right angles: **that takes at least 25 rays**, from four finite searches that are named hypotheses. With partners of at most four right angles and exactly 24 rays the direction lies in at most three bases ([051g](../math-model/connectivity/051g-low-degree-mates.md), [051k](../math-model/connectivity/051k-degree-four.md)) |
 | `SevenPairs/` | take a system without a superfluous ray and place all but 15 of its rays, so that every base is hit: **the angles of the other 15 then follow one by one**, each fixed by right angles to two rays already placed. Any 9 rays without a whole base always follow, with no search at all. The case of 15 rests on two finite searches, which are named hypotheses ([059](../math-model/pair-components/059-seven-pairs.md)) |
 | `FrameRings/` | **a smallest system always has a ring of bases that moves all three axes round**, however the axes of neighbouring bases are matched; and a graph without weak spots is colourable exactly if some matching has no such ring. That the ring turns by more than 180° still rests on one named hypothesis, `HalfTurn` ([060](../math-model/holonomy/060-frame-rings.md)) |
+| `EightMargin/` | eight bases can never force a direction to 0, **and there is room to spare**: even every direction within 1° of it can be avoided. So in any uncolourable list of T bases a circle of radius 1° meets at most T − 9 of them, and two directions missed together by at most eight bases are more than 2° apart. No hypothesis ([027d](../math-model/zero-arcs/027d-positive-margin.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

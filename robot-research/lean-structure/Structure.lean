@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightMargin.Cases
+import EightMargin.CheckerN
+import EightMargin.Conf
+import EightMargin.Count
+import EightMargin.Examples
+import EightMargin.General
+import EightMargin.Main
+import EightMargin.Rows
+import EightMargin.SignCheck
+import EightMargin.SignComplete
+import EightMargin.SignModel
+import EightMargin.SignSound
+import EightMargin.SignTables
+import EightMargin.Statement
+import EightMargin.Tables
+import EightMargin.TablesN
+import EightMargin.Winners
 import FrameRings.Circles
 import FrameRings.Controls
 import FrameRings.Examples
@@ -4324,4 +4341,23 @@ section
 #print axioms FrameRings.Examples.four_slots
 #print axioms FrameRings.Examples.cut_point
 #print axioms FrameRings.turning_add
+end
+
+section
+#print axioms EightMargin.margin_eight
+#print axioms EightMargin.margin_eight'
+#print axioms EightMargin.cap_one_degree
+#print axioms EightMargin.two_degrees
+#print axioms EightMargin.larger_angle
+#print axioms EightMargin.larger_cap
+#print axioms EightMargin.nine_bases
+#print axioms EightMargin.nine_bases_two
+#print axioms EightMargin.eight_contexts
+#print axioms EightMargin.not_forced
+#print axioms EightMargin.contexts
+#print axioms EightMargin.forces_met
+#print axioms EightMargin.not_twentytwo
+#print axioms EightMargin.normal_needed
+#print axioms EightMargin.search_finds
+#print axioms EightMargin.tables_refuse
 end

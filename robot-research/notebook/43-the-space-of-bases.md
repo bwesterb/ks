@@ -5,7 +5,7 @@ Forty-third round (31 December): the space of all bases
 
 Lab notes as written at the time; paths are relative to `robot-research/`.
 
-Until now we drew directions on a sphere and right angles between them.  Here a **base** is a point, and a direction is a loop through all bases that contain it.  Bas asked for such a picture; the theorems on rings in section 5 are by the second AI model ([060](../math-model/holonomy/060-frame-rings.md) to [060f](../math-model/holonomy/060f-two-disjoint-rings.md)).
+Until now we drew directions on a sphere and right angles between them.  Here a **base** is a point, and a direction is a loop through all bases that contain it.  Bas asked for such a picture; the theorems on rings in section 5 are by the second AI model ([060](../math-model/holonomy/060-frame-rings.md) to [060g](../math-model/holonomy/060g-shortest-packing.md)).
 
 | question | answer |
 |----------|--------|
@@ -15,6 +15,7 @@ Until now we drew directions on a sphere and right angles between them.  Here a 
 | what is the 45 degree colouring? | a tube around one loop |
 | is there an analogue of the islands on the sphere? | yes, the same islands seen from the other side; the same bound of 9 bases |
 | does it give something the sphere didn't? | **yes: every system has two separate rings of bases that move all three axes round.**  No better bound so far |
+| is there a cheaper rule for choosing the 1s than "nearest to p"? | hardly, for rules that look at one direction; and no rule at all can get below 1.75% per contact, now 3.11% (section 6) |
 
 1. A cube without corners
 -------------------------
@@ -95,9 +96,36 @@ The reason: take away all directions in any one plane, and a ring of directions 
 
 The exception for two turns matters.  With only short turns, one ring is certain (060) and whether two are is open.  If one may fix in advance for every pair of bases which way to turn, a bad choice leaves only rings that all pass between the same two bases.
 
-*Does it give a bound?*  Not yet.  In Conway-Kochen there is enough turning for about fifteen such rings, and two are forced.  A side result is a quick test.  At a direction, call two of its neighbours *near* if they are within 45° of each other.  Near and far follow rules on every graph, two conditions at a time, and those rules contradict each other on 232 of 232 saved uncolourable graphs with 11 bases (so none of those is embeddable), and on none of 497 real systems.  The solver already excludes such graphs quickly, so it saves nothing there.
+*How many are there really?*  In Conway-Kochen and in Peres there are **four** rings that move all three axes round, use only the shortest turns, share no direction and nowhere touch each other in the space of bases.  More than four without a shared direction do not fit.  In the system with 39 directions of [056c](../math-model/base-types/056c-a-rigid-cubic-example.md) five fit, if they may cross ([060g](../math-model/holonomy/060g-shortest-packing.md), by computer).
 
-6. What was checked, and what is in Lean
+*Does it give a bound?*  Not yet.  Two rings are forced, and as the known systems have only four or five, counting separate rings will not give much more.  Rings would have to be allowed to overlap, and one would have to count what they cost together.  A side result is a quick test.  At a direction, call two of its neighbours *near* if they are within 45° of each other.  Near and far follow rules on every graph, two conditions at a time, and those rules contradict each other on 232 of 232 saved uncolourable graphs with 11 bases (so none of those is embeddable), and on none of 497 real systems.  The solver already excludes such graphs quickly, so it saves nothing there.
+
+6. A cheaper wall?
+------------------
+
+![The loops that get a 1, and the bases without a 1](../writeup/img/frame-space-cap.svg)
+
+Instead of a tube one can let **every** base choose a winner, for instance its direction nearest to p.  That cuts the space of bases into parts, with walls where the choice changes.  Then no base is left without a choice, but two choices can clash: two bases without a common direction, whose winners are at a right angle.  Call a right angle between two such bases a *contact*.
+
+For "nearest to p" and a random p, a contact goes wrong with a chance of at most 3.11% ([044](../math-model/winner-contact/044-simultaneous-winners.md)).  In an uncolourable system something goes wrong for every p, so there are at least 33 contacts.  A rule with a cheaper wall would ask for more contacts.  Is there one?
+
+First, what has to go wrong?  Two bases may choose differently about a direction they share, and that alone does no harm:
+
+> **Theorem (by hand).**  Let every base of an uncolourable system choose one of its directions, in any way.  Then two bases without a common direction have chosen directions at a right angle, or there is a ring of at least five bases in which each has chosen the direction it shares with the one before.
+
+*Proof.*  Say x beats y if a base containing both chose x.  If this never goes round in a circle, put all directions in one order in which the winner of every base is its highest.  Go through the winners from low to high, and give each a 1 unless a direction at a right angle to it already has one.  If every base gets a 1, this is a colouring.  Otherwise the winner y of some base B was refused because of a lower winner x of a base A, at a right angle to y.  Then A and B share nothing: a common direction would be at a right angle to both x and y, which makes y a direction of A, higher than its winner x.  If it does go round in a circle, take a shortest one.  Circles of two, three or four are impossible: two different bases share at most one direction, and two directions have only one common perpendicular.
+
+A rule that ranks the directions, like "nearest to p", never gives such a ring.
+
+So the price is set by the contacts, and there the answer is no:
+
+* **A hard limit.**  Peres's system contains 13 bases that are uncolourable by themselves, with 57 contacts.  All 3¹³ ways to choose were tried, and each has a clash.  So no rule whatever has a chance below 1/57 = 1.75% at every contact, and this argument can never ask for more than 57 contacts.
+* **Rules that look only at the angles to one direction p** gained at most about 2% over "nearest to p" in a numerical search.
+* About 20% would be needed for the arrangements of 11 bases that are still open.  That is an estimate.
+
+Rules that use a whole base as reference, instead of one direction, were not tried.
+
+7. What was checked, and what is in Lean
 ----------------------------------------
 
 | | checked by us | Lean |
@@ -108,6 +136,8 @@ The exception for two turns matters.  With only short turns, one ring is certain
 | 060c | program run; own sampling gives the same range | proved: `HalfTurn/`, except one row of its table |
 | 060d | own minimising for rings of 5, 7 and 9 | proved: `OddRings/` |
 | 060f | the choice of turns tried in full; no plane through two directions blocks all rings in Conway-Kochen and Peres | proved: `TwoRings/` |
+| 060g | program run; own count for rings of at most 5, 6 and 7 turns gives the same 3, 3 and 4 in both systems | not done |
 | near and far | own program, same counts | not done |
+| section 6 | theorem read line by line; the 57 contacts and the 3¹³ choices counted with a second program | not done |
 
-**Not proved.**  The space of bases gives no better bound than the sphere so far.  What would help is a proof that many rings of section 5, without common parts, are always there; two are.
+**Not proved.**  The space of bases gives no better bound than the sphere so far.  What would help is a way to count overlapping rings of section 5 together.

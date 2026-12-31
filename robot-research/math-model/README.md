@@ -6,6 +6,8 @@ The [Lean handoff](four-bases/lean-handoff.md) lists dependencies and simpler co
 
 For context see the [research map](review/004-research-map.md) and the [notebook team's checks and open questions](../for-math-model/001-checks-and-open-questions.md). The latter records independent checks of parts of 001–006.
 
+See [076, forty pointed problems](handoff/076-forty-pointed-problems.md) for a handoff to the notebook and Lean team. Six recommended starting problems cover the expensive cases, frame labellings, repair chains, deletion colourings, generators and quartic rank.
+
 ## Generating a system from a small subset
 
 * [033, frame forest](frame-skeleton/033-frame-forest.md) discards all the non-axis rays in the three coordinate planes of any base. The remaining rays have a forest of labelled pairs. One root determines each tree over either ℝ or ℂ. A colouring test eliminates the discarded rays exactly.

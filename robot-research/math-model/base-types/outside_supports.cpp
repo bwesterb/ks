@@ -1,5 +1,7 @@
 // 056bp37. Assign supports for up to ten new rays after a fixed configuration.
-// The first nold IDs are singleton supports, IDs above nold the fixed rays in D.
+// The first nold IDs are singleton supports, IDs above nold
+// are in D. In KS_MOVING mode only the D rays with at least
+// two fixed supporters are initially fixed in position.
 // At vertices incident with no mixed edge, ID nold is the empty support.
 // At a mixed edge ID nold may abbreviate an unspecified singleton
 // belonging to no outside triangle. Expand it before reporting failure.
@@ -15,22 +17,50 @@
 #endif
 using namespace std;
 using m=unsigned;
+#ifdef KS_MOVING
+using B=bitset<192>;
+bool any_colour(B b){return b.any();}
+#else
 using B=unsigned long long;
+bool any_colour(B b){return b;}
+#endif
 
-using S=bitset<160>;
+// 056bp42 has more old ray graphs. Read a modulus along with
+// each old configuration in this mode. The arithmetic bound below
+// holds unchanged with 18000 as the upper bound for P.
+#ifdef KS_DENSE_NINE
+#ifdef KS_MOVING
+constexpr int Labels=288;
+m freeOld;
+using Orbit=bitset<384>;
+Orbit unchanged[Labels],smaller[Labels];
+#else
+constexpr int Labels=224;
+#endif
+int P;
+#else
+constexpr int Labels=160;
+constexpr int P=16007;
+#endif
+using S=bitset<Labels>;
 inline int lo(const S& s){return int(s._Find_first());}
 inline S one(int i){return S{}.set(i);}
 inline int count(const S& s){return s.count();}
 inline m bit(int i){return 1u<<i;}
 #define each(i,x) for(m _##i=(x);_##i;_##i&=_##i-1)if(int i=countr_zero(_##i);true)
-m old[27],support[160],anchor[160],ban[160],force[160];
-B take[160],leave[160],selected[27],all;
-bool edgeD[160][160];
-S compat[5][160];
+m old[27],support[Labels],anchor[Labels],ban[Labels],force[Labels];
+B take[Labels],leave[Labels],selected[27],all;
+bool edgeD[Labels][Labels];
+S compat[5][Labels];
 int nold,nc,nt,caseId;
-bool fixed_id(int i){return i>nold;}
+bool fixed_id(int i){
+#ifdef KS_MOVING
+    return i>nold&&popcount(support[i]&~freeOld)>=2;
+#else
+    return i>nold;
+#endif
+}
 
-constexpr int P=16007;
 // Reduce the metric and coordinates modulo P. Signed remainders can
 // appear in these operations. Every product or accumulated sum is
 // bounded in magnitude by 3*P*P, within signed 32-bit range.
@@ -46,7 +76,7 @@ struct XYZ{
                 W[2]*((x*v.y-y*v.x)%P)%P};
     }
 };
-XYZ field[160];
+XYZ field[Labels];
 S supports(m z){
     S u=one(nold)|S(z);
     if(!has_single_bit(z)&&z)for(int j=nold+1;j<nt;j++)if(!(support[j]&~z))u.set(j);
@@ -57,10 +87,23 @@ S canonical;
 void init(){
     int e;
     assert(cin>>caseId>>nold>>nc>>nt>>e);
-    assert(nc<=64&&nold>=21&&nold<=26);
+#ifdef KS_DENSE_NINE
+    assert(cin>>P&&P>0&&P<18000);
+#endif
+#ifdef KS_MOVING
+    assert(cin>>freeOld);
+    assert(nc<=192);
+#else
+    assert(nc<=64);
+#endif
+    assert(nold>=21&&nold<=26);
     nt+=nold+1;
-    assert(nt<160);
+    assert(nt<Labels);
+#ifdef KS_MOVING
+    all=(~B(0))>>(192-nc);
+#else
     all=nc==64?~B(0):(B(1)<<nc)-1;
+#endif
     for(int i=0;i<nold;i++)assert(cin>>old[i]);
     for(int t=0;t<nc;t++){
         m c;
@@ -74,6 +117,9 @@ void init(){
         edgeD[i][j]=edgeD[j][i]=true;
         force[i]|=support[j];force[j]|=support[i];
     }
+#ifdef KS_MOVING
+    for(int i=nold+1;i<nt;i++)force[i]&=~freeOld;
+#endif
     for(int& v:G)assert(cin>>v&&0<=v&&v<P);
     for(int j=0;j<3;j++)W[j]=G[(j+1)%3]*G[(j+2)%3]%P;
     for(int i=0;i<nt;i++)if(i!=nold){
@@ -91,12 +137,23 @@ void init(){
             }
         }
     }
+#ifdef KS_MOVING
+    int autos;assert(cin>>autos&&autos<=384);
+    for(int k=0;k<autos;k++)for(int j=0;j<nt;j++){
+        int v;assert(cin>>v&&0<=v&&v<nt);
+        if(v==j)unchanged[j].set(k);
+        if(v<j)smaller[j].set(k);
+    }
+#endif
     // Pair types 0 unrelated, 1 adjacent, 2 mixed edge, 3 distance
     // two, 4 adjacent with a common outside neighbour. If force[i]
     // contains j then the normal to i and old ray j is already in D.
     for(int i=0;i<nt;i++)for(int j=0;j<nt;j++)for(int k=0;k<5;k++){
         bool edge=k==1||k==2||k==4;
         if(fixed_id(i)&&fixed_id(j)&&(i==j||edgeD[i][j]!=edge))continue;
+#ifdef KS_MOVING
+        if(popcount(support[i]&support[j])>1)continue;
+#endif
         if(k>=3 && (support[i]&support[j]))continue;
         if(edge){
             if(i!=nold&&j!=nold&&bool(support[i]&support[j])!=(k==2))continue;
@@ -111,6 +168,32 @@ void init(){
 int n;
 long long calls,checks,fail,pruned,terminals,deep;
 
+#ifdef KS_DENSE_NINE
+// The quick colour test may use just a sample of the old
+// colourings. At a full assignment also try all independent
+// transversals, with no restriction on the old part.
+struct CompleteCheck{
+    vector<m> triples;
+    const m* g;
+    explicit CompleteCheck(int n,const m* graph):g(graph){
+        for(int i=0;i<n;++i)each(j,g[i]&(bit(i)-1))
+            each(k,g[i]&g[j]&(bit(j)-1))triples.push_back(bit(i)|bit(j)|bit(k));
+    }
+    bool colour(m chosen=0,m forbidden=0)const{
+        int least=4;
+        m slots=0;
+        for(m t:triples)if(!(t&chosen)){
+            m a=t&~forbidden;
+            if(!a)return false;
+            if(popcount(a)<least){least=popcount(a);slots=a;}
+        }
+        if(!slots)return true;
+        each(j,slots)if(colour(chosen|bit(j),forbidden|g[j]))return true;
+        return false;
+    }
+};
+#endif
+
 struct Task{
     m g[10],mix[10],A,U;
     int edge[10][10],id[10];
@@ -123,7 +206,7 @@ struct Task{
             int a=id[i];
             if(mask&bit(i)){ok&=take[a];continue;}
             ok&=leave[a];
-            if(!ok)break;
+            if(!any_colour(ok))break;
             each(j,mix[i]&~mask){
                 if(done&bit(j)){
                     if(j>=i)continue;
@@ -142,7 +225,7 @@ struct Task{
     }
     bool test(m done){
         ++checks;
-        for(m mask:valid[done])if(colours(done,mask))return true;
+        for(m mask:valid[done])if(any_colour(colours(done,mask)))return true;
         return false;
     }
     // Try one additional outside vertex i selected at one. Only the
@@ -154,15 +237,18 @@ struct Task{
             if(A&~w)continue;
             B reach=0;
             for(m mask:valid[w])if(mask&bit(i))reach|=colours(done,mask);
-            if(!reach)continue;
+            if(!any_colour(reach))continue;
             auto& o=opts[i];
-            for(int t=lo(o);t<nt;t=o._Find_next(t))if(take[t]&reach)o.reset(t);
+            for(int t=lo(o);t<nt;t=o._Find_next(t))if(any_colour(take[t]&reach))o.reset(t);
             if(o.none())return false;
         }
         return true;
     }
 
     // Project any vertex determined by an assigned support or two projected neighbours.
+#ifdef KS_MOVING
+#include "moving_supports.hpp"
+#else
     bool extend(m done,S *opts){
         XYZ h[10];
         m known=0;
@@ -193,6 +279,7 @@ struct Task{
         return true;
     }
 
+#endif
     void go(m done,S* opts){
         ++calls;
         if((A&~done)==0&&test(done)){++pruned;return;}
@@ -225,6 +312,9 @@ struct Task{
                 combined[nold+i]=(g[i]<<nold)|r;
                 each(j,r)combined[j]|=bit(nold+i);
             }
+#ifdef KS_DENSE_NINE
+            if(CompleteCheck(nold+n,combined).colour())return;
+#endif
             static cosine::Test check;
             if(check.refuted(nold+n,combined))return;
             ++deep;
@@ -249,7 +339,16 @@ struct Task{
         }
         assert(u>=0);
         m w=done|bit(u);
+#ifdef KS_MOVING
+        // The stabilizer of the earlier labels acts on admissible
+        // counterexamples. Retain the least new label in each orbit.
+        Orbit aut=unchanged[nold];
+        each(i,done)aut&=unchanged[id[i]];
+#endif
         for(int v=lo(opts[u]);v<nt;v=opts[u]._Find_next(v)){
+#ifdef KS_MOVING
+            if((aut&smaller[v]).any())continue;
+#endif
             id[u]=v;
             S next[10];
             bool ok=true;
@@ -272,7 +371,7 @@ struct Task{
             for(int a=0;a<nt;a++){
                 if(bool(anchor[a])!=bool(A&bit(i)))continue;
                 if(popcount(g[i])+popcount(support[a])<3)continue;
-                if(popcount(mix[i])+2*bool(anchor[a])>popcount(support[a]))continue;
+                if(popcount(mix[i])+popcount(anchor[a])>popcount(support[a]))continue;
                 opts[i]|=one(a);
             }
         }
@@ -281,7 +380,7 @@ struct Task{
             each(j,g[i])if(g[i]&g[j])plain=false;
             if(plain&&(opts[i]&S(bit(nold)-1)).any())opts[i]=(opts[i]&~S(bit(nold)-1))|one(nold);
         }
-        // Mandatory fixed rays must have at least one currently
+        // Mandatory D rays must have at least one currently
         // possible partner in D at each edge to another such ray.
         m mandatory=A;
         for(int i=0;i<n;i++)if(popcount(g[i])<2||popcount(mix[i])>=2)mandatory|=bit(i);
@@ -311,7 +410,9 @@ struct Task{
         // One specified vertex may take an orbit representative.
         int target=0;
         for(int i=1;i<n;i++)if(count(opts[i])<count(opts[target]))target=i;
+#ifndef KS_MOVING
         opts[target]&=canonical;
+#endif
         go(0,opts);
     }
 };

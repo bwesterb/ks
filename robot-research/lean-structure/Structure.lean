@@ -63,6 +63,32 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AlternatingPaths.Bounds
+import AlternatingPaths.Chain
+import AlternatingPaths.Combi
+import AlternatingPaths.Data
+import AlternatingPaths.Examples
+import AlternatingPaths.General
+import AlternatingPaths.Geometry
+import AlternatingPaths.Integer
+import AlternatingPaths.Main
+import AlternatingPaths.Statement
+import AngularCost.Arcs
+import AngularCost.Back
+import AngularCost.Bound
+import AngularCost.Classify
+import AngularCost.Cycle
+import AngularCost.Examples
+import AngularCost.General
+import AngularCost.Main
+import AngularCost.Pack
+import AngularCost.Price
+import AngularCost.Rings
+import AngularCost.Shape
+import AngularCost.Spin
+import AngularCost.Statement
+import AngularCost.Trig
+import AngularCost.Turn
 import ThreeZeros.Big3
 import ThreeZeros.Big3a
 import ThreeZeros.Big3b
@@ -8695,4 +8721,61 @@ section
 #print axioms ThreeZeros.Example.sharp15
 #print axioms ThreeZeros.Example.need15
 #print axioms ThreeZeros.Example.right_angles
+end
+
+section
+#print axioms AngularCost.exactly_one_mark
+#print axioms AngularCost.angular_cost
+#print axioms AngularCost.angular_cost_heights
+#print axioms AngularCost.common_radius
+#print axioms AngularCost.example_rings
+#print axioms AngularCost.equality_iff
+#print axioms AngularCost.radius_attained_iff
+#print axioms AngularCost.any_marks
+#print axioms AngularCost.any_marks_nonneg
+#print axioms AngularCost.some_marks
+#print axioms AngularCost.every_base_needed
+#print axioms AngularCost.Examples.six_bases
+#print axioms AngularCost.Examples.fourteen_bases
+#print axioms AngularCost.Examples.six_further
+#print axioms AngularCost.Examples.marks_needed
+#print axioms AngularCost.Examples.marks_needed_ck
+#print axioms AngularCost.Examples.constant_sharp
+end
+
+section
+open AlternatingPaths
+#print axioms selected_independent
+#print axioms base_with_zero_hit
+#print axioms interior_misses_one
+#print axioms chain
+#print axioms chain_general
+#print axioms forced_in_component
+#print axioms walk_odd
+#print axioms no_chord
+#print axioms three_edges
+#print axioms products
+#print axioms products_three
+#print axioms IsQuad.ratios
+#print axioms IsQuad.direct
+#print axioms IsQuad.short
+#print axioms two_direct
+#print axioms three_direct
+#print axioms one_long
+#print axioms not_all_short
+#print axioms bounds
+#print axioms lengths
+#print axioms six_paths
+#print axioms six_alternating_paths
+#print axioms any_number
+#print axioms possible_angles
+#print axioms forced_short
+#print axioms forced_two
+#print axioms forced_three
+#print axioms ck_hypotheses
+#print axioms ck_table
+#print axioms ck_distances
+#print axioms eighteen_attained
+#print axioms colourable_no_path
+#print axioms frame_required
 end

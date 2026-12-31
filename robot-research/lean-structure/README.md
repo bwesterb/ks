@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventy-six folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventy-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -221,6 +221,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ThreeCuts/` | 13 bases, at most 30 directions, uncolourable: **a direction in four of the bases has at least three further bases with a direction at a right angle to it** ([056as](../math-model/base-types/056as-two-cuts-at-a-fourfold-ray.md)). Hypotheses: the search `CutSearch`, in the simpler form without the local rules, and three earlier results. More generally, for a direction X in T − 9 of the T bases, on N directions, with e right angles outside its bases: 23 + 2·r(X) + e ≤ N + (the number of such further bases) |
 | `ThreeCentres/` | **the price of forbidding that three directions are all 0**, if every base goes through one of them: at least 6 bases and 15 directions, the three included, and with 7 or more bases 16 ([056bs](../math-model/base-types/056bs-three-centres.md)). No two of the three are at a right angle. An example over a field of degree four is checked. No hypothesis |
 | `ThreeZeros/` | the same with any bases: **at least 5 bases, and at least 14 directions, the three included** ([056bt](../math-model/base-types/056bt-three-zeros.md)). At most four bases never forbid that a set of directions, no two at a right angle, is all 0, however large the set. No hypothesis |
+| `AngularCost/` | **the exact price of forbidding that all marked directions near a viewpoint are 0** ([065b](../math-model/cap-types/065b-angular-cost.md)): with every mark less than 45 degrees from the viewpoint and one in every base, the sum of asin(tan² angle), counted once per base, is at least 180 degrees. Equality holds only for two equal rings of 3, 7, 11, … bases, and those examples are built. No hypothesis |
+| `AlternatingPaths/` | **Kempe chains between the four sections of a frame** ([056aw](../math-model/base-types/056aw-six-alternating-paths.md)): if an uncolourable system has exactly four required bases off the three planes of a frame that is not itself required, then every two of them are joined by a chain of right angles in which the two colourings alternate. The six shortest chains have together at least 18 right angles, and one has at least 5. 18 is attained by an uncolourable system of 112 directions with whole-number coordinates. No hypothesis |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

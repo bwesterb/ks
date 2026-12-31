@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ForcedProjections.Avoid
+import ForcedProjections.Coplanar
+import ForcedProjections.Examples
+import ForcedProjections.Pairings
+import ForcedProjections.Projections
+import ForcedProjections.Statement
+import ForcedProjections.Third
 import EightOutsiders.Checker
 import EightOutsiders.Examples
 import EightOutsiders.Main
@@ -10427,4 +10434,43 @@ open EightOutsiders
 #print axioms EightOutsiders.one_triangle
 #print axioms EightOutsiders.disjoint_triangles
 #print axioms EightOutsiders.joined_triangles
+end
+
+section
+open ForcedProjections
+#print axioms Four.clean
+#print axioms Four.key
+#print axioms blocks_iff
+#print axioms equality_two
+#print axioms coplanar_third
+#print axioms four_ex_iff
+#print axioms third_sharp
+#print axioms partition_third
+#print axioms family_no_fit
+#print axioms cap_of_no_fit
+#print axioms projection_no_fit
+#print axioms projection_cap
+#print axioms projection_triple
+#print axioms projection_inequality
+#print axioms completion_cap
+#print axioms phase
+#print axioms phase_base
+#print axioms phase_numbers
+#print axioms phase_small
+#print axioms Four.three_ne
+#print axioms pairing
+#print axioms arc_order
+#print axioms angular_order
+#print axioms best_pairing
+#print axioms x_positive
+#print axioms bases_disjoint
+#print axioms one_edge
+#print axioms no_other_contact
+#print axioms second_two
+#print axioms strict_family
+#print axioms strict_avoid
+#print axioms Examples.equality_ex
+#print axioms Examples.strict_ex
+#print axioms Examples.fails_ex
+#print axioms Examples.needs_coplanar
 end

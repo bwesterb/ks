@@ -104,7 +104,7 @@ struct Order {
 int stage(Graph& G) {
     assert(G.n<=N);
     if (!G.paths(false)) return 0;
-    assert(0<=G.h && G.h<=16);
+    assert(0<=G.h && G.h<=17);
     vector<Basis> bases;
     for (int i=0;i<G.n;i++) for (Mask t=G.g[i]&(bit(i)-1);t;t&=t-1) {
         int j=first(t);

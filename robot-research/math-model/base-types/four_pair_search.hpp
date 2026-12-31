@@ -14,6 +14,7 @@ struct Stats {
 };
 struct Choices : Stars {
     Stats stat;
+    Z rescued=0;
     G g{};
     // 0..7 binary leaves, 8..22 row slots, 23 and 24 labels, 25 pole.
     // K counts bases at the far ends of contacts plus the other bases
@@ -86,6 +87,15 @@ struct Choices : Stars {
         ++stat.deeper;
         for(int d:{2,4,8,16,24,34})if(tst.refuted(n,t.data(),d))return;
         ++stat.left;
+        // For 056by9 use the original order of the identified slots
+        // for the remaining graphs. The output shows how many enter
+        // this extra test. The driver requires that all are refuted.
+        if constexpr(STAR==2){
+            for(int d:{48,64,96,128})if(tst.refuted(n,h.data(),d)){
+                ++rescued;
+                return;
+            }
+        }
     }
     // A formal square needs an identification of opposite slots.
     // After two identifications all slots represent distinct vertices.

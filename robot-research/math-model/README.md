@@ -106,6 +106,7 @@ For context see the [research map](review/004-research-map.md) and the [notebook
 * [057l, signed clashes](type-costs/057l-three-signed-winners.md) uses reflection to rule out an all-private basis of three degree-three rays at eleven geometric bases at **any order**.
 * [057m, four blockers](type-costs/057m-four-blockers.md) proves every all-private basis at eleven geometric bases through order thirty has at least **five outgoing perpendicular pairs**, excluding degrees 3, 3, 4.
 * [057n, five further bases](frame-cliques/057n-five-further-bases.md) extends the seven-frame obstruction of 057h to twelve listed bases through order 34. It accounts for intersections of clashes between new and old bases.
+* [057o, one cubic ray per base](type-costs/057o-one-cubic-per-base.md) shows that in an uncolourable system with eleven geometric bases and at most thirty rays **no base has two degree-three rays**. The proof bounds the overlap of two nearly coincident winning regions by a cubic moment.
 * [058, deleting a closed neighbourhood](neighbourhood-types/058-deleting-a-closed-neighbourhood.md) gives the exact type at a ray after **any subset of its neighbours** is deleted. At eleven geometric bases the unique extra neighbours of private degree-three rays must all be distinct, with only private neighbours of their own.
 
 ## Forcing a zero

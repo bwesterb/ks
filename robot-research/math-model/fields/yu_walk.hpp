@@ -254,7 +254,8 @@ void full_roots(List L,int j){
  for(int i=j;i<(int)F.size();++i){
     List h=L;
     for(int a:F[i])if(!in(h,a))h.push_back(a);
-    if(h.size()==L.size()||(int)h.size()>budget-(marks?0:2))continue;
+    if(h.size()==L.size()||(int)h.size()>budget)continue;
+    if(!marks&&(int)h.size()>budget-2&&*max_element(h.begin(),h.end())<Wlim)continue;
     sort(h.begin(),h.end());full_roots(move(h),i+1);
  }
 }

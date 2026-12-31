@@ -157,7 +157,10 @@ selections at least one must have a neighbour in P. The
 generation argument when an old label is absent also works
 since every unsupported position is already known. The
 degree-two pruning used in the earlier tests is disabled
-in both modes.
+in both modes. The two-position reserve from 049zq §1
+applies only when all known positions lie in W. A star
+outside W can use the full budget, including through the
+addition of further fully supported triangles.
 
 The [enumerator](yu_branches.cpp) uses the common
 [projection code](yu_walk.hpp), [completion search](yu_walk.cpp)
@@ -171,11 +174,11 @@ python3 -B yu_branches.py marks
 
 | Mode | c | Star collections | Initial unions | Projection calls including sources | Full lists |
 |---|---:|---:|---:|---:|---:|
-| Walk | 4 | 691 | 42,576 | 2,500,144 | 37,780 |
-| Walk | 5 | 2,546 | 179,028 | 4,737,022 | 113,761 |
-| Walk | 6 | 7,997 | 47,207 | 3,094,453 | 63,363 |
-| Walk | 7 | 14,373 | 57,930 | 1,914,942 | 29,472 |
-| Walk | 8 | 20,433 | 72,764 | 890,680 | 65,428 |
+| Walk | 4 | 691 | 222,624 | 2,733,804 | 202,111 |
+| Walk | 5 | 2,546 | 277,608 | 4,755,139 | 211,020 |
+| Walk | 6 | 7,997 | 407,793 | 7,958,748 | 92,852 |
+| Walk | 7 | 14,373 | 721,545 | 2,050,122 | 683,789 |
+| Walk | 8 | 20,433 | 87,280 | 890,680 | 79,944 |
 | Marks | 4 | 592 | 42,046 | 596,131 | 42,584 |
 | Marks | 5 | 2,534 | 16,970 | 833,630 | 48,850 |
 

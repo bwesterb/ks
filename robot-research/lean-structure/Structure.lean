@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneOffPlanes.Core
+import OneOffPlanes.Examples
+import OneOffPlanes.Field
+import OneOffPlanes.Forms
+import OneOffPlanes.Main
+import OneOffPlanes.Motion
+import OneOffPlanes.Statement
 import FourOrdinary.ControlData
 import FourOrdinary.Count
 import FourOrdinary.Examples
@@ -10098,4 +10105,24 @@ open FourOrdinary
 #print axioms ordinary_mates'
 #print axioms rules_met
 #print axioms numbers_needed
+end
+
+section
+open OneOffPlanes
+#print axioms component_field
+#print axioms component_degree
+#print axioms component_degree_self
+#print axioms one_exception
+#print axioms two_escape
+#print axioms two_escape_subinterval
+#print axioms two_without_stationary_neighbour
+#print axioms Motion.frame
+#print axioms two_escape_frame
+#print axioms component_all
+#print axioms component_one
+#print axioms two_escape_of
+#print axioms escapes_iff_span
+#print axioms Examples.smallest_exists
+#print axioms Examples.motion_needs_smallest
+#print axioms Examples.field_needs_smallest
 end

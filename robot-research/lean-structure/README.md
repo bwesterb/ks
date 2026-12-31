@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and six folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and seven folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -251,6 +251,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ForcedOne24/` | **forcing a direction to be 1 takes at least 24 directions** ([057zzg](../math-model/large-stars/057zzg-always-assign-zero-on-23.md), with [057zzf](../math-model/large-stars/057zzf-perpendicular-forced-zeros.md)). All steps by hand are proved. Assumed: the bound of 23 (037b) and the bound on the right angles of its mates (037), the lists of graphs with 15 and 16 active directions, the uniqueness of the 20 directions that forbid 00 (056bi), and the outcomes of the four computer searches of these two texts, each as a statement about real directions. The consequences for systems that can be cut at two directions also assume that forcing a 0 takes 20 directions (051e) |
 | `FourPairContexts/` | with twelve bases on 29 directions: if a direction is in three bases and only one of its mates is in exactly two, **at most two right angles leave it outside its own bases** ([056bf](../math-model/base-types/056bf-four-pair-contexts.md)). All steps by hand are proved. Assumed: the outcome of the computer search of that text, as a statement about finite graphs and numbers; at most one direction is in three bases (056v); no right angle outside the bases joins a direction in three bases to one in two (056z) |
 | `FourOrdinary/` | with twelve bases: if a direction is in three bases, **at least two of its six mates are in exactly two bases on 29 directions, and at least one on 30** ([056be](../math-model/base-types/056be-four-ordinary-rays.md)). All steps by hand are proved. Assumed: the outcome of the computer search of that text and of the related searches (056bb, 056bc, 056bd, 056bf), as statements about finite graphs and numbers; at most one direction is in three bases (056v); no right angle outside the bases joins a direction in three bases to one in two (056z) |
+| `OneOffPlanes/` | if a smallest system can move, **at least two directions in every connected moving group leave every fixed plane** ([072d](../math-model/rigid-pieces/072d-one-ray-off-the-planes.md)). With only one direction outside such planes, the coordinates of the group have degree at most four over the numbers of the planes. Nothing is assumed beyond the system having the fewest possible directions. Not included: the closing remark of section 2 on which contact gives degree four |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

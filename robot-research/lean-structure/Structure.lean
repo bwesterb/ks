@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeStars.Checked
+import ThreeStars.Costs
+import ThreeStars.Examples
+import ThreeStars.General
+import ThreeStars.Main
+import ThreeStars.Pairs
+import ThreeStars.Stars
+import ThreeStars.Statement
+import ThreeStars.System
+import ThreeStars.Total
 import PolePair.Count
 import PolePair.Examples
 import PolePair.Extend
@@ -4912,4 +4922,36 @@ section
 #print axioms PolePair.Examples.hypotheses_met
 #print axioms PolePair.Examples.geometry_met
 #print axioms PolePair.Examples.twelve_needed
+end
+
+section
+#print axioms ThreeStars.away_count
+#print axioms ThreeStars.System.rule_V
+#print axioms ThreeStars.System.rule_B
+#print axioms ThreeStars.System.no_target
+#print axioms ThreeStars.System.two_le
+#print axioms ThreeStars.Stars.load_eq
+#print axioms ThreeStars.Stars.wing_count
+#print axioms ThreeStars.Stars.arrow
+#print axioms ThreeStars.Stars.centre_le3
+#print axioms ThreeStars.Stars.arrows_le
+#print axioms ThreeStars.Stars.ineq_one
+#print axioms ThreeStars.Stars.ineq_two
+#print axioms ThreeStars.Stars.range
+#print axioms ThreeStars.Stars.ones_ge
+#print axioms ThreeStars.any_marks
+#print axioms ThreeStars.cost_private
+#print axioms ThreeStars.centre_angles
+#print axioms ThreeStars.contacts_at
+#print axioms ThreeStars.untouched_eq
+#print axioms ThreeStars.Stars.total_raw
+#print axioms ThreeStars.Stars.U_eq
+#print axioms ThreeStars.Stars.private_total
+#print axioms ThreeStars.no_stars
+#print axioms ThreeStars.CheckedBound.all
+#print axioms ThreeStars.atMostTwo
+#print axioms ThreeStars.no_stars_caps
+#print axioms ThreeStars.twofold
+#print axioms ThreeStars.Examples.peres
+#print axioms ThreeStars.Examples.cost_real
 end

@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RamseyTest.Colour
+import RamseyTest.Converse
+import RamseyTest.Derivation
+import RamseyTest.Examples
+import RamseyTest.Fit
+import RamseyTest.Main
+import RamseyTest.Statement
+import RamseyTest.Systems
+import RamseyTest.Weights
 import UnavoidablePairs.Checker
 import UnavoidablePairs.Ends
 import UnavoidablePairs.Ends9
@@ -10759,4 +10768,42 @@ open UnavoidablePairs
 #print axioms UnavoidablePairs.Examples.nine_met
 #print axioms UnavoidablePairs.Examples.omission_needed
 #print axioms UnavoidablePairs.Examples.two_needed
+end
+
+section
+#print axioms RamseyTest.exists_derivation
+#print axioms RamseyTest.speed_copy
+#print axioms RamseyTest.no_copy
+#print axioms RamseyTest.uniform_colouring
+#print axioms RamseyTest.not_ramsey
+#print axioms RamseyTest.colours_le
+#print axioms RamseyTest.exists_weights
+#print axioms RamseyTest.fit_iff
+#print axioms RamseyTest.Frame.rotation
+#print axioms RamseyTest.off_of_second
+#print axioms RamseyTest.whole_of_second
+#print axioms RamseyTest.whole_of_bisectors
+#print axioms RamseyTest.rank_le_four
+#print axioms RamseyTest.exists_choice
+#print axioms RamseyTest.no_fit_Y
+#print axioms RamseyTest.no_fit_Z
+#print axioms RamseyTest.witness
+#print axioms RamseyTest.derivation_of_transcendental
+#print axioms RamseyTest.witness_Y
+#print axioms RamseyTest.test_Y
+#print axioms RamseyTest.pointsY_eq
+#print axioms RamseyTest.witness_Z
+#print axioms RamseyTest.test_Z
+#print axioms RamseyTest.covered_of_smallest
+#print axioms RamseyTest.test_smallest
+#print axioms RamseyTest.tensor_of_algebraic
+#print axioms RamseyTest.ramsey_of_algebraic
+#print axioms RamseyTest.ramsey_subset
+#print axioms RamseyTest.algebraic_iff
+#print axioms RamseyTest.covered_exists
+#print axioms RamseyTest.covered_by_lemma
+#print axioms RamseyTest.not_ramsey_line
+#print axioms RamseyTest.algebraic_not_covered
+#print axioms RamseyTest.pair_ramsey
+#print axioms RamseyTest.pair_not_covered
 end

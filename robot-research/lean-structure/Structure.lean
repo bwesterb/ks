@@ -63,6 +63,25 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SevenApart.Cert
+import SevenApart.CertData
+import SevenApart.Chain
+import SevenApart.Examples
+import SevenApart.Forced
+import SevenApart.Four
+import SevenApart.Linked
+import SevenApart.Main
+import SevenApart.Pairs
+import SevenApart.Random
+import SevenApart.Residual
+import SevenApart.Search
+import SevenApart.Six
+import SevenApart.SixA
+import SevenApart.SixB
+import SevenApart.Small
+import SevenApart.Split
+import SevenApart.Statement
+import SevenApart.Table
 import NineRequired.Arc
 import NineRequired.Average
 import NineRequired.Checker
@@ -3033,4 +3052,33 @@ section
 #print axioms NineRequired.Examples.bases_needed
 #print axioms NineRequired.Examples.search_finds
 #print axioms NineRequired.Examples.table_refuses
+end
+
+section
+#print axioms SevenApart.four_edges
+#print axioms SevenApart.four_triples
+#print axioms SevenApart.linked
+#print axioms SevenApart.not_blocked
+#print axioms SevenApart.searchSix
+#print axioms SevenApart.angularTable
+#print axioms SevenApart.margin_one
+#print axioms SevenApart.margin_two
+#print axioms SevenApart.margin_three
+#print axioms SevenApart.margin_four
+#print axioms SevenApart.margin_five
+#print axioms SevenApart.margin_six
+#print axioms SevenApart.margin_seven
+#print axioms SevenApart.cap_misses
+#print axioms SevenApart.apart
+#print axioms SevenApart.twenty_degrees
+#print axioms SevenApart.occurrences
+#print axioms SevenApart.eleven_bases
+#print axioms SevenApart.twelve_bases
+#print axioms SevenApart.pair_one
+#print axioms SevenApart.pair_two
+#print axioms SevenApart.margin_one_sharp
+#print axioms SevenApart.margin_two_sharp
+#print axioms SevenApart.five_fail
+#print axioms SevenApart.square_needed
+#print axioms SevenApart.uncolourable_of_isKS
 end

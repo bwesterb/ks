@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last sixty-eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last sixty-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -113,6 +113,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OddCycleMean/` | take any odd ring of right angles and a random direction p: the smallest squared cosine of p with a ray of the ring is on average at most 1/3 − 2(1 − 1/√3)/π = 0.0643, the value for three rays at right angles.  So in a system of at most 30 rays the odd holes, each counted as often as its busiest ray has bases, add up to **at least 16**; and there are at least **8 odd holes** if every ray is in at most two bases.  No hypothesis left ([052c](../math-model/odd-holes/052c-basis-maximises-the-odd-cycle-mean.md)) |
 | `ThreeExtraEnds/` | an uncolourable list of bases on at most 30 rays; an *extra end* is a right angle outside the bases, seen from a ray that lies in two bases.  **One such ray with at most two extra ends isn't enough** ([041g](../math-model/matching/041g-one-exceptional-edge.md)): proved without hypotheses.  And there are at least three extra ends, or exactly two that are the two ends of one right angle ([041f](../math-model/matching/041f-two-exceptional-edges.md)): under **three named hypotheses** about lists that fall apart into pieces, `SameNines`, `SameSingles` and `SoleBoundary` |
 | `NineRequired/` | **eight bases never force a ray to 0**: any list of at most eight bases that miss a ray v has a choice of one ray per base, no two at a right angle, that leaves v at 0.  So in an uncolourable list of T bases every ray is in at most T − 9 of them, and with **eleven bases every ray is in at most two**.  No hypothesis left; the tables of angles and the sign patterns are checked by the kernel ([027b](../math-model/zero-arcs/027b-eight-contexts.md), [027c](../math-model/zero-arcs/027c-nine-required.md)) |
+| `SevenApart/` | for at most m = 5, 6, 7 bases and any direction v there is a choice of one ray per base, no two at a right angle, whose members all have squared cosine more than 37/400, 1/20, 1/33 with v.  So in an uncolourable list, two rays that are missed together by at most seven bases are **more than 20 degrees apart**: with eleven bases any two rays that lie in two bases each.  No hypothesis left ([027e](../math-model/zero-arcs/027e-propagating-margins.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

@@ -11,6 +11,7 @@
 #include <string>
 #include <vector>
 #include "../base-types/dense_signs.hpp"
+#define KS_WIDE_INTERVALS
 #include "../squared_intervals.hpp"
 
 using namespace std;
@@ -205,10 +206,10 @@ struct Count {
 void join(const Layout& l,const Layout& r,const Flip& f) {
     auto& a=graphs[l.graph];
     auto& d=graphs[r.graph];
-    if(a.n>d.n || a.n+d.n>31) return;
+    if(a.n>d.n || a.n+d.n>32) return;
     auto& cnt=counts[a.n][d.n];
     cnt.total++;
-    M g[31]{};
+    W g[32]{};
     int n=a.n+d.n;
     copy_n(a.g,a.n,g);
     for(int j=0;j<d.n;j++) g[j+a.n]=d.g[j]<<a.n;
@@ -238,7 +239,7 @@ void join(const Layout& l,const Layout& r,const Flip& f) {
 void match() {
     vector<Code> left;
     vector<const Bucket*> which;
-    for(auto& [key,group]:groups) if(group.least<=15) {
+    for(auto& [key,group]:groups) if(group.least<=16) {
         left.push_back(key);
         which.push_back(&group);
     }

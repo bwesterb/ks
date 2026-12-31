@@ -1,7 +1,7 @@
 # Nine crossing pairs do not suffice on two small sides
 
 **Theorem, computer-assisted.** Split a family of at most
-31 distinct real rays in dimension three into two sides of at
+32 distinct real rays in dimension three into two sides of at
 most sixteen each. Suppose no basis crosses. If the family is
 uncolourable, the cut has **at least ten perpendicular pairs**.
 
@@ -108,7 +108,8 @@ following conditions.
   9 + 9 + 18 bits.
 
 This gives 321,095 distinct keys, 53,278 of them possible
-on the smaller side through order fifteen. For each of 36
+on a side through order fifteen. The full check includes two
+sides of size sixteen as well. For each of 36
 independent row and column permutations transpose the right
 array into left coordinates. This interchanges the first
 two blocks and the row and column cases of the third block.
@@ -143,6 +144,7 @@ at depth two. It allows extra perpendicularities.
 | 14,16 | 9,504 | 3,203 | 5,265 | 0 |
 | 15,15 | 5,202 | 3,748 | 1,326 | 0 |
 | 15,16 | 170,780 | 104,237 | 49,836 | 0 |
+| 16,16 | 4,633,950 | 2,503,343 | 1,501,897 | 0 |
 
 All other rows are empty. Counts include multiplicity under
 the relative permutations. Thus the abstract obstruction

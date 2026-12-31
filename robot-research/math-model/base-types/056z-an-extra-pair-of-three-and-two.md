@@ -160,9 +160,13 @@ already specified.
 
 Run `python3 -B extra_pole.py` in this directory with a C++20
 compiler. Counts include the cases in which no normal of H₃
-is present.
+is present. If an axis has three perpendicular pairs, the
+two sides of a label may use normals from **different pairs**,
+just as at two pairs. The counts below include that choice,
+correcting the omission identified in
+[review 009](../../for-math-model/009-three-mistakes-in-the-searches.md).
 
 | Rays | Initial forms | Nodes | Unresolved leaves |
 |---:|---:|---:|---:|
-| 29 | 114,855 | 9,823,229 | 0 |
-| 30 | 36,662 | 55,567,940 | 0 |
+| 29 | 115,338 | 11,124,464 | 0 |
+| 30 | 36,705 | 61,052,162 | 0 |

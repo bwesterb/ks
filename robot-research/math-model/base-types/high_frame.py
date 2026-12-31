@@ -52,7 +52,7 @@ def normals(k, words):
         yield (-1, 0)
         yield (0, -1)
         yield (0, 0)
-    if k == 2:
+    if k >= 2:
         yield (0, 1)
 
 

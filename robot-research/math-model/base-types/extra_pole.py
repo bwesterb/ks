@@ -354,7 +354,7 @@ def main():
     for tag, lines in data.items():
         count[tag[0]] += len(lines)
     print(sorted(count.items()), flush=True)
-    assert count == {29: 114855, 30: 36662}
+    assert count == {29: 115338, 30: 36705}
     with tempfile.TemporaryDirectory() as t:
         work = Path(t)
         build(work)

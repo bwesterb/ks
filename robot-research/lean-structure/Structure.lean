@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoConflicts.Examples
+import TwoConflicts.Main
+import TwoConflicts.Statement
 import EveryDeletion.Examples
 import EveryDeletion.Field
 import EveryDeletion.Generate
@@ -10708,4 +10711,19 @@ section
 #print axioms EveryDeletion.instance_exists
 #print axioms EveryDeletion.two_completions_occur
 #print axioms EveryDeletion.oblique_needed
+end
+
+section
+open TwoConflicts
+#print axioms lemma_A
+#print axioms lemma_a_graph
+#print axioms switch_theorem
+#print axioms private_repair_theorem
+#print axioms repair_theorem
+#print axioms private_space_theorem
+#print axioms space_theorem
+#print axioms Examples.three_conflicts_fail
+#print axioms Examples.no_switch_for_three
+#print axioms Examples.hypotheses_met
+#print axioms Examples.control_colourable
 end

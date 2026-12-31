@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThirteenThreefold.Cases
+import ThirteenThreefold.Check3
+import ThirteenThreefold.Check4
+import ThirteenThreefold.Check5
+import ThirteenThreefold.Check6
+import ThirteenThreefold.Check7
+import ThirteenThreefold.Control
+import ThirteenThreefold.Count
+import ThirteenThreefold.Data
+import ThirteenThreefold.Examples
+import ThirteenThreefold.Flat
+import ThirteenThreefold.FromSearches
+import ThirteenThreefold.Local
+import ThirteenThreefold.Main
+import ThirteenThreefold.Statement
+import ThirteenThreefold.Systems
 import ArcCharges.Arc
 import ArcCharges.CertCK
 import ArcCharges.CertCubic
@@ -9011,4 +9027,81 @@ open ArcCharges
 #print axioms Examples.three_ring
 #print axioms Examples.needs_spread
 #print axioms Examples.overlap_counts
+end
+
+section
+#print axioms ThirteenThreefold.shared_extra_eq
+#print axioms ThirteenThreefold.horizontals_general
+#print axioms ThirteenThreefold.Four.mk'
+#print axioms ThirteenThreefold.Four.load_a
+#print axioms ThirteenThreefold.Four.horizontals
+#print axioms ThirteenThreefold.Four.shared
+#print axioms ThirteenThreefold.Four.order_ge
+#print axioms ThirteenThreefold.Four.load_one
+#print axioms ThirteenThreefold.Four.nbr_le
+#print axioms ThirteenThreefold.Four.le_three
+#print axioms ThirteenThreefold.exists_fr
+#print axioms ThirteenThreefold.Fr.seven
+#print axioms ThirteenThreefold.Fr.touch
+#print axioms ThirteenThreefold.Fr.axis1
+#print axioms ThirteenThreefold.Fr.side2_iff
+#print axioms ThirteenThreefold.Fr.side0_iff
+#print axioms ThirteenThreefold.Fr.counts
+#print axioms ThirteenThreefold.Fr.h_base
+#print axioms ThirteenThreefold.Fr.h_seven
+#print axioms ThirteenThreefold.Fr.h_nbr
+#print axioms ThirteenThreefold.Fr.together_b
+#print axioms ThirteenThreefold.Fr.one_side1
+#print axioms ThirteenThreefold.Fr.caseD
+#print axioms ThirteenThreefold.Fr.caseC
+#print axioms ThirteenThreefold.Fr.exists_h
+#print axioms ThirteenThreefold.Fr.cases
+#print axioms ThirteenThreefold.Fr.in_cut
+#print axioms ThirteenThreefold.exists_fb
+#print axioms ThirteenThreefold.essential
+#print axioms ThirteenThreefold.Fb.axial_card
+#print axioms ThirteenThreefold.Fb.side_y
+#print axioms ThirteenThreefold.Fb.side_private
+#print axioms ThirteenThreefold.Fb.seven
+#print axioms ThirteenThreefold.Four.sum_le
+#print axioms ThirteenThreefold.Four.counts
+#print axioms ThirteenThreefold.Four.exists_flat
+#print axioms ThirteenThreefold.outside_general
+#print axioms ThirteenThreefold.equality_general
+#print axioms ThirteenThreefold.active_extra_general
+#print axioms ThirteenThreefold.J_le
+#print axioms ThirteenThreefold.M_le
+#print axioms ThirteenThreefold.pairs_count
+#print axioms ThirteenThreefold.excess_general
+#print axioms ThirteenThreefold.gaps_of_two
+#print axioms ThirteenThreefold.Four.five_le
+#print axioms ThirteenThreefold.Four.one_low
+#print axioms ThirteenThreefold.Four.localTests
+#print axioms ThirteenThreefold.Four.rules
+#print axioms ThirteenThreefold.exists_form
+#print axioms ThirteenThreefold.at_most_four
+#print axioms ThirteenThreefold.at_most_three_of
+#print axioms ThirteenThreefold.at_most_three
+#print axioms ThirteenThreefold.at_most_three_local
+#print axioms ThirteenThreefold.StarSearch.toLocal
+#print axioms ThirteenThreefold.at_most_three_cuts
+#print axioms ThirteenThreefold.caseC_order
+#print axioms ThirteenThreefold.at_most_three_searches
+#print axioms ThirteenThreefold.Control.shape
+#print axioms ThirteenThreefold.Control.chk3
+#print axioms ThirteenThreefold.Control.chk4
+#print axioms ThirteenThreefold.Control.chk5
+#print axioms ThirteenThreefold.Control.chk6
+#print axioms ThirteenThreefold.Control.chk7
+#print axioms ThirteenThreefold.Control.met_C
+#print axioms ThirteenThreefold.Control.met_D
+#print axioms ThirteenThreefold.Control.met_E
+#print axioms ThirteenThreefold.Control.met_F
+#print axioms ThirteenThreefold.Control.met_G
+#print axioms ThirteenThreefold.Control.shape_occurs
+#print axioms ThirteenThreefold.Control.needs_no_colouring
+#print axioms ThirteenThreefold.ck_four
+#print axioms ThirteenThreefold.peres_four
+#print axioms ThirteenThreefold.rules_need_order
+#print axioms ThirteenThreefold.geometry_met
 end

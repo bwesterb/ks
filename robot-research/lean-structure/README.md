@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -227,6 +227,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `UnreachedComponent/` | **what an island cannot recover** ([064c](../math-model/island-skeleton/064c-the-unreached-component.md)): start from the 1s of a selection that misses exactly one base, in a system of at most 30 directions and 13 bases from which no direction can be left out, and keep adding every direction at a right angle to two known ones. What stays out has 0, 3, 7, 10, 11 or 12 directions, and from 7 on its shape is known. The enumeration is done in the kernel. Eight earlier results are hypotheses (`Searches`): the four of `OneFailure`, and 037b, 056bk, 056bm, 056bl |
 | `OutsideTwoPlanes/` | **at least eleven directions are at a right angle to neither of two given ones**, if at least one of the two is not in the system; for every uncolourable system, however large ([057zn](../math-model/large-stars/057zn-outside-two-planes.md)). Uses the three searches of 030c as hypotheses; without any hypothesis at least eight. Twelve follows from one more search each for 057zo and 057zp, stated as hypotheses |
 | `ArcCharges/` | **every ring of five or seven right angles uses up part of the quarter turn that each of its directions has**, and the rings together cannot use more than there is ([060k](../math-model/holonomy/060k-charging-overlapping-rings.md)). So a count of rings gives a lower bound on the number of directions: more than 30.02 for Conway–Kochen and more than 32.4 for Peres. No hypotheses. The same count is a test on a graph alone: two graphs with 11 bases on 29 directions are shown to have no position in space |
+| `ThirteenThreefold/` | **with 13 bases on at most 30 directions, no direction is in four bases** ([057zi](../math-model/large-stars/057zi-thirteen-bases.md)). The arguments by hand that reduce this to a finite search are proved. Hypotheses: that search (`StarSearch`) and six earlier results. That no direction is in five is proved without hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

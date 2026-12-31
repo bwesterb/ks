@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -183,6 +183,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OneLowPair/` | **twelve bases, a direction in three of them: at most one of the other bases is weakly linked.** On 29 or 30 directions, and under the two conditions of the text on its partners, at most one base with two directions left has one of them with a single link. Hypotheses: two earlier results that need searches, 056v and a count of 057k ([056ab](../math-model/base-types/056ab-one-low-pair.md)) |
 | `FifthNeighbour/` | **five bases on thirteen directions need five neighbours.** If a direction cannot be 0 and exactly five bases contain neither it nor a neighbour of it, and these consist of thirteen directions, then it has at least five neighbours. For systems of any size. With an example that has six. No hypothesis ([051p](../math-model/connectivity/051p-two-repeated-rays.md)) |
 | `NegativeSixth/` | **an average over all directions that may be subtracted.** Mistakes of an uncolourable system hardly overlap, so a certain sum over all its bases stays small; proved for any number of bases, also with shared directions. For eleven bases: at least 39 linked pairs. Hypotheses: two estimates at one base, checked by a program with intervals, and the case with a shared direction from 057y ([057za](../math-model/turn-count/057za-negative-sixth-harmonic.md)) |
+| `OneFullTriple/` | **chains of projections, with their exact price.** Give a direction the value 1 and look at bases that keep two choices each: `b` of them can forbid another direction exactly if the angle between the two is large enough, and the limit for every `b` is given in closed form. With at most one full base, nine bases never forbid a 1 (known from `StrictOrder`, here with a new proof), and 19 bases can. No hypothesis ([056ah](../math-model/base-types/056ah-one-full-triple.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

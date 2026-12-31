@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneFullTriple.Compare
+import OneFullTriple.Eight
+import OneFullTriple.Examples
+import OneFullTriple.Full
+import OneFullTriple.Main
+import OneFullTriple.Numbers
+import OneFullTriple.Projection
+import OneFullTriple.Rays
+import OneFullTriple.Sharp
+import OneFullTriple.Statement
+import OneFullTriple.Turns
 import NegativeSixth.Constant
 import NegativeSixth.Count
 import NegativeSixth.Examples
@@ -6687,4 +6698,34 @@ section
 #print axioms NegativeSixth.Examples.ck_moment
 #print axioms NegativeSixth.Examples.local_zero
 #print axioms NegativeSixth.Examples.local_two
+end
+
+section
+open OneFullTriple
+#print axioms blocks_iff
+#print axioms exists_chain
+#print axioms two_le_card
+#print axioms overlap_le
+#print axioms blocks_iff_overlap
+#print axioms attained
+#print axioms overlap_rays
+#print axioms three_long
+#print axioms Triple.claim
+#print axioms Triple.of_plane
+#print axioms Blocks.omit
+#print axioms exists_root
+#print axioms select
+#print axioms select_pairs
+#print axioms one_full_triple
+#print axioms not_forces
+#print axioms two_full
+#print axioms one_full_of_forces
+#print axioms nine_pairs
+#print axioms sharp_rays
+#print axioms eighteen
+#print axioms nineteen
+#print axioms nine_needed
+#print axioms oneUntouched_again
+#print axioms forces_nineteen
+#print axioms not_basePrice_20
 end

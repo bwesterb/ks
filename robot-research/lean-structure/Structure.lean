@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LineFifty.Examples
+import LineFifty.Facts
+import LineFifty.Line
+import LineFifty.Main
+import LineFifty.Rows
+import LineFifty.Statement
+import LineFifty.Table
 import SharedRaySix.Classify
 import SharedRaySix.Core
 import SharedRaySix.Examples
@@ -12964,4 +12971,20 @@ section
 #print axioms SharedRaySix.first_no_triple'
 #print axioms SharedRaySix.triple_needed
 #print axioms SharedRaySix.attained
+end
+
+section
+#print axioms LineFifty.lineFifty
+#print axioms LineFifty.proved_sound
+#print axioms LineFifty.priced
+#print axioms LineFifty.ends_holds
+#print axioms LineFifty.two_holds
+#print axioms LineFifty.refute
+#print axioms LineFifty.check50
+#print axioms LineFifty.good
+#print axioms LineFifty.acyclic
+#print axioms LineFifty.table
+#print axioms LineFifty.margins
+#print axioms LineFifty.without_matching
+#print axioms LineFifty.other_numbers
 end

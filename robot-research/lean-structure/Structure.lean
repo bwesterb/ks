@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DyadicAngles.Examples
+import DyadicAngles.Frames
+import DyadicAngles.General
+import DyadicAngles.Main
+import DyadicAngles.Patch
+import DyadicAngles.Place
+import DyadicAngles.Small
+import DyadicAngles.Statement
 import ForcedTwentyEight.Budget
 import ForcedTwentyEight.Case
 import ForcedTwentyEight.Charge
@@ -9757,4 +9765,37 @@ section
 #print axioms ForcedTwentyEight.Examples.not_both
 #print axioms ForcedTwentyEight.Examples.contact_y
 #print axioms ForcedTwentyEight.Examples.missing_y
+end
+
+section
+#print axioms DyadicAngles.exists_overTwo
+#print axioms DyadicAngles.three_pivots
+#print axioms DyadicAngles.four_pivots
+#print axioms DyadicAngles.every_frame
+#print axioms DyadicAngles.component_four
+#print axioms DyadicAngles.component_two
+#print axioms DyadicAngles.rational_pivots
+#print axioms DyadicAngles.ring_condition_four
+#print axioms DyadicAngles.ring_condition_two
+#print axioms DyadicAngles.no_map_four
+#print axioms DyadicAngles.no_map_two
+#print axioms DyadicAngles.half_mem_four
+#print axioms DyadicAngles.half_mem_two
+#print axioms DyadicAngles.many_pivots
+#print axioms DyadicAngles.exceptional_mono
+#print axioms DyadicAngles.no_sphere
+#print axioms DyadicAngles.sphere_iff
+#print axioms DyadicAngles.avoid_sharp
+#print axioms DyadicAngles.ring_iff_four
+#print axioms DyadicAngles.ring_iff_two
+#print axioms DyadicAngles.small_residues
+#print axioms DyadicAngles.rational_half
+#print axioms DyadicAngles.F4.avoids
+#print axioms DyadicAngles.no_dominating
+#print axioms DyadicAngles.bound_two
+#print axioms DyadicAngles.Examples.star_one
+#print axioms DyadicAngles.Examples.axes_none
+#print axioms DyadicAngles.Examples.ck_seventeen
+#print axioms DyadicAngles.Examples.ck_half
+#print axioms DyadicAngles.Examples.f4_not_two
 end

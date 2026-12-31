@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and thirty-nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and forty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -184,6 +184,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FifthNeighbour/` | **five bases on thirteen directions need five neighbours.** If a direction cannot be 0 and exactly five bases contain neither it nor a neighbour of it, and these consist of thirteen directions, then it has at least five neighbours. For systems of any size. With an example that has six. No hypothesis ([051p](../math-model/connectivity/051p-two-repeated-rays.md)) |
 | `NegativeSixth/` | **an average over all directions that may be subtracted.** Mistakes of an uncolourable system hardly overlap, so a certain sum over all its bases stays small; proved for any number of bases, also with shared directions. For eleven bases: at least 39 linked pairs. Hypotheses: two estimates at one base, checked by a program with intervals, and the case with a shared direction from 057y ([057za](../math-model/turn-count/057za-negative-sixth-harmonic.md)) |
 | `OneFullTriple/` | **chains of projections, with their exact price.** Give a direction the value 1 and look at bases that keep two choices each: `b` of them can forbid another direction exactly if the angle between the two is large enough, and the limit for every `b` is given in closed form. With at most one full base, nine bases never forbid a 1 (known from `StrictOrder`, here with a new proof), and 19 bases can. No hypothesis ([056ah](../math-model/base-types/056ah-one-full-triple.md)) |
+| `BlockedCandidates/` | **right angles needed at 12 bases.** If no direction is in more than two of the 12 bases and none can be left out, an uncolourable list needs at least 25 right angles outside the bases on 29 directions and 27 on 30, apart from the listed exceptions with one fewer. This rests on four named estimates about regions of the sphere, which are not proved in Lean. The same statement with five more exceptions is proved without them ([056r](../math-model/base-types/056r-blocked-candidates.md)) |
+| `LensEstimate/` | **exactly eleven bases need at least 38 linked pairs of bases.** How much two caps on the sphere overlap after a turn, and how often a direction wins its own base while a linked direction beats it. Two hypotheses: `LocalNumbers`, inequalities between functions of a few angles, which a program checks, and `SharingCase`, the case where two bases share a direction. Bases without a shared direction need only the first ([057z](../math-model/turn-count/057z-thirty-eight-contacts.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

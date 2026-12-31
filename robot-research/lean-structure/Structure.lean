@@ -63,6 +63,56 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LensEstimate.Cap
+import LensEstimate.Cases
+import LensEstimate.Errors
+import LensEstimate.Exact
+import LensEstimate.Examples
+import LensEstimate.Final
+import LensEstimate.Free
+import LensEstimate.Jensen
+import LensEstimate.Lens
+import LensEstimate.Local
+import LensEstimate.Loss2
+import LensEstimate.Main
+import LensEstimate.MarkLoss
+import LensEstimate.Numbers
+import LensEstimate.Overlap
+import LensEstimate.Project
+import LensEstimate.Reals
+import LensEstimate.Rewards
+import LensEstimate.Rotation
+import LensEstimate.Statement
+import LensEstimate.Three
+import BlockedCandidates.Angle
+import BlockedCandidates.Base
+import BlockedCandidates.Check
+import BlockedCandidates.CheckSound
+import BlockedCandidates.Count
+import BlockedCandidates.Delete
+import BlockedCandidates.Drop
+import BlockedCandidates.Examples
+import BlockedCandidates.First
+import BlockedCandidates.Frames
+import BlockedCandidates.Full
+import BlockedCandidates.General
+import BlockedCandidates.Lab
+import BlockedCandidates.Main
+import BlockedCandidates.Marks
+import BlockedCandidates.Offers
+import BlockedCandidates.Plain
+import BlockedCandidates.Rebate
+import BlockedCandidates.Ring
+import BlockedCandidates.Runok29
+import BlockedCandidates.Runok30
+import BlockedCandidates.Runpl29
+import BlockedCandidates.Runpl30
+import BlockedCandidates.Save
+import BlockedCandidates.Second
+import BlockedCandidates.SixRing
+import BlockedCandidates.Statement
+import BlockedCandidates.Targets
+import BlockedCandidates.Turn
 import OneFullTriple.Compare
 import OneFullTriple.Eight
 import OneFullTriple.Examples
@@ -6728,4 +6778,66 @@ open OneFullTriple
 #print axioms oneUntouched_again
 #print axioms forces_nineteen
 #print axioms not_basePrice_20
+end
+
+section
+open BlockedCandidates
+#print axioms main_29
+#print axioms main_30
+#print axioms main_30_six
+#print axioms main_unconditional
+#print axioms main_first
+#print axioms main_second
+#print axioms main_deleted
+#print axioms second_any
+#print axioms deleted_any
+#print axioms twenty_nine_any
+#print axioms thirty_any
+#print axioms second_turn
+#print axioms delete_cover
+#print axioms centre_zero
+#print axioms Examples.three_weak
+#print axioms Examples.paired_weak
+#print axioms Examples.three_not_trivial
+#print axioms Examples.paired_not_trivial
+#print axioms Examples.mark_not_trivial
+#print axioms Examples.uncolourable_needed
+end
+
+section
+#print axioms LensEstimate.proj_area
+#print axioms LensEstimate.overlap_ge
+#print axioms LensEstimate.quart_le
+#print axioms LensEstimate.lens_trace
+#print axioms LensEstimate.lens_lemma
+#print axioms LensEstimate.lens_lemma_general
+#print axioms LensEstimate.charge
+#print axioms LensEstimate.count_pay
+#print axioms LensEstimate.zero_row
+#print axioms LensEstimate.ineq_three
+#print axioms LensEstimate.ineq_four
+#print axioms LensEstimate.disjoint_case
+#print axioms LensEstimate.thirty_eight
+#print axioms LensEstimate.exactly_38
+#print axioms LensEstimate.Examples.equal_bases
+#print axioms LensEstimate.Examples.level_five_fails
+#print axioms LensEstimate.Examples.factor_37_fails
+#print axioms LensEstimate.Examples.beyond
+#print axioms LensEstimate.Examples.eleven_met
+#print axioms LensEstimate.Examples.uncolourable_needed
+#print axioms LensEstimate.Examples.local_there
+#print axioms LensEstimate.Examples.charge_met
+#print axioms LensEstimate.missed_cap_quarter
+#print axioms LensEstimate.text_radii
+#print axioms LensEstimate.missed
+#print axioms LensEstimate.two_ge
+#print axioms LensEstimate.two_loss
+#print axioms LensEstimate.win_le
+#print axioms LensEstimate.score_quarters
+#print axioms LensEstimate.local_from_numbers
+#print axioms LensEstimate.disjoint_case_numbers
+#print axioms LensEstimate.thirty_eight_numbers
+#print axioms LensEstimate.exactly_38_numbers
+#print axioms LensEstimate.Examples.radii_trivial
+#print axioms LensEstimate.Examples.radii_not_all
 end

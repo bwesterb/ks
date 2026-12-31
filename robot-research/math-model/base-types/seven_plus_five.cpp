@@ -254,31 +254,31 @@ struct Sweep{
         fflush(stdout);
     }
 };
-int main(){
+int verify_profile(int normal_count,int triple_count,int pole_count,int pair_count,int trial_count){
     int n;
     Vec old[21];
     assert(cin>>n&&n==21);
     for(auto& v:old)read(v);
     vector<Basis> hinges;
-    for(int k:{930,358,96}){
+    for(int k:{normal_count,triple_count,pole_count}){
         assert(cin>>n&&n==k);
         for(int i=0;i<k;i++){
             Basis f;f.read();
-            (k==96?hinges:fixed_set).push_back(f);
+            (k==pole_count?hinges:fixed_set).push_back(f);
         }
     }
     M targ[21];
     for(auto& h:targ)assert(cin>>h && h<(M(1)<<C));
     vector<pair<int,int>> pairs;
-    assert(cin>>n&&n==168);
+    assert(cin>>n&&n==pair_count);
     while(n--){
         int i,j;assert(cin>>i>>j && i>=0 && i<j && j<21);
         pairs.emplace_back(i,j);
     }
-    assert(cin>>n>>tau && n==84 && tau==10000);
+    assert(cin>>n>>tau && n==trial_count && tau==10000);
     int total=0;
     while(n--){
-        int i,w;assert(cin>>i>>w && i>=0 && i<1288 && w>0 && w<=200000);
+        int i,w;assert(cin>>i>>w && i>=0 && i<int(fixed_set.size()) && w>0 && w<=200000);
         total+=w;assert(total<1500000);
         trials.emplace_back(i,w);
     }
@@ -311,4 +311,8 @@ int main(){
     }
     both.show_result();
     assert(!bad&&!hinge.bad&&!single.bad&&!both.bad);
+    return 0;
 }
+#ifndef SEVEN_PLUS_FIVE_LIBRARY
+int main(){return verify_profile(930,358,96,168,84);}
+#endif

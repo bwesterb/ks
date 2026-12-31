@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and ninety-one folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and ninety-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -236,6 +236,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FlatTwelve/` | **29 directions, exactly 12 bases, no direction can be left out: then every direction is in at most two bases, and exactly seven are in two** ([056af](../math-model/base-types/056af-three-sides-and-two-ordinary-mates.md), [056ag](../math-model/base-types/056ag-flatness-at-twenty-nine.md)). Hypotheses: its two searches, as statements about finite graphs (`ThreeSidesSearch`, `TwoSidesSearch`), and the earlier results listed in `Earlier` |
 | `SavingsProof/` | **the table of 046f that the results on 12 bases use is true, entry by entry** ([046f](../math-model/winner-backup/046f-both-mates-and-high-rays.md), [056r](../math-model/base-types/056r-blocked-candidates.md)). Until now it was only numerical. This turns the hypothesis `SavingsTable` of `BlockedCandidates` into a theorem. No hypotheses. Three entries are a little smaller than in the text, as `BlockedCandidates` already had them; the rows for a base with a direction in three or more bases are not included |
 | `CubicSelections/` | **the bases of a system without a colouring always have seven independent cubic functions, and so have those of a system in which some direction is 1 in every colouring** ([067g](../math-model/frame-cubics/067g-the-three-leaf-star.md), [067i](../math-model/frame-cubics/067i-seven-listed-bases.md), [067j](../math-model/frame-cubics/067j-forcing-one.md)). No hypotheses, any number of directions. For every such cubic function there are three colourings of all the bases on which it is zero, without a common 1. The proof needs no curves or limits |
+| `OrdinaryInteriors/` | **12 bases, every direction in at most two of them: every base whose three directions are all in two bases has another such direction at a right angle to none of the three, and at least three of them through 29 directions** ([056av](../math-model/base-types/056av-ordinary-interiors.md)). At 29 directions, where none can be left out, this leaves 33 of the 53 arrangements. Hypotheses: the thirteen searches as statements about finite graphs (`Searches`), the earlier results in `Earlier`, and for the 33 that the list of 53 is complete (`ListComplete`) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

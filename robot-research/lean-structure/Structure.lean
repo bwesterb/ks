@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OrdinaryInteriors.Control
+import OrdinaryInteriors.Data
+import OrdinaryInteriors.Examples
+import OrdinaryInteriors.Lists
+import OrdinaryInteriors.Main
+import OrdinaryInteriors.Patterns
+import OrdinaryInteriors.Statement
 import CubicSelections.Diag
 import CubicSelections.Examples
 import CubicSelections.Main
@@ -9418,4 +9425,30 @@ open CubicSelections
 #print axioms bases_missing_full
 #print axioms Examples.star_example
 #print axioms Examples.harmonic_needed
+end
+
+section
+open OrdinaryInteriors
+#print axioms reduce
+#print axioms form_of
+#print axioms Rules.numbers
+#print axioms one
+#print axioms three
+#print axioms three_29
+#print axioms one_remains
+#print axioms three_remain
+#print axioms twenty_excluded
+#print axioms two_trees_excluded
+#print axioms branch_sizes
+#print axioms one_of_33
+#print axioms one_of_33_critical
+#print axioms fall0
+#print axioms fall1
+#print axioms fall2
+#print axioms remaining_stay
+#print axioms all_lines
+#print axioms Control.rules_met₂
+#print axioms Control.rules_met₀
+#print axioms Control.rules_met₁
+#print axioms Control.colouring_needed
 end

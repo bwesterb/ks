@@ -63,6 +63,31 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SeparatedIslands.Arc
+import SeparatedIslands.Caps
+import SeparatedIslands.Diameter
+import SeparatedIslands.Distance
+import SeparatedIslands.Examples
+import SeparatedIslands.Main
+import SeparatedIslands.Path
+import SeparatedIslands.Rotation
+import SeparatedIslands.Statement
+import AlmostAllContacts.Bounds
+import AlmostAllContacts.CertSound
+import AlmostAllContacts.Check
+import AlmostAllContacts.Complement
+import AlmostAllContacts.Eight
+import AlmostAllContacts.Examples
+import AlmostAllContacts.Family
+import AlmostAllContacts.General
+import AlmostAllContacts.Graph
+import AlmostAllContacts.GraphNine
+import AlmostAllContacts.Main
+import AlmostAllContacts.Nine
+import AlmostAllContacts.SevenList
+import AlmostAllContacts.Statement
+import AlmostAllContacts.Terms
+import AlmostAllContacts.TreeSound
 import ManyInOneCap.Azimuth
 import ManyInOneCap.Examples
 import ManyInOneCap.Floor
@@ -8222,4 +8247,56 @@ open ManyInOneCap
 #print axioms ManyInOneCap.Examples.tie
 #print axioms ManyInOneCap.Examples.kernel_refuses
 #print axioms ManyInOneCap.Examples.minorant_refuses
+end
+
+section
+open AlmostAllContacts
+#print axioms noFamily_seven
+#print axioms chk_sound
+#print axioms compOK_sound
+#print axioms seven_table
+#print axioms nine_ge
+#print axioms Examples.family_met
+#print axioms Examples.bad_not_trivial
+#print axioms Examples.equal_bases
+#print axioms Examples.wrong_certificate
+#print axioms Examples.wrong_tree
+#print axioms Examples.shown8_symm
+#print axioms Examples.shown8_rules
+#print axioms free_nine
+#print axioms free_ten
+#print axioms density
+#print axioms eightTheorem_of
+#print axioms nineTheorem_of
+#print axioms nineTenTheorem_of
+end
+
+section
+open SeparatedIslands SeparatedIslands.Examples
+#print axioms cap_distance
+#print axioms two_components
+#print axioms blockers
+#print axioms distance
+#print axioms numbers
+#print axioms two_ends
+#print axioms arc_of_blockers
+#print axioms path_exists
+#print axioms turns
+#print axioms turns_shortest
+#print axioms unique_shortest
+#print axioms graph_test
+#print axioms below_fifteen
+#print axioms arc_length
+#print axioms arc_length_four
+#print axioms diameter
+#print axioms quarter
+#print axioms several_failures
+#print axioms one_lens
+#print axioms distance_sharp
+#print axioms ck_instance
+#print axioms arc_sharp
+#print axioms closed_gap_false
+#print axioms sector_false
+#print axioms radius_false
+#print axioms five_false
 end

@@ -61,7 +61,7 @@ def orbit(words, ns):
     return least, [t for v, t in images if v == least]
 
 
-def encode(words, ns, rep):
+def encode(words, ns, rep, order=29):
     duplicates = {(j, i): min(a) for i, a in rep for j in a}
     occurrences = [[(int(c), duplicates.get((j, int(c)), j)) for c in w]
                    for j, w in enumerate(words)]
@@ -101,7 +101,7 @@ def encode(words, ns, rep):
         return None
     if sum(bool(adj[a] & adj[b]) for a, b in edges) != 36:
         return None
-    assert N == 29
+    assert N == order
     kind = 11
     line = (N, kind, m, x, colour, *norm, 1, 2, *sum(bs, ()))
     return ' '.join(map(str, line))+'\n'
@@ -146,14 +146,14 @@ def source():
 
 
 
-def build(work):
+def build(work, code=None):
     h = (INTERIOR/'log_order.hpp').read_text()
     h = replace_once(h, 'static_assert(Limit<=14);', 'static_assert(Limit<=22);')
     h = replace_once(h, '0x55555555', '0x5555555555555555ULL')
     h = replace_once(h, '0xaaaaaaaa', '0xaaaaaaaaaaaaaaaaULL')
     h = replace_once(h, 'MaxEdges=45', 'MaxEdges=80')
     (work/'log_order.hpp').write_text(h)
-    (work/'flat.cpp').write_text(source())
+    (work/'flat.cpp').write_text(source() if code is None else code)
     subprocess.run([os.environ.get('CXX', 'g++'), '-O3', '-std=c++20', '-march=native',
                     '-I', work, work/'flat.cpp', '-o', work/'flat'], check=True)
 

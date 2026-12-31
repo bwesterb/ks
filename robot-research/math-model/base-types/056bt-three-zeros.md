@@ -19,6 +19,34 @@ continue to hold when requiring every geometric basis.
 Compared with [056bs](056bs-three-centres.md), bases missing all
 three terminals are allowed. The sharp example uses one of them.
 
+The following two possibilities exhaust all failures at five
+listed bases. The counts concern only rays covered by those
+bases, including the terminals.
+
+| Covered rays | Repeated rays | Minimum extras | Terminal type |
+|---:|:---|---:|:---|
+| 14 | One terminal twice | 8 | All except 000 |
+| 15 | None | 9 | All except 000 |
+
+**Relation to [054](../small-cuts/054-three-terminal-costs.md).**
+That note proved the sharp fourteen-ray and five-base counts
+for omitting only 000. Its fourteen-ray lower bound also covered
+any type with full projections on each pair of terminals.
+The five-base lower bound was already valid for arbitrary lists
+and pairwise nonorthogonal terminals, using the hand lemma
+of [027e](../zero-arcs/027e-propagating-margins.md). Section 1
+gives another proof. The sign obstruction in §2 below is
+the first thirteen-ray calculation of 054 §3 in local form.
+
+Here **the ray bound requires no positive strings at all**.
+At five bases the seven other strings follow automatically.
+The two sharp lower bounds on extras, the exclusion of a
+nonterminal repeat, and the disjoint construction below refine
+the five-base case. Section 5 gives a second integer example
+at fourteen. The two examples differ even as incidence and
+contact graphs. Four leaves at the repeated terminal carry
+six extra incidences in 054 §2 and five here.
+
 ## 1. Five bases are necessary
 
 With at most four bases each supplies at least two eligible
@@ -133,10 +161,53 @@ ray is marked, or the two intersecting bases contain
 zero, one or two of the three marked rays. This gives
 four markings up to symmetry.
 
-Use the same search for extra pairs through seven additions,
-**allowing triangles** this time. The four markings at
-fourteen use 5,532 nodes altogether and the one at fifteen
-uses 13,346. No branch destroys every selection.
+Use the same search for extra pairs, **allowing triangles**
+this time. Only extras between nonterminals are needed in
+trying to forbid 000. Any two disjoint bases allow at most
+one contact, and bases meeting in one ray have no further
+contact between distinct leaves. Thus at fourteen rays nine
+is an upper bound on the number of such extras.
+
+| Covered rays | Intersection | Markings | Extras tested through | Nodes |
+|---:|:---|---:|---:|---:|
+| 14 | Marked | 1 | 7 | 4,368 |
+| 14 | Unmarked | 3 | 9 | 1,164 |
+| 15 | None | 1 | 8 | 22,806 |
+
+No branch destroys every selection. Therefore in any failure
+**every nonterminal belongs to just one listed basis** within
+the union of the five bases. Among the nine or ten disjoint
+pairs of bases at least eight or nine, respectively, have a
+contact between nonterminals. **At most one contact remains
+for all extras involving terminals.**
+
+### The seven other strings are automatic
+
+Each singleton string occurs. Prescribe a common normal of
+the other two terminals by 027c, so these two are zero. The
+first terminal must receive one since 000 is impossible.
+
+Now give at least two terminals one and prescribe any other
+terminal zero. The selected terminals meet their own bases.
+Among the remaining eligible slots at most one is excluded
+by these selections, by the contact count above.
+
+* With fifteen covered rays two full bases remain, along with
+  at most one pair at a terminal prescribed zero. Choose in
+  the pair first if present. Each full basis now has at least
+  one slot and they have at least three slots in total. Their
+  single possible contact cannot prevent completion.
+* At fourteen rays, if the repeated terminal is selected,
+  there is just one full basis and at most one pair. Choose
+  in the pair first. Otherwise there are two pairs at the
+  repeated terminal and one full basis. There is no contact
+  between the pairs. If the full basis has already lost a
+  slot, choose in it first, leaving each pair a choice.
+  If it has all three slots, fill the two pairs first.
+
+These independent choices supply the required colouring,
+since the nonterminal slots are all private. Any rays outside
+the five bases can be given zero.
 
 ## 5. A sharp integer example
 
@@ -160,8 +231,27 @@ Suppose X,Y,Z all receive zero. Selecting ray 1 forces
 This forces 6, then 4, then 8. Now 0,6,8 block all slots
 of the last basis.
 
+## 6. Five disjoint bases
+
+Let t be the positive root of t²+t−1 = 0. For the following
+five families, start at index 0 and use cyclic coordinate
+rotation (x,y,z) ↦ (z,x,y) to obtain indices 1 and 2.
+
+    p₀ = (0,1,1),     q₀ = (1,−1,1),     X₀ = (2,1,−1),
+    e₀ = (1,0,0),     f₀ = (t,t−1,1).
+
+The Xᵢ are the three terminals. Take bases (pᵢ,qᵢ,Xᵢ) and
+the two triples of e's and f's. The nine extra pairs are
+
+    pᵢ ⊥ qᵢ₊₁,         pᵢ ⊥ eᵢ,         qᵢ ⊥ fᵢ₊₁
+
+with subscripts modulo three. If every Xᵢ is zero, a single
+pᵢ forces the next pᵢ₊₁ and hence all three, blocking the
+e basis. Otherwise all three qᵢ would be used, blocking
+the f basis.
+
 Run `python3 -B three_zero.py` in this directory with assertions
 enabled. The [checker](three_zero.py) does the enumerations
-of §§3–4, checks every dot product of the example, and verifies
-all seven other terminal patterns. The calculation uses integer
-arithmetic throughout.
+of §§3–4, checks the complete geometry of both examples,
+and verifies all seven positive strings directly. It uses
+integer arithmetic, reducing products in §6 by t² = 1−t.

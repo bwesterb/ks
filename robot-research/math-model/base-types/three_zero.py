@@ -143,9 +143,10 @@ def lower():
     # Five bases on fourteen covered rays have a single repeated ray.
     t=[3,1,1,2,2,4,4,4,8,8,8,16,16,16]
     reps=[(0,5,8),(1,3,5),(1,5,8),(5,8,11)]
-    print('14 rays, 5 bases, up to 7 extras',*check(t,5,7,reps))
+    print('14 rays, repeated mark, up to 7 extras',*check(t,5,7,reps[:1]))
+    print('14 rays, other repeat, up to 9 extras',*check(t,5,9,reps[1:]))
     t=[1<<(i//3) for i in range(15)]
-    print('15 rays, 5 bases, up to 7 extras',*check(t,5,7,[(0,3,6)]))
+    print('15 rays, 5 bases, up to 8 extras',*check(t,5,8,[(0,3,6)]))
 
 
 def example():
@@ -164,17 +165,50 @@ def example():
     assert triples==[(0,1,2),(2,3,4),(5,6,7),(8,9,10),(11,12,13)]
     extras=sorted(pairs-{e for t in triples for e in combinations(t,2)})
     assert extras==[(0,5),(0,11),(1,8),(3,6),(4,9),(5,9),(6,12),(8,13)]
+    check_type(g,pairs,triples,(2,7,10))
+
+
+def check_type(g,pairs,triples,marks):
     types=set()
-    for a in product((0,1),repeat=14):
+    for a in product((0,1),repeat=len(g)):
         if all(a[i]+a[j]<=1 for i,j in pairs) and all(
                 sum(a[i] for i in t)==1 for t in triples):
-            types.add(''.join(str(a[i]) for i in (2,7,10)))
+            types.add(''.join(str(a[i]) for i in marks))
     assert types=={f'{i:03b}' for i in range(1,8)}
-    print('type',*sorted(types))
+    print('rays',len(g),'type',*sorted(types))
+
+
+def disjoint():
+    # Coordinates are A+B*t, with t^2 = 1-t.
+    def mul(x,y):
+        a,b=x
+        c,d=y
+        return a*c+b*d,a*d+b*c-b*d
+
+    def turn(v):
+        return [v[-1],*v[:-1]]
+
+    g=[]
+    for v in [(0,1,1),(1,-1,1),(2,1,-1),(1,0,0),((0,1),(-1,1),1)]:
+        w=[(x,0) if isinstance(x,int) else x for x in v]
+        g.extend([w,turn(w),turn(turn(w))])
+    pairs=set()
+    for i,j in combinations(range(15),2):
+        a,b=g[i],g[j]
+        assert any(mul(a[x],b[y])!=mul(a[y],b[x]) for x,y in combinations(range(3),2))
+        if not any(map(sum,zip(*(mul(x,y) for x,y in zip(a,b))))):
+            pairs.add((i,j))
+    triples=[t for t in combinations(range(15),3)
+             if all(e in pairs for e in combinations(t,2))]
+    assert triples==[(0,3,6),(1,4,7),(2,5,8),(9,10,11),(12,13,14)]
+    extras=sorted(pairs-{e for t in triples for e in combinations(t,2)})
+    assert extras==[(0,4),(0,9),(1,5),(1,10),(2,3),(2,11),(3,13),(4,14),(5,12)]
+    check_type(g,pairs,triples,(6,7,8))
 
 
 if __name__=='__main__':
     if not __debug__:
         raise SystemExit('Run with assertions enabled')
     example()
+    disjoint()
     lower()

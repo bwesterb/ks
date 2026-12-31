@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixPairs.Contacts
+import SixPairs.Examples
+import SixPairs.General
+import SixPairs.Main
+import SixPairs.Slopes
 import IslandField.Algebra
 import IslandField.Completions
 import IslandField.ConwayKochen
@@ -8376,4 +8381,23 @@ section
 #print axioms IslandField.Examples.positivity_needed
 #print axioms IslandField.determined_by_U
 #print axioms IslandField.two_completions
+end
+
+section
+#print axioms SixPairs.at_most_five
+#print axioms SixPairs.at_most_five_external
+#print axioms SixPairs.both_zero
+#print axioms SixPairs.six_pairs
+#print axioms SixPairs.group_bound
+#print axioms SixPairs.balance
+#print axioms SixPairs.contacts_lt
+#print axioms SixPairs.one_exceptional
+#print axioms SixPairs.three_labels
+#print axioms SixPairs.pairs_le
+#print axioms SixPairs.neighbours_le
+#print axioms SixPairs.mate_le
+#print axioms SixPairs.Examples.nine_needed
+#print axioms SixPairs.Examples.five_reached
+#print axioms SixPairs.Examples.forces_needed
+#print axioms SixPairs.Examples.both_zero_met
 end

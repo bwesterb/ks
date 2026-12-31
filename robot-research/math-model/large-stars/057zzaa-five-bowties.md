@@ -157,3 +157,87 @@ disjoint from these twenty. They must share a ray to
 fit in 25, and share only one. That fifth centre is
 nonorthogonal to all four forced ones as it occurs
 twice. Thus the theorem applies.
+
+## 5. Arbitrarily many wings
+
+The same conclusion holds when each centre has **any
+positive number of wings**. Keep the assumptions of
+private mates, distinct rays and pairwise nonorthogonal
+centres. In particular there is no upper bound on the
+size of the system in this version. We give the extra
+switching argument.
+
+The proof of §1 is unchanged. For the simultaneous move
+of §2, select m and remove the two centres as there.
+All other wings at i are free of arrows. At 0 there
+are at most two arrows. A completely blocked wing at
+0 gives the same contradiction using least overlap.
+Assume then every wing at 0 has at least one available
+mate. We need to choose compatible mates in the two
+planes, omitting the wing already handled by m.
+
+Let g be a unit ray representative along the line of
+intersection of these planes. Take unit vectors e and e′
+perpendicular to g in p₀⊥ and pᵢ⊥ respectively. Choose
+their signs so that
+
+    c = e · e′ ∈ (0,1).
+
+Here c is the absolute overlap of p₀,pᵢ. Write the mates
+as e+s g in one plane and e′+s g in the other, up to scale.
+The only ray along g is m, so after omitting its wing
+all the slopes s are finite and nonzero. Opposite mates
+in the same wing have slopes s and −1/s. Two mates in
+different planes conflict exactly when their slopes
+multiply to −c.
+
+Link the wings by all such conflicts. Each slot is
+in at most one link, giving components of degree at
+most two. These components are paths, allowing isolated
+vertices. Indeed, along consecutive links one can select
+the linked mate at the first wing, then at each new
+wing take the mate opposite the incoming link. Each
+step replaces s by s/c. A cycle, including two parallel
+links, would have to return to the same slope.
+
+A path with at most one prescribed mate can be filled
+by starting there and extending in both directions.
+Thus both arrows at 0 must be used at different wings,
+leaving u,v prescribed as in §2. This applies to every
+i pointing to 0 since all ten arrows must now occur.
+Failure requires u,v on the same path. If their distance
+is ℓ ≥ 2, propagation from u can fail at v only when
+
+    s(u) s(v) = −c^ℓ ∈ (−1,0).
+
+Thus orienting these mates to have positive first
+coordinate in the frame e,g also gives them positive
+mutual dot product. Their slopes straddle zero, so e,
+the direction of projection of pᵢ onto p₀⊥, lies
+strictly between them on the shorter arc.
+
+Use the numbering and coordinates of §3. Since this
+shorter-arc condition holds at i = 3 and 4 we can again
+take pᵢ = (1,tᵢ,zᵢ) with 0 < tᵢ < t. Do not assume the
+quadratic formula for zᵢ² in §3. Equation (1) at 4 and
+3 with their actual targets still gives
+
+    z₃ > z₁ > 0,         z₄ > z₁.
+
+At 1 it gives z₂ < z₁. This suffices for the contradiction
+at 2. Indeed the dot products with the second vector
+in §3 are
+
+    (1+t²)zᵢ − (1+t tᵢ)z₂ > 0,        i = 3,4,
+
+because zᵢ > 0, zᵢ > z₂ and t > tᵢ. Both dot products
+with the first are still negative.
+
+The same counting and path argument for **four** centres
+shows at most two can be fixed. Three fixed ones would
+use all six arrows, two each, each pointing to the fourth.
+That centre has no outgoing arrow so a simultaneous move
+works. With **three** centres every centre can be omitted.
+A fixed one would need two arrows, leaving at most one
+between the other two, so again the simultaneous move
+works.

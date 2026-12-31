@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneCopy.Axis
+import OneCopy.Descriptions
+import OneCopy.Examples
+import OneCopy.Facts
+import OneCopy.Generated
+import OneCopy.Geometry
+import OneCopy.Main
+import OneCopy.Matched
+import OneCopy.Position
+import OneCopy.Spare
+import OneCopy.Statement
+import OneCopy.Units
 import ThreeColours.Algebra
 import ThreeColours.Bits
 import ThreeColours.Coord
@@ -12601,4 +12613,41 @@ open ThreeColours
 #print axioms row72_only_equations
 #print axioms exception_real
 #print axioms special_not_three_eighths
+end
+
+section
+open OneCopy
+#print axioms two_bodies
+#print axioms covered_iff
+#print axioms two_old_C
+#print axioms C_two
+#print axioms C_apart
+#print axioms two_neighbours
+#print axioms three_matched
+#print axioms first_of_coincidence
+#print axioms second_of_none
+#print axioms descriptions
+#print axioms final_exists
+#print axioms matrixR_apply
+#print axioms final_numbers
+#print axioms budget
+#print axioms no_spare
+#print axioms units
+#print axioms spare
+#print axioms one_position
+#print axioms not_disjoint
+#print axioms omit_one
+#print axioms omit_two
+#print axioms outsiders
+#print axioms all_generated
+#print axioms dense
+#print axioms one_copy
+#print axioms family
+#print axioms covered_family
+#print axioms final_different
+#print axioms final_first
+#print axioms final_budget
+#print axioms fact_one_needs_bodies
+#print axioms weights_sharp
+#print axioms unit_count
 end

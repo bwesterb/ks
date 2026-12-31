@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AveragedFrames.CellsH
+import AveragedFrames.CellsM
+import AveragedFrames.Complete
+import AveragedFrames.Data
+import AveragedFrames.Energy
+import AveragedFrames.Examples
+import AveragedFrames.Legendre
+import AveragedFrames.Link
+import AveragedFrames.Main
+import AveragedFrames.Pair
+import AveragedFrames.Spectral
+import AveragedFrames.Sphere
+import AveragedFrames.Statement
+import AveragedFrames.Tests
+import AveragedFrames.Triangle
+import AveragedFrames.Zonal
 import FourTests.Cert
 import FourTests.Examples
 import FourTests.Exposed
@@ -12848,4 +12864,33 @@ section
 #print axioms FourTests.three_fail
 #print axioms FourTests.one_label_not_unique
 #print axioms FourTests.left_handed
+end
+
+section
+#print axioms AveragedFrames.eq_smul_lp
+#print axioms AveragedFrames.mean_turns
+#print axioms AveragedFrames.zonal
+#print axioms AveragedFrames.reproducing
+#print axioms AveragedFrames.multiplier
+#print axioms AveragedFrames.complete
+#print axioms AveragedFrames.parts
+#print axioms AveragedFrames.kap_eq
+#print axioms AveragedFrames.F_ge
+#print axioms AveragedFrames.frame_id
+#print axioms AveragedFrames.MX_var
+#print axioms AveragedFrames.pair_ge
+#print axioms AveragedFrames.pair_ge_two
+#print axioms AveragedFrames.excess_pairs
+#print axioms AveragedFrames.excess_base
+#print axioms AveragedFrames.two_rays
+#print axioms AveragedFrames.pair_bound
+#print axioms AveragedFrames.frame_bound
+#print axioms AveragedFrames.frame_table
+#print axioms AveragedFrames.frame_of_good_poles
+#print axioms AveragedFrames.twelve_bases
+#print axioms AveragedFrames.twelve_bases_graph
+#print axioms AveragedFrames.needs_missed
+#print axioms AveragedFrames.table_two
+#print axioms AveragedFrames.table_six
+#print axioms AveragedFrames.triangle_ok
 end

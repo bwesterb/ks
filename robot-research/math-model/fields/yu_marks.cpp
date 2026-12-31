@@ -8,7 +8,9 @@ void terminal(Context& c){
  ++complete;
  m deg2=0,known=P,taken=c.all;
  for(int i=0;i<c.k;++i)if(popcount(c.graph[i])+popcount(coord[c.L[i]].support&P)<3)deg2|=bit(i);
+#ifndef KS_EXTRA_BASES
  if(popcount(deg2)>3)return;
+#endif
  auto rec=[&](auto& rec,m old,m t,m banned)->void{
    if(popcount(known)+popcount(taken)<3)return;
    int fewest=4;m branch=0;

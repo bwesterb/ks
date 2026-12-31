@@ -95,7 +95,7 @@ struct Context{
    all=bit(k)-1;
    for(int i=0;i<k;++i){
       int a=L[i];v[i]=coord[a].v;m support=P&coord[a].support;
-      assert(support);
+      assert(support||i<nf);
       for(int j=0;j<i;++j)if(!dot(v[i],v[j])){
          m b=bit(i)|bit(j);
          m p=support&coord[L[j]].support;
@@ -111,8 +111,10 @@ struct Context{
          graph[i]|=bit(j);graph[j]|=bit(i);
       }
    }
+   #ifndef KS_EXTRA_BASES
    if(!marks&&!R)for(int i=0;i<k;++i)
       if(popcount(graph[i])+popcount(coord[L[i]].support&P)<3){++stale;return false;}
+   #endif
    for(int z=0;z<24;++z)
      for(int i=0;i<k;++i)
        if(coord[L[i]].support&P&seeds[z])blocked[z]|=bit(i);
@@ -210,7 +212,7 @@ struct Search{
    each(i,A.all&~A.selected){
        m s=coord[A.L[i]].support&poles&~A.used[i];
        each(p,s){
-          int r=cross_at(A.L[i],p);assert(25<=r&&r<Wlim);
+          int r=cross_at(A.L[i],p);assert(25<=r&&(!A.allW||r<Wlim));
           V v=coord[r].v;
           if(find(source+known,source+d,v)==source+d){assert(d<80);source[d++]=v;}
        }
@@ -258,6 +260,7 @@ void full_roots(List L,int j){
 }
 ll total(ll* a){return accumulate(a,a+19,0LL);}
 void report();
+#ifndef KS_EXTRA_BASES
 int main(int argc,char** argv){
  ios::sync_with_stdio(false);cin.tie(nullptr);setup();
  int c=argc>1?atoi(argv[1]):4;
@@ -283,3 +286,4 @@ int main(int argc,char** argv){
         <<" "<<coord.size()<<" "<<double(clock()-tt)/CLOCKS_PER_SEC<<endl;
  }
 }
+#endif

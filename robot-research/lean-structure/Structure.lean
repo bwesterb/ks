@@ -63,6 +63,27 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThirteenHoles.Check
+import ThirteenHoles.Contacts
+import ThirteenHoles.Direct
+import ThirteenHoles.Examples
+import ThirteenHoles.Main
+import ThirteenHoles.Rows
+import ThirteenHoles.Runs
+import ThirteenHoles.Runs01
+import ThirteenHoles.Runs02
+import ThirteenHoles.Runs03
+import ThirteenHoles.Runs04
+import ThirteenHoles.Runs05
+import ThirteenHoles.Runs06
+import ThirteenHoles.Runs07
+import ThirteenHoles.Runs08
+import ThirteenHoles.Runs09
+import ThirteenHoles.Runs10
+import ThirteenHoles.Runs11
+import ThirteenHoles.Sound
+import ThirteenHoles.Statement
+import ThirteenHoles.Thirteen
 import EightPairs.Coordinates
 import EightPairs.Core
 import EightPairs.Eight
@@ -4746,4 +4767,20 @@ section
 #print axioms EightPairs.Examples.good_case
 #print axioms EightPairs.Examples.good_refuted
 #print axioms EightPairs.Examples.two_normals_needed
+end
+
+section
+#print axioms ThirteenHoles.thirteen_bases
+#print axioms ThirteenHoles.pentagon_of_thirteen
+#print axioms ThirteenHoles.two_holes_of_thirteen
+#print axioms ThirteenHoles.no_all_thirteen
+#print axioms ThirteenHoles.contacts
+#print axioms ThirteenHoles.one_dir
+#print axioms ThirteenHoles.Check.row_check
+#print axioms ThirteenHoles.Check.all_runs
+#print axioms ThirteenHoles.Examples.met
+#print axioms ThirteenHoles.Examples.count_needed
+#print axioms ThirteenHoles.Examples.pairs_needed
+#print axioms ThirteenHoles.Examples.open28
+#print axioms ThirteenHoles.Examples.conclusion_fails
 end

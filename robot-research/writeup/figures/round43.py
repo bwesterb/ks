@@ -248,4 +248,23 @@ def two_reductions():
     f.save()
 
 
-ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early, by_a_maximum, two_reductions]
+def small_only():
+    """for-math-model 12: three properties of the recorded graphs that stop holding, and the sealed base behind one of them"""
+    f = Fig('small-only', 940, 400, 'Three properties that hold for the smallest recorded systems and fail later, and a sealed base')
+    f.text(235, 34, 'A sealed base', 16, INK, 'middle', bold=True); f.text(690, 34, 'True for small systems only', 16, INK, 'middle', bold=True)
+    C = (235, 190); T = [(C[0] + 48 * math.cos(rad(a)), C[1] - 48 * math.sin(rad(a))) for a in (90, 210, 330)]; O = [(C[0] + 125 * math.cos(rad(a)), C[1] - 125 * math.sin(rad(a))) for a in (90, 210, 330)]
+    for t, o in zip(T, O): f.line(t, o, '#8a8a8a', 2.5)
+    f.poly(T, close=True, fill=BLUE2, stroke=BLUE, sw=2.5)
+    for t in T: f.dot(t, 8, INK)
+    for o in O: f.dot(o, 11, ORANGE); f.text(o[0] + 18, o[1] + 5, '1', 16, ORANGE, bold=True)
+    f.lines(40, 322, ['Each ray of the base has one neighbour outside. Leave out', 'one of the three: then all three neighbours are 1, and no', 'selected rays, however many, generate the base.'], size=13, dy=20)
+    x0, k = 540, 24; X = lambda n: x0 + k * (n - 31)
+    for i, (t, n) in enumerate((('three generators after every deletion', 33), ('one deletion gives three proper labels', 37), ('every ray is 1 after deleting some neighbour', 41))):
+        y = 78 + 74 * i; f.text(x0, y, t, 13.5, INK)
+        f.rect(x0, y + 10, k * (n - 31), 20, AQUA); f.rect(X(n), y + 10, k * (47 - n), 20, '#e4e4e4'); f.cross((X(n) + k / 2, y + 20), 6, RED, 3)
+    for n in range(31, 47, 3): f.text(X(n) + k / 2, 292, str(n), 13, INK, 'middle')
+    f.lines(540, 322, ['Number of rays. The cross is the first recorded graph', 'for which it fails; other graphs of that order can pass.', 'All 21,153 graphs have numerical coordinates.'], size=13, dy=20)
+    f.save()
+
+
+ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early, by_a_maximum, two_reductions, small_only]

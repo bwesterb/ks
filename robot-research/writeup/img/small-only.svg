@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 400" width="940" height="400" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>Three properties that hold for the smallest recorded systems and fail later, and a sealed base</title>
+<rect width="940" height="400" rx="10" fill="#ffffff"/>
+<text x="235.0" y="34.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">A sealed base</text>
+<text x="690.0" y="34.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">True for small systems only</text>
+<path d="M235.0 142.0L235.0 65.0" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M193.4 214.0L126.7 252.5" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.6 214.0L343.3 252.5" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235.0 142.0L193.4 214.0L276.6 214.0Z" fill="#cce3fd" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235.0" cy="142.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="193.4" cy="214.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="276.6" cy="214.0" r="8" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="235.0" cy="65.0" r="11" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="253.0" y="70.0" font-size="16" fill="#f47230" text-anchor="start" font-weight="600">1</text>
+<circle cx="126.7" cy="252.5" r="11" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="144.7" y="257.5" font-size="16" fill="#f47230" text-anchor="start" font-weight="600">1</text>
+<circle cx="343.3" cy="252.5" r="11" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="361.3" y="257.5" font-size="16" fill="#f47230" text-anchor="start" font-weight="600">1</text>
+<text x="40.0" y="322.0" font-size="13" fill="#191919" text-anchor="start">Each ray of the base has one neighbour outside. Leave out</text>
+<text x="40.0" y="342.0" font-size="13" fill="#191919" text-anchor="start">one of the three: then all three neighbours are 1, and no</text>
+<text x="40.0" y="362.0" font-size="13" fill="#191919" text-anchor="start">selected rays, however many, generate the base.</text>
+<text x="540.0" y="78.0" font-size="13.5" fill="#191919" text-anchor="start">three generators after every deletion</text>
+<rect x="540.0" y="88.0" width="48.0" height="20.0" rx="0" fill="#00b894"/>
+<rect x="588.0" y="88.0" width="336.0" height="20.0" rx="0" fill="#e4e4e4"/>
+<path d="M594.0 92.0L606.0 104.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M594.0 104.0L606.0 92.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540.0" y="152.0" font-size="13.5" fill="#191919" text-anchor="start">one deletion gives three proper labels</text>
+<rect x="540.0" y="162.0" width="144.0" height="20.0" rx="0" fill="#00b894"/>
+<rect x="684.0" y="162.0" width="240.0" height="20.0" rx="0" fill="#e4e4e4"/>
+<path d="M690.0 166.0L702.0 178.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690.0 178.0L702.0 166.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="540.0" y="226.0" font-size="13.5" fill="#191919" text-anchor="start">every ray is 1 after deleting some neighbour</text>
+<rect x="540.0" y="236.0" width="240.0" height="20.0" rx="0" fill="#00b894"/>
+<rect x="780.0" y="236.0" width="144.0" height="20.0" rx="0" fill="#e4e4e4"/>
+<path d="M786.0 240.0L798.0 252.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M786.0 252.0L798.0 240.0" fill="none" stroke="#dc3c3d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="552.0" y="292.0" font-size="13" fill="#191919" text-anchor="middle">31</text>
+<text x="624.0" y="292.0" font-size="13" fill="#191919" text-anchor="middle">34</text>
+<text x="696.0" y="292.0" font-size="13" fill="#191919" text-anchor="middle">37</text>
+<text x="768.0" y="292.0" font-size="13" fill="#191919" text-anchor="middle">40</text>
+<text x="840.0" y="292.0" font-size="13" fill="#191919" text-anchor="middle">43</text>
+<text x="912.0" y="292.0" font-size="13" fill="#191919" text-anchor="middle">46</text>
+<text x="540.0" y="322.0" font-size="13" fill="#191919" text-anchor="start">Number of rays. The cross is the first recorded graph</text>
+<text x="540.0" y="342.0" font-size="13" fill="#191919" text-anchor="start">for which it fails; other graphs of that order can pass.</text>
+<text x="540.0" y="362.0" font-size="13" fill="#191919" text-anchor="start">All 21,153 graphs have numerical coordinates.</text>
+</svg>

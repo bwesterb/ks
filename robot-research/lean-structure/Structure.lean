@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import UsefulAngles.Count
+import UsefulAngles.Data
+import UsefulAngles.Examples
+import UsefulAngles.Frame
+import UsefulAngles.Lines
+import UsefulAngles.Main
+import UsefulAngles.Statement
 import LineFifty.Examples
 import LineFifty.Facts
 import LineFifty.Line
@@ -12987,4 +12994,33 @@ section
 #print axioms LineFifty.margins
 #print axioms LineFifty.without_matching
 #print axioms LineFifty.other_numbers
+end
+
+section
+#print axioms UsefulAngles.charge_le
+#print axioms UsefulAngles.private_le
+#print axioms UsefulAngles.ordinary_le
+#print axioms UsefulAngles.base_sum
+#print axioms UsefulAngles.count
+#print axioms UsefulAngles.total_le
+#print axioms UsefulAngles.inequality
+#print axioms UsefulAngles.nearSets
+#print axioms UsefulAngles.exists_frame
+#print axioms UsefulAngles.fourInterior
+#print axioms UsefulAngles.twelveBases
+#print axioms UsefulAngles.sixPaths
+#print axioms UsefulAngles.types
+#print axioms UsefulAngles.line_data
+#print axioms UsefulAngles.columns_eq
+#print axioms UsefulAngles.back
+#print axioms UsefulAngles.line_numbers
+#print axioms UsefulAngles.table_says
+#print axioms UsefulAngles.useful_of
+#print axioms UsefulAngles.tableTheorem
+#print axioms UsefulAngles.sevenLines
+#print axioms UsefulAngles.line33
+#print axioms UsefulAngles.line41
+#print axioms UsefulAngles.Examples.sharp
+#print axioms UsefulAngles.Examples.axes
+#print axioms UsefulAngles.Examples.not_all_types
 end

@@ -1,10 +1,10 @@
 # Which ordinary rays avoid an entirely ordinary basis
 
-Take a ray-critical uncolourable family of 29 or 30 distinct
+Take an uncolourable family of at most thirty distinct
 real rays with exactly twelve geometric bases. Impose every
 perpendicular pair and every geometric basis. Assume the
-system is flat, meaning that every ray is private or ordinary,
-occurring once or twice respectively.
+system is flat, meaning that every ray belongs to at most
+two bases. A private ray occurs once, an ordinary ray twice.
 
 **Theorem, computer-assisted.** For every basis of three
 ordinary rays there must be **another ordinary ray
@@ -19,7 +19,8 @@ of degree three and its three neighbours. **An edge must
 remain.** Indeed the two bases containing the ordinary ray
 from the theorem are both disjoint from the chosen basis.
 
-This removes two tree shapes at each order. If no edge
+With 29 or 30 covered rays this removes two tree shapes each.
+If no edge
 remains, every further edge is from one of the three neighbours
 to a new vertex. A triangle forbids joining two neighbours,
 and a square forbids two of them using the same new vertex.
@@ -28,6 +29,11 @@ The three branch sizes counting these edges are (2,2,0) or
 All other vertices of the basis graph are isolated.
 
 ## 1. The frame
+
+Pass to a ray-critical subset. Every basis is retained by
+[056x](056x-twelve-through-thirty.md), since there must be
+at least twelve. Thus every ordinary ray is retained and stays
+ordinary. In the subset all rays are private or ordinary.
 
 Use the projection search of
 [056n](056n-two-threefold-rays.md) and
@@ -49,7 +55,9 @@ ordinary interiors. We have
 where n counts distinct interiors. The first bound follows
 from [057zh](../azimuth-order/057zh-six-untouched-through-thirty.md)
 since 8−sᵢ bases are untouched at axis i. All other equations
-count rays and occurrences. The theorem requires just p = 0.
+count rays and occurrences. Since s ≤ 6 this gives p ≥ 27−N.
+A counterexample
+to the theorem would have p = 0 and hence N ≥ 27.
 
 ## 2. Forms and geometric tests
 
@@ -124,9 +132,13 @@ reaching an unresolved leaf.
 Run `python3 -B ordinary_frame.py 0` here with assertions
 and a C++20 compiler supporting the GNU vector extension.
 The argument is p and an optional second argument selects
-one order.
+one order. For the two smaller orders also run
+`python3 -B ordinary_frame.py 0 27` and
+`python3 -B ordinary_frame.py 0 28`.
 
 | Order | p | Initial forms | Nodes | Unresolved leaves |
 |---:|---:|---:|---:|---:|
+| 27 | 0 | 2 | 13,365 | 0 |
+| 28 | 0 | 9 | 487,302 | 0 |
 | 29 | 0 | 25 | 7,831,252 | 0 |
 | 30 | 0 | 72 | 238,875,761 | 0 |

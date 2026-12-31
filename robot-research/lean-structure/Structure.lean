@@ -63,6 +63,26 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import IslandField.Algebra
+import IslandField.Completions
+import IslandField.ConwayKochen
+import IslandField.Double
+import IslandField.Examples
+import IslandField.Main
+import IslandField.Sharp
+import IslandField.Single
+import IslandField.Statement
+import IslandField.Thirty
+import OneFailure.Check
+import OneFailure.ConwayKochen
+import OneFailure.Examples
+import OneFailure.Main
+import OneFailure.More
+import OneFailure.Obstacle
+import OneFailure.Pairs
+import OneFailure.Product
+import OneFailure.Reach
+import OneFailure.Statement
 import SeparatedIslands.Arc
 import SeparatedIslands.Caps
 import SeparatedIslands.Diameter
@@ -8299,4 +8319,61 @@ open SeparatedIslands SeparatedIslands.Examples
 #print axioms sector_false
 #print axioms radius_false
 #print axioms five_false
+end
+
+section
+#print axioms OneFailure.compulsory
+#print axioms OneFailure.four_interiors
+#print axioms OneFailure.exact_product
+#print axioms OneFailure.Middle.unique
+#print axioms OneFailure.two_inside
+#print axioms OneFailure.four_selected
+#print axioms OneFailure.reached_iff
+#print axioms OneFailure.blocker_of_base
+#print axioms OneFailure.start_set
+#print axioms OneFailure.obstacle
+#print axioms OneFailure.recover
+#print axioms OneFailure.alone_or_obstacle
+#print axioms OneFailure.alone
+#print axioms OneFailure.alone_iff
+#print axioms OneFailure.trees
+#print axioms OneFailure.recover_short
+#print axioms OneFailure.recover_components
+#print axioms OneFailure.recover_components_iff
+#print axioms OneFailure.recover_failures
+#print axioms OneFailure.ConwayKochen.alone
+#print axioms OneFailure.ConwayKochen.number
+#print axioms OneFailure.ConwayKochen.sizes
+#print axioms OneFailure.ConwayKochen.three_single
+#print axioms OneFailure.Obstacle36.obstacle_occurs
+#print axioms OneFailure.Examples.uncolourable_needed
+#print axioms OneFailure.Examples.ck_theorem
+end
+
+section
+#print axioms IslandField.known_of_middle
+#print axioms IslandField.exists_signed
+#print axioms IslandField.exists_interior
+#print axioms IslandField.known_of_double
+#print axioms IslandField.known
+#print axioms IslandField.field_eq
+#print axioms IslandField.disc_eq
+#print axioms IslandField.disc_geometric
+#print axioms IslandField.disc_nonneg
+#print axioms IslandField.disc_zero_iff
+#print axioms IslandField.field_disc
+#print axioms IslandField.degree
+#print axioms IslandField.disc_square_of_alone
+#print axioms IslandField.field_eq_of_disc_zero
+#print axioms IslandField.through_thirty
+#print axioms IslandField.positive_of_near
+#print axioms IslandField.island_selection
+#print axioms IslandField.ConwayKochen.field
+#print axioms IslandField.ConwayKochen.disc_zero
+#print axioms IslandField.Sharp.degree_two_attained
+#print axioms IslandField.Sharp.closed
+#print axioms IslandField.Sharp.disc_not_zero
+#print axioms IslandField.Examples.positivity_needed
+#print axioms IslandField.determined_by_U
+#print axioms IslandField.two_completions
 end

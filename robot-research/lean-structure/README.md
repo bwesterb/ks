@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and sixty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and sixty-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -212,6 +212,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ManyInOneCap/` | **every list of 34 directions has eleven within 45 degrees of one viewpoint** (10 has 4, 17 has 6, 58 has 18, 75 has 23, 99 has 30, 116 has 35; repeats allowed). So in an uncolourable list of 12 bases any two directions can be made 0, and in one of 11 any direction made 1, with one mistake. If 33 always had eleven, 11 bases would be excluded for any number of directions; if 36 had twelve, 12 bases too. No hypothesis ([039d](../math-model/islands/039d-thirty-four-rays.md)) |
 | `AlmostAllContacts/` | bases without a common ray and no external triangle: **nine have at most 32 contacts**, eight at most 25, ten 40, eleven 48, twelve 57 ([057f](../math-model/frame-cliques/057f-almost-all-contacts.md)). If the pattern of eight bases with 25 contacts is unique (hypothesis `EightUnique`), nine have at most 30 and ten at most 37 ([057i](../math-model/frame-cliques/057i-nine-disjoint-bases.md)). In the default build three facts are hypotheses; they are proved with tables of 20 MB that [a script](AlmostAllContacts/tables/README.md) makes; then `lake build WithTables` |
 | `SeparatedIslands/` | islands of viewpoints with one mistake: **an island is at most 45 degrees across** ([038e](../math-model/islands/038e-diameter.md)); how far two islands stay apart when the choice in one is blocked twice by the choice in the other (9.7356 degrees if the two blockers are at 60 degrees), and the path of right angles between the two missed bases ([038d](../math-model/islands/038d-separated-islands.md)). No hypothesis |
+| `OneFailure/` | a selection that misses exactly one base, plus any one direction of that base, **recovers the whole system** by adding every direction at a right angle to two known ones ([064](../math-model/island-skeleton/064-one-failure-generators.md)). Proved for smallest systems with at most 16 directions outside the selection; for all of at most 30 directions under the four search hypotheses of `TenDetermine`. When the selection alone is enough, and what the obstacle looks like otherwise. Conway-Kochen has 66 such selections and each is enough alone |
+| `IslandField/` | with positive orientations, as for an island: the angles between the selected directions determine all angles **up to one square root** ([064b](../math-model/island-skeleton/064b-the-field-from-an-island.md)). At most two completions. For three single blockers the number under the root is 0 exactly when they are projections of one direction; it is not 0 for a selection in a system of 36 directions |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

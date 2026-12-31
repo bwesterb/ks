@@ -4,14 +4,18 @@ int low(Bits x){return uint64_t(x)?__builtin_ctzll(x):64+__builtin_ctzll(x>>64);
 using G = array<Mask,25>;
 void put(G& g,int a,int b){g[a]|=bit(b);g[b]|=bit(a);}
 struct Stats {
-    Z rows=0,trials=0,sets=0,partial=0,clauses=0,tests=0,depth2=0,depth4=0,left=0;
-    void print(string id){
+    Z rows=0,trials=0,sets=0,partial=0,clauses=0,tests=0,depth2=0,depth4=0,depth8=0,depth16=0,left=0;
+    void print(string id,bool sixth=false){
         cout<<id;
-        for(auto t:{rows,trials,sets,partial,clauses,tests,depth2,depth4,left})cout<<' '<<t;
-        cout<<endl;
+        for(auto t:{rows,trials,sets,partial,clauses,tests,depth2,depth4})cout<<' '<<t;
+        if(sixth)cout<<' '<<depth8<<' '<<depth16;
+        cout<<' '<<left<<endl;
     }
 };
+template<bool sixth=false>
 struct Choices : Stars {
+    // When sixth is true, label is the occurrence of C in its row.
+    int label=-1;
     Stats stat;
     G g{};
     // Each formal vertex 0..21 is a leaf or a full slot.
@@ -44,6 +48,10 @@ struct Choices : Stars {
             each(row(j).hits[i],[&](int a){put(g,x,a);});
             anchor[x]=row(j).hits[i]!=0;
         }
+        if constexpr(sixth){
+            put(g,label,24);
+            for(int i=10;i<22;++i)if(base(i)==base(label)&&i!=label)anchor[i]=true;
+        }
         put(g,22,24);put(g,23,24);
         for(int i=0;i<22;++i)K[i]=count(g[i])-2+(i<6?2:i<10?1:0);
     }
@@ -55,18 +63,26 @@ struct Choices : Stars {
         if(tst.refuted(n,h.data(),2))return;
         ++stat.depth4;
         if(tst.refuted(n,h.data(),4))return;
+        if constexpr(sixth){
+            ++stat.depth8;
+            if(tst.refuted(n,h.data(),8))return;
+            ++stat.depth16;
+            if(tst.refuted(n,h.data(),16))return;
+        }
         ++stat.left;
     }
     // A formal square needs an identification of opposite slots.
-    // At three identifications no further merges are possible.
+    // The limit is three identifications for five pairs, four for six.
     using Pre=array<Mask,25>;
     bool allowed(Mask p,Mask q)const{
         if((p|q)>=bit(22))return false;
+        if constexpr(sixth)if((p|q)&bit(label))return false;
+        auto leaf=[&](int i){return i<10||(sixth&&base(i)==base(label));};
         while(p){
             int i=first(p);p&=p-1;
             for(Mask y=q;y;y&=y-1){
                 int j=first(y);
-                if((i<10&&j<10)||base(i)==base(j))return false;
+                if((leaf(i)&&leaf(j))||base(i)==base(j))return false;
                 for(int a=0;a<22;++a)if(base(a)==base(i))
                     for(Mask z=g[a]&(bit(22)-1);z;z&=z-1)
                         if(base(first(z))==base(j))return false;
@@ -78,7 +94,7 @@ struct Choices : Stars {
         for(int i=0;i<n;++i)for(int j=0;j<i;++j){
             Mask q=h[i]&h[j];
             if(!(q&(q-1)))continue;
-            if(n==22)return;
+            if(n==(sixth?21:22))return;
             auto glue=[&](int a,int b){
                 if(a<b)swap(a,b);
                 if(!allowed(pre[a],pre[b]))return;
@@ -197,9 +213,20 @@ struct Choices : Stars {
         }
     }
     void solve(){
+        if constexpr(sixth){
+            for(int j=0;j<4;++j)for(int i=0;i<3;++i)if(!row(j).hits[i]){
+                label=10+3*j+i;
+                appointed();
+                break;
+            }
+        }else appointed();
+    }
+    void appointed(){
         Mask blocked=0;
         for(int j=0;j<4;++j){
-            auto a=row(j).alive;
+            Mask a[3];
+            copy_n(row(j).alive,3,a);
+            if constexpr(sixth)if(base(label)==5+j)a[(label-10)%3]=0;
             blocked|=~((a[0]&a[1])|(a[1]&a[2])|(a[2]&a[0]));
         }
         // Four bases with at least two slots each can be filled.
@@ -213,6 +240,7 @@ struct Choices : Stars {
         fixed=w;
         fill_n(witness,w,Bits(0));
         for(int t=0;t<81;++t){
+            if constexpr(sixth)if(use[label-10]&B(t))continue;
             Mask valid[4],all=~Mask(0);
             for(int j=0,d=t;j<4;j++,d/=3){
                 valid[j]=row(j).alive[d%3];
@@ -280,11 +308,11 @@ struct Choices : Stars {
             return;
         }
         if(demand==10){
-            // Two repairs require 25 slot contacts, including at most
-            // six contacts between the full rows.
+            // Two repairs require 25 (or 27) slot contacts,
+            // including at most six contacts between the four rows.
             for(int i=from;i<int(rows.size());++i){
                 auto& r=rows[i];
-                if(c+cost+(4-d)*r.cost+6<25)break;
+                if(c+cost+(4-d)*r.cost+6<(sixth?27:25))break;
                 int flag=r.complete<0?0:1<<r.complete;
                 if(flag&complete)continue;
                 pick[d]=i;

@@ -14,10 +14,11 @@ coordinate signs. Write Lᵢⱼ for the length of a shortest such path.
 Then
 
 * at least one Lᵢⱼ is **at least five**,
-* the pairs with Lᵢⱼ = 1 form a forest,
+* the pairs with Lᵢⱼ = 1 form a forest, and every other pair
+  within each tree has Lᵢⱼ ≥ 5,
 * if only one Lᵢⱼ is at least five, some endpoint of that pair
   has no length-one path to any of the other three bases,
-* **Σᵢ<ⱼ Lᵢⱼ ≥ 16**.
+* **Σᵢ<ⱼ Lᵢⱼ ≥ 18**.
 
 For example, the theorem applies to each extra pair xy with
 k(x)+k(y) = T−4 in the full geometric setting of
@@ -186,6 +187,50 @@ edges give the four ratios from two columns. Their product
 exceeds two by (3), again impossible. Thus the direct graph is
 a forest.
 
+### Two successive direct edges
+
+We need one further consequence of the same column identity,
+
+    R(t,q) R(t,s) R(s,q) > 1.                                   (4)
+
+Indeed u_tq u_ts > d_q u_qs, and u_qs u_sq > d_q d_s.
+
+**A path of two direct edges has long opposite pair.** If the
+opposite pair were short, the three pair labels q around the
+triangle would be 1,2,3 in some order. Relabel axes to make
+the opposite pair have q = 3 and its witness r = 1. Name the
+other two edges by their q labels. Multiply these four
+inequalities (2).
+
+| Edge label q | Rows r used |
+|---:|:---|
+| 1 | 3 |
+| 2 | 1 and 3 |
+| 3 | 1 |
+
+At the vertex on edges 1 and 3 the product exceeds one by
+opposite entries in (3). At the vertex on edges 1 and 2
+it is R(3,1) R(1,2) R(3,2), above one by (4). At the third
+it is R(1,2) R(3,2) R(1,3), also above one by (4). This
+is a contradiction.
+
+**The same holds for a simple path of three direct edges.**
+Otherwise close the path with a short edge. On this cycle
+start with a witness r at that closing edge. At each vertex,
+passing from an edge of label q to the next of label s, use
+the transposition exchanging q and s to transport the witness
+to the next edge. This makes the product at the vertex exceed
+one by (3). We return to the original witness, because the
+composition of four transpositions fixes the initial label
+and is an even permutation of three indices. All intermediate
+edges are direct and allow either witness, so multiplication
+again gives a contradiction.
+
+This proves that within any component of the direct forest
+every pair other than a direct edge is long.
+
+### One long pair and the total length
+
 Suppose just one pair is long. The endpoints of that pair have
 degree two in the short graph. At each such vertex, if at least
 one incident short edge is direct, we can make the product at
@@ -201,12 +246,17 @@ nonadjacent in the short graph. Make arbitrary valid choices
 on the remaining edge. Multiplying (2) on these five edges now
 fails at both degree-two vertices by construction and at the
 other two by the three-column bound. Thus one endpoint of the
-long edge has no direct edge. In this case the direct forest
-has at most two edges.
+long edge has no direct edge. In this case there is at most
+one direct edge. Two such edges among the remaining three
+vertices would force a second long pair.
 
-Finally with at least two long pairs the sum of distances is
-at least 3·1+3+2·5 = 16. With only one long pair it is at least
-2·1+3·3+5 = 16.
+Thus there are at least as many long pairs as direct ones.
+Indeed this is clear with at most two direct pairs by the
+previous paragraph. With three direct pairs the forest is
+connected, making the three other pairs long. Compared to
+six distances of three each direct pair saves two steps
+while each long pair adds at least two. This proves the
+bound of eighteen.
 
 ## 6. A test before all perpendicularities are fixed
 

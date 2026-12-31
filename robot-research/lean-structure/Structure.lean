@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NoSmallCompletion.Checks
+import NoSmallCompletion.Conf
+import NoSmallCompletion.Examples
+import NoSmallCompletion.Facts
+import NoSmallCompletion.Main
+import NoSmallCompletion.Open
+import NoSmallCompletion.PairsR
+import NoSmallCompletion.PairsS
+import NoSmallCompletion.Stable
+import NoSmallCompletion.Support
+import NoSmallCompletion.Table
+import NoSmallCompletion.Tri
 import WiderMargin.Contacts
 import WiderMargin.Count
 import WiderMargin.Examples
@@ -12321,4 +12333,21 @@ section
 #print axioms WiderMargin.Examples.table60_sharp
 #print axioms WiderMargin.Examples.wrong_edge
 #print axioms WiderMargin.Examples.not_quarter
+end
+
+section
+open NoSmallCompletion
+#print axioms cs_col
+#print axioms Conf.no_triangle
+#print axioms Conf.one_triangle
+#print axioms Conf.Bow.two_triangles
+#print axioms Conf.small
+#print axioms table
+#print axioms conf
+#print axioms colourable
+#print axioms not_ks
+#print axioms stable
+#print axioms applies
+#print axioms X_zero
+#print axioms seventy_eight
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last eighty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last eighty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -125,6 +125,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SharedPair/` | the same lists: **at least three extra ends, without exception**; the case of two ends at one right angle, left open by `ThreeExtraEnds/`, cannot happen ([041h](../math-model/matching/041h-shared-pair.md)). Rests on two searches: `ConnectedSearch` (041h) and the one on 15 rays |
 | `CubicSystem/` | a KS system of **39 rays, 16 bases and 87 right angles** in which every ray, base and extra right angle is needed; it has only one placement and its squared cosines give the field of the **cube root of 2**. Also: when a colouring of the rest extends to a base that was taken out. No hypothesis ([056b](../math-model/base-types/056b-deleted-basis-types.md), [056c](../math-model/base-types/056c-a-rigid-cubic-example.md)) |
 | `Pentagons/` | a formula for the number of rings of five in any graph without rings of four; in a KS system with exactly 11 bases, every ray in a base and with at least three right angles: **at least 22 rings of five on 29 rays, at least 15 on 30**. No hypothesis for the counts; one side result about three rays rests on a formula that was only tested numerically, `FormulaEight` ([052b](../math-model/odd-holes/052b-pentagons-at-a-base.md)) |
+| `LinearRelations/` | a smallest system in which every ray satisfies one linear equation with coefficients in a field K: **all coordinates then need only square roots over K**. On at most 30 rays, if the rays with coordinates in K meet every base, one square root is enough; that last part rests on the rule that a forced 0 needs 20 rays, `ForcedZeroRule` ([049h](../math-model/fields/049h-linear-relations.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

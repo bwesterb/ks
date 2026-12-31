@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LinearRelations.Cosines
+import LinearRelations.Examples
+import LinearRelations.Flex
+import LinearRelations.Global
+import LinearRelations.KRay
+import LinearRelations.Main
+import LinearRelations.Pairs
+import LinearRelations.Size
+import LinearRelations.Statement
+import LinearRelations.Twelve
+import LinearRelations.Walk
 import Pentagons.BoxCheck
 import Pentagons.BoxSound
 import Pentagons.Cells
@@ -3636,4 +3647,28 @@ open Pentagons
 #print axioms Examples.four_needed
 #print axioms Examples.eight_basis
 #print axioms Examples.refuses
+end
+
+section
+#print axioms LinearRelations.linear_relations
+#print axioms LinearRelations.component_quadratic
+#print axioms LinearRelations.two_placements
+#print axioms LinearRelations.conjugate_placement
+#print axioms LinearRelations.onKPlane_iff
+#print axioms LinearRelations.cosines_of_frame
+#print axioms LinearRelations.independent_coordinates
+#print axioms LinearRelations.totally_real
+#print axioms LinearRelations.five_independent
+#print axioms LinearRelations.piece_ten
+#print axioms LinearRelations.piece_fourteen
+#print axioms LinearRelations.piece_ne_twelve
+#print axioms LinearRelations.piece_normals_span
+#print axioms LinearRelations.known_component
+#print axioms LinearRelations.known_thirty
+#print axioms LinearRelations.relative_cosines
+#print axioms LinearRelations.exists_frame
+#print axioms LinearRelations.forcedZeroRule_of_searches
+#print axioms LinearRelations.Examples.smallest_with_frame
+#print axioms LinearRelations.Examples.needs_smallest
+#print axioms LinearRelations.Examples.ten_not_enough
 end

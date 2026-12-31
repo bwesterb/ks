@@ -63,6 +63,25 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DirectContacts.Bound
+import DirectContacts.Count
+import DirectContacts.Estimate
+import DirectContacts.Examples
+import DirectContacts.Forest
+import DirectContacts.Main
+import DirectContacts.Statement
+import DirectContacts.Table
+import DirectContacts.TableCheck
+import PathsGenerate.Checker
+import PathsGenerate.ConwayKochen
+import PathsGenerate.Criterion
+import PathsGenerate.Deletion
+import PathsGenerate.Examples
+import PathsGenerate.IntSys
+import PathsGenerate.Main
+import PathsGenerate.Moving
+import PathsGenerate.Order
+import PathsGenerate.Statement
 import StarsApart.Angles
 import StarsApart.Contacts
 import StarsApart.Examples
@@ -7956,4 +7975,50 @@ open StarsApart
 #print axioms Examples.met
 #print axioms Examples.every_order
 #print axioms Examples.both_centres
+end
+
+section
+open PathsGenerate
+#print axioms criterion
+#print axioms criterion_maximal
+#print axioms paths_inside
+#print axioms branch
+#print axioms fewer_starts
+#print axioms necessary
+#print axioms cycles_criterion
+#print axioms counts
+#print axioms criterion_rays
+#print axioms generated_determines
+#print axioms order_test
+#print axioms ConwayKochen.one_contact
+#print axioms ConwayKochen.every_choice
+#print axioms ConwayKochen.all_two_labels
+#print axioms Moving.not_every_choice
+#print axioms Moving.every_choice
+#print axioms Examples.ck_cycles
+#print axioms Examples.colourable
+#print axioms Examples.labels_cyclic
+end
+
+section
+open DirectContacts
+#print axioms estimate
+#print axioms direct_ring
+#print axioms earlier
+#print axioms fewer_contacts
+#print axioms forest
+#print axioms contacts_ncard
+#print axioms supporting_bases
+#print axioms ks_supporting_bases
+#print axioms six_inside
+#print axioms Table.table1
+#print axioms Table.table2
+#print axioms Table.table_all
+#print axioms Examples.Six.setting
+#print axioms Examples.Six.six_example
+#print axioms Examples.Seven.setting
+#print axioms Examples.Seven.seven_example
+#print axioms Examples.octants_needed
+#print axioms Examples.ck_meets
+#print axioms Examples.sum_sharp
 end

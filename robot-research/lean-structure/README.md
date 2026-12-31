@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and sixty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and sixty-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -205,6 +205,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ThreeWings/` | **12 bases on 29 or 30 directions, none of which can be left out: a direction in three bases cannot have exactly one shared partner in each of the three.** Hypotheses: `WingSearch` (the search of this text) and the results of 056v, 056z, 047f and 057k ([056ad](../math-model/base-types/056ad-three-ordinary-mates.md)) |
 | `NineTransfer/` | **a direction that is in all bases but nine:** if at most three of those nine have a member at right angles to it, and every direction not at right angles to it is in at most two bases, then at most three of those are in two of the nine. So with 14 bases on at most 30 directions, a direction in five bases leaves exactly four bases with such a member. For any number of bases; the counting in section 1 needs no hypothesis. The rest has two: `ExternalNine` (056bm) and `Searches`, four earlier searches ([056ar](../math-model/base-types/056ar-transferring-nine-bases.md)) |
 | `StarsApart/` | **two groups of bases round two centres, of any size, no base through both:** of two directions at least as far apart as the centres, one can be set to 1 while both centres are 0. A direction for which it fails lies strictly within half the angle of the centres from the line halfway between them, and that bound is sharp. No hypothesis ([056br](../math-model/base-types/056br-two-stars.md)) |
+| `PathsGenerate/` | **when the six chains between the colours of a three-colouring recover the whole system** (always adding the direction at right angles to two known ones): exactly when every proper closed part can be coloured with two of the labels. For any graph and any number of labels; in Conway–Kochen it always works, by the kernel. No hypothesis ([060i](../math-model/holonomy/060i-which-paths-generate.md)) |
+| `DirectContacts/` | **six chains between the four octants at a frame off the system use at least six bases, seven if all six are single right angles;** with exactly six bases there are at least eight right angles between them. No hypothesis ([060j](../math-model/holonomy/060j-direct-contacts.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

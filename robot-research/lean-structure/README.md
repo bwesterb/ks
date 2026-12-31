@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventy-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventy-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -217,6 +217,10 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SixPairs/` | with at most nine listed bases, **two directions that occur at least six times together can always both be 0**; if nine bases make a direction impossible as 1, any two directions at a right angle to it occur at most five times in them ([056by](../math-model/base-types/056by-six-pairs-in-two-planes.md)). For any number of directions. No hypothesis |
 | `SixUntouched/` | up to 30 directions, uncolourable: **every direction, in the system or not, has at least six bases without a direction at a right angle to it** ([057zh](../math-model/azimuth-order/057zh-six-untouched-through-thirty.md)); two directions lie together in at most T − 6 of the T bases ([057zg](../math-model/azimuth-order/057zg-two-ray-multiplicities.md)). The search is the hypothesis `SixSearch`: it is what the program `more_sweep.cpp` shows after the correction of its line 375 (as written it leaves out cases with four or five bases); earlier searches are hypotheses too. False at 31: Conway-Kochen has a direction with four |
 | `IslandAreas/` | uncolourable with at most 30 directions and 12 to 17 bases: **the least share of the sphere of viewpoints with exactly one mistake**, 57% for 12 bases to 2% for 17, and at least 29, 23, 18, 12, 7, 2 islands ([039b](../math-model/islands/039b-more-bases.md)). No hypothesis |
+| `SwitchOffCap/` | **what it takes to forbid that r directions close together are all 0**: when they lie in one open 45-degree cap and r ≥ 3, the least number of directions is exactly max(14, r + 7). So on at most 13 directions a whole open 45-degree cap can be 0. Of the five normals of a ring of five right angles at most three lie in such a cap ([065](../math-model/cap-types/065-switching-off-a-cap.md)). No hypothesis |
+| `ThreeCuts/` | 13 bases, at most 30 directions, uncolourable: **a direction in four of the bases has at least three further bases with a direction at a right angle to it** ([056as](../math-model/base-types/056as-two-cuts-at-a-fourfold-ray.md)). Hypotheses: the search `CutSearch`, in the simpler form without the local rules, and three earlier results. More generally, for a direction X in T − 9 of the T bases, on N directions, with e right angles outside its bases: 23 + 2·r(X) + e ≤ N + (the number of such further bases) |
+| `ThreeCentres/` | **the price of forbidding that three directions are all 0**, if every base goes through one of them: at least 6 bases and 15 directions, the three included, and with 7 or more bases 16 ([056bs](../math-model/base-types/056bs-three-centres.md)). No two of the three are at a right angle. An example over a field of degree four is checked. No hypothesis |
+| `ThreeZeros/` | the same with any bases: **at least 5 bases, and at least 14 directions, the three included** ([056bt](../math-model/base-types/056bt-three-zeros.md)). At most four bases never forbid that a set of directions, no two at a right angle, is all 0, however large the set. No hypothesis |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

@@ -1,0 +1,26 @@
+import ThreeZeros.Search3a
+import ThreeZeros.Search4a
+import ThreeZeros.Search4b
+import ThreeZeros.Search4c
+import ThreeZeros.Search5a
+import ThreeZeros.Search5b
+import ThreeZeros.Search6a
+import ThreeZeros.Search7a
+
+/-! Data, written by `num/data.py`: complete lists of systems of bases and search certificates.  Every table is checked by the kernel. -/
+
+namespace ThreeZeros
+open ThreeCentres.Check
+
+theorem clear3 : Clear L3 := .cons' (L := K3_0) (.part 0 84 q3_0_0 (.last 84 (by decide +kernel))) (.cons' (L := K3_1) (.part 0 56 q3_1_0 (.last 56 (by decide +kernel))) (.cons' (L := K3_2) (.part 0 35 q3_2_0 (.last 35 (by decide +kernel))) (.cons' (L := K3_3) (.part 0 35 q3_3_0 (.last 35 (by decide +kernel))) (Clear.nil))))
+
+theorem clear4 : Clear L4 := .cons' (L := K4_0) (.part 0 31 q4_0_0 (.part 31 12 q4_0_31 (.part 43 19 q4_0_43 (.part 62 26 q4_0_62 (.part 88 8 q4_0_88 (.part 96 9 q4_0_96 (.part 105 8 q4_0_105 (.part 113 12 q4_0_113 (.part 125 10 q4_0_125 (.part 135 7 q4_0_135 (.part 142 8 q4_0_142 (.part 150 21 q4_0_150 (.part 171 10 q4_0_171 (.part 181 7 q4_0_181 (.part 188 8 q4_0_188 (.part 196 24 q4_0_196 (.last 220 (by decide +kernel)))))))))))))))))) (.cons' (L := K4_1) (.part 0 165 q4_1_0 (.last 165 (by decide +kernel))) (.cons' (L := K4_2) (.part 0 120 q4_2_0 (.last 120 (by decide +kernel))) (.cons' (L := K4_3) (.part 0 84 q4_3_0 (.last 84 (by decide +kernel))) (.cons' (L := K4_4) (.part 0 120 q4_4_0 (.last 120 (by decide +kernel))) (.cons' (L := K4_5) (.part 0 120 q4_5_0 (.last 120 (by decide +kernel))) (.cons' (L := K4_6) (.part 0 84 q4_6_0 (.last 84 (by decide +kernel))) (.cons' (L := K4_7) (.part 0 84 q4_7_0 (.last 84 (by decide +kernel))) (.cons' (L := K4_8) (.part 0 84 q4_8_0 (.last 84 (by decide +kernel))) (Clear.nil)))))))))
+
+theorem clear5 : Clear L5 := .cons' (L := K5_0) (.part 0 66 q5_0_0 (.part 66 43 q5_0_66 (.part 109 32 q5_0_109 (.part 141 40 q5_0_141 (.part 181 58 q5_0_181 (.part 239 37 q5_0_239 (.part 276 10 q5_0_276 (.last 286 (by decide +kernel))))))))) (.cons' (L := K5_1) (.part 0 220 q5_1_0 (.last 220 (by decide +kernel))) (.cons' (L := K5_2) (.part 0 286 q5_2_0 (.last 286 (by decide +kernel))) (.cons' (L := K5_3) (.part 0 132 q5_3_0 (.part 132 117 q5_3_132 (.part 249 37 q5_3_249 (.last 286 (by decide +kernel))))) (.cons' (L := K5_4) (.part 0 220 q5_4_0 (.last 220 (by decide +kernel))) (.cons' (L := K5_5) (.part 0 220 q5_5_0 (.last 220 (by decide +kernel))) (.cons' (L := K5_6) (.part 0 220 q5_6_0 (.last 220 (by decide +kernel))) (.cons' (L := K5_7) (.part 0 165 q5_7_0 (.last 165 (by decide +kernel))) (.cons' (L := K5_8) (.part 0 165 q5_8_0 (.last 165 (by decide +kernel))) (.cons' (L := K5_9) (.part 0 165 q5_9_0 (.last 165 (by decide +kernel))) (.cons' (L := K5_10) (.part 0 165 q5_10_0 (.last 165 (by decide +kernel))) (.cons' (L := K5_11) (.part 0 220 q5_11_0 (.last 220 (by decide +kernel))) (.cons' (L := K5_12) (.part 0 220 q5_12_0 (.last 220 (by decide +kernel))) (.cons' (L := K5_13) (.part 0 165 q5_13_0 (.last 165 (by decide +kernel))) (.cons' (L := K5_14) (.part 0 165 q5_14_0 (.last 165 (by decide +kernel))) (.cons' (L := K5_15) (.part 0 165 q5_15_0 (.last 165 (by decide +kernel))) (.cons' (L := K5_16) (.part 0 120 q5_16_0 (.last 120 (by decide +kernel))) (.cons' (L := K5_17) (.part 0 165 q5_17_0 (.last 165 (by decide +kernel))) (Clear.nil))))))))))))))))))
+
+theorem clear6 : Clear L6 := .cons' (L := K6_0) (.part 0 286 q6_0_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_1) (.part 0 286 q6_1_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_2) (.part 0 286 q6_2_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_3) (.part 0 286 q6_3_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_4) (.part 0 286 q6_4_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_5) (.part 0 286 q6_5_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_6) (.part 0 286 q6_6_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_7) (.part 0 286 q6_7_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_8) (.part 0 286 q6_8_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_9) (.part 0 286 q6_9_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_10) (.part 0 286 q6_10_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_11) (.part 0 286 q6_11_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_12) (.part 0 286 q6_12_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_13) (.part 0 286 q6_13_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_14) (.part 0 286 q6_14_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_15) (.part 0 220 q6_15_0 (.last 220 (by decide +kernel))) (.cons' (L := K6_16) (.part 0 220 q6_16_0 (.last 220 (by decide +kernel))) (.cons' (L := K6_17) (.part 0 220 q6_17_0 (.last 220 (by decide +kernel))) (.cons' (L := K6_18) (.part 0 286 q6_18_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_19) (.part 0 286 q6_19_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_20) (.part 0 286 q6_20_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_21) (.part 0 286 q6_21_0 (.last 286 (by decide +kernel))) (.cons' (L := K6_22) (.part 0 286 q6_22_0 (.last 286 (by decide +kernel))) (Clear.nil)))))))))))))))))))))))
+
+theorem clear7 : Clear L7 := .cons' (L := K7_0) (.part 0 286 q7_0_0 (.last 286 (by decide +kernel))) (.cons' (L := K7_1) (.part 0 286 q7_1_0 (.last 286 (by decide +kernel))) (Clear.nil))
+
+
+end ThreeZeros

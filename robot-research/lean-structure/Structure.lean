@@ -63,6 +63,75 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeZeros.Big3
+import ThreeZeros.Big3a
+import ThreeZeros.Big3b
+import ThreeZeros.Big3c
+import ThreeZeros.Big3d
+import ThreeZeros.Big3e
+import ThreeZeros.Big7
+import ThreeZeros.Defs3
+import ThreeZeros.Enum
+import ThreeZeros.Examples
+import ThreeZeros.Five
+import ThreeZeros.FiveAll
+import ThreeZeros.FourTerminals
+import ThreeZeros.General
+import ThreeZeros.Levels
+import ThreeZeros.Main
+import ThreeZeros.Search3a
+import ThreeZeros.Search4a
+import ThreeZeros.Search4b
+import ThreeZeros.Search4c
+import ThreeZeros.Search5a
+import ThreeZeros.Search5b
+import ThreeZeros.Search6a
+import ThreeZeros.Search7a
+import ThreeZeros.Small
+import ThreeZeros.Statement
+import ThreeCentres.Big
+import ThreeCentres.Checker
+import ThreeCentres.Counts
+import ThreeCentres.Data
+import ThreeCentres.Enum
+import ThreeCentres.Examples
+import ThreeCentres.Main
+import ThreeCentres.Pictures
+import ThreeCentres.Shapes
+import ThreeCentres.Statement
+import ThreeCentres.Systems
+import ThreeCuts.Cases
+import ThreeCuts.Check0
+import ThreeCuts.Check1
+import ThreeCuts.Check2
+import ThreeCuts.Check3
+import ThreeCuts.Control
+import ThreeCuts.Count
+import ThreeCuts.Data
+import ThreeCuts.Examples
+import ThreeCuts.Frame
+import ThreeCuts.FromSearches
+import ThreeCuts.Local
+import ThreeCuts.Main
+import ThreeCuts.Statement
+import SwitchOffCap.Bits
+import SwitchOffCap.Blocks
+import SwitchOffCap.Checker
+import SwitchOffCap.Core
+import SwitchOffCap.Examples
+import SwitchOffCap.Finite
+import SwitchOffCap.General
+import SwitchOffCap.Grow
+import SwitchOffCap.Integer
+import SwitchOffCap.Isos
+import SwitchOffCap.Lists
+import SwitchOffCap.Main
+import SwitchOffCap.Pentagon
+import SwitchOffCap.Runs
+import SwitchOffCap.RunsRef
+import SwitchOffCap.Statement
+import SwitchOffCap.Tree
+import SwitchOffCap.Trees
 import IslandAreas.Area
 import IslandAreas.Cert12
 import IslandAreas.Cert13
@@ -8494,4 +8563,136 @@ section
 #print axioms IslandAreas.Examples.ck17
 #print axioms IslandAreas.Examples.copies12
 #print axioms IslandAreas.Examples.bad_fails
+end
+
+section
+#print axioms SwitchOffCap.pentagon_rule
+#print axioms SwitchOffCap.diagonals_positive
+#print axioms SwitchOffCap.pentagon_island
+#print axioms SwitchOffCap.pentagon_island_four
+#print axioms SwitchOffCap.five_bases
+#print axioms SwitchOffCap.InCap.coherent
+#print axioms SwitchOffCap.part_bound
+#print axioms SwitchOffCap.exists_component
+#print axioms SwitchOffCap.component
+#print axioms SwitchOffCap.lower_bound
+#print axioms SwitchOffCap.thirteen
+#print axioms SwitchOffCap.thirteen_coherent
+#print axioms SwitchOffCap.kochen_specker_cut
+#print axioms SwitchOffCap.exactly_one
+#print axioms SwitchOffCap.two_normals
+#print axioms SwitchOffCap.second_edge
+#print axioms SwitchOffCap.eight_bases
+#print axioms SwitchOffCap.lists9
+#print axioms SwitchOffCap.no_conf
+#print axioms SwitchOffCap.cost_cap
+#print axioms SwitchOffCap.cost
+#print axioms SwitchOffCap.words3
+#print axioms SwitchOffCap.words4
+#print axioms SwitchOffCap.count3
+#print axioms SwitchOffCap.count4
+#print axioms SwitchOffCap.count5
+#print axioms SwitchOffCap.count6
+#print axioms SwitchOffCap.count7
+#print axioms SwitchOffCap.without_coherence
+#print axioms SwitchOffCap.wide_cap
+#print axioms SwitchOffCap.four_just_outside
+#print axioms SwitchOffCap.three_occur
+#print axioms SwitchOffCap.not_five
+#print axioms SwitchOffCap.ring6
+#print axioms SwitchOffCap.ring7
+#print axioms SwitchOffCap.ring8
+#print axioms SwitchOffCap.ring9
+#print axioms SwitchOffCap.ring10
+#print axioms SwitchOffCap.ring11
+#print axioms SwitchOffCap.ring13
+#print axioms SwitchOffCap.regular_ring
+end
+
+section
+#print axioms ThreeCuts.at_least_three
+#print axioms ThreeCuts.at_least_three_local
+#print axioms ThreeCuts.at_least_three_searches
+#print axioms ThreeCuts.exists_form
+#print axioms ThreeCuts.exists_form_local
+#print axioms ThreeCuts.CutSearch.toLocal
+#print axioms ThreeCuts.EveryPlane.low
+#print axioms ThreeCuts.avoid_cuts
+#print axioms ThreeCuts.six_avoid
+#print axioms ThreeCuts.exactly_three
+#print axioms ThreeCuts.all_nine
+#print axioms ThreeCuts.fourteen_or_more
+#print axioms ThreeCuts.count_general
+#print axioms ThreeCuts.two_horizontal
+#print axioms ThreeCuts.load_cuts
+#print axioms ThreeCuts.Few.exists_high
+#print axioms ThreeCuts.Few.order_cases
+#print axioms ThreeCuts.Few.once
+#print axioms ThreeCuts.Few.le_three
+#print axioms ThreeCuts.Few.load_one
+#print axioms ThreeCuts.Few.cut_sum
+#print axioms ThreeCuts.exists_frame
+#print axioms ThreeCuts.exists_fr
+#print axioms ThreeCuts.Fr.seven
+#print axioms ThreeCuts.Fr.touch
+#print axioms ThreeCuts.Fr.counts
+#print axioms ThreeCuts.Fr.h_seven
+#print axioms ThreeCuts.Fr.h_nbr
+#print axioms ThreeCuts.Fr.case0
+#print axioms ThreeCuts.Fr.case1
+#print axioms ThreeCuts.Fr.case2
+#print axioms ThreeCuts.Fr.case3
+#print axioms ThreeCuts.Fr.cases
+#print axioms ThreeCuts.Fr.form
+#print axioms ThreeCuts.Fr.free_six
+#print axioms ThreeCuts.Fr.localRules
+#print axioms ThreeCuts.load_low
+#print axioms ThreeCuts.pair_bound
+#print axioms ThreeCuts.cut_sum_general
+#print axioms ThreeCuts.tight_cut
+#print axioms ThreeCuts.cut_unique
+#print axioms ThreeCuts.no_target
+#print axioms ThreeCuts.blocker
+#print axioms ThreeCuts.three_nbrs
+#print axioms ThreeCuts.Control.met_0
+#print axioms ThreeCuts.Control.met_1
+#print axioms ThreeCuts.Control.met_2
+#print axioms ThreeCuts.Control.met_3
+#print axioms ThreeCuts.Control.colouring_needed
+#print axioms ThreeCuts.Control.theorem_needs_no_colouring
+#print axioms ThreeCuts.geometry_met
+end
+
+section
+#print axioms ThreeCentres.bounds
+#print axioms ThreeCentres.six_bases
+#print axioms ThreeCentres.seven_bases
+#print axioms ThreeCentres.fifteen_rays
+#print axioms ThreeCentres.two_each
+#print axioms ThreeCentres.zero_of_single
+#print axioms ThreeCentres.all_ones
+#print axioms ThreeCentres.Example.exists_root
+#print axioms ThreeCentres.Example.ray_text
+#print axioms ThreeCentres.Example.picture
+#print axioms ThreeCentres.Example.sharp
+end
+
+section
+#print axioms ThreeZeros.two_zero
+#print axioms ThreeZeros.zero_of_thirteen
+#print axioms ThreeZeros.lower_bounds
+#print axioms ThreeZeros.one_between
+#print axioms ThreeZeros.five_structure
+#print axioms ThreeZeros.one_one
+#print axioms ThreeZeros.others_automatic
+#print axioms ThreeZeros.zero_of_four
+#print axioms ThreeZeros.Example.picture14
+#print axioms ThreeZeros.Example.sharp14
+#print axioms ThreeZeros.Example.need14
+#print axioms ThreeZeros.Example.differs
+#print axioms ThreeZeros.Example.x15_text
+#print axioms ThreeZeros.Example.picture15
+#print axioms ThreeZeros.Example.sharp15
+#print axioms ThreeZeros.Example.need15
+#print axioms ThreeZeros.Example.right_angles
 end

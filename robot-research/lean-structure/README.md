@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -229,6 +229,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ArcCharges/` | **every ring of five or seven right angles uses up part of the quarter turn that each of its directions has**, and the rings together cannot use more than there is ([060k](../math-model/holonomy/060k-charging-overlapping-rings.md)). So a count of rings gives a lower bound on the number of directions: more than 30.02 for Conway–Kochen and more than 32.4 for Peres. No hypotheses. The same count is a test on a graph alone: two graphs with 11 bases on 29 directions are shown to have no position in space |
 | `ThirteenThreefold/` | **with 13 bases on at most 30 directions, no direction is in four bases** ([057zi](../math-model/large-stars/057zi-thirteen-bases.md)). The arguments by hand that reduce this to a finite search are proved. Hypotheses: that search (`StarSearch`) and six earlier results. That no direction is in five is proved without hypotheses |
 | `SharedInteriors/` | **if two of the four relevant bases share a direction, the six alternating paths between them have total length at least 22** (24 if one direction lies in three of them), [056az](../math-model/base-types/056az-shared-interiors.md). No hypotheses. The text has 20 and 22 for these cases; all four values are attained |
+| `TwoCycles/` | **choose one ring direction in every base, by looking from any general viewpoint; an uncolourable system then has two rings that each turn by more than 180° and share no right angle outside the bases** ([060l](../math-model/holonomy/060l-two-cycles-for-one-matching.md)). No hypotheses. With a general version for q elements per base, q a prime power |
+| `CubicCurve/` | **a closed curve on the sphere that gives every base on which one given cubic function is zero exactly one 1** ([067e](../math-model/frame-cubics/067e-four-weights.md), [067f](../math-model/frame-cubics/067f-colouring-the-cubic.md)), so no KS system has all its bases there. No hypotheses. The proof is one inequality with logarithms, shorter than the text |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

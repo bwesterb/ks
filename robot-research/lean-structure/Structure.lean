@@ -63,6 +63,26 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CubicCurve.Closest
+import CubicCurve.Curve
+import CubicCurve.Examples
+import CubicCurve.Frames
+import CubicCurve.Main
+import CubicCurve.Model
+import CubicCurve.Pairs
+import CubicCurve.Petersen
+import CubicCurve.Quad
+import CubicCurve.Statement
+import TwoCycles.Choice
+import TwoCycles.Cycles
+import TwoCycles.Examples
+import TwoCycles.General
+import TwoCycles.Graph
+import TwoCycles.Main
+import TwoCycles.Partition
+import TwoCycles.Pole
+import TwoCycles.Rings
+import TwoCycles.Statement
 import SharedInteriors.Application
 import SharedInteriors.Attain
 import SharedInteriors.Data
@@ -9159,4 +9179,66 @@ section
 #print axioms SharedInteriors.shared_eleven
 #print axioms SharedInteriors.without_shared_rays
 #print axioms SharedInteriors.end_points_exception
+end
+
+section
+#print axioms TwoCycles.three_choice
+#print axioms TwoCycles.two_edge_disjoint_cycles
+#print axioms TwoCycles.two_cycles_avoiding
+#print axioms TwoCycles.cycle_avoiding_two
+#print axioms TwoCycles.two_rings
+#print axioms TwoCycles.ring_avoiding_incidence
+#print axioms TwoCycles.three_rings
+#print axioms TwoCycles.two_rings_avoiding
+#print axioms TwoCycles.three_extra_pairs
+#print axioms TwoCycles.balanced_of_forest
+#print axioms TwoCycles.exists_slots
+#print axioms TwoCycles.exists_reduced
+#print axioms TwoCycles.not_balanced_iff
+#print axioms TwoCycles.not_balanced_graph_iff
+#print axioms TwoCycles.movesAll_shift
+#print axioms TwoCycles.choice
+#print axioms TwoCycles.q_choice
+#print axioms TwoCycles.packs_contexts
+#print axioms TwoCycles.cycles_contexts
+#print axioms TwoCycles.three_extra
+#print axioms TwoCycles.Partition.partition
+#print axioms TwoCycles.poleOrientation
+#print axioms TwoCycles.exists_pole
+#print axioms TwoCycles.cut_rule
+#print axioms TwoCycles.shift_is_cut_rule
+#print axioms TwoCycles.two_rings_of_pole
+#print axioms TwoCycles.exists_pole_axes
+#print axioms TwoCycles.Examples.exists_system
+#print axioms TwoCycles.Examples.two_loops
+#print axioms TwoCycles.Examples.needs_violation
+#print axioms TwoCycles.Examples.two_values
+#print axioms TwoCycles.Examples.one_base
+#print axioms TwoCycles.Examples.two_squares
+end
+
+section
+#print axioms CubicCurve.pair_rule
+#print axioms CubicCurve.potential_add_le
+#print axioms CubicCurve.partner_of_eq
+#print axioms CubicCurve.Coherent.closest
+#print axioms CubicCurve.ZeroFrame.existsUnique_selected
+#print axioms CubicCurve.onCurve_iff
+#print axioms CubicCurve.inside_iff
+#print axioms CubicCurve.Inside.not_onCurve
+#print axioms CubicCurve.Boundary.partner
+#print axioms CubicCurve.selected_smul
+#print axioms CubicCurve.no_two_perpendicular
+#print axioms CubicCurve.one_in_every_zero_frame
+#print axioms CubicCurve.exists_model
+#print axioms CubicCurve.IsModel.special_iff
+#print axioms CubicCurve.proportional
+#print axioms CubicCurve.IsHarmonic.exists_frame
+#print axioms CubicCurve.weights_of_petersen
+#print axioms CubicCurve.cubic_selection
+#print axioms CubicCurve.not_ks
+#print axioms CubicCurve.special_exactly_ten
+#print axioms CubicCurve.Examples.hypotheses_met
+#print axioms CubicCurve.Examples.boundary_needed
+#print axioms CubicCurve.Examples.zero_needed
 end

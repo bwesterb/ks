@@ -13,9 +13,10 @@ def build(src, target, *flags):
                     str(src), '-o', str(target)], check=True)
 
 
-def generator(work):
+def generator(work, pairs=8):
     # As in 059, add a vertex of minimum degree, excluding triangles
-    # and squares through it. Also forbid independent sevens.
+    # and squares through it. Also forbid independent sets of pairs-1 rays.
+    assert pairs in (8, 9)
     src = (ROOT/'interior'/'generate.cpp').read_text()
     extra = """
 bool independent(const Graph& g,Mask choices,int need){
@@ -31,18 +32,18 @@ int main(){"""
     sets = """
         vector<Mask> sets;
         for(Mask s=0;s<bit(n-1);++s)
-            if(popcount(s)<=3 && (n<Limit||popcount(s)>=2))sets.push_back(s);
+            if(popcount(s)<=(n>=17 ? 4 : 3) && (n<Limit||popcount(s)>=2))sets.push_back(s);
         for(const auto& g:layer){"""
     for a, b in [('int main(){', extra),
                  ('for(const auto& g:layer){', sets),
                  ('for(Mask s=0;s<bit(n-1);++s){', 'for(Mask s:sets){'),
                  ('s&common[i]', 's&(common[i]|g[i])'),
-                 ('if(!ok)continue;', 'if(!ok || independent(g,(bit(n-1)-1)^s,6))continue;')]:
+                 ('if(!ok)continue;', f'if(!ok || independent(g,(bit(n-1)-1)^s,{pairs-2}))continue;')]:
         assert src.count(a) == 1
         src = src.replace(a,b)
     path = work/'generator.cpp'
     path.write_text(src)
-    build(path, work/'gen', '-DKS_INTERIORS=16')
+    build(path, work/'gen', f'-DKS_INTERIORS={2*pairs}')
 
 
 def main():

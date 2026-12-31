@@ -1,4 +1,4 @@
-// Eight outside pairs. See 059b for the two graphs being joined.
+// Eight or nine outside pairs. See 059b and 059c for the two graphs being joined.
 #include <algorithm>
 #include <array>
 #include <bit>
@@ -19,7 +19,12 @@ using namespace std;
 using Mask = unsigned;
 constexpr Mask bit(int i) { return 1u << i; }
 #define FOR(i,mask) for (Mask t_##i=(mask),i; t_##i && (i=countr_zero(t_##i),true); t_##i&=t_##i-1)
-constexpr int P=8, B=2*P, R=30-B;
+#ifdef KS_NINE
+constexpr int P=9;
+#else
+constexpr int P=8;
+#endif
+constexpr int B=2*P, R=30-B;
 using Graph = array<Mask,30>;
 using Row = array<Mask,P>;
 
@@ -42,13 +47,35 @@ vector<Mask> triangles(const Graph& g,int n) {
 long long graphs, matchings, partitions, cores, supports, maps, candidates;
 long long rejected[31]{};
 
-// Terminal indices are the classes of a partition of the eight pairs.
+// Terminal indices are the classes of a partition of the outside pairs.
 // allowed and contact are A and C in 059. We keep the original graph,
 // including the outside endpoints belonging to each terminal.
 struct Pattern {
     array<Mask,B> g;
+    bitset<1<<P> live; // selecting this set of normals allows a transversal
     Row members, allowed, contact, required;
     int n, used, edges, seq[P];
+    // When the last member of a minimal successful set of terminals
+    // is placed, check whether all its members can already be chosen.
+    vector<unsigned short> test[P];
+    void checks(){
+        Mask placed=0;
+        for(int d=0;d<n;d++){
+            int u=seq[d];
+            Mask previous=placed;
+            placed|=bit(u);
+            if(d<2)continue;
+            for(Mask q=previous;q;q=(q-1)&previous){
+                if(popcount(q)<2)continue;
+                Mask witnesses=q|bit(u);
+                if(!live[witnesses])continue;
+                bool minimal=true;
+                FOR(i,witnesses)if(live[witnesses^bit(i)]){minimal=false;break;}
+                if(minimal)test[d].push_back(witnesses);
+            }
+            sort(test[d].begin(),test[d].end(),[](int a,int b){return popcount(unsigned(a))<popcount(unsigned(b));});
+        }
+    }
     void order() {
         edges=used=0;
         for (int i=0;i<n;++i) {
@@ -61,8 +88,8 @@ struct Pattern {
         for (int j=0;j<n;++j) {
             int best=-1,score=-1;
             FOR(i,(bit(n)-1)&~chosen) {
-                int s=100*popcount(required[i]&chosen)
-                     +10*popcount(required[i])+n-popcount(allowed[i]);
+                int s=10000*popcount(required[i]&chosen)
+                     +1000*popcount(required[i])+30*popcount(chosen&~allowed[i])+n-popcount(allowed[i]);
                 if (s>score) { score=s; best=i; }
             }
             assert(bool(required[best])==(j<used));
@@ -110,8 +137,16 @@ struct Outside {
             }
         }
         p.order();
-        assert(p.edges>=3 && p.used>=4);
-        patterns[p.edges].push_back(p);
+        if constexpr (P==9) {
+            // The bound is checked separately when generating the supports.
+            if (p.edges>4) return;
+            for (Mask i=0;i<bit(n);++i) p.live[i]=hit[all^neighbours(i,part)];
+        } else {
+            assert(p.edges>=3 && p.used>=4);
+        }
+        // This extra pruning is only worthwhile on the sparser lists.
+        if (P==9 && p.edges<3) p.checks();
+        patterns[p.edges].push_back(std::move(p));
     }
     void match(Mask left,int pos) {
         if (left) {
@@ -136,7 +171,7 @@ struct Outside {
         quotient(all,0);
     }
     void read(const string& s) {
-        assert(s.size()==21 && s[0]==B+63);
+        assert(s.size()==1+(B*(B-1)/2+5)/6 && s[0]==B+63);
         g.fill(0);
         int k=0;
         for (int i=0;i<B;++i) for (int j=0;j<i;++j,++k)
@@ -202,6 +237,57 @@ struct Placement {
     Mask near[R], logical[R];
     const Pattern* pat;
 
+    // For nine pairs use up to 64 automorphisms of the old graph.
+    // These act on proposed outside neighbours by permuting their sets.
+    using Perm = unsigned long long;
+    Perm active;
+    vector<Perm> fixed,lower;
+    int order[R],image[R];
+    unsigned count;
+    int demand[1<<R];
+    void automorph(int d,Mask occupied){
+        if(count==64) return;
+        if(d==m){
+            Perm b=Perm(1)<<count;
+            ++count;
+            for(int i=0;i<m;++i){
+                if(image[i]==i) fixed[i]|=b;
+                if(image[i]<i) lower[i]|=b;
+            }
+            for(int i=m;i<int(list.size());++i){
+                Mask a=list[i].links, t=0;
+                FOR(j,a)t|=bit(image[j]);
+                if(t==a)fixed[i]|=b;
+                if(t<a)lower[i]|=b;
+            }
+            return;
+        }
+        int v=order[d];
+        FOR(i,(bit(m)-1)&~occupied){
+            if(popcount(g[v])!=popcount(g[i]))continue;
+            bool ok=true;
+            for(int j=0;j<d;++j){
+                int u=order[j];
+                if(bool(g[v]&bit(u))!=bool(g[i]&bit(image[u]))){ok=false;break;}
+            }
+            if(ok){image[v]=i;automorph(d+1,occupied|bit(i));}
+        }
+    }
+    void initialise(){
+        for(int i=0;i<m;i++)order[i]=i;
+        stable_sort(order,order+m,[&](int a,int b){return popcount(g[a])>popcount(g[b]);});
+        count=0; fixed.assign(list.size(),0);lower.assign(list.size(),0);
+        automorph(0,0);
+        // Each unused H ray of degree two must either be a terminal
+        // or have a neighbour at one of the still unplaced terminals.
+        demand[0]=0;
+        for(Mask a=1;a<bit(m);a++){
+            auto i=countr_zero(a);
+            demand[a]=1+demand[a^bit(i)];
+            for(int j=m;j<int(list.size());j++)if(list[j].links&bit(i))
+                demand[a]=min(demand[a],1+demand[a&~list[j].links]);
+        }
+    }
     void colour(Mask yes, Mask no) {
         Mask options=0;
         for (Mask b:bs) if (!(b&yes)) {
@@ -222,7 +308,7 @@ struct Placement {
     }
     bool prepare() {
         bs=triangles(g,m);
-        if (bs.size()<3) return false;
+        if (bs.size()<11-P) return false;
         colours.clear();
         colour(0,0);
         assert(!colours.empty() && colours.size()<=512);
@@ -266,6 +352,26 @@ struct Placement {
         g[n]=0;
     }
 
+    // Extra check for nine pairs. Try all maximal selections of the
+    // terminals outside H that are compatible with a colouring of H.
+    Mask slots[R];
+    bool good(Mask trials,Mask used,const Graph& x) {
+        if (!trials) return pat->live[used];
+        int i=countr_zero(trials);
+        Mask left=trials^bit(i);
+        if (good(left&~x[i],used|slots[i],x)) return true;
+        // An isolated remaining terminal can always be selected.
+        return (left&x[i]) && good(left,used,x);
+    }
+    bool colourable(const Graph& x) {
+        for (Mask c:colours) {
+            Mask used=0,ban=0;
+            FOR(i,c) {used|=slots[i]; ban|=x[i];}
+            if (good((bit(n)-bit(m))&~ban,used,x)) return true;
+        }
+        return false;
+    }
+
     // Complete just the unknown edges between terminals outside H.
     // No such edge may introduce a triangle or a square.
     void complete(Graph& x, const vector<pair<int,int>>& pending, int pos) {
@@ -280,6 +386,7 @@ struct Placement {
             return;
         }
         for (int i=0;i<n;++i) if (popcount(x[i])<3) return;
+        if (P==9 && colourable(x)) return;
         ++candidates;
         if (!refuted(x,n+B)) {
             cout<<n+B;
@@ -292,17 +399,32 @@ struct Placement {
     void join() {
         ++maps;
         const Pattern& p=*pat;
+        if constexpr (P==9) {
+            fill_n(slots,n,0);
+            for (int i=0;i<p.n;++i) slots[where[i]]=bit(i);
+        }
         Graph x=g;
+        // A solution avoiding every still possible extra edge works
+        // in every completion.
+        if constexpr (P==9){
+            Graph all=g;
+            for(int u=0;u<p.n;u++)for(int v=0;v<u;v++){
+                int i=where[u],j=where[v];
+                if(i<m||j<m||(p.contact[u]&bit(v)))continue;
+                if(!(g[i]&g[j]) && !(neighbours(g[i],g)&g[j]))edge(all,i,j);
+            }
+            if(colourable(all))return;
+        }
         for (int i=0;i<B;++i) x[n+i]=p.g[i]<<n;
         for (int i=0;i<p.n;++i) FOR(j,p.members[i]) edge(x,where[i],n+j);
         vector<pair<int,int>> pending;
         for (int u=0;u<p.n;++u) for (int v=0;v<u;++v) {
             int i=where[u],j=where[v];
             if (i<m || j<m || (p.contact[u]&bit(v))) continue;
-            if (!(p.allowed[u]&bit(v)) && !disjoint(i,j)) {
+            if (P==8 && !(p.allowed[u]&bit(v)) && !disjoint(i,j)) {
                 if ((x[i]&x[j]) || (neighbours(x[i],x)&x[j])) return;
                 edge(x,i,j);
-            } else pending.emplace_back(i,j);
+            } else if (!(x[i]&bit(j))) pending.emplace_back(i,j);
         }
         complete(x,pending,0);
     }
@@ -320,27 +442,92 @@ struct Placement {
         }
         return true;
     }
+    Mask low;
+    // The mask extends to a solution unless an edge between
+    // two new terminals can prevent that joint choice.
+    bool impossible(int d){
+        const auto& p=*pat;
+        for(Mask mask:p.test[d]){
+            Record live;
+            live.set();
+            Mask news=0;
+            FOR(j,mask){
+                int h=where[j];
+                if(h>=m)news|=bit(j);
+                live&=list[slot[h]].live;
+                if(live.none())break;
+            }
+            if(live.none())continue;
+            bool can=false;
+            FOR(u,news){
+                int i=where[u];
+                FOR(v,news&(bit(u)-1)&~p.contact[u]){
+                    int j=where[v];
+                    if((g[i]&bit(j))||(!(g[i]&g[j]) && !(neighbours(g[i],g)&g[j]))){
+                        can=true;break;
+                    }
+                }
+                if(can)break;
+            }
+            if(!can)return true;
+        }
+        return false;
+    }
+    void assign(int d,int i,Mask occupied){
+        const Pattern& p=*pat;
+        int u=p.seq[d];
+        where[u]=i;
+        if constexpr (P==8) {
+            place(d+1,occupied|bit(i));
+            return;
+        }
+        // Insert forced edges between two new vertices as soon as
+        // both are known. Check for triangles and four-cycles.
+        Mask added=0;
+        bool ok=true;
+        if(i>=m)for(int j=0;j<d;++j){
+            int v=p.seq[j],k=where[v];
+            if(k<m || (p.allowed[u]&bit(v)) || disjoint(i,k)) continue;
+            if((g[i]&g[k])||(neighbours(g[i],g)&g[k])){ok=false;break;}
+            edge(g,i,k);
+            added|=bit(k);
+        }
+        if(ok && !impossible(d)){
+            Perm saved=active;
+            active&=fixed[slot[i]];
+            Mask oldlow=low;
+            if(i>=m)low&=~list[slot[i]].links;
+            place(d+1,occupied|bit(i));
+            low=oldlow;
+            active=saved;
+        }
+        FOR(k,added) {g[k]^=bit(i);g[i]^=bit(k);}
+    }
     void place(int d,Mask occupied) {
         const Pattern& p=*pat;
         if (d==p.used && ((bit(n)-bit(m))&~occupied)) return;
         if (d==p.n) { join(); return; }
+        if(P==9 && d>=p.used){
+            Mask left=low&~occupied;
+            if(p.n-d<demand[left]||(n==R && p.n-d<popcount(left)))return;
+        }
         assert(d<P);
         int u=p.seq[d];
         Mask options=(bit(n)-1)&~occupied;
         if (d<p.used) for (int j=0;j<d;++j)
             if (p.required[u]&bit(p.seq[j])) options&=logical[where[p.seq[j]]];
         FOR(i,options) {
+            if(P==9 && lower[slot[i]]&active)continue;
             if (d<p.used && popcount(logical[i])<popcount(p.required[u])) continue;
             if (!fits(d,i)) continue;
-            where[u]=i;
-            place(d+1,occupied|bit(i));
+            assign(d,i,occupied);
         }
         // A terminal isolated in L need not be among the preliminary slots.
         if (d>=p.used && n<R) for (int j=m;j<int(list.size());++j) {
+            if (P==9 && lower[j]&active)continue;
             if (!insert(j)) continue;
             if (fits(d,n-1)) {
-                where[u]=n-1;
-                place(d+1,occupied|bit(n-1));
+                assign(d,n-1,occupied);
             }
             pop();
         }
@@ -356,9 +543,19 @@ struct Placement {
                 logical[i]|=bit(j); logical[j]|=bit(i);
                 used|=bit(i)|bit(j); ++e;
             }
-        if (e>=3 && popcount(used)>=4 && !((bit(n)-bit(m))&~used)) {
+        if ((P==9 || (e>=3 && popcount(used)>=4)) && !((bit(n)-bit(m))&~used)) {
+            low=0;
+            if constexpr (P==9) {
+                // In a two-term test involving two new vertices at an
+                // old basis their nonadjacency follows from no squares.
+                if (refuted(g,n)) return;
+                assert(e<=4);
+                for (int j=0;j<m;j++) if (popcount(g[j])<3) low|=bit(j);
+                active=~Perm(0);
+                for(int j=m;j<n;j++)active&=fixed[slot[j]];
+            }
             ++supports;
-            for (int i=3;i<=min(e,28);++i) for (const Pattern& p:patterns[i])
+            for (int i=0;i<=min(e,28);++i) for (const Pattern& p:patterns[i])
                 if (p.used<=popcount(used) && p.used>=n-m) {
                     pat=&p;
                     place(0,0);
@@ -377,6 +574,7 @@ struct Placement {
         while (input>>g[m]) ++m;
         assert(0<m && m<=R);
         if (!prepare()) return;
+        if constexpr (P==9) initialise();
         ++cores;
         n=m;
         extend(m);
@@ -393,6 +591,11 @@ int main(int argc,char** argv) {
     assert(input.good());
     while (input>>s) a.read(s);
     cerr<<"graphs, matchings, partitions "<<graphs<<' '<<matchings<<' '<<partitions<<'\n';
+    if constexpr (P==9) {
+        cerr<<"short lists";
+        for (int k=0;k<=4;k++) cerr<<' '<<patterns[k].size();
+        cerr<<'\n';
+    }
     Placement b;
     while (getline(cin,s)) b.read(s);
     cerr<<"cores, supports, maps, candidates "<<cores<<' '<<supports<<' '

@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoDeletions.Check
+import TwoDeletions.Data12061
+import TwoDeletions.Data14734
+import TwoDeletions.Data19899
+import TwoDeletions.Data3365
+import TwoDeletions.Data798
+import TwoDeletions.Graph
+import TwoDeletions.Main
+import TwoDeletions.Search
+import TwoDeletions.Statement
 import DisjointObstructions.Crossing
 import DisjointObstructions.Examples
 import DisjointObstructions.Main
@@ -13093,4 +13103,30 @@ section
 #print axioms DisjointObstructions.sharp
 #print axioms DisjointObstructions.not_covered
 #print axioms DisjointObstructions.values
+end
+
+section
+#print axioms TwoDeletions.three_le_weight
+#print axioms TwoDeletions.three_le_minWeight
+#print axioms TwoDeletions.meets
+#print axioms TwoDeletions.covers
+#print axioms TwoDeletions.ends_apart
+#print axioms TwoDeletions.bipartite
+#print axioms TwoDeletions.triangle_two
+#print axioms TwoDeletions.triangle_meet
+#print axioms TwoDeletions.no_common
+#print axioms TwoDeletions.one_deletion
+#print axioms TwoDeletions.run_sound
+#print axioms TwoDeletions.ks_sound
+#print axioms TwoDeletions.row
+#print axioms TwoDeletions.critical_obstruction
+#print axioms TwoDeletions.table
+#print axioms TwoDeletions.line798_two
+#print axioms TwoDeletions.line798_meet
+#print axioms TwoDeletions.line798_no_common
+#print axioms TwoDeletions.line12061_meet
+#print axioms TwoDeletions.two_ways
+#print axioms TwoDeletions.L3365.disjoint_pair
+#print axioms TwoDeletions.L14734.disjoint_pair
+#print axioms TwoDeletions.L19899.disjoint_pair
 end

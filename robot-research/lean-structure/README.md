@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and eighty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last two hundred and eighty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -329,6 +329,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FlexibleEighteen/` | **a smallest obstruction to three colours that can move** ([049zzl](../math-model/fields/049zzl-flexible-at-eighteen.md)): 18 rays with 32 right angles that have no proper three-colouring, do have one after leaving out any ray or any right angle, and whose shape changes continuously. For every degree d ≥ 2 some placement needs numbers of degree d, and some placement needs a transcendental number. Without hypotheses. That fewer than 18 rays never move is a named hypothesis |
 | `SmallestTwoFailures/` | **two obstructions to three colours side by side: 90 families of 30 rays, each with two copies of Yu and Oh's thirteen rays and exactly four rays with only two right angles** ([049zzj](../math-model/fields/049zzj-thirty-rays-two-copies.md)). The 90 families, their count up to rotation and the case where the second copy is a rotated first one are proved without hypotheses. That 30 is the least number, and that no system on at most 31 rays that needs every ray has two such copies, rests on named hypotheses for the computer searches |
 | `DisjointObstructions/` | **a system without a colouring on at most 31 rays never has two separate obstructions to three colours** ([049zzk](../math-model/fields/049zzk-disjoint-obstructions.md)), so after leaving out all rays of one obstruction the rest has a proper three-colouring. If no single ray does that job, there are at least three smallest obstructions, any two with a ray in common and no ray in all. The geometry round Yu and Oh's thirteen rays is proved without hypotheses: the twelve further places, the bases that cross, and the table of angles. Named hypotheses are the computer searches, of which the one for 18 rays is new here |
+| `TwoDeletions/` | **systems in which leaving out one ray is not enough for three colours** ([049zzm](../math-model/fields/049zzm-two-deletions.md)): five systems with whole-number coordinates on 37 to 44 rays, all without a colouring and all needing every ray. On 37 rays every obstruction contains two of the same three rays, and no ray lies in all; three of the systems have two separate obstructions. For every graph without a colouring the rays left out lie together in at least three bases, and two separate obstructions split the graph of the pairs that suffice. No hypotheses. Not claimed: that 37 or 42 is the least number |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

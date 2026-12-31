@@ -63,6 +63,46 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DenseFifteen.Cert0
+import DenseFifteen.Cert1
+import DenseFifteen.Cert10
+import DenseFifteen.Cert11
+import DenseFifteen.Cert12
+import DenseFifteen.Cert13
+import DenseFifteen.Cert14
+import DenseFifteen.Cert15
+import DenseFifteen.Cert2
+import DenseFifteen.Cert3
+import DenseFifteen.Cert4
+import DenseFifteen.Cert5
+import DenseFifteen.Cert6
+import DenseFifteen.Cert7
+import DenseFifteen.Cert8
+import DenseFifteen.Cert9
+import DenseFifteen.CertAll
+import DenseFifteen.CertH0
+import DenseFifteen.CertH1
+import DenseFifteen.CertH2
+import DenseFifteen.Checks
+import DenseFifteen.Controls
+import DenseFifteen.Cover
+import DenseFifteen.Data
+import DenseFifteen.Edges
+import DenseFifteen.Eleven
+import DenseFifteen.ExRays
+import DenseFifteen.Examples
+import DenseFifteen.Fifteen
+import DenseFifteen.General
+import DenseFifteen.Main
+import DenseFifteen.Near
+import DenseFifteen.Num24
+import DenseFifteen.Rows
+import DenseFifteen.Statement
+import DenseFifteen.Tab18
+import DenseFifteen.TabH0
+import DenseFifteen.TabH1
+import DenseFifteen.TabH2
+import DenseFifteen.Three
 import WindingNumber.Compare
 import WindingNumber.Contract
 import WindingNumber.Examples
@@ -6217,4 +6257,22 @@ open WindingNumber
 #print axioms Examples.not_obtainable
 #print axioms Examples.ck_least
 #print axioms Examples.five_met
+end
+
+section
+open DenseFifteen
+#print axioms edge_table
+#print axioms fewest_rays
+#print axioms equal_ten
+#print axioms equal_eleven
+#print axioms cover_test15
+#print axioms the_theorem
+#print axioms geometry_alone
+#print axioms loose_count
+#print axioms Examples.eleven_exist
+#print axioms Examples.hypotheses_met
+#print axioms Examples.uncolourable_needed
+#print axioms Examples.eleven_sharp
+#print axioms Controls.leaf_tight
+#print axioms Controls.heads_needed
 end

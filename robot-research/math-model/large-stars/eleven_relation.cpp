@@ -1,4 +1,4 @@
-// 057zv. A smallest contradiction among the rays active at X.
+// 057zv and 057zw. A smallest contradiction among the rays active at X.
 // Within it, Y is present and NUM other rays are nonorthogonal to Y.
 #include <algorithm>
 #include <bit>
@@ -21,168 +21,7 @@ constexpr int minL=17-n;
 constexpr B bit(int i){return B(1)<<i;}
 int low(B f){return countr_zero(f);}
 constexpr B F=bit(n)-1;
-struct Graph{
-    B g[n],inside;
-    vector<B>tri,edges,trans;
-    void prepare(){
-        inside=0;tri.clear();edges.clear();trans.clear();
-        for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)if(bit(j)&g[i]){
-            B pair=bit(i)|bit(j),c=g[i]&g[j];
-            if(!c)edges.push_back(pair);
-            else if(low(c)>j){tri.push_back(pair|c);inside|=pair|c;}
-        }
-        assert(edges.size()<32);
-        for(B u=0;u<=F;u++){
-            bool ok=true;
-            for(B f=u;f;f&=f-1)if(u&g[low(f)]){ok=false;break;}
-            if(ok)for(B b:tri)if(!(u&b)){ok=false;break;}
-            if(ok)trans.push_back(u);
-        }
-    }
-    bool meets(B u,B fields)const{
-        for(B v=fields;v;v&=v-1)if(!(u&edges[low(v)]))return false;
-        return true;
-    }
-    // A marked edge xy forces strictly smaller squared projection
-    // at every other neighbour of x than at y, and vice versa.
-    bool dag(B marks)const{
-        B adj[n]{};
-        for(B f=marks;f;f&=f-1){
-            B e=edges[low(f)];int x=low(e),y=low(e&(e-1));
-            adj[y]=g[x]&~bit(y);adj[x]=g[y]&~bit(x);
-        }
-        B left=F;
-        while(left){
-            B ready=0;
-            for(B f=left;f;f&=f-1)if(!(adj[low(f)]&left))ready|=bit(low(f));
-            if(!ready)return false;
-            left&=~ready;
-        }
-        return true;
-    }
-};
-Graph graph;
-// Weight-one rays form a bipartite graph. Every other ray is
-// perpendicular to at most two of them.
-bool cone(B S){
-    for(auto adj:graph.g)if(popcount(adj&S)>2)return false;
-    B left=S,a=0,b=0;
-    while(left){
-        B z=bit(low(left));
-        B* colour=&a;
-        while(z){
-            if(z&(colour==&a?b:a))return false;
-            z&=left;
-            left&=~z;
-            *colour|=z;
-            B v=0;
-            for(B f=z;f;f&=f-1)v|=graph.g[low(f)]&S;
-            z=v;
-            colour=colour==&a?&b:&a;
-        }
-    }
-    return true;
-}
-// Propagate weights in every triple and marked pair. A weight
-// cannot vanish. Zero in this array denotes an unknown weight.
-int w[n];
-bool weights(B S,B marked){
-    fill(w,w+n,0);
-    for(B f=S;f;f&=f-1)w[low(f)]=1;
-    vector<B>blocks=graph.tri;
-    for(B f=marked;f;f&=f-1)blocks.push_back(graph.edges[low(f)]);
-    bool change;
-    do{
-        change=false;
-        for(B b:blocks){
-            int sum=1;B missing=0;
-            for(B f=b;f;f&=f-1){
-                int j=low(f);
-                if(w[j])sum-=w[j];
-                else missing|=bit(j);
-            }
-            if(!missing&&sum)return false;
-            if(popcount(missing)==1){
-                if(!sum)return false;
-                w[low(missing)]=sum;
-                if(sum==1)S|=missing;
-                change=true;
-            }
-        }
-    }while(change);
-    return cone(S);
-}
-// F choices covering the triples, and candidates restoring a
-// vertex deletion or an extra edge deletion in the F graph.
-struct Trial{
-    B choice,hit;
-};
-Trial valid[1<<n],drop[n][1<<n],need[31][1<<n];
-int nv,nd[n],ne[31];
-B unavoidable;
-void matrix(){
-    nv=0;fill(nd,nd+n,0);fill(ne,ne+31,0);
-    for(B p=0;p<=F;p++){
-        B missed=F;bool ok=true;
-        for(B b:graph.tri){
-            if(popcount(p&b)>1){ok=false;break;}
-            if(!(p&b))missed&=b;
-        }
-        if(!ok||!missed)continue;
-        B hit=0,bad=0;
-        for(int i=0;i<int(graph.edges.size());i++){
-            B b=graph.edges[i];
-            if(p&b)hit|=bit(i);
-            if((p&b)==b)bad|=bit(i);
-        }
-        if(bad){
-            if(missed==F&&popcount(bad)==1){
-                int j=low(bad);need[j][ne[j]++]={p,hit};
-            }
-        }else{
-            if(missed==F)valid[nv++]={p,hit};
-            for(B f=missed&~p;f;f&=f-1){
-                int j=low(f);drop[j][nd[j]++]={p,hit};
-            }
-        }
-    }
-    unavoidable=0;
-    for(int j=0;j<int(graph.edges.size());j++)if(!ne[j])unavoidable|=bit(j);
-}
-struct Sym{
-    B image[32],vertex[n];
-    B map(B a,const B* f){
-        B y=0;
-        for(B t=a;t;t&=t-1)y|=f[low(t)];
-        return y;
-    }
-};
-vector<Sym> sym;
-int perm[n]{};
-void extend(int i,B left,bool id){
-    if(i==n){
-        if(id)return;
-        Sym a{};
-        for(int j=0;j<n;j++)a.vertex[j]=bit(perm[j]);
-        int k=0;
-        for(B p:graph.edges){
-            B q=a.map(p,a.vertex);
-            auto it=find(graph.edges.begin(),graph.edges.end(),q);
-            assert(it!=graph.edges.end());
-            a.image[k++]=bit(it-graph.edges.begin());
-        }
-        sym.push_back(a);return;
-    }
-    for(B f=left;f;f&=f-1){
-        int j=low(f);
-        if(popcount(graph.g[i])!=popcount(graph.g[j]))continue;
-        bool ok=true;
-        for(int k=0;k<i;k++)if(bool(graph.g[i]&bit(k))!=bool(graph.g[j]&bit(perm[k]))){ok=false;break;}
-        if(!ok)continue;
-        perm[i]=j;
-        extend(i+1,left^bit(j),id&&i==j);
-    }
-}
+#include "active_markings.hpp"
 // Partition into equal and opposite classes, with the current
 // number of possible occupied labels and true or excluded literals.
 struct Holder{
@@ -207,77 +46,7 @@ void stats(){cerr<<"runs "<<calls<<" initial "<<initials<<" nodes "<<nodes<<" co
     for(int j=minL;j<=n;j++)cerr<<" "<<j<<":"<<fig[j];
     cerr<<"\n";
 }
-// Linear sign equations for oriented active projections.
-// Bit 0 indexes the constant term. Other bits index variables.
-struct Binary{
-    using V=__uint128_t;
-    struct Line{
-        V lo=0,hi=0;
-        void add(int i){
-            assert(i>=0&&i<256);
-            if(i<128)lo^=V(1)<<i;
-            else hi^=V(1)<<(i-128);
-        }
-        bool check()const{return hi||lo>1;}
-        int first()const{return lo?lidx(lo):128+lidx(hi);}
-        Line operator^(Line p)const{return {lo^p.lo,hi^p.hi};}
-    };
-    Line lin[256]{},seen[256]{};
-    bool add(Line t){
-        while(t.check()){
-            int u=t.first();
-            if(!u){
-                Line q=t;
-                q.lo^=1;
-                u=q.first();
-            }
-            if(!lin[u].check()){lin[u]=t;return true;}
-            t=t^lin[u];
-        }
-        return !t.lo;
-    }
-    bool check(int k,B *adj,B *mate,B *maybe){
-        int representative[32]{};
-        bool neg[32]{};
-        int r=0;
-        auto id=[](int i,int j){if(j<i)swap(i,j);return j*(j-1)/2+i+1;};
-        for(int i=0;i<k;i++){
-            int u=mate[i]?low(mate[i]):i;
-            if(u<i){representative[i]=representative[u];neg[i]=true;}
-            else representative[i]=r++;
-        }
-        auto dir=[&](int i,int j){
-            int a=representative[i],b=representative[j];assert(a!=b);
-            Line t;t.add(id(a,b));
-            if(neg[i]^neg[j]^(b<a))t.add(0);
-            return t;
-        };
-        for(int i=0;i<k;i++)for(B f=adj[i]&~(bit(i+1)-1);f;f&=f-1){
-            int j=low(f);
-            if(adj[i]&adj[j]){
-                int t=low(adj[i]&adj[j]);
-                if(t>j){
-                    if(!add(dir(i,j)^dir(j,t))||!add(dir(i,j)^dir(t,i)))return false;
-                }
-            }
-            for(B a=adj[i]^bit(j);a;a&=a-1){
-                int u=low(a);
-                for(B b=adj[j]^bit(i);b;b&=b-1){
-                    int v=low(b);
-                    if(u==v||maybe[u]&bit(j)||maybe[v]&bit(i))continue;
-                    Line t=dir(u,j)^dir(i,v);
-                    int z=id(u,v);
-                    if((mate[u]&adj[v])||(mate[v]&adj[u])){
-                        if(!add(t))return false;
-                    }else if(seen[z].check()){
-                        if(!add(t^seen[z]))return false;
-                    }else seen[z]=t;
-                }
-            }
-        }
-        return true;
-    }
-};
+#include "active_signs.hpp"
 // Search for leaf conflicts blocking every independent choice.
 struct Relation{
     B x,y,s;
@@ -323,7 +92,12 @@ struct Relation{
     Case witness[64];
     int nw=0,nr=0;
     List rows[1<<(n+5)];
+#if NUM == 11
+    B mandatory;
+    int needFree;
+#else
     B mandatory,initial;
+#endif
     // A witness for a dropped edge or vertex must avoid every
     // still-imposed conflict. Return true for a witness choosing Y.
     bool append(Trial e,B omit=0,B edge=0){
@@ -410,6 +184,47 @@ struct Relation{
         Binary test;
         return test.check(Y+1,adj,active,maybe);
     }
+#if NUM == 11
+    // Two distinct contributors at B are required at equality in 056y.
+    B needB=0,avoidB=0;
+    bool support(const Holder& d,B contacts){
+        B good=0,bad=0;
+        for(B f=needB;f;f&=f-1){
+            auto i=low(f),u=low(unit[i]);
+            if(!(contacts&bit(u))||(!d.ne[u]&&!(d.no&lb(ind(u,n)))))good|=bit(i);
+        }
+        for(B f=avoidB;f;f&=f-1)bad|=unit[low(f)];
+        for(B f=good;f;f&=f-1){
+            int i=low(f),u=low(unit[i]);
+            if(d.eq[u]&bad)continue;
+            for(B g=f&(f-1);g;g&=g-1){
+                int j=low(g),v=low(unit[j]);
+                if(d.eq[v]&bad)continue;
+                if(graph.g[i]&graph.g[j])continue;
+                if((contacts&bit(u))&&(contacts&bit(v))&&u!=v&&(d.no&lb(ind(u,v))))continue;
+                return true;
+            }
+        }
+        return false;
+    }
+    // Hidden Y pairs use two unattached vertices and cannot close
+    // a triangle in F or a square.
+    bool extra(B free,int need)const{
+        if(!need)return true;
+        if(popcount(free)<2*need)return false;
+        int i=low(free);free^=bit(i);
+        if(extra(free,need))return true;
+        B forbidden=0;
+        for(B f=graph.g[i];f;f&=f-1){
+            auto j=low(f);for(B g=graph.g[j]&~bit(i);g;g&=g-1)
+                forbidden|=graph.g[low(g)]&~bit(j);
+            forbidden|=graph.g[j];
+        }
+        for(B f=free&~forbidden;f;f&=f-1)
+            if(extra(free^bit(low(f)),need-1))return true;
+        return false;
+    }
+#endif
     // All selection rows blocked. Repeated leaf labels may still
     // correspond to a single actual leaf. Force a merge when needed.
     void final(const Holder& d){
@@ -421,7 +236,18 @@ struct Relation{
         int L=popcount(reps);
         if(L<minL)return;
         if(mandatory&~contacts)return;
+#if NUM == 11
+        if(K-popcount(contacts)<needFree)return;
+        if(needB&&!support(d,contacts))return;
+#endif
         if(!checks(d,contacts))return;
+#if NUM == 11
+        if(needFree){
+            B free=0;
+            for(B t=(bit(K)-1)&~contacts;t;t&=t-1)free|=pieces[low(t)];
+            if(!extra(free,needFree/2))return;
+        }
+#endif
         for(B f=reps;f;f&=f-1){
             int i=low(f);
             if(erase(d,d.eq[i]&F))continue;
@@ -487,6 +313,9 @@ struct Relation{
         if(!branch)return final(d);
         B contacts=roles;
         for(int i=0;i<K;i++)if(d.ne[i]||popcount(d.eq[i])>1)contacts|=bit(i);
+#if NUM == 11
+        if(K-popcount(contacts|mandatory)<needFree)return;
+#endif
         if(!checks(d,contacts))return;
         for(List q=branch;q;q&=q-1){
             int p=lidx(q);
@@ -499,7 +328,12 @@ struct Relation{
     // Units are Y pairs followed by individual unmarked vertices.
     void run(B X,B Y,B S,B forced){
         ++calls;
+#if NUM == 11
         x=X;y=Y;s=S;
+        needFree=2*max(0,popcount(X)-popcount(Y));
+#else
+        x=X;y=Y;s=S;
+#endif
         K=0;roles=0;req.clear();
         B used=0;
         auto put=[&](B c,bool role){
@@ -515,6 +349,19 @@ struct Relation{
         for(B f=F&~used;f;f&=f-1)put(bit(low(f)),s&bit(low(f)));
         mandatory=roles;
         for(B f=forced;f;f&=f-1)mandatory|=unit[low(f)];
+#if NUM == 11
+        needB=avoidB=0;
+        if(int(graph.tri.size())+popcount(x)==3){
+            for(int i=0;i<n;i++){
+                int z=0;
+                for(B e:graph.tri)z+=(e>>i)&1;
+                for(B g=x;g;g&=g-1)z+=(graph.edges[low(g)]>>i)&1;
+                if(w[i]||z>1)avoidB|=bit(i);
+                else if(z==1)needB|=bit(i);
+            }
+            if(popcount(needB)<2)return;
+        }
+#endif
         Holder d;
         d.count=K;
         B adj[n]{};
@@ -522,7 +369,11 @@ struct Relation{
             B c=pieces[i];
             d.eq[i]=bit(i);d.ne[i]=0;
             for(B f=c;f;f&=f-1)adj[i]|=graph.g[low(f)];
+#if NUM == 11
+            if((c&s)||(c&avoidB))d.no|=lb(ind(i,special));
+#else
             if(c&s)d.no|=lb(ind(i,special));
+#endif
             for(int j=0;j<i;j++){
                 B v=pieces[j];
                 if(adj[i]&v){
@@ -599,7 +450,13 @@ void emit(B x,B y,B ux,B uy){
     int t=graph.tri.size();
     int p=popcount(x),q=popcount(y);
     if((n==11&&t+p<3)||p>5||q>n-minL||unavoidable&~(x|y))return;
+#if NUM == 11
+    // Choose the orientation with a + e <= b + e.
+    if(uy&one||2*p-q>n-minL)return;
+    if((n-2*q-popcount((one|(two&graph.inside))&~uy))/2+q<p)return;
+#else
     if(uy&one)return;
+#endif
     B can=F&~(ux|uy),opt=can&graph.inside,need=can&~graph.inside;
     if(popcount(need)+max(p,q)>8)return;
     if(!graph.dag(x)||!graph.dag(y))return;
@@ -608,6 +465,9 @@ void emit(B x,B y,B ux,B uy){
     for(B w=opt;;w=(w-1)&opt){
         B s=w|need;
         bool sat=popcount(s)+max(p,q)>8;
+#if NUM == 11
+        if((n-2*q-popcount((one|(two&graph.inside)|s)&~uy))/2+q<p)sat=true;
+#endif
         for(B u:good)if((s&u)==s){sat=true;break;}
         if(!sat&&weights(s,x|y)){
             ++marks;

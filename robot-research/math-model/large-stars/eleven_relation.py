@@ -1,4 +1,4 @@
-"""057zv. Generate smaller active contradictions at eleven common rays.
+"""057zv, 057zw. Generate active contradictions at eleven common rays.
 Save stdout for the separate final tests. Progress is written to stderr.
 """
 from pathlib import Path
@@ -16,7 +16,7 @@ def main():
     if not __debug__:
         raise SystemExit('Run with assertions enabled')
     sizes = {int(z) for z in sys.argv[1:]} or {9, 10}
-    assert sizes <= {9, 10}
+    assert sizes <= {9, 10, 11}
     graphs = {()}
     for n in range(1, max(sizes)+1):
         graphs = {canonical(h) for g in graphs for h in extend(g)}

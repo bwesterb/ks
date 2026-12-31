@@ -1,16 +1,18 @@
 // 056bp32. Extend a complete six by one basis missing a partner,
 // then append bases each missing exactly two old positions.
 // Argument 6, 7 or 8 is the number of input bases.
+// Suffix d allows duplicate witnesses of a contact.
 constexpr int N=6;
 #include "replacement_sources.hpp"
 #include "../squared_intervals.hpp"
 
+bool repeated=false;
 struct Seven : Engine{
     long long kept=0;
     void record(Alt& r)override{
         for(int z:r.last){
             bool ok=true;
-            if(z<432){
+            if(!repeated&&z<432){
                 int h=(z-288)/48;
                 for(int i=0;i<6;i++)if(i!=r.x&&f.slot[r.x][i]==h)ok=false;
             }
@@ -106,9 +108,12 @@ template<int H>struct Extend{
                     bool good=true;
                     for(int k=0;k<H-2;k++){
                         int i=w[k],c=m[i][x];
-                        // Both partners contacting i cannot use
-                        // their common ray, nor have the same target.
-                        if(c<288&&(c/96==t[i]/96||c/32%3==(f-288)/48||t[i]/32%3==(f-288)/16%3))good=false;
+                        // Both partners contacting i use their common
+                        // ray exactly when the targets in i agree.
+                        if(c>=288)continue;
+                        bool same=c/96==t[i]/96;
+                        if((!repeated&&same)||same!=(c/32%3==(f-288)/48)
+                            ||same!=(t[i]/32%3==(f-288)/16%3))good=false;
                     }
                     if(!good)continue;
                 }
@@ -138,7 +143,8 @@ template<int H>struct Extend{
                 // p and q are old targets outside the new basis. A
                 // common normal in a contacting old basis cannot be a
                 // new slot. Distinct slots cannot hit adjacent targets.
-                if(p==q||(r==t[y]/32%3?bool(g[p]&g[q]&active):bool(g[p]>>q&1)))h=0;
+                bool same=r==t[y]/32%3;
+                if(p==q?(!repeated||!same):(same?bool(g[p]&g[q]&active):bool(g[p]>>q&1)))h=0;
                 else h&=comp[m[y][x]][t[y]][k];
             }
             while(h){
@@ -180,6 +186,7 @@ template<int H>void apply(){
 int main(int argc,char** argv){
     assert(argc==2);
     string s=argv[1];
+    if(s.size()==2&&s.back()=='d'){repeated=true;s.pop_back();}
     if(s=="6"){
         Seven e;run(e);cerr<<e.kept<<" kept\n";
     }else if(s=="7")apply<7>();

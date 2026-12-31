@@ -260,15 +260,18 @@ def positive(a,h):
     assert sum(c*(lo if c>0 else hi)**i for (i,j),c in a.items())>0
 
 
-def realize(g,seed,record):
+def realize(g,seed,record,verify=positive,select=None):
     swap,a,b,h=record
     d=max(h)[0]
     k=h[d,0]
-    assert 1<=d<=3 and k>0
+    assert 1<=d<=4 and k>0
     # The monic polynomial for u=k*t, and an irreducibility check.
     f=tuple(h.get((i,0),0)*k**(d-1-i) for i in range(d))+(1,)
     p=2 if d!=2 or f[1]%2 else 3
-    K.select(f,p)
+    if select is None:
+        K.select(f,p)
+    else:
+        select(f)
     t=K([0,Fraction(1,k)])
 
     def val(u):
@@ -303,7 +306,7 @@ def realize(g,seed,record):
         per=not dot(G,P[i],P[j])
         if per!=bool(g[i]>>j&1):
             return 'more' if per else 'less'
-    positive(a,h)
+    verify(a,h)
     return G,P,f
 
 

@@ -2,6 +2,7 @@
 // of a complete five. Three with no duplicate targets (argument 3)
 // yield eight-base sources for further extension. Four allowing
 // duplicate targets (argument 4) test the raw pair count J=32.
+// Option 3d allows duplicate witnesses in the three-replacement test.
 constexpr int N=5;
 #include "replacement_sources.hpp"
 
@@ -151,9 +152,9 @@ struct Nine : Engine{
 int main(int argc,char** argv){
     Nine e;
     if(argc>1){
-        assert(argc==2&&(string(argv[1])=="3"||string(argv[1])=="4"));
+        assert(argc==2&&(string(argv[1])=="3"||string(argv[1])=="4"||string(argv[1])=="3d"));
         e.size=argv[1][0]-'0';
-        e.allow_duplicates=e.size==4;
+        e.allow_duplicates=e.size==4||string(argv[1])=="3d";
     }
     run(e);
     cerr<<"edges "<<e.edges<<" cliques "<<e.fours<<" ordered "<<e.ordered

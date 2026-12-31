@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoFullTriples.Cells
+import TwoFullTriples.Examples
+import TwoFullTriples.Existence
+import TwoFullTriples.Final
+import TwoFullTriples.General
+import TwoFullTriples.Height
+import TwoFullTriples.LowPairs
+import TwoFullTriples.Main
+import TwoFullTriples.Private
+import TwoFullTriples.Rays
+import TwoFullTriples.Repairs
+import TwoFullTriples.Statement
 import OddFive.Examples
 import OddFive.Geometry
 import OddFive.Main
@@ -7579,4 +7591,37 @@ section
 #print axioms OddFive.nine_six
 #print axioms OddFive.Examples.met
 #print axioms OddFive.Examples.size_needed
+end
+
+section
+#print axioms TwoFullTriples.cell_iff
+#print axioms TwoFullTriples.obstructs_iff
+#print axioms TwoFullTriples.obstructs_iff_cover
+#print axioms TwoFullTriples.essential_iff
+#print axioms TwoFullTriples.terminal_private
+#print axioms TwoFullTriples.arrow_private
+#print axioms TwoFullTriples.mask_ssubset
+#print axioms TwoFullTriples.exists_search_order
+#print axioms TwoFullTriples.height_le
+#print axioms TwoFullTriples.Setup.numbers
+#print axioms TwoFullTriples.Setup.covered
+#print axioms TwoFullTriples.exists_candidate
+#print axioms TwoFullTriples.not_forces_of
+#print axioms TwoFullTriples.three_full_of
+#print axioms TwoFullTriples.eight_pairs_of
+#print axioms TwoFullTriples.two_full_triples_of
+#print axioms TwoFullTriples.candidate_exists
+#print axioms TwoFullTriples.no_numbers
+#print axioms TwoFullTriples.short_contact_needed
+#print axioms TwoFullTriples.height_sharp
+#print axioms TwoFullTriples.no_obstruction_below_two
+#print axioms TwoFullTriples.not_forces_disjoint
+#print axioms TwoFullTriples.Setup.few
+#print axioms TwoFullTriples.lowPairs_seven
+#print axioms TwoFullTriples.searchEmpty_iff
+#print axioms TwoFullTriples.lowPairs_one
+#print axioms TwoFullTriples.not_forces
+#print axioms TwoFullTriples.three_full
+#print axioms TwoFullTriples.eight_pairs
+#print axioms TwoFullTriples.two_full_triples
 end

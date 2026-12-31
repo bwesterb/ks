@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightPairs.Coordinates
+import EightPairs.Core
+import EightPairs.Eight
+import EightPairs.ExampleData
+import EightPairs.Examples
+import EightPairs.Main
+import EightPairs.Order
+import EightPairs.Signs
+import EightPairs.Statement
+import EightPairs.Steps
 import SevenApart30.Budget
 import SevenApart30.Centre
 import SevenApart30.Counts
@@ -4710,4 +4720,30 @@ section
 #print axioms SevenApart30.Examples.forms_needed
 #print axioms SevenApart30.Examples.five_needed
 #print axioms SevenApart30.Examples.contact_needed
+end
+
+section
+#print axioms EightPairs.signsFit
+#print axioms EightPairs.exists_inOrder
+#print axioms EightPairs.built_core
+#print axioms EightPairs.exists_case
+#print axioms EightPairs.not_sixteen
+#print axioms EightPairs.piece_eighteen
+#print axioms EightPairs.Case.independent
+#print axioms EightPairs.Case.disjoint_records
+#print axioms EightPairs.Case.forced_adj
+#print axioms EightPairs.both_one_iff
+#print axioms EightPairs.reached_kRays
+#print axioms EightPairs.allField_eq
+#print axioms EightPairs.recover
+#print axioms EightPairs.recover_seventeen
+#print axioms EightPairs.twelve_of_twentynine
+#print axioms EightPairs.thirteen_of_thirty
+#print axioms EightPairs.any_seventeen
+#print axioms EightPairs.coordinates_seventeen
+#print axioms EightPairs.known
+#print axioms EightPairs.cosines_seventeen
+#print axioms EightPairs.Examples.good_case
+#print axioms EightPairs.Examples.good_refuted
+#print axioms EightPairs.Examples.two_normals_needed
 end

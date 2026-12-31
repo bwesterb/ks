@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and sixty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and sixty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -207,6 +207,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `StarsApart/` | **two groups of bases round two centres, of any size, no base through both:** of two directions at least as far apart as the centres, one can be set to 1 while both centres are 0. A direction for which it fails lies strictly within half the angle of the centres from the line halfway between them, and that bound is sharp. No hypothesis ([056br](../math-model/base-types/056br-two-stars.md)) |
 | `PathsGenerate/` | **when the six chains between the colours of a three-colouring recover the whole system** (always adding the direction at right angles to two known ones): exactly when every proper closed part can be coloured with two of the labels. For any graph and any number of labels; in Conway–Kochen it always works, by the kernel. No hypothesis ([060i](../math-model/holonomy/060i-which-paths-generate.md)) |
 | `DirectContacts/` | **six chains between the four octants at a frame off the system use at least six bases, seven if all six are single right angles;** with exactly six bases there are at least eight right angles between them. No hypothesis ([060j](../math-model/holonomy/060j-direct-contacts.md)) |
+| `EveryDirection/` | **if no 45-degree cap hits all of at most 14 bases, then for every direction, in the list or not, some cap contains it and misses exactly one base;** so any plane can be made 0 at the price of one mistake. With 11, 12 or 13 bases one can also protect any three, two or one of them from being the missed one. In Conway–Kochen (17 bases) it holds as well. No hypothesis. No list of at most 14 bases without a perfect cap is known ([039e](../math-model/islands/039e-every-direction.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

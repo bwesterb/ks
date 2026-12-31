@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EveryDirection.Blocker
+import EveryDirection.Cells
+import EveryDirection.Counts
+import EveryDirection.Cyl
+import EveryDirection.Examples
+import EveryDirection.Fourteen
+import EveryDirection.Main
+import EveryDirection.Moments
+import EveryDirection.Quadratic
+import EveryDirection.Rule
+import EveryDirection.Simplex
+import EveryDirection.Statement
 import DirectContacts.Bound
 import DirectContacts.Count
 import DirectContacts.Estimate
@@ -8021,4 +8033,30 @@ open DirectContacts
 #print axioms Examples.octants_needed
 #print axioms Examples.ck_meets
 #print axioms Examples.sum_sharp
+end
+
+section
+#print axioms EveryDirection.rule
+#print axioms EveryDirection.sameCost
+#print axioms EveryDirection.generalRule
+#print axioms EveryDirection.matrixForm
+#print axioms EveryDirection.bestDirection
+#print axioms EveryDirection.islandArea
+#print axioms EveryDirection.throughout
+#print axioms EveryDirection.noCap_of_uncolourable
+#print axioms EveryDirection.table
+#print axioms EveryDirection.twelveBasis
+#print axioms EveryDirection.oneAndZero
+#print axioms EveryDirection.freeZeros
+#print axioms EveryDirection.radius
+#print axioms EveryDirection.clusters
+#print axioms EveryDirection.K14_text
+#print axioms EveryDirection.everyDirectionAvoiding
+#print axioms EveryDirection.everyDirectionWorks
+#print axioms EveryDirection.everyDirectionUncolourable
+#print axioms EveryDirection.planeOff
+#print axioms EveryDirection.Examples.ck_noCap
+#print axioms EveryDirection.Examples.ck_card
+#print axioms EveryDirection.Examples.ck_works
+#print axioms EveryDirection.Examples.noCap_needed
 end

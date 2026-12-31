@@ -49,7 +49,8 @@ struct ShortGraph {
                 } else ref[i][j]=ref[j][i]={a,b,f};
             }
         }
-        // Fix orientations. A degree-two vertex is the sole private ray.
+        // Fix orientations. The neighbours of any degree-two vertex
+        // must already have their orientations fixed independently.
         int prior=sys.rank;
         for (int x=0; x<n; x++) {
             Mask a=g[x], b=a&(a-1), c=b&(b-1);
@@ -163,6 +164,7 @@ int check(ShortGraph& G) {
 }
 }
 
+#ifndef SINGLETON_EXTENSION
 int main() {
     map<int,array<int,5>> totals;
     string s;
@@ -179,3 +181,4 @@ int main() {
         cerr<<'\n';
     }
 }
+#endif

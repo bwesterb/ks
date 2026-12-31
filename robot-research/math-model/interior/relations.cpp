@@ -2,6 +2,7 @@
 // Write the remaining systems of log inequalities for compare.py.
 #include <algorithm>
 #include <array>
+#include <unordered_set>
 #include <bit>
 #include <cassert>
 #include <cstdint>
@@ -122,6 +123,43 @@ struct Pattern {
         }
     }
 
+#ifdef KS_SIGNED_ORDERS
+    // Sort isolated edge colours, allowing octant permutations.
+    unordered_set<unsigned> patterns;
+    bool unique(){
+        vector<int> pairs,others;
+        for(int i=0;i<n;++i){
+            if(popcount(adjacent[i])==1){
+                int j=countr_zero(adjacent[i]);
+                if(popcount(adjacent[j])==1){
+                    if(i<j){
+                        if(colour[i]>colour[j])return false;
+                        pairs.push_back(4*colour[i]+colour[j]);
+                    }
+                    continue;
+                }
+            }
+            others.push_back(colour[i]);
+        }
+        array<int,4> permutation{0,1,2,3};
+        unsigned best=~0u;
+        do{
+            unsigned key=0;
+            for(int x:others)key=key*4+permutation[x];
+            if((key<<(pairs.size()*4))>=best)continue;
+            array<int,7> codes;
+            int k=0;
+            for(int c:pairs){
+                int a=permutation[c/4],b=permutation[c%4];
+                codes[k++]=4*min(a,b)+max(a,b);
+            }
+            sort(codes.begin(),codes.begin()+k);
+            for(int j=0;j<k;j++)key=key*16+codes[j];
+            best=min(best,key);
+        }while(next_permutation(permutation.begin(),permutation.end()));
+        return patterns.insert(best).second;
+    }
+#endif
     bool first(){
         if(automorphisms.empty()){
             Map image{};
@@ -137,6 +175,24 @@ struct Pattern {
             }
         }
         return true;
+    }
+#endif
+#ifdef KS_SIGNED_ORDERS
+    vector<Mask> sets;
+    bool initial = true;
+    void independents(Mask chosen,Mask free){
+        for(Mask t:triples)if(!(t&chosen)){
+            for(Mask u=t&free;u;u&=u-1){
+                int v=countr_zero(u);
+                independents(chosen|bit(v),free&~adjacent[v]&~bit(v));
+            }
+            return;
+        }
+        sets.push_back(chosen);
+        for(;free;free&=free-1){
+            int v=countr_zero(free);
+            independents(chosen|bit(v),(free&(free-1))&~adjacent[v]);
+        }
     }
 #endif
     void solve();
@@ -217,7 +273,22 @@ struct Set {
     }
 };
 
+#ifdef KS_SIGNED_ORDERS
+#include "log_order.hpp"
+#endif
 struct State {
+#ifdef KS_SIGNED_ORDERS
+    LogOrder logs;
+    bool start(const Pattern& p){
+        logs.fill();
+        for(int x=0;x<n;x++)for(int y=0;y<x;y++)if(adjacent[x]&bit(y)){
+            int d=p.colour[x]^p.colour[y];
+            logs.edge(d,x,y);
+            if(p.forest[x]&bit(y))logs.merge(d,d,x,y);
+        }
+        return logs.ok();
+    }
+#endif
     Matrix adjacent{}, same[4]{}, less[4]{};
     Set used, free;
 
@@ -243,6 +314,9 @@ struct State {
         auto [i,x,y]=lookup[e];
         int d=p.colour[x]^p.colour[y];
         if(adjacent[x]&bit(y))return false;
+#ifdef KS_SIGNED_ORDERS
+        if(!logs.allowed(i,d,x,y))return false;
+#endif
         if(!i){
             // A new edge must create neither a triangle, a square
             // nor an additional labelled edge of the forest.
@@ -271,8 +345,15 @@ struct State {
         if(!i){
             free.drop(e);
             used.add(e);
+#ifdef KS_SIGNED_ORDERS
+            logs.edge(p.colour[x]^p.colour[y],x,y);
+            if(!logs.ok())return false;
+#endif
             return orthogonal(p,x,y);
         }
+#ifdef KS_SIGNED_ORDERS
+        logs.merge(i,p.colour[x]^p.colour[y],x,y);
+#endif
         // Merge the whole classes. A relation previously excluded
         // in this branch cannot be forced by the merge.
         for(Mask a=same[i][x];a;a&=a-1)for(Mask b=same[i][y];b;b&=b-1){
@@ -281,6 +362,9 @@ struct State {
             used.add(f);
             free.drop(f);
         }
+#ifdef KS_SIGNED_ORDERS
+        if(!logs.ok())return false;
+#endif
         Mask group=same[i][x]|same[i][y];
         Mask after=less[i][x]|less[i][y];
         for(int z=0;z<n;++z){
@@ -298,6 +382,9 @@ struct State {
             same[i][x]=bit(x)|p.paired[i][x];
         for(int x=0;x<n;++x)for(int y=0;y<x;++y)
             if((adjacent[x]&bit(y))&&!orthogonal(p,x,y))return false;
+#ifdef KS_SIGNED_ORDERS
+        if(!start(p))return false;
+#endif
         for(int i=0;i<4;++i)for(int x=0;x<n;++x)for(int y=0;y<x;++y){
             int e=index_of(i,x,y);
             lookup[e]={i,x,y};
@@ -310,6 +397,20 @@ struct State {
 
 // For each possible colouring, list the relations that could prevent it.
 vector<Set> rows;
+#ifdef KS_SIGNED_ORDERS
+bool build_rows(Pattern& p,const State& root){
+    if(p.initial){
+        p.initial=false;
+        p.independents(0,bit(n)-1);
+        stable_sort(p.sets.begin(),p.sets.end(),[](Mask x,Mask y){return popcount(x)<popcount(y);});
+    }
+    rows.clear();
+    for(Mask s:p.sets){
+        Mask missed_edge[4]{};
+        for(int i=1;i<=3;++i)
+            for(Mask b:p.edges[i])if(!(s&b))missed_edge[i]|=b&-b;
+        if(missed_edge[1] && missed_edge[2] && missed_edge[3])continue;
+#else
 bool build_rows(const Pattern& p,const State& root){
     rows.clear();
     for(Mask s=0;s<bit(n);++s){
@@ -318,13 +419,18 @@ bool build_rows(const Pattern& p,const State& root){
         if(!ok)continue;
         for(Mask u=s;u;u&=u-1)if(p.adjacent[countr_zero(u)]&s){ok=false;break;}
         if(!ok)continue;
+#endif
         Set blockers;
         for(Mask u=s;u;u&=u-1)for(Mask v=u&(u-1);v;v&=v-1)
             blockers.add(index_of(0,countr_zero(u),countr_zero(v)));
         bool eligible[4]{};
         for(int i=1;i<=3;++i){
+#ifdef KS_SIGNED_ORDERS
+            Mask missed=missed_edge[i];
+#else
             Mask missed=0;
             for(Mask b:p.edges[i])if(!(s&b))missed|=bit(countr_zero(b));
+#endif
             eligible[i]=!missed;
             // Each ray in s forces its plane normal to zero.
             // One endpoint per missed edge forces its normal to one.
@@ -361,8 +467,39 @@ bool build_rows(const Pattern& p,const State& root){
 
 void search(const Pattern& p, State state){
     ++totals[n].nodes;
+#ifdef KS_PROGRESS
+    if(totals[n].nodes % 1000000 == 0){
+        auto t=totals[n];
+        cerr<<"graphs "<<t.graphs<<" starts "<<t.starts<<" nodes "<<t.nodes
+            <<" records "<<t.leaves<<'\n';
+    }
+#endif
     Set best;
     int count=4*Bits+1;
+#ifdef KS_SIGNED_ORDERS
+    // Test each geometric relation at most once per node.
+    Set known;
+    for(const Set& r:rows){
+        if(!(r&state.used).empty())continue;
+        Set options=r&state.free;
+        if(options.empty())return;
+        if((options&known).size()>=count)continue;
+        Set check;
+        for(int i=0;i<4;i++)check.w[i]=options.w[i]&~known.w[i];
+        while(!check.empty()){
+            int e=check.take();
+            if(!state.allowed(p,e)){
+                state.free.drop(e);
+                options.drop(e);
+            }else known.add(e);
+        }
+        if(options.empty())return;
+        if(options.size()<count){
+            best=options;
+            count=options.size();
+        }
+    }
+#else
     for(const Set& r:rows){
         if(!(r&state.used).empty())continue;
         Set options=r&state.free;
@@ -381,6 +518,7 @@ void search(const Pattern& p, State state){
             count=options.size();
         }
     }
+#endif
     if(best.empty()){
         ++totals[n].leaves;
         cout<<p.code<<" ";
@@ -401,6 +539,9 @@ void Pattern::solve(){
     ++totals[n].octants;
 #if KS_INTERIORS > 11
     if(!first())return;
+#ifdef KS_SIGNED_ORDERS
+    if(automorphisms.size()==4096 && !unique())return;
+#endif
 #endif
     State root;
     if(!root.init(*this))return;

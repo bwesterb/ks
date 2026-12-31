@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import QuarticPencil.Algebra
+import QuarticPencil.Examples
+import QuarticPencil.Family
+import QuarticPencil.Five
+import QuarticPencil.Four
+import QuarticPencil.Octic
+import QuarticPencil.Pencil
+import QuarticPencil.Statement
 import Hinges.Blocks
 import Hinges.Main
 import Hinges.Span
@@ -10830,4 +10838,20 @@ open Hinges
 #print axioms four_theorem
 #print axioms velocity_span_theorem
 #print axioms reconstruction_step_theorem
+end
+
+section
+open QuarticPencil QuarticPencil.Examples
+#print axioms special_of_three
+#print axioms special_of_three_bases
+#print axioms sumsToZero_of_four
+#print axioms fullRank_of_centre
+#print axioms ck_fullRank
+#print axioms sumsToZero_of_five
+#print axioms fullRank_of_five
+#print axioms at_most_four
+#print axioms ck_fullRank_five
+#print axioms four_possible
+#print axioms one_basis
+#print axioms two_not_enough
 end

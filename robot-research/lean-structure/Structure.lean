@@ -63,6 +63,21 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourTests.Cert
+import FourTests.Examples
+import FourTests.Exposed
+import FourTests.Face
+import FourTests.Helly
+import FourTests.Lists
+import FourTests.Logs
+import FourTests.Main
+import FourTests.Nudge
+import FourTests.Poles
+import FourTests.Quat
+import FourTests.Rays
+import FourTests.Sharp
+import FourTests.Spectra
+import FourTests.Statement
 import SingleBit.Chain
 import SingleBit.Examples
 import SingleBit.Lists
@@ -12806,4 +12821,31 @@ section
 #print axioms SingleBit.Examples.needs_rays
 #print axioms SingleBit.Examples.nineteen29
 #print axioms SingleBit.Examples.one_basis
+end
+
+section
+#print axioms FourTests.one_frame
+#print axioms FourTests.exposed_face
+#print axioms FourTests.log_maximiser
+#print axioms FourTests.convex_test
+#print axioms FourTests.failure_averages
+#print axioms FourTests.failure_frames
+#print axioms FourTests.four_from_45
+#print axioms FourTests.four_suffice
+#print axioms FourTests.four_at_45_iff
+#print axioms FourTests.ten_suffice
+#print axioms FourTests.certificate_four
+#print axioms FourTests.certificate_ten
+#print axioms FourTests.unoriented_rays
+#print axioms FourTests.same_label
+#print axioms FourTests.scalar_test
+#print axioms FourTests.four_needed
+#print axioms FourTests.below_fails
+#print axioms FourTests.good_frame_iff
+#print axioms FourTests.axes_log
+#print axioms FourTests.axes_unoriented
+#print axioms FourTests.average_needs_45
+#print axioms FourTests.three_fail
+#print axioms FourTests.one_label_not_unique
+#print axioms FourTests.left_handed
 end

@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import StrongLinks.Count
+import StrongLinks.Criterion
+import StrongLinks.Examples
+import StrongLinks.Harmonic
+import StrongLinks.Losses
+import StrongLinks.Main
+import StrongLinks.Ninth
+import StrongLinks.NinthCheck
+import StrongLinks.NinthData
+import StrongLinks.Rigid
+import StrongLinks.Statement
+import StrongLinks.Table
+import StrongLinks.Winners
 import ParityBlocks.Boundary
 import ParityBlocks.Colour
 import ParityBlocks.Example25
@@ -12201,4 +12214,34 @@ section
 #print axioms ParityBlocks.Examples.sharp17
 #print axioms ParityBlocks.Examples.sharp18
 #print axioms ParityBlocks.Examples.geometric_example
+end
+
+section
+open StrongLinks
+#print axioms restore
+#print axioms clash_five
+#print axioms extend_five
+#print axioms some_colour
+#print axioms two_fail
+#print axioms placed
+#print axioms rigid
+#print axioms fifty
+#print axioms three_triples
+#print axioms unused_slot
+#print axioms atMostFive
+#print axioms three_right_angles
+#print axioms half_projection
+#print axioms not_both_half
+#print axioms fourMore
+#print axioms fiveMore
+#print axioms ranges25
+#print axioms ranges26
+#print axioms twoMarks
+#print axioms twoWithPole
+#print axioms nineListed
+#print axioms bothValues
+#print axioms eightBases
+#print axioms nineBases
+#print axioms Examples.exists_pattern
+#print axioms Examples.exists_26
 end

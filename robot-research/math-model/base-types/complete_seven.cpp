@@ -49,10 +49,13 @@ struct Complete : Pattern {
     }
 };
 
-int main(){
+// With argument 6, emit the signed six-base input for 056bp29.
+int main(int argc,char**argv){
+    assert(argc==1 || (argc==2 && string(argv[1])=="6"));
+    int target=argc==1?7:6;
     prepare();
     set<string> codes{"-00-"};
-    for(int n=3;n<=7;n++){
+    for(int n=3;n<=target;n++){
         set<string> out;
         for(auto& c:codes){
             Complete x;
@@ -63,7 +66,7 @@ int main(){
         codes.swap(out);
     }
     for(auto& c:codes){
-        Pattern y;y.n=7;y.decode(c);
+        Pattern y;y.n=target;y.decode(c);
         cout<<"# "<<c<<"\n";
         all(y);
     }

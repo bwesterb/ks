@@ -1,4 +1,4 @@
-// 059. Look for prescribed forbidden pairs of ones in at most 16 real rays.
+// 059. Look for prescribed forbidden pairs of ones in at most 16 or 17 real rays.
 // A successful test is only necessary. A skipped case has a colouring or
 // violates one of the conditions proved in the note.
 #include <algorithm>
@@ -16,7 +16,11 @@ constexpr Mask bit(int i) { return 1u << i; }
 #define FOR(i,mask) for(Mask t_##i=(mask),i; t_##i && (i=countr_zero(t_##i),true); t_##i&=t_##i-1)
 
 namespace {
+#ifdef KS_ORDER31
+constexpr int N=17;
+#else
 constexpr int N=16;
+#endif
 Mask g[N]{}, nearby[N]{};
 vector<Mask> bases, colours;
 int m;
@@ -37,7 +41,7 @@ void colour(Mask yes, Mask no) {
 // neighbourhood in g. 'live' records colourings allowing it to be one.
 struct Candidate {
     Mask neighbours;
-    bitset<512> live;
+    bitset<1024> live;
     vector<int> incompatible;
 };
 vector<Candidate> cand;
@@ -56,7 +60,7 @@ void outside(Mask d, Mask free) {
 bool prepare() {
     colours.clear();
     colour(0,0);
-    assert(colours.size()<=512);
+    assert(colours.size()<=1024);
     cand.clear();
     for (int i=0;i<m;i++) {
         Candidate a{};

@@ -47,7 +47,7 @@ def independent(g, available, k):
     return independent(g,rest-g[x],k-1) or independent(g,rest,k)
 
 
-def components(work):
+def components(work, save=None):
     # The generator adds a vertex of minimum degree. In addition
     # to the square test exclude a triangle through the new vertex.
     text=(ROOT/'interior'/'generate.cpp').read_text()
@@ -63,6 +63,8 @@ def components(work):
     for s in rows:
         g=decode(s)
         if not independent(g,set(range(14)),6):
+            if save is not None:
+                save.append(s)
             yield g
 
 
@@ -122,10 +124,10 @@ def quotients(g,m):
             yield canonical(a,c)
 
 
-def patterns(work):
+def patterns(work, save=None):
     counts=[]
     result=set()
-    for g in components(work):
+    for g in components(work, save):
         ms=list(matchings(g,set(range(14))))
         counts.append(len(ms))
         for m in ms:

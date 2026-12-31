@@ -1,6 +1,7 @@
-// Eight or nine outside pairs. See 059b and 059c for the two graphs being joined.
+// Seven to nine outside pairs. See 059b through 059e for the two graphs being joined.
 #include <algorithm>
 #include <array>
+#include <set>
 #include <bit>
 #include <bitset>
 #include <cassert>
@@ -19,13 +20,20 @@ using namespace std;
 using Mask = unsigned;
 constexpr Mask bit(int i) { return 1u << i; }
 #define FOR(i,mask) for (Mask t_##i=(mask),i; t_##i && (i=countr_zero(t_##i),true); t_##i&=t_##i-1)
-#ifdef KS_NINE
+#if defined(KS_SEVEN)
+constexpr int P=7;
+#elif defined(KS_NINE)
 constexpr int P=9;
 #else
 constexpr int P=8;
 #endif
-constexpr int B=2*P, R=30-B;
-using Graph = array<Mask,30>;
+#ifdef KS_ORDER31
+constexpr int Limit=31, MaxEdges=7;
+#else
+constexpr int Limit=30, MaxEdges=4;
+#endif
+constexpr int B=2*P, R=Limit-B;
+using Graph = array<Mask,Limit>;
 using Row = array<Mask,P>;
 
 template<class T> Mask neighbours(Mask set, const T& g) {
@@ -45,7 +53,7 @@ vector<Mask> triangles(const Graph& g,int n) {
     return bs;
 }
 long long graphs, matchings, partitions, cores, supports, maps, candidates;
-long long rejected[31]{};
+long long rejected[Limit+1]{};
 
 // Terminal indices are the classes of a partition of the outside pairs.
 // allowed and contact are A and C in 059. We keep the original graph,
@@ -100,6 +108,31 @@ struct Pattern {
 };
 vector<Pattern> patterns[29];
 
+// Only on the new nine-pair run. Shortlist the degree histograms
+// actually available for the few supports admitting five or more edges.
+bool building=false;
+set<unsigned long long> histograms;
+void record(const Mask* adj,int m,int n,int e) {
+    if (e<5) return;
+    vector<pair<int,int>> pairs;
+    for(int i=0;i<n;++i) FOR(j,adj[i]&(bit(i)-1)) pairs.emplace_back(i,j);
+    assert(int(pairs.size())==e && e<=MaxEdges);
+    for(Mask a=0;a<bit(e);++a)if(popcount(a)>=5) {
+        int d[R]{};
+        FOR(k,a) {
+            auto [i,j]=pairs[k];
+            ++d[i]; ++d[j];
+        }
+        bool ok=true;
+        unsigned long long h=0;
+        for(int i=0;i<n;++i) {
+            if(d[i]) h+=1ULL<<(4*d[i]);
+            else if(i>=m)ok=false;
+        }
+        if(ok)histograms.insert(h);
+    }
+}
+
 struct Outside {
     array<Mask,B> g;
     Row pair{}, contacts{}, different{}, part{};
@@ -139,7 +172,13 @@ struct Outside {
         p.order();
         if constexpr (P==9) {
             // The bound is checked separately when generating the supports.
-            if (p.edges>4) return;
+            if (p.edges>MaxEdges) return;
+            if (p.edges>4) {
+                unsigned long long h=0;
+                for(int i=0;i<n;++i) if(p.required[i])
+                    h+=1ULL<<(4*popcount(p.required[i]));
+                if(!histograms.contains(h))return;
+            }
             for (Mask i=0;i<bit(n);++i) p.live[i]=hit[all^neighbours(i,part)];
         } else {
             assert(p.edges>=3 && p.used>=4);
@@ -186,7 +225,7 @@ struct Outside {
 
 // For dot expansions with exactly two nonzero terms, signs must differ.
 // The last bit is the constant in an affine equation over the two-element field.
-constexpr int Dots=30*29/2;
+constexpr int Dots=Limit*(Limit-1)/2;
 using Equation = bitset<Dots+1>;
 int indexOf(int i,int j) {
     if (i<j) swap(i,j);
@@ -421,7 +460,7 @@ struct Placement {
         for (int u=0;u<p.n;++u) for (int v=0;v<u;++v) {
             int i=where[u],j=where[v];
             if (i<m || j<m || (p.contact[u]&bit(v))) continue;
-            if (P==8 && !(p.allowed[u]&bit(v)) && !disjoint(i,j)) {
+            if (P!=9 && !(p.allowed[u]&bit(v)) && !disjoint(i,j)) {
                 if ((x[i]&x[j]) || (neighbours(x[i],x)&x[j])) return;
                 edge(x,i,j);
             } else if (!(x[i]&bit(j))) pending.emplace_back(i,j);
@@ -477,7 +516,7 @@ struct Placement {
         const Pattern& p=*pat;
         int u=p.seq[d];
         where[u]=i;
-        if constexpr (P==8) {
+        if constexpr (P!=9) {
             place(d+1,occupied|bit(i));
             return;
         }
@@ -549,7 +588,8 @@ struct Placement {
                 // In a two-term test involving two new vertices at an
                 // old basis their nonadjacency follows from no squares.
                 if (refuted(g,n)) return;
-                assert(e<=4);
+                assert(e<=MaxEdges);
+                if (building) record(logical,m,n,e);
                 for (int j=0;j<m;j++) if (popcount(g[j])<3) low|=bit(j);
                 active=~Perm(0);
                 for(int j=m;j<n;j++)active&=fixed[slot[j]];
@@ -586,6 +626,15 @@ struct Placement {
 int main(int argc,char** argv) {
     assert(argc==2);
     string s;
+    Placement b;
+    vector<string> inside;
+    while(getline(cin,s))inside.push_back(s);
+    if constexpr(P==9 && Limit==31) {
+        building=true;
+        for (auto& t:inside) b.read(t);
+        building=false;
+        cores=supports=0;
+    }
     Outside a;
     ifstream input(argv[1]);
     assert(input.good());
@@ -593,12 +642,11 @@ int main(int argc,char** argv) {
     cerr<<"graphs, matchings, partitions "<<graphs<<' '<<matchings<<' '<<partitions<<'\n';
     if constexpr (P==9) {
         cerr<<"short lists";
-        for (int k=0;k<=4;k++) cerr<<' '<<patterns[k].size();
+        for (int k=0;k<=MaxEdges;k++) cerr<<' '<<patterns[k].size();
         cerr<<'\n';
     }
-    Placement b;
-    while (getline(cin,s)) b.read(s);
+    for (auto& t:inside) b.read(t);
     cerr<<"cores, supports, maps, candidates "<<cores<<' '<<supports<<' '
         <<maps<<' '<<candidates<<'\n';
-    for (int n=0;n<=30;++n) if (rejected[n]) cerr<<n<<' '<<rejected[n]<<'\n';
+    for (int n=0;n<=Limit;++n) if (rejected[n]) cerr<<n<<' '<<rejected[n]<<'\n';
 }

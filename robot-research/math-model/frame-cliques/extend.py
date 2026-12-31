@@ -1,5 +1,6 @@
 """Append an eighth frame with five or six contacts. See 057f §4."""
 from functools import lru_cache
+from math import isqrt
 from itertools import combinations, product
 import sys
 from orders import (SEVEN, signs, constraints, quotient, project, primitive,
@@ -29,7 +30,7 @@ def equation(A,B,C):
 
 @lru_cache(None)
 def compatible(pair,backwards,k,t):
-    # The frames are j,i,7. R(j,i) and R(j,7) have already been chosen.
+    # The frames are j,i,n. R(j,i) and R(j,n) have already been chosen.
     A = transpose(pair) if backwards else signs(pair)
     AT = signs(pair) if backwards else transpose(pair)
     B = signs(k)
@@ -39,28 +40,30 @@ def compatible(pair,backwards,k,t):
 
 
 def extensions(s,M,m):
-    old = dict(zip(combinations(range(7),2),M))
-    assert len(M)==21
+    n = isqrt(len(s))
+    assert n in (7,8) and m in (1,2)
+    old = dict(zip(combinations(range(n),2),M))
+    assert len(M)==n*(n-1)//2
     A,B,V = {},{},{}
 
     def slots_ok(i,a,b):
         for j in A:
-            if s[j*7+i]!='.' and ((s[j*7+i]==A[j])+(s[i*7+j]==a)+(B[j]==b)>1):
+            if s[j*n+i]!='.' and ((s[j*n+i]==A[j])+(s[i*n+j]==a)+(B[j]==b)>1):
                 return False
             if B[j]!=b:
                 continue
-            for k in range(7):
-                if (k not in (i,j) and s[i*7+k]==a and s[j*7+k]==A[j]
-                        and s[k*7+i]==s[k*7+j]):
+            for k in range(n):
+                if (k not in (i,j) and s[i*n+k]==a and s[j*n+k]==A[j]
+                        and s[k*n+i]==s[k*n+j]):
                     return False
         return True
 
     def assign(todo,top):
         if not todo:
-            code = ''.join(s[7*i:7*i+7]+A[i] for i in range(7))
-            code += ''.join(B[i] for i in range(7))+'-'
-            data = tuple(old[i,j] if j<7 else V[i]
-                         for i,j in combinations(range(8),2))
+            code = ''.join(s[n*i:n*i+n]+A[i] for i in range(n))
+            code += ''.join(B[i] for i in range(n))+'-'
+            data = tuple(old[i,j] if j<n else V[i]
+                         for i,j in combinations(range(n+1),2))
             yield code,data
             return
         i = todo[0]
@@ -92,13 +95,13 @@ def extensions(s,M,m):
                 del V[i]
             del A[i],B[i]
 
-    for missing in combinations(range(7),m):
-        yield from assign(tuple(i for i in range(7) if i not in missing)+missing,0)
+    for missing in combinations(range(n),m):
+        yield from assign(tuple(i for i in range(n) if i not in missing)+missing,0)
 
 
 def possible(s,M):
     d,E,L = constraints(s,M)
-    assert d in (122,127)
+    assert d in (122,127,164,169)
     for reverse in (True,False):
         Q = quotient(d,E,reverse)
         if Q is None or any(not row or max(row)<=0 for row in Q):

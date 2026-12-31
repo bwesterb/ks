@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeTerminals.Check
+import ThreeTerminals.Cubic
+import ThreeTerminals.Examples
+import ThreeTerminals.Five
+import ThreeTerminals.Frame
+import ThreeTerminals.Hand
+import ThreeTerminals.Integer
+import ThreeTerminals.Main
+import ThreeTerminals.Quadratic
+import ThreeTerminals.Reduce
+import ThreeTerminals.Rigid
+import ThreeTerminals.Search
+import ThreeTerminals.Small
+import ThreeTerminals.Sound
+import ThreeTerminals.Statement
+import ThreeTerminals.Table
 import ThreeStars.Checked
 import ThreeStars.Costs
 import ThreeStars.Examples
@@ -4954,4 +4970,43 @@ section
 #print axioms ThreeStars.twofold
 #print axioms ThreeStars.Examples.peres
 #print axioms ThreeStars.Examples.cost_real
+end
+
+section
+open ThreeTerminals
+#print axioms ex111
+#print axioms ex110
+#print axioms ex100
+#print axioms ex000
+#print axioms ex17
+#print axioms tt_unique
+#print axioms ex15
+#print axioms root_unique
+#print axioms cubicQ_irreducible
+#print axioms field15
+#print axioms field15_degree
+#print axioms all_ones_card
+#print axioms four_bases
+#print axioms lower000_bases'
+#print axioms rigid15
+#print axioms no13a
+#print axioms no13b
+#print axioms no13c
+#print axioms no14
+#print axioms signsPossible
+#print axioms search14
+#print axioms search15
+#print axioms short_clauses
+#print axioms clause_bases
+#print axioms lower000_rays
+#print axioms one_missing
+#print axioms one_missing_sharp
+#print axioms nae_bounds
+#print axioms nae_sharp
+#print axioms nae_tradeoff
+#print axioms nae_unique
+#print axioms pairs_needed
+#print axioms four_sharp
+#print axioms graph_thirteen
+#print axioms search16_premises
 end

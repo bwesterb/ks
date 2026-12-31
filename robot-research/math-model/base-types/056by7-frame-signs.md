@@ -14,6 +14,13 @@ Record required zeros separately. All sign equations below
 use nonzero entries, with a stated convention for the last
 propagation test.
 
+The frame sign patterns and determinant product on triangles
+already appear in
+[057e §1](../frame-cliques/057e-seven-dense-frames.md).
+Below we use a cofactor formula to retain the orientation
+variables under linear elimination, including on partial
+graphs, and combine it with path and projection tests.
+
 ## 1. Parity along contacts
 
 Suppose frames F = (i,a,b), G = (j,c,d) have disjoint ray sets

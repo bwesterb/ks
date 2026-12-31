@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoPartitions.Counts
+import TwoPartitions.Examples
+import TwoPartitions.Exclude
+import TwoPartitions.Graph
+import TwoPartitions.Main
+import TwoPartitions.Place
+import TwoPartitions.PlaceData
+import TwoPartitions.Shifts
+import TwoPartitions.Sizes
+import TwoPartitions.Statement
 import HigherCounts.Averaging
 import HigherCounts.Centre
 import HigherCounts.CentreRows
@@ -11652,4 +11662,53 @@ section
 #print axioms HigherCounts.row_zero_two
 #print axioms HigherCounts.row_zero_one
 #print axioms HigherCounts.row_ten
+end
+
+section
+#print axioms TwoPartitions.spread
+#print axioms TwoPartitions.only_two
+#print axioms TwoPartitions.rank_eq
+#print axioms TwoPartitions.exact_of
+#print axioms TwoPartitions.axis
+#print axioms TwoPartitions.shift
+#print axioms TwoPartitions.orbit_ne
+#print axioms TwoPartitions.rays
+#print axioms TwoPartitions.dual_connected
+#print axioms TwoPartitions.exact_shift
+#print axioms TwoPartitions.cosines
+#print axioms TwoPartitions.gap_of
+#print axioms TwoPartitions.good_of
+#print axioms TwoPartitions.good_usual
+#print axioms TwoPartitions.good_four
+#print axioms TwoPartitions.good_eighteen
+#print axioms TwoPartitions.table
+#print axioms TwoPartitions.allSizes
+#print axioms TwoPartitions.iv_spec
+#print axioms TwoPartitions.exact_place
+#print axioms TwoPartitions.checkedI
+#print axioms TwoPartitions.checkedII
+#print axioms TwoPartitions.checkedIII
+#print axioms TwoPartitions.placements
+#print axioms TwoPartitions.Placed.step
+#print axioms TwoPartitions.one
+#print axioms TwoPartitions.two
+#print axioms TwoPartitions.four
+#print axioms TwoPartitions.fifth
+#print axioms TwoPartitions.normal
+#print axioms TwoPartitions.excluded
+#print axioms TwoPartitions.lastExcluded
+#print axioms TwoPartitions.choices_all
+#print axioms TwoPartitions.zeroOne_eq
+#print axioms TwoPartitions.colours_card
+#print axioms TwoPartitions.counts
+#print axioms TwoPartitions.different
+#print axioms TwoPartitions.size_ten
+#print axioms TwoPartitions.exact_every
+#print axioms TwoPartitions.fromNine
+#print axioms TwoPartitions.lines_ok
+#print axioms TwoPartitions.threePatterns
+#print axioms TwoPartitions.Examples.no_shifts_ten
+#print axioms TwoPartitions.Examples.size_nine
+#print axioms TwoPartitions.Examples.size_2027
+#print axioms TwoPartitions.Examples.one_only
 end

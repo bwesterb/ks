@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty-eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -173,6 +173,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SmallCuts/` | **where a system of at most 31 directions, in which none can be left out, can be cut in two.** A cut of at most three right angles has exactly three, and one side is a single direction or a base whose three directions lie in no other base. When two directions cut the system, there are at least 29 directions, two parts, and a table of what each part can force. The possible cuts of four right angles are listed. Hypotheses: forcing a 0 needs 20 directions, forcing a 1 needs 23 ([054b](../math-model/small-cuts/054b-two-vertex-cuts.md), [054c](../math-model/small-cuts/054c-three-and-four-edge-cuts.md)) |
 | `WindingNumber/` | **rings of right angles wind little round every viewpoint.** Take an uncolourable system with `T` bases and a viewpoint at a right angle to none of its directions. Then rings of right angles can be chosen that visit each direction at least as often as it occurs in bases, and that together wind at most `T` − 1 times round the viewpoint. If no such rings exist, a colouring follows. Also the version for one direction that cannot be 0, with one single ring when five bases are left. No hypothesis; Gallai's theorem of 1958 on graphs is proved here too ([051n](../math-model/connectivity/051n-winding-number.md)) |
 | `DenseFifteen/` | **few loose bases from 15 bases on**, for a flat uncolourable list of bases: at most three loose ones on at most 30 directions with at least 15 bases; at most two on at most 29 directions with at least 16; with `FourLoose/` also at most three on at most 29 with at least 14. Most of it follows from the fewest directions that flat lists of 10 to 13 bases can have in space, which is proved here too. No hypothesis ([046e](../math-model/four-loose/046e-density-at-fifteen-bases.md)) |
+| `OneHighRay/` | **one busy direction is not enough.** A list of bases on at most 31 directions has a colouring if one direction lies in at least three of them, no other direction that lies in two or more bases has a right angle outside the bases, and the busy one has at most two such right angles and mates in two or more bases together. This is one of the four hypotheses of `ThirtySevenContacts/`. One case missing in the text (two pentagons and two single bases) is proved. No hypothesis ([041i](../math-model/matching/041i-one-high-ray.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

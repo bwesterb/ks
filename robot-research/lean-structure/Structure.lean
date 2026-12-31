@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneHighRay.Choose
+import OneHighRay.Close
+import OneHighRay.Examples
+import OneHighRay.Main
+import OneHighRay.Setup
+import OneHighRay.Special
+import OneHighRay.Statement
 import DenseFifteen.Cert0
 import DenseFifteen.Cert1
 import DenseFifteen.Cert10
@@ -6275,4 +6282,20 @@ open DenseFifteen
 #print axioms Examples.eleven_sharp
 #print axioms Controls.leaf_tight
 #print axioms Controls.heads_needed
+end
+
+section
+#print axioms OneHighRay.one_high_ray
+#print axioms OneHighRay.three_at_high
+#print axioms OneHighRay.three_meet
+#print axioms OneHighRay.at_most_two
+#print axioms OneHighRay.High.colouring
+#print axioms OneHighRay.closing
+#print axioms OneHighRay.Pos.choose
+#print axioms OneHighRay.Pos.two_two
+#print axioms OneHighRay.High.sole
+#print axioms OneHighRay.High.tough
+#print axioms OneHighRay.Examples.met
+#print axioms OneHighRay.Examples.met_colouring
+#print axioms OneHighRay.Examples.ck_control
 end

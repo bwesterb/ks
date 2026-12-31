@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveBowties.Bases
+import FiveBowties.Examples
+import FiveBowties.Main
+import FiveBowties.Moves
+import FiveBowties.Shape
+import FiveBowties.Slopes
+import FiveBowties.Statement
+import FiveBowties.Three
 import QuarticMaximum.Examples
 import QuarticMaximum.Main
 import QuarticMaximum.Statement
@@ -10593,4 +10601,22 @@ open QuarticMaximum
 #print axioms mono_isQuartic
 #print axioms step_fails_without_maximum
 #print axioms standard_not_maximiser
+end
+
+section
+#print axioms FiveBowties.five_bowties
+#print axioms FiveBowties.five_forced
+#print axioms FiveBowties.four_bowties
+#print axioms FiveBowties.three_bowties
+#print axioms FiveBowties.all_centres
+#print axioms FiveBowties.not_four_fixed
+#print axioms FiveBowties.three_fixed
+#print axioms FiveBowties.all_two
+#print axioms FiveBowties.eleven_bases
+#print axioms FiveBowties.not_once
+#print axioms FiveBowties.choose_two
+#print axioms FiveBowties.no_five_rays
+#print axioms FiveBowties.no_five
+#print axioms FiveBowties.example_five
+#print axioms FiveBowties.control_apart
 end

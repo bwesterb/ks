@@ -63,6 +63,41 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CaseTrees.Bits
+import CaseTrees.Checks
+import CaseTrees.EightAAll
+import CaseTrees.EightACert0
+import CaseTrees.EightACert1
+import CaseTrees.EightACert2
+import CaseTrees.EightACert3
+import CaseTrees.EightACert4
+import CaseTrees.EightACert5
+import CaseTrees.EightACert6
+import CaseTrees.EightACert7
+import CaseTrees.EightACert8
+import CaseTrees.EightACert9
+import CaseTrees.EightATables
+import CaseTrees.EightBAll
+import CaseTrees.EightBCert0
+import CaseTrees.EightBCert1
+import CaseTrees.EightBCert10
+import CaseTrees.EightBCert2
+import CaseTrees.EightBCert3
+import CaseTrees.EightBCert4
+import CaseTrees.EightBCert5
+import CaseTrees.EightBCert6
+import CaseTrees.EightBCert7
+import CaseTrees.EightBCert8
+import CaseTrees.EightBCert9
+import CaseTrees.EightBTables
+import CaseTrees.Eights
+import CaseTrees.Engine
+import CaseTrees.Examples
+import CaseTrees.Frame
+import CaseTrees.Main
+import CaseTrees.Sound
+import CaseTrees.Statement
+import CaseTrees.Steps
 import CrossedStars.Data
 import CrossedStars.Equality
 import CrossedStars.Examples
@@ -13374,4 +13409,26 @@ section
 #print axioms CrossedStars.ck_nine
 #print axioms CrossedStars.y15_crossed
 #print axioms CrossedStars.y15_K
+end
+
+section
+#print axioms CaseTrees.tb_meet
+#print axioms CaseTrees.step_good
+#print axioms CaseTrees.cover_good
+#print axioms CaseTrees.check_good
+#print axioms CaseTrees.checks_good
+#print axioms CaseTrees.all_ex
+#print axioms CaseTrees.Frame.colouring
+#print axioms CaseTrees.tablesA
+#print axioms CaseTrees.tablesB
+#print axioms CaseTrees.Pattern.frame
+#print axioms CaseTrees.EightA.all
+#print axioms CaseTrees.EightB.all
+#print axioms CaseTrees.eight_colourable
+#print axioms CaseTrees.no_extreme_eight
+#print axioms CaseTrees.at_most_25
+#print axioms CaseTrees.Examples.met
+#print axioms CaseTrees.Examples.refused
+#print axioms CaseTrees.Examples.triangle_not
+#print axioms CaseTrees.Examples.not_closed
 end

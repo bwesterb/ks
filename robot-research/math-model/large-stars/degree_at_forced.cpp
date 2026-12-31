@@ -1,4 +1,4 @@
-// 057zzah. Degree of a ray on 25 real rays forcing four ones.
+// 057zzah, 057zzai. Degree of a ray on 25 real rays forcing four ones.
 // Include the relabelling and angular tools of 051k and 057zzaf.
 #include <ctime>
 #define main oldmain
@@ -18,7 +18,8 @@ struct SolverX {
     Mask N;
     Graph base;
     vector<Mask> c,rows,pairs;
-    Mask mate[limit]{};
+    Mask mate[limit]{},invalid=0,allpairs=0;
+    int frequency[limit]{},maxdeg[limit]{},minimum=3;
     vector<pair<int,int>> swaps;
     set<Graph> seen;
     SolverX(const Graph& g,int n,int k):n(n),k(k),N(bit(n)-1),base(g){
@@ -36,6 +37,27 @@ struct SolverX {
             for(int j=0;j<i;j++)if(!((g[i]^g[j])&~(bit(i)|bit(j))))swaps.emplace_back(i,j);
         }
         assert(int(pairs.size())==k);
+        if(n==15&&wings==4){
+            int total=wings+int(c.size());
+            if(total==11)minimum=4;
+            if(total==11&&c.size()-k<3)return;
+            for(Mask a:c)for(Mask b=a;b;b&=b-1)frequency[first(b)]++;
+            for(Mask a:pairs)allpairs|=a;
+            for(int i=0;i<n;i++){
+                maxdeg[i]=8+int(frequency[i]==4)-int(bool(mate[i]));
+                if(frequency[i]>total-9)invalid|=bit(i);
+                if(frequency[i]==total-9){
+                    int lone=0,sum=0;
+                    for(Mask a=g[i];a;a&=a-1){
+                        int j=first(a);
+                        if(frequency[j]>=4)invalid|=bit(i);
+                        if(frequency[j]==1)lone++;
+                        sum+=frequency[j]-1;
+                    }
+                    if(lone>=2 || sum>6)invalid|=bit(i);
+                }
+            }
+        }
         color(0,0);
         sort(rows.begin(),rows.end(),[](Mask x,Mask y){return size_of(x)<size_of(y);});
         if(rows.empty()||size_of(rows.back())<5)return;
@@ -55,7 +77,7 @@ struct SolverX {
     // Relabel after adjoining a distinct formal label to each
     // pair and a looped centre. No geometric assumptions on the
     // labels enter this isomorphism test.
-    void leaf(const Graph& g){
+    void leaf(const Graph& g,const vector<Mask>& rows){
         active.leaves++;
         Graph keyg=g;
         keyg[n+k]=bit(n+k);
@@ -66,7 +88,10 @@ struct SolverX {
         if(!seen.insert(key(keyg,n+k+1)).second)return;
         Linear raw;if(!raw.reduce(g,n))return;
         active.tests++;
-        Frame examine(wings,n,k,int(c.size()),base,g);
+        Mask candidates=N;
+        if(n==15)for(Mask s:rows)candidates&=s;
+        if(n==15&&wings==4)candidates&=~neighbours(g,invalid);
+        Frame examine(wings,n,k,int(c.size()),base,g,candidates);
     }
     // A real extension keeps some independent selections and
     // eliminates the rest. P contains all still possible marks.
@@ -74,10 +99,18 @@ struct SolverX {
         active.nodes++;if(active.nodes%1000000==0)active.print();
         Graph edge{};
         for(int i=0;i<n;i++)if(size_of(g[i])+int(bool(mate[i]))>6)P&=~g[i];
-        if(size_of(P)<3)return;
+        Mask can=N;
+        if(n==15&&wings==4){
+            P&=~neighbours(g,invalid);
+            for(int i=0;i<n;i++){
+                if(size_of(g[i])>maxdeg[i])return;
+                if(size_of(g[i])==maxdeg[i])can&=~bit(i);
+            }
+        }
+        if(size_of(P)<minimum || (minimum==4&&size_of(P&~allpairs)<3))return;
         for(int i=0;i<n;i++){
             Mask d=neighbours(g,g[i]);
-            edge[i]=N&~(g[i]|d|neighbours(g,d)|ban[i]);
+            if(can&bit(i))edge[i]=can&~(g[i]|d|neighbours(g,d)|ban[i]);
         }
         for(auto[i,j]:swaps){
             Mask q=((g[i]^g[j])|edge[i]|edge[j])&~(bit(i)|bit(j));
@@ -100,7 +133,7 @@ struct SolverX {
         bool potential=false;
         for(Mask s:c){
             Mask u=P&s;
-            if(size_of(u)<3||size_of(s)<5)u=0;
+            if(size_of(u)<minimum||size_of(s)<5)u=0;
             if(u){
                 Mask v=0;
                 for(Mask t:this->c)if(t&u){
@@ -108,7 +141,7 @@ struct SolverX {
                     while(a&&(s&~z&(g[first(a)]|edge[first(a)])))a&=a-1;
                     if(!a)v|=z;
                 }
-                u=size_of(v)>=3?v:0;
+                u=size_of(v)>=minimum && (minimum==3||size_of(v&~allpairs)>=3)?v:0;
             }
             if(u)potential=true;
             if(u==P)continue;
@@ -125,7 +158,7 @@ struct SolverX {
         if(!potential)return;
         if(!Search::strict(g,n))return;
         if(P!=P0){visit(g,ban,P,c);return;}
-        if(low==999){leaf(g);return;}
+        if(low==999){leaf(g,c);return;}
         for(Mask a=row;a;a&=a-1){
             int i=first(a);
             for(Mask b=edge[i]&a;b;b&=b-1){
@@ -149,7 +182,7 @@ struct Gen{
     set<Graph> seen;
     void visit(const Graph&g,int n,int t,int k,Mask dual){
         if(!seen.insert(key(g,n)).second)return;
-        if(n==order && k==duals && t+k>=5){
+        if(n==order && k==duals && t+k>=5 && (n!=15 || wings+t+k>=11)){
             SolverX z(g,n,k);
         }
         if(k && (k==duals || n+2*(duals-k)<order))return;

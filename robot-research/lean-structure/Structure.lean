@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import MateConic.Conic
+import MateConic.Examples
+import MateConic.Main
+import MateConic.Statement
 import LinkedWings.Cores
 import LinkedWings.Examples
 import LinkedWings.Main
@@ -10342,4 +10346,19 @@ open LinkedWings
 #print axioms LinkedWings.Examples.one_basis_needs_another
 #print axioms LinkedWings.Examples.outgoing_projection
 #print axioms LinkedWings.Examples.incoming_not_projection
+end
+
+section
+#print axioms MateConic.same_base_degree
+#print axioms MateConic.same_base_root
+#print axioms MateConic.other_base_degree
+#print axioms MateConic.other_base_root
+#print axioms MateConic.same_base_core
+#print axioms MateConic.conic_poly
+#print axioms MateConic.conics_differ
+#print axioms MateConic.base_conic
+#print axioms MateConic.mateNormal_eq
+#print axioms MateConic.Examples.same_base_occurs
+#print axioms MateConic.Examples.other_base_occurs
+#print axioms MateConic.Examples.same_base_needs_unknown
 end

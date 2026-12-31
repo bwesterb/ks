@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoExceptions.Examples
+import TwoExceptions.General
+import TwoExceptions.Graph28
+import TwoExceptions.Interface
+import TwoExceptions.Main
+import TwoExceptions.Numbers
+import TwoExceptions.Peres
+import TwoExceptions.Real
+import TwoExceptions.Statement
 import CubicCurve.Closest
 import CubicCurve.Curve
 import CubicCurve.Examples
@@ -9241,4 +9250,45 @@ section
 #print axioms CubicCurve.Examples.hypotheses_met
 #print axioms CubicCurve.Examples.boundary_needed
 #print axioms CubicCurve.Examples.zero_needed
+end
+
+section
+#print axioms TwoExceptions.only_two_exceptions
+#print axioms TwoExceptions.only_two_exceptions'
+#print axioms TwoExceptions.island_recovers
+#print axioms TwoExceptions.shared_ray_suffices
+#print axioms TwoExceptions.degree_suffices
+#print axioms TwoExceptions.just_F_below
+#print axioms TwoExceptions.thirteen_fourteen
+#print axioms TwoExceptions.positive_of_island
+#print axioms TwoExceptions.config
+#print axioms TwoExceptions.selectable
+#print axioms TwoExceptions.signs_fit
+#print axioms TwoExceptions.SignsFit.mono
+#print axioms TwoExceptions.two_matchings
+#print axioms TwoExceptions.Sides.two_labels
+#print axioms TwoExceptions.Sides.third_label
+#print axioms TwoExceptions.Sides.active
+#print axioms TwoExceptions.Sides.row
+#print axioms TwoExceptions.Sides.distance
+#print axioms TwoExceptions.Sides.blocked_iff
+#print axioms TwoExceptions.Sides.count_pairs
+#print axioms TwoExceptions.Sides.count_bases
+#print axioms TwoExceptions.Sides.count_loose
+#print axioms TwoExceptions.Sides.bounds
+#print axioms TwoExceptions.search_short
+#print axioms TwoExceptions.reduction
+#print axioms TwoExceptions.private_any_order
+#print axioms TwoExceptions.shared_any_order
+#print axioms TwoExceptions.Peres.alone
+#print axioms TwoExceptions.Peres.number
+#print axioms TwoExceptions.Graph28.unsigned
+#print axioms TwoExceptions.Graph28.selectable
+#print axioms TwoExceptions.Graph28.signs_needed
+#print axioms TwoExceptions.Examples.is_island
+#print axioms TwoExceptions.Examples.island36
+#print axioms TwoExceptions.Examples.config36
+#print axioms TwoExceptions.Examples.not_selectable36
+#print axioms TwoExceptions.Examples.conway_kochen
+#print axioms TwoExceptions.Examples.three_labels
 end

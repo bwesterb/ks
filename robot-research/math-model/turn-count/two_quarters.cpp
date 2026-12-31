@@ -273,6 +273,7 @@ void run(int id) {
     check_triple();
 }
 }
+#ifndef KS_NO_QUARTER_MAIN
 int main(int argc,char** argv){
 #ifdef NDEBUG
     cerr<<"Run with assertions enabled.\n";
@@ -283,3 +284,4 @@ int main(int argc,char** argv){
     assert(id==1||id==2);
     tuned::run(id);
 }
+#endif

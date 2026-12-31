@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last eighty-three folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last eighty-four folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -128,6 +128,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `LinearRelations/` | a smallest system in which every ray satisfies one linear equation with coefficients in a field K: **all coordinates then need only square roots over K**. On at most 30 rays, if the rays with coordinates in K meet every base, one square root is enough; that last part rests on the rule that a forced 0 needs 20 rays, `ForcedZeroRule` ([049h](../math-model/fields/049h-linear-relations.md)) |
 | `OnePair/` | at most 31 rays, none of which can be left out: remove any ray v and all rays at a right angle to it; **exactly one part of what is left keeps v from being 1**, and it has at least 18 rays. If v has at least 8 right angles on 29 rays (9 on 30, 10 on 31), nothing falls apart. Rests on three searches, on 15, 16 and 17 rays ([051d](../math-model/connectivity/051d-one-exceptional-pair.md)) |
 | `ClosedNeighbourhood/` | what happens at a ray v when any set of its neighbours is removed: **exactly which removals allow v = 1 and which allow v = 0**. With exactly 11 bases, a ray in one base with one further right angle has its own neighbour v outside the base, all neighbours of v lie in only one base, and removing the ray **forces v to 1**. No hypothesis, except for the bounds that count rays ([058](../math-model/neighbourhood-types/058-deleting-a-closed-neighbourhood.md)) |
+| `TypeCosts/` | what it takes to link two rays that are not at a right angle: **2 bases so that they are never both 1, 3 bases so that a 1 at one forces a 1 at the other, 6 bases so that they are always equal**; examples for every allowed angle, and most of the table of all types of one and two rays. The minima have no hypothesis; the complete description at six bases rests on one search, `NinePatterns` ([057](../math-model/type-costs/057-implication-and-equality.md), [057b](../math-model/type-costs/057b-six-base-equality.md), [057c](../math-model/type-costs/057c-one-and-two-terminal-table.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

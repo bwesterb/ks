@@ -63,6 +63,28 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TypeCosts.Costs
+import TypeCosts.Equality
+import TypeCosts.Examples
+import TypeCosts.Family
+import TypeCosts.Finite
+import TypeCosts.Graph
+import TypeCosts.Graph17
+import TypeCosts.Main
+import TypeCosts.Patterns
+import TypeCosts.Quad
+import TypeCosts.Rays
+import TypeCosts.RowsG
+import TypeCosts.RowsI
+import TypeCosts.RowsJ
+import TypeCosts.RowsK
+import TypeCosts.RowsP
+import TypeCosts.Sharp
+import TypeCosts.Six
+import TypeCosts.SixMain
+import TypeCosts.Statement
+import TypeCosts.Table17
+import TypeCosts.Table57c
 import ClosedNeighbourhood.Basic
 import ClosedNeighbourhood.Criterion
 import ClosedNeighbourhood.Drop
@@ -3789,4 +3811,63 @@ section
 #print axioms ClosedNeighbourhood.Examples.pole_removal
 #print axioms ClosedNeighbourhood.Examples.uncolourable_needed
 #print axioms ClosedNeighbourhood.eleven_removable
+end
+
+section
+open TypeCosts
+#print axioms minima
+#print axioms implication
+#print axioms equality_six
+#print axioms equality_needs_six
+#print axioms forbid_both
+#print axioms row_one
+#print axioms forbid_oneZero
+#print axioms row_two
+#print axioms never_one
+#print axioms gadget_overlap
+#print axioms family
+#print axioms sharp_one
+#print axioms sharp_two
+#print axioms sharp_three
+#print axioms zero_nine
+#print axioms forbid_zeros
+#print axioms zz_nine
+#print axioms zz_ten
+#print axioms one_ten
+#print axioms table_lower
+#print axioms identity_one
+#print axioms identity_two
+#print axioms none_eleven
+#print axioms zero_cost
+#print axioms one_cost
+#print axioms identity_one_any
+#print axioms zero_pair_rays
+#print axioms rowP16
+#print axioms rowP13
+#print axioms rowP12
+#print axioms rowP10
+#print axioms rowP10_2
+#print axioms rowP10_3
+#print axioms rowJ20
+#print axioms rowJ21
+#print axioms rowJ21_2
+#print axioms rowJ21_3
+#print axioms rowJ23
+#print axioms rowJ25
+#print axioms rowK29
+#print axioms rowI25
+#print axioms rowI25_2
+#print axioms rowI25_3
+#print axioms rowI25_4
+#print axioms rowI29
+#print axioms rowI31
+#print axioms rowG32
+#print axioms rowG32_2
+#print axioms rowG33
+#print axioms six_bases
+#print axioms row_three
+#print axioms six_bases_iff
+#print axioms seventh_forces
+#print axioms six_met
+#print axioms two_without_noSquare
 end

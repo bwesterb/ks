@@ -63,6 +63,19 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RealEmbeddings.Algebraic
+import RealEmbeddings.Embed
+import RealEmbeddings.Examples
+import RealEmbeddings.Main
+import RealEmbeddings.Metric
+import RealEmbeddings.Minimum
+import RealEmbeddings.Plane
+import RealEmbeddings.Radicals
+import RealEmbeddings.Rigid
+import RealEmbeddings.Row
+import RealEmbeddings.Sign
+import RealEmbeddings.Single
+import RealEmbeddings.Statement
 import OneSide.Basic
 import OneSide.Board
 import OneSide.Boards
@@ -3299,4 +3312,65 @@ section
 #print axioms OneSide.Examples.exists_side
 #print axioms OneSide.Examples.critical_needed
 #print axioms OneSide.Examples.geo_needed
+end
+
+section
+open RealEmbeddings
+#print axioms every_embedding
+#print axioms rigid_system
+#print axioms projective_field
+#print axioms plane_critical
+#print axioms row_smallest
+#print axioms definite_of_noColouring
+#print axioms image_bounds
+#print axioms exists_image
+#print axioms cosField_eq_invariants
+#print axioms card_real_extensions
+#print axioms algebraic_placement
+#print axioms exists_number_field
+#print axioms single_generator
+#print axioms even_of_conjugate_outside
+#print axioms totally_real_norm
+#print axioms Rigid.one_conjugate
+#print axioms Rigid.integer_coordinates
+#print axioms Turns.trace_mem
+#print axioms Turns.unique
+#print axioms aut_trace
+#print axioms card_dvd_24
+#print axioms metric_unique
+#print axioms metric_unique_projective
+#print axioms five_equations
+#print axioms crossField_eq
+#print axioms uniform_gap
+#print axioms uniform_gap_embeddings
+#print axioms uniform_positive
+#print axioms max_edges
+#print axioms uniform_cross
+#print axioms even_of_cross_ratio
+#print axioms even_of_transcendental_cosine
+#print axioms row_multiquadratic
+#print axioms row_degree
+#print axioms row_finrank
+#print axioms row_generates
+#print axioms Rigid.row_generates
+#print axioms rational_row
+#print axioms Rigid.integer_of_rational_row
+#print axioms roots_degree
+#print axioms plane_generators
+#print axioms plane_degree
+#print axioms plane_eq
+#print axioms rowField_le_plane
+#print axioms radicals
+#print axioms radicals_degree
+#print axioms FrameAt.edge
+#print axioms FrameAt.link_one
+#print axioms FrameAt.link_two
+#print axioms steps_connect
+#print axioms radicals_critical
+#print axioms row_eq_iff
+#print axioms Examples.ck_rational
+#print axioms Examples.smallest_exists
+#print axioms Examples.embedding_needs_ks
+#print axioms Examples.row_needs_connected
+#print axioms Examples.rational_row_not_enough
 end

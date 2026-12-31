@@ -1,0 +1,199 @@
+import RealEmbeddings.Main
+import OneCut.Examples
+import CosineField.Controls
+import Mathlib.NumberTheory.Transcendental.Liouville.LiouvilleNumber
+
+/-! # Controls -/
+
+open scoped InnerProductSpace Matrix
+open TriangleRules CosineField LocalAngles OneCut Polynomial
+
+namespace RealEmbeddings.Examples
+
+/-! ### The hypotheses can be met -/
+
+/-- The 31 rays of Conway and Kochen: `F` is the rational field, so every row and every plane field is. -/
+theorem ck_rational : IsKS Exchange.Examples.ck ∧ cosField Exchange.Examples.ck = ⊥ ∧
+    ∀ v, rowField Exchange.Examples.ck v = ⊥ := by
+  obtain ⟨h, T, hT, a, ha, e, -⟩ := CosineField.Examples.ck_frame
+  have le : cosField Exchange.Examples.ck ≤ ⊥ := by
+    refine (cosField_le h.ne_zero (hT.axes a ha)).trans (e.le.trans ?_)
+    rintro _ ⟨q, rfl⟩
+    exact SubfieldClass.ratCast_mem (⊥ : Subfield ℝ) q
+  exact ⟨h, le_bot_iff.1 le, fun v => le_bot_iff.1 ((rowField_le _ v).trans le)⟩
+
+/-- A smallest system exists, with at most 31 rays; `plane_critical`, `row_smallest`, `uniform_gap` speak about it. -/
+theorem smallest_exists : ∃ (V : Type) (_ : Fintype V) (x : V → E), IsSmallestKS x ∧ RayCritical x ∧ Fintype.card V ≤ 31 := by
+  have h31 : HasKS 31 := ⟨Fin 31, inferInstance, _, by simp, Exchange.Examples.ck_isKS⟩
+  classical
+  obtain ⟨W, i, y, hc, hy⟩ := Nat.find_spec ⟨31, h31⟩
+  have s : IsSmallestKS y := ⟨hy, fun m hm => Nat.find_min ⟨31, h31⟩ (hc ▸ hm)⟩
+  exact ⟨W, i, y, s, rayCritical_of_smallest s, hc ▸ Nat.find_min' _ h31⟩
+
+/-! ### Vectors -/
+
+theorem cosSq_toE (u v : Fin 3 → ℝ) : cosSq (Fields.toE u) (Fields.toE v) = cs u v := by
+  rw [cosSq, ← real_inner_self_eq_norm_sq, ← real_inner_self_eq_norm_sq, CriticalFields.inner_toE',
+    CriticalFields.inner_toE', CriticalFields.inner_toE']; rfl
+
+/-- A transcendental number `1/(1+t²)`. -/
+theorem exists_t : ∃ t : ℝ, t ≠ 0 ∧ Transcendental ℚ (1 / (1 + t ^ 2)) := by
+  obtain ⟨t, ht⟩ : ∃ t : ℝ, Transcendental ℚ t := by
+    refine ⟨liouvilleNumber 2, fun h => ?_⟩
+    exact (Liouville.transcendental (liouville_liouvilleNumber (m := 2) le_rfl))
+      ((IsFractionRing.isAlgebraic_iff ℤ ℚ ℝ).2 h)
+  refine ⟨t, ht.ne_zero, fun h => ht ?_⟩
+  have p : 1 + t ^ 2 ≠ 0 := by positivity
+  have : IsAlgebraic ℚ (t ^ 2) := by
+    have := (h.inv).sub (isAlgebraic_one (R := ℚ) (A := ℝ))
+    rwa [one_div, inv_inv, add_sub_cancel_left] at this
+  exact this.of_pow two_pos
+
+theorem not_parallel_toE {ι : Type} {z : ι → Fin 3 → ℝ} (h : ∀ v w, v ≠ w → z v ⨯₃ z w ≠ 0) (v w : ι) (hvw : v ≠ w)
+    (r : ℝ) : Fields.toE (z w) ≠ r • Fields.toE (z v) := CriticalFields.toE_not_parallel (h v w hvw) r
+
+/-! ### Without "no colouring" section 1 is false -/
+
+/-- **Two rays** with the transcendental squared cosine `c = 1/(1+t²)`: a real embedding of `F = ℚ(c)` takes `c` to `-c`,
+and there is no placement with this squared cosine. -/
+theorem embedding_needs_ks : ∃ x : Fin 2 → E, Rays x ∧ ∃ σ : cosField x →+* ℝ, ¬∃ x' : Fin 2 → E, IsImage x σ x' := by
+  obtain ⟨t, t0, ht⟩ := exists_t
+  have p : 1 + t ^ 2 ≠ 0 := by positivity
+  set c := 1 / (1 + t ^ 2) with hc
+  let z : Fin 2 → Fin 3 → ℝ := ![![1, 0, 0], ![1, t, 0]]
+  let x : Fin 2 → E := fun v => Fields.toE (z v)
+  have n : 1 + t * t ≠ 0 := by rw [← sq]; exact p
+  have c00 : cosSq (x 0) (x 0) = 1 := by rw [cosSq_toE]; simp [cs, z, dotProduct, Fin.sum_univ_three]
+  have c11 : cosSq (x 1) (x 1) = 1 := by
+    rw [cosSq_toE]; simp [cs, z, dotProduct, Fin.sum_univ_three]; field_simp
+  have c01 : cosSq (x 0) (x 1) = c := by
+    rw [cosSq_toE, hc]; simp [cs, z, dotProduct, Fin.sum_univ_three, sq]
+  have c10 : cosSq (x 1) (x 0) = c := by
+    rw [cosSq_toE, hc]; simp [cs, z, dotProduct, Fin.sum_univ_three, sq]
+  have F : cosField x ≤ Subfield.closure {c} := by
+    refine Subfield.closure_le.2 ?_
+    have m : c ∈ Subfield.closure ({c} : Set ℝ) := Subfield.subset_closure rfl
+    rintro _ ⟨v, w, rfl⟩
+    fin_cases v <;> fin_cases w
+    · exact c00 ▸ one_mem _
+    · exact c01 ▸ m
+    · exact c10 ▸ m
+    · exact c11 ▸ one_mem _
+  obtain ⟨τ, hτ⟩ := embed_trans ht (r := -c) (fun h => ht (by simpa using h.neg))
+  refine ⟨x, ⟨fun v h => ?_, not_parallel_toE (z := z) ?_⟩, τ.comp (Subfield.inclusion F), fun ⟨x', h⟩ => ?_⟩
+  · have := congrFun (congrArg WithLp.ofLp h) 0
+    fin_cases v <;> simp [x, z, Fields.toE] at this
+  · intro v w hvw h
+    have := congrFun h 2
+    fin_cases v <;> fin_cases w <;> simp [z, cross_apply, t0] at this hvw
+  · have e := h 0 1
+    have v : (τ.comp (Subfield.inclusion F)) (cosF x 0 1) = -c := by
+      rw [← hτ]; exact congrArg τ (Subtype.ext c01)
+    rw [v] at e
+    have a : 0 ≤ cosSq (x' 0) (x' 1) := by unfold cosSq; positivity
+    have b : 0 < c := by rw [hc]; positivity
+    linarith
+
+/-! ### Without "`G - v` connected" the row theorem is false -/
+
+/-- **Three rays** `v = (1,0,0)`, `(1,1,0)`, `(1+t², 1-t², 2t)`: the row of `v` is rational and `F` contains the
+transcendental number `1/(1+t²)²`; so `F` is not generated by square roots over `R_v`. -/
+theorem row_needs_connected : ∃ x : Fin 3 → E, Rays x ∧ rowField x 0 = ⊥ ∧
+    cosField x ≠ Subfield.closure {r | r ∈ cosField x ∧ r ^ 2 ∈ rowField x 0} := by
+  obtain ⟨t, t0, ht⟩ := exists_t
+  have p : 1 + t ^ 2 ≠ 0 := by positivity
+  let z : Fin 3 → Fin 3 → ℝ := ![![1, 0, 0], ![1, 1, 0], ![1 + t ^ 2, 1 - t ^ 2, 2 * t]]
+  let x : Fin 3 → E := fun v => Fields.toE (z v)
+  have c0 : cosSq (x 0) (x 0) = 1 := by rw [cosSq_toE]; simp [cs, z, dotProduct, Fin.sum_univ_three]
+  have c1 : cosSq (x 0) (x 1) = 1 / 2 := by
+    rw [cosSq_toE]; simp [cs, z, dotProduct, Fin.sum_univ_three]; norm_num
+  have nn : (1 + t ^ 2) * (1 + t ^ 2) + (1 - t ^ 2) * (1 - t ^ 2) + 2 * t * (2 * t) = 2 * (1 + t ^ 2) ^ 2 := by ring
+  have c2 : cosSq (x 0) (x 2) = 1 / 2 := by
+    rw [cosSq_toE]; simp only [cs, z, dotProduct, Fin.sum_univ_three]; simp [nn]; field_simp
+  have c12 : cosSq (x 1) (x 2) = (1 / (1 + t ^ 2)) ^ 2 := by
+    rw [cosSq_toE]; simp only [cs, z, dotProduct, Fin.sum_univ_three]; simp [nn]; field_simp; ring
+  have R : rowField x 0 = ⊥ := by
+    refine le_bot_iff.1 (Subfield.closure_le.2 ?_)
+    have h2 : (1 / 2 : ℝ) ∈ (⊥ : Subfield ℝ) := div_mem (one_mem _) (ofNat_mem _ 2)
+    rintro _ ⟨w, rfl⟩
+    fin_cases w
+    · exact c0 ▸ one_mem _
+    · exact c1 ▸ h2
+    · exact c2 ▸ h2
+  refine ⟨x, ⟨fun v h => ?_, not_parallel_toE (z := z) ?_⟩, R, fun e => ?_⟩
+  · have := congrFun (congrArg WithLp.ofLp h) 0
+    fin_cases v <;> simp [x, z, Fields.toE, p] at this
+  · intro v w hvw h
+    have h1 := congrFun h 1
+    have h2 := congrFun h 2
+    fin_cases v <;> fin_cases w <;> simp [z, cross_apply, t0] at h1 h2 hvw
+  · have alg : cosField x ≤ (algebraicClosure ℚ ℝ).toSubfield := by
+      refine e.le.trans (Subfield.closure_le.2 ?_)
+      rintro r ⟨-, hr⟩
+      rw [R] at hr
+      have : (⊥ : Subfield ℝ) ≤ (algebraMap ℚ ℝ).fieldRange := bot_le
+      obtain ⟨q, hq⟩ := this hr
+      exact mem_algebraicClosure_iff.2 (IsAlgebraic.of_pow two_pos (by rw [← hq]; exact isAlgebraic_algebraMap q))
+    have := mem_algebraicClosure_iff.1 (alg (c12 ▸ cosSq_mem x 1 2))
+    exact ht (this.of_pow two_pos)
+
+/-! ### One rational row does not give `F = ℚ` -/
+
+/-- **Four rays**, `v = (1,0,0)` and a path `(1,1,0)`, `(1,-1,√2)`, `(3,1-√2,-1-√2)`: `G - v` is connected, the row of `v`
+is rational, and `F` is not `ℚ` (it contains `(4-√2)²/30`).  So the square roots in the row theorem are needed. -/
+theorem rational_row_not_enough : ∃ x : Fin 4 → E, Rays x ∧ ((orthGraph x).induce {w | w ≠ 0}).Preconnected ∧
+    rowField x 0 = ⊥ ∧ cosField x ≠ ⊥ := by
+  have s2 : √2 * √2 = (2 : ℝ) := Real.mul_self_sqrt (by norm_num)
+  have s0 : √2 ≠ (0 : ℝ) := by positivity
+  let z : Fin 4 → Fin 3 → ℝ := ![![1, 0, 0], ![1, 1, 0], ![1, -1, √2], ![3, 1 - √2, -1 - √2]]
+  let x : Fin 4 → E := fun v => Fields.toE (z v)
+  have inn : ∀ v w, ⟪x v, x w⟫_ℝ = z v ⬝ᵥ z w := fun v w => CriticalFields.inner_toE' _ _
+  have c0 : cosSq (x 0) (x 0) = 1 := by rw [cosSq_toE]; simp [cs, z, dotProduct, Fin.sum_univ_three]
+  have c1 : cosSq (x 0) (x 1) = 1 / 2 := by
+    rw [cosSq_toE]; simp [cs, z, dotProduct, Fin.sum_univ_three]; norm_num
+  have c2 : cosSq (x 0) (x 2) = 1 / 4 := by
+    rw [cosSq_toE]; simp [cs, z, dotProduct, Fin.sum_univ_three, s2]; norm_num
+  have n3 : (3 : ℝ) * 3 + (1 - √2) * (1 - √2) + (-1 - √2) * (-1 - √2) = 15 := by linear_combination 2 * s2
+  have c3 : cosSq (x 0) (x 3) = 3 / 5 := by
+    rw [cosSq_toE]; simp only [cs, z, dotProduct, Fin.sum_univ_three]; simp [n3]; norm_num
+  have c13 : cosSq (x 1) (x 3) = (4 - √2) ^ 2 / 30 := by
+    rw [cosSq_toE]; simp only [cs, z, dotProduct, Fin.sum_univ_three]; simp [n3]; ring
+  have R : rowField x 0 = ⊥ := by
+    refine le_bot_iff.1 (Subfield.closure_le.2 ?_)
+    have q : ∀ q : ℚ, (q : ℝ) ∈ (⊥ : Subfield ℝ) := fun q => SubfieldClass.ratCast_mem _ q
+    rintro _ ⟨w, rfl⟩
+    fin_cases w
+    · exact c0 ▸ one_mem _
+    · refine c1 ▸ ?_; have := q (1 / 2); norm_num at this ⊢; exact this
+    · refine c2 ▸ ?_; have := q (1 / 4); norm_num at this ⊢; exact this
+    · refine c3 ▸ ?_; have := q (3 / 5); norm_num at this ⊢; exact this
+  have a12 : (orthGraph x).Adj 1 2 := ⟨by decide, by rw [inn]; simp [z, dotProduct, Fin.sum_univ_three]⟩
+  have a23 : (orthGraph x).Adj 2 3 := ⟨by decide, by
+    rw [inn]; simp [z, dotProduct, Fin.sum_univ_three]; linear_combination -s2⟩
+  refine ⟨x, ⟨fun v h => ?_, not_parallel_toE (z := z) ?_⟩, ?_, R, fun e => ?_⟩
+  · have := congrFun (congrArg WithLp.ofLp h) 0
+    fin_cases v <;> simp [x, z, Fields.toE] at this
+  · intro v w hvw h
+    have h0 := congrFun h 0
+    have h1 := congrFun h 1
+    have h2 := congrFun h 2
+    have l1 : (1 : ℝ) < √2 := by nlinarith [Real.sqrt_nonneg 2]
+    fin_cases v <;> fin_cases w <;> simp [z, cross_apply, s0] at h0 h1 h2 hvw <;> nlinarith
+  · have to2 : ∀ w : {w : Fin 4 | w ≠ 0}, ((orthGraph x).induce {w | w ≠ 0}).Reachable w ⟨2, by decide⟩ := by
+      rintro ⟨w, hw⟩
+      fin_cases w
+      · exact absurd rfl hw
+      · exact SimpleGraph.Adj.reachable (show (orthGraph x).Adj 1 2 from a12)
+      · exact SimpleGraph.Reachable.refl _
+      · exact SimpleGraph.Adj.reachable (show (orthGraph x).Adj 3 2 from a23.symm)
+    exact fun a b => (to2 a).trans (to2 b).symm
+  · have m : (4 - √2) ^ 2 / 30 ∈ (⊥ : Subfield ℝ) := by rw [← e, ← c13]; exact cosSq_mem x 1 3
+    have : (⊥ : Subfield ℝ) ≤ (algebraMap ℚ ℝ).fieldRange := bot_le
+    obtain ⟨q, hq⟩ := this m
+    have hq' : (q : ℝ) = (4 - √2) ^ 2 / 30 := hq
+    apply irrational_sqrt_two
+    refine ⟨(18 - 30 * q) / 8, ?_⟩
+    push_cast
+    rw [hq']; linear_combination -(1 / 8 : ℝ) * s2
+
+end RealEmbeddings.Examples

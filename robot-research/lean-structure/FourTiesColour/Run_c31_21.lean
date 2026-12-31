@@ -1,0 +1,22 @@
+import FourTiesColour.Tasks
+
+/-!
+# Runs of the checker
+
+The streams were written by `gen/gen.cpp`; nothing about them is assumed.
+-/
+
+namespace FourTiesColour
+
+set_option maxRecDepth 100000
+
+theorem c31_g42 : c31.AllOK [([80, 81, 82, 83, 84], [(0, 0, 7), (1, 0, 7), (1, 256, 8)], 0xb0c020a0a0602010a000a060607010a0002010a0002010a0a000a0a06020a0100020a0a0a0a0502010002010002),
+    ([80, 81, 82, 83, 84], [(0, 0, 5), (1, 128, 6), (1, 256, 6)], 0xb0b0b0b010b0002010b00070a00020a060a0002060106000606000201),
+    ([80, 81, 82, 83, 84], [(0, 32, 5), (1, 128, 5), (1, 256, 6)], 0xa0c020a010a0a0b0b0b020b0100020a01060a0a020a01060002060100020601000a0a06000a0207010002),
+    ([80, 81, 82, 83, 84], [(0, 32, 5), (1, 160, 5), (1, 256, 5)], 0xa0a070100)] :=
+  boxes_run c31_good _ (by decide +kernel)
+
+theorem c31_g43 : c31.AllOK [([80, 81, 82, 83, 84], [(0, 32, 5), (1, 160, 5), (1, 288, 5)], 0x70a060d01000f0710010002010b0b0007020a060a010a0c020a0c0201000206010a0a0a010a00020a060d000201000a0a0a02010a060a0a000201000d020a0a020b010a0a000a0600020a060201000c0b0b020b0b02010002010a0b0b02010a000b020b0b020b0b02010a060100060a020a0602010700020100020100)] :=
+  boxes_run c31_good _ (by decide +kernel)
+
+end FourTiesColour

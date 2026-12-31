@@ -1,0 +1,16 @@
+import FourTiesColour.Tasks
+
+/-!
+# Runs of the checker
+
+The streams were written by `gen/gen.cpp`; nothing about them is assumed.
+-/
+
+namespace FourTiesColour
+
+set_option maxRecDepth 100000
+
+theorem w22_g0 : w22.AllOK [([0], [(0, 0, 9), (0, 0, 9)], 0xa0a010a0a010001000a01000100010a0a05010a00010a0a0a0a0a0a0a0a0001000a0a0a010a0a01000a0a0a01000100010001000100010a0a0a0a0a00010a000a0a010a0a01000a0a010a0a0100010a0a010a000a0a010a0a01000100010a0a0a0a010a00010a000100010a0a000a0100010a0a010001000a0a010a0a01000b0100010a0a010a0a01000a010a0a010a0a01000a01000a010a0a010a000a010a0a01000a01000a01050a0100050a010a00010a0a010a000a01000a0a010a0a0a050100010001000100)] :=
+  boxes_run w22_good _ (by decide +kernel)
+
+end FourTiesColour

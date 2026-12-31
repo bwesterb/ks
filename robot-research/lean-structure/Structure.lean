@@ -63,6 +63,301 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SevenFrames.Arrange
+import SevenFrames.CasesA
+import SevenFrames.CasesB
+import SevenFrames.CasesC
+import SevenFrames.CasesD
+import SevenFrames.CasesE
+import SevenFrames.CasesF
+import SevenFrames.CasesG
+import SevenFrames.CasesH
+import SevenFrames.CasesI
+import SevenFrames.Certs
+import SevenFrames.Contact
+import SevenFrames.Examples
+import SevenFrames.Frames
+import SevenFrames.General
+import SevenFrames.Logs
+import SevenFrames.Main
+import SevenFrames.Orders
+import SevenFrames.Search
+import SevenFrames.Signs
+import SevenFrames.Solve
+import SevenFrames.Sound
+import SevenFrames.Statement
+import SevenFrames.Tables
+import SevenFrames.TwoCentres
+import PentagonCut.Angles
+import PentagonCut.Budget
+import PentagonCut.Cut
+import PentagonCut.Eleven
+import PentagonCut.Examples
+import PentagonCut.Graph
+import PentagonCut.Incidence
+import PentagonCut.Main
+import PentagonCut.Octants
+import PentagonCut.Pair
+import PentagonCut.Rows
+import PentagonCut.Run3
+import PentagonCut.Run4
+import PentagonCut.Run5
+import PentagonCut.Run6
+import PentagonCut.Small
+import PentagonCut.Statement
+import PentagonCut.StatementPair
+import PentagonCut.StatementTwelve
+import PentagonCut.Table
+import PentagonCut.TableMain
+import PentagonCut.TableSound
+import PentagonCut.Twelve
+import PentagonCut.Vertex
+import NineCuts.Add
+import NineCuts.Budget
+import NineCuts.Cut
+import NineCuts.Exact
+import NineCuts.Examples
+import NineCuts.General
+import NineCuts.Main
+import NineCuts.Six
+import NineCuts.Statement
+import NineCuts.TableM
+import NineCuts.Trees
+import NineCuts.Uses
+import FourTiesColour.All_c10
+import FourTiesColour.All_c11
+import FourTiesColour.All_c20
+import FourTiesColour.All_c21
+import FourTiesColour.All_c22
+import FourTiesColour.All_c30
+import FourTiesColour.All_c31
+import FourTiesColour.All_c40
+import FourTiesColour.All_l10
+import FourTiesColour.All_l11
+import FourTiesColour.All_l20
+import FourTiesColour.All_l21
+import FourTiesColour.All_l22
+import FourTiesColour.All_l30
+import FourTiesColour.All_l31
+import FourTiesColour.All_l32
+import FourTiesColour.All_l40
+import FourTiesColour.All_l41
+import FourTiesColour.All_l50
+import FourTiesColour.All_w10
+import FourTiesColour.All_w11
+import FourTiesColour.All_w20
+import FourTiesColour.All_w21
+import FourTiesColour.All_w22
+import FourTiesColour.All_w30
+import FourTiesColour.All_w31
+import FourTiesColour.All_w40
+import FourTiesColour.Bounds
+import FourTiesColour.Bridge
+import FourTiesColour.Checker
+import FourTiesColour.Costs
+import FourTiesColour.Count
+import FourTiesColour.Examples
+import FourTiesColour.Final
+import FourTiesColour.Local
+import FourTiesColour.LocalBounds
+import FourTiesColour.Main
+import FourTiesColour.Pack
+import FourTiesColour.Prog
+import FourTiesColour.Round
+import FourTiesColour.Run_c10_0
+import FourTiesColour.Run_c11_0
+import FourTiesColour.Run_c20_0
+import FourTiesColour.Run_c21_0
+import FourTiesColour.Run_c21_1
+import FourTiesColour.Run_c22_0
+import FourTiesColour.Run_c30_0
+import FourTiesColour.Run_c30_1
+import FourTiesColour.Run_c30_10
+import FourTiesColour.Run_c30_11
+import FourTiesColour.Run_c30_12
+import FourTiesColour.Run_c30_13
+import FourTiesColour.Run_c30_14
+import FourTiesColour.Run_c30_15
+import FourTiesColour.Run_c30_16
+import FourTiesColour.Run_c30_17
+import FourTiesColour.Run_c30_18
+import FourTiesColour.Run_c30_19
+import FourTiesColour.Run_c30_2
+import FourTiesColour.Run_c30_20
+import FourTiesColour.Run_c30_21
+import FourTiesColour.Run_c30_22
+import FourTiesColour.Run_c30_23
+import FourTiesColour.Run_c30_3
+import FourTiesColour.Run_c30_4
+import FourTiesColour.Run_c30_5
+import FourTiesColour.Run_c30_6
+import FourTiesColour.Run_c30_7
+import FourTiesColour.Run_c30_8
+import FourTiesColour.Run_c30_9
+import FourTiesColour.Run_c31_0
+import FourTiesColour.Run_c31_1
+import FourTiesColour.Run_c31_10
+import FourTiesColour.Run_c31_11
+import FourTiesColour.Run_c31_12
+import FourTiesColour.Run_c31_13
+import FourTiesColour.Run_c31_14
+import FourTiesColour.Run_c31_15
+import FourTiesColour.Run_c31_16
+import FourTiesColour.Run_c31_17
+import FourTiesColour.Run_c31_18
+import FourTiesColour.Run_c31_19
+import FourTiesColour.Run_c31_2
+import FourTiesColour.Run_c31_20
+import FourTiesColour.Run_c31_21
+import FourTiesColour.Run_c31_22
+import FourTiesColour.Run_c31_23
+import FourTiesColour.Run_c31_24
+import FourTiesColour.Run_c31_25
+import FourTiesColour.Run_c31_26
+import FourTiesColour.Run_c31_27
+import FourTiesColour.Run_c31_28
+import FourTiesColour.Run_c31_29
+import FourTiesColour.Run_c31_3
+import FourTiesColour.Run_c31_30
+import FourTiesColour.Run_c31_31
+import FourTiesColour.Run_c31_32
+import FourTiesColour.Run_c31_33
+import FourTiesColour.Run_c31_34
+import FourTiesColour.Run_c31_35
+import FourTiesColour.Run_c31_36
+import FourTiesColour.Run_c31_37
+import FourTiesColour.Run_c31_38
+import FourTiesColour.Run_c31_39
+import FourTiesColour.Run_c31_4
+import FourTiesColour.Run_c31_40
+import FourTiesColour.Run_c31_41
+import FourTiesColour.Run_c31_42
+import FourTiesColour.Run_c31_43
+import FourTiesColour.Run_c31_44
+import FourTiesColour.Run_c31_45
+import FourTiesColour.Run_c31_46
+import FourTiesColour.Run_c31_47
+import FourTiesColour.Run_c31_48
+import FourTiesColour.Run_c31_49
+import FourTiesColour.Run_c31_5
+import FourTiesColour.Run_c31_50
+import FourTiesColour.Run_c31_51
+import FourTiesColour.Run_c31_6
+import FourTiesColour.Run_c31_7
+import FourTiesColour.Run_c31_8
+import FourTiesColour.Run_c31_9
+import FourTiesColour.Run_c40_0
+import FourTiesColour.Run_c40_1
+import FourTiesColour.Run_c40_10
+import FourTiesColour.Run_c40_11
+import FourTiesColour.Run_c40_12
+import FourTiesColour.Run_c40_13
+import FourTiesColour.Run_c40_14
+import FourTiesColour.Run_c40_15
+import FourTiesColour.Run_c40_16
+import FourTiesColour.Run_c40_17
+import FourTiesColour.Run_c40_18
+import FourTiesColour.Run_c40_19
+import FourTiesColour.Run_c40_2
+import FourTiesColour.Run_c40_20
+import FourTiesColour.Run_c40_21
+import FourTiesColour.Run_c40_22
+import FourTiesColour.Run_c40_23
+import FourTiesColour.Run_c40_24
+import FourTiesColour.Run_c40_25
+import FourTiesColour.Run_c40_26
+import FourTiesColour.Run_c40_27
+import FourTiesColour.Run_c40_28
+import FourTiesColour.Run_c40_29
+import FourTiesColour.Run_c40_3
+import FourTiesColour.Run_c40_30
+import FourTiesColour.Run_c40_31
+import FourTiesColour.Run_c40_32
+import FourTiesColour.Run_c40_33
+import FourTiesColour.Run_c40_34
+import FourTiesColour.Run_c40_35
+import FourTiesColour.Run_c40_36
+import FourTiesColour.Run_c40_37
+import FourTiesColour.Run_c40_38
+import FourTiesColour.Run_c40_39
+import FourTiesColour.Run_c40_4
+import FourTiesColour.Run_c40_40
+import FourTiesColour.Run_c40_41
+import FourTiesColour.Run_c40_42
+import FourTiesColour.Run_c40_43
+import FourTiesColour.Run_c40_44
+import FourTiesColour.Run_c40_45
+import FourTiesColour.Run_c40_46
+import FourTiesColour.Run_c40_47
+import FourTiesColour.Run_c40_48
+import FourTiesColour.Run_c40_49
+import FourTiesColour.Run_c40_5
+import FourTiesColour.Run_c40_50
+import FourTiesColour.Run_c40_51
+import FourTiesColour.Run_c40_52
+import FourTiesColour.Run_c40_53
+import FourTiesColour.Run_c40_54
+import FourTiesColour.Run_c40_55
+import FourTiesColour.Run_c40_56
+import FourTiesColour.Run_c40_57
+import FourTiesColour.Run_c40_58
+import FourTiesColour.Run_c40_59
+import FourTiesColour.Run_c40_6
+import FourTiesColour.Run_c40_60
+import FourTiesColour.Run_c40_61
+import FourTiesColour.Run_c40_62
+import FourTiesColour.Run_c40_63
+import FourTiesColour.Run_c40_64
+import FourTiesColour.Run_c40_65
+import FourTiesColour.Run_c40_66
+import FourTiesColour.Run_c40_67
+import FourTiesColour.Run_c40_68
+import FourTiesColour.Run_c40_69
+import FourTiesColour.Run_c40_7
+import FourTiesColour.Run_c40_70
+import FourTiesColour.Run_c40_71
+import FourTiesColour.Run_c40_72
+import FourTiesColour.Run_c40_73
+import FourTiesColour.Run_c40_74
+import FourTiesColour.Run_c40_75
+import FourTiesColour.Run_c40_76
+import FourTiesColour.Run_c40_77
+import FourTiesColour.Run_c40_78
+import FourTiesColour.Run_c40_79
+import FourTiesColour.Run_c40_8
+import FourTiesColour.Run_c40_80
+import FourTiesColour.Run_c40_81
+import FourTiesColour.Run_c40_9
+import FourTiesColour.Run_l10_0
+import FourTiesColour.Run_l11_0
+import FourTiesColour.Run_l20_0
+import FourTiesColour.Run_l21_0
+import FourTiesColour.Run_l22_0
+import FourTiesColour.Run_l30_0
+import FourTiesColour.Run_l31_0
+import FourTiesColour.Run_l31_1
+import FourTiesColour.Run_l31_2
+import FourTiesColour.Run_l32_0
+import FourTiesColour.Run_l40_0
+import FourTiesColour.Run_l41_0
+import FourTiesColour.Run_l50_0
+import FourTiesColour.Run_w10_0
+import FourTiesColour.Run_w11_0
+import FourTiesColour.Run_w20_0
+import FourTiesColour.Run_w21_0
+import FourTiesColour.Run_w22_0
+import FourTiesColour.Run_w30_0
+import FourTiesColour.Run_w31_0
+import FourTiesColour.Run_w31_1
+import FourTiesColour.Run_w31_2
+import FourTiesColour.Run_w40_0
+import FourTiesColour.Run_w40_1
+import FourTiesColour.Sound
+import FourTiesColour.Statement
+import FourTiesColour.TabData
+import FourTiesColour.Tables
+import FourTiesColour.Tasks
+import FourTiesColour.Total
 import ThreeTerminals.Check
 import ThreeTerminals.Cubic
 import ThreeTerminals.Examples
@@ -5009,4 +5304,96 @@ open ThreeTerminals
 #print axioms four_sharp
 #print axioms graph_thirteen
 #print axioms search16_premises
+end
+
+section
+#print axioms FourTiesColour.localBounds
+#print axioms FourTiesColour.noSystem
+#print axioms FourTiesColour.hasColouring
+#print axioms FourTiesColour.notThreeLoose
+end
+
+section
+open NineCuts
+#print axioms six_bases
+#print axioms budget
+#print axioms two_crossing_edges
+#print axioms connected_after_deletion
+#print axioms ten_or_eleven_uses
+#print axioms uncolourable_connected
+#print axioms uncolourable_six
+#print axioms TreeSuffices.add
+#print axioms six_suffice
+#print axioms first_at_45
+#print axioms zero_from_thirteen
+#print axioms thirteen
+#print axioms tree_table
+#print axioms six_optimal
+#print axioms not_level_fourteen
+#print axioms six_not_below
+#print axioms forcing_needed
+#print axioms tests_refuse
+#print axioms exact_optimum
+#print axioms Θ_unique
+#print axioms level_of_bounds
+#print axioms longest_list
+#print axioms rest_excludes
+#print axioms five_reach
+#print axioms more_reach
+end
+
+section
+#print axioms PentagonCut.pentagon_eleven
+#print axioms PentagonCut.cut_sides
+#print axioms PentagonCut.pentagon_twelve
+#print axioms PentagonCut.pentagon_thirty
+#print axioms PentagonCut.sixBases
+#print axioms PentagonCut.typeTable
+#print axioms PentagonCut.six_six
+#print axioms PentagonCut.IsCut.three_ten
+#print axioms PentagonCut.IsCut.special
+#print axioms PentagonCut.two_components
+#print axioms PentagonCut.octants
+#print axioms PentagonCut.room
+#print axioms PentagonCut.near_eq
+#print axioms PentagonCut.forced_neighbour
+#print axioms PentagonCut.connected_of_forcedPair
+#print axioms PentagonCut.forcedPair_of_count
+#print axioms PentagonCut.conflict_mass
+#print axioms PentagonCut.incidences
+#print axioms PentagonCut.extra_budget
+#print axioms PentagonCut.all_but_nine
+#print axioms PentagonCut.six_single
+#print axioms PentagonCut.Examples.disconnected
+#print axioms PentagonCut.Examples.table_refuses
+end
+
+section
+open SevenFrames
+#print axioms sevenApart
+#print axioms sevenOnePair
+#print axioms sevenBases
+#print axioms linked_le_six
+#print axioms cover_large
+#print axioms pairs_large
+#print axioms shown_shared
+#print axioms shared_counts
+#print axioms two_centres
+#print axioms four_contacts
+#print axioms contact_unique
+#print axioms no_two_repetitions
+#print axioms no_square
+#print axioms mates_not_orth
+#print axioms shared_equiv
+#print axioms entry_eq_minor
+#print axioms contact_signs
+#print axioms shared_signs
+#print axioms contact_costs
+#print axioms count_contact
+#print axioms count_shared
+#print axioms both_signs
+#print axioms certSound
+#print axioms seven_without_contact
+#print axioms five_linked
+#print axioms six_linked_mixed
 end

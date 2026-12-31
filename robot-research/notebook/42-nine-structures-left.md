@@ -145,7 +145,7 @@ We ran the programs of all notes in this table and got the numbers in the texts.
 | 041c, 041d | bounds sampled; all 15,625 cases of one step of the lemma in section 5 | proved: `FiveLoose/` |
 | 041f, 041g | safe positions tested on all graphs with 5 to 11 bases; the long case distinction **not** read completely | 041g proved; 041f rests on the search on 15 rays |
 | 041h | the first counts repeated with own code for groups of 6 to 12 bases | proved, with its search as a named hypothesis |
-| 043c | all combinations recounted: nine left over, each breaks a rule | in progress |
+| 043c | all combinations recounted: nine left over, each breaks a rule | proved: `FourTiesColour/` |
 | 045c | both thresholds recomputed | proved: `SharedOnce/` |
 | 046, 046b | constants and the table of cases recomputed | 046 proved: `ReflectedRepairs/`, without its full table; 046b proved: `SinksCandidates/` |
 | 046c | the last shapes on 29 rays enumerated with own code: the same four | proved: `SixCycles/` |

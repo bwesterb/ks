@@ -63,6 +63,21 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SelectionCode.Code
+import SelectionCode.Colour
+import SelectionCode.Cut
+import SelectionCode.Equal
+import SelectionCode.Examples
+import SelectionCode.Flat
+import SelectionCode.FourBits
+import SelectionCode.Girth
+import SelectionCode.Lines
+import SelectionCode.Main
+import SelectionCode.Rado
+import SelectionCode.Short
+import SelectionCode.Sites
+import SelectionCode.Statement
+import SelectionCode.Twelve
 import ListedSigns.Examples
 import ListedSigns.Main
 import ListedSigns.Statement
@@ -11479,4 +11494,50 @@ section
 #print axioms ListedSigns.part_check
 #print axioms ListedSigns.example_family
 #print axioms ListedSigns.not_complete_nil
+end
+
+section
+open SelectionCode
+#print axioms code_and_colourings
+#print axioms uncolourable_cover
+#print axioms rk_site_le
+#print axioms three_iff
+#print axioms read_injective
+#print axioms dimension
+#print axioms dim_code_independent
+#print axioms cut_rank
+#print axioms uncolourable_types
+#print axioms common_attainable
+#print axioms rk_comps
+#print axioms dim_comps
+#print axioms independent_of_girth
+#print axioms connected_of_girth
+#print axioms short_relation
+#print axioms five_labels
+#print axioms low_rank
+#print axioms omit_two_private
+#print axioms extra_at_private
+#print axioms indispensable
+#print axioms delta_lt
+#print axioms site_redundant
+#print axioms delta_eq
+#print axioms support_gt
+#print axioms card_gt
+#print axioms delta_cycles
+#print axioms twelve_tests
+#print axioms twelve_lines
+#print axioms Facts.sites_ge_cycle
+#print axioms few_rays
+#print axioms rank_four
+#print axioms four_bits
+#print axioms Equal.no_first
+#print axioms Equal.no_second
+#print axioms Equal.unique_placement
+#print axioms Equal.two_over_sqrt_five
+#print axioms Equal.equal_pairs
+#print axioms Examples.ck_control
+#print axioms Examples.three_needs_site
+#print axioms Examples.mates_dependent
+#print axioms Examples.seventeen_exist
+#print axioms Examples.both_values
 end

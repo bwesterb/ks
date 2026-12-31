@@ -1,4 +1,4 @@
-"""Summarise the paired trials of 032c without a solver or archive."""
+"""Summarise the paired trials of 032c or 032d without a solver or archive."""
 from collections import defaultdict
 from pathlib import Path
 import sys
@@ -30,8 +30,18 @@ def analyse(files):
               sum(v[i][1] > old[i][1] for i in v),
               sum(v[i][1] < old[i][1] for i in v),
               round(weighted(v)/weighted(old), 5))
-    assert {m for idx, m in counts} == {0, 1, 5, 13}
-    assert len(counts) == 8
+    methods = {m for idx, m in counts}
+    assert methods in ({0, 1, 5, 13}, {0, 13, 25})
+    assert len(counts) == 2*len(methods)
+    if 25 in methods:
+        for idx in (328,336):
+            new = counts[idx,25]
+            old = counts[idx,13]
+            print(idx,'higher/lower from mask 13',
+                  sum(new[i][1] > old[i][1] for i in new),
+                  sum(new[i][1] < old[i][1] for i in new))
+            for m in (0,13):
+                assert all(new[i][2] <= counts[idx,m][i][2] for i in new)
 
 
 if __name__ == '__main__':

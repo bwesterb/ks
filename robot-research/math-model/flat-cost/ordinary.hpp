@@ -36,14 +36,18 @@ if ((realRules & 2) && s.m==12 && (n==29 || n==30)
     }
 }
 
-// 046f, 066e, 066g. All uses here are on the full geometric list.
-if ((realRules & 12) && n==29 && s.m==12
+// 046f, 066e, 066g, 066j. All uses here are on the full geometric list.
+if ((realRules & 28) && n==29 && s.m==12
         && *std::max_element(s.deg,s.deg+n)<=2) {
     mask shared=0;
     for (int v=0;v<n;++v) if (s.deg[v]==2) shared |= (1u<<v);
     int z[MAXV] = {};
     for (int v=0;v<n;++v) z[v]=__builtin_popcount(adj[v]&shared);
     for (int v=0;v<n;++v) if (s.deg[v]==2) {
+        if (realRules & 16) {
+            for (int w=v+1;w<n;++w)
+                if (s.deg[w]==2 && var[v][w]) sol.clause(-var[v][w]);
+        }
         if ((realRules & 4) && z[v]) {
             for (int w=v+1;w<n;++w) if (s.deg[w]==2 && z[w] && var[v][w]) {
                 // Both ordinary endpoints have an ordinary mate.

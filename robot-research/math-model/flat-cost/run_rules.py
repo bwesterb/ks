@@ -1,4 +1,4 @@
-"""Compare four real geometric rules on paired 29-ray trials."""
+"""Compare real geometric rules on paired 29-ray trials."""
 from argparse import ArgumentParser
 from pathlib import Path
 import random
@@ -75,7 +75,7 @@ def fixed(program, lib, rev):
             print(tag,mode,conf,round(sec,5),flush=True)
 
 
-def sample(program, lib, idx, count=256):
+def sample(program, lib, idx, count=256, no_pair=False):
     depth = 5
     rng = random.Random(3100000+10*idx+depth)
     line = dict(probe.flat_list(29,12))[idx]
@@ -84,6 +84,9 @@ def sample(program, lib, idx, count=256):
         methods = [0,1,5,13]
     else:
         methods = [0,1] if idx == 327 else [0,1,3]
+    if no_pair:
+        assert idx in (328,336)
+        methods = [0,13,25]
     for i in range(count):
         weight,cube = probe.descend(29,line,depth,rng)
         j = i % len(methods)
@@ -92,14 +95,14 @@ def sample(program, lib, idx, count=256):
             print(idx,depth,i,weight,mode,conf,censored,int(sec*1e6),flush=True)
 
 
-def slow(program, lib):
+def slow(program, lib, no_pair=False):
     line = (after.TIMES/'st'/'12.335').read_text()
     assert after.flat_number(line) == 41
     with (after.TIMES/'s1.1.probe.2.txt').open() as f:
         rows = [s.split() for s in f if s.startswith('12 1 335 ')]
     assert [s[7] for s in rows]==['4','6']
     for i,s in enumerate(rows):
-        modes = [0,1,5,13]
+        modes = [0,13,25] if no_pair else [0,1,5,13]
         for mode in modes[::-1] if i else modes:
             sec,conf,censored = solve(program,lib,line,s[-1],mode)
             assert not censored
@@ -113,19 +116,23 @@ if __name__ == '__main__':
     parser.add_argument('--prefix',type=Path,required=True)
     parser.add_argument('--library',type=Path,required=True)
     parser.add_argument('--reverse',action='store_true')
+    parser.add_argument('--no-pair',action='store_true',
+                        help='compare 066j on the two slow lists')
     group = parser.add_mutually_exclusive_group()
     group.add_argument('--sample',type=int,nargs='+',
                        choices=[327,328,334,336,338,345,346])
     group.add_argument('--slow',action='store_true')
     args = parser.parse_args()
+    if args.no_pair and not (args.slow or args.sample):
+        parser.error('--no-pair needs --slow or --sample 328 336')
     with tempfile.TemporaryDirectory() as d:
         work = Path(d)
         build(work,args.prefix.resolve())
         test, lib = work/'compare',args.library.resolve()
         if args.sample:
             for index in args.sample:
-                sample(test,lib,index)
+                sample(test,lib,index,no_pair=args.no_pair)
         elif args.slow:
-            slow(test,lib)
+            slow(test,lib,no_pair=args.no_pair)
         else:
             fixed(test,lib,args.reverse)

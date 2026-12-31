@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TenDetermine.CaseData
+import TenDetermine.CaseExample
+import TenDetermine.Cases
+import TenDetermine.Controls
+import TenDetermine.Cosines
+import TenDetermine.ExampleTrees
+import TenDetermine.Main
+import TenDetermine.Order
+import TenDetermine.Statement
+import TenDetermine.Steps
+import TenDetermine.Trees
 import TwoFullTriples.Cells
 import TwoFullTriples.Examples
 import TwoFullTriples.Existence
@@ -7624,4 +7635,42 @@ section
 #print axioms TwoFullTriples.three_full
 #print axioms TwoFullTriples.eight_pairs
 #print axioms TwoFullTriples.two_full_triples
+end
+
+section
+open TenDetermine
+#print axioms recover
+#print axioms recover_nineteen
+#print axioms ten_of_twentynine
+#print axioms eleven_of_thirty
+#print axioms any_nineteen
+#print axioms refuted_eight
+#print axioms recover_of_searches
+#print axioms coordinates_nineteen
+#print axioms known
+#print axioms cosines_nineteen
+#print axioms exists_case
+#print axioms not_pairs
+#print axioms exists_inOrder
+#print axioms cosinesFit
+#print axioms Case.independent
+#print axioms Case.two_outside
+#print axioms Case.contact
+#print axioms Case.shared
+#print axioms Case.one_terminal
+#print axioms Case.some_joined
+#print axioms Case.two_terminals
+#print axioms Case.edge_L
+#print axioms Case.supergraph
+#print axioms Case.demand
+#print axioms signs_early
+#print axioms signs_part
+#print axioms Controls.ck_critical
+#print axioms Controls.ck_reached
+#print axioms Controls.peres_critical
+#print axioms Controls.peres_reached
+#print axioms Controls.peres_left_out
+#print axioms Controls.peres_ten
+#print axioms CaseExample.case_exists
+#print axioms CaseExample.case_refuted
 end

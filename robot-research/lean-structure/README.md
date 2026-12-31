@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and fifty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and fifty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -197,6 +197,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ForcedCosts/` | **what forced values cost, and where loose bases can point.** Exactly ten bases, on directions that have no other bases, that force a direction to 1 cover at least 24 directions. In an uncolourable system with 12 bases on at most 29 directions two loose bases never point at the same direction, and their arrows form single points, mutual pairs or stars with at most three arrows going out. Rests on named searches: `UniqueTwenty`, `CoplanarFive`, `NineBases`, `ZeroBases`, and those of 037 ([056bk](../math-model/base-types/056bk-costs.md), [056bl](../math-model/base-types/056bl-forced-zero.md) section 3, [056bi](../math-model/base-types/056bi-two-zero-cost.md) section 4, [056bj](../math-model/base-types/056bj-nine-base-cost.md) introduction) |
 | `OddFive/` | **three full bases, at most six bases with two choices left, and an odd ring: a colouring always exists** with the prescribed direction at 1. With `SplitSlots/` it follows that with at most three full and six other bases, each base may choose on its own. The list may be infinite. No hypothesis ([056an](../math-model/base-types/056an-the-odd-incidence-cycle.md)) |
 | `TwoFullTriples/` | **if nine bases force a direction to 0, at least three of them are full:** they do not contain that direction and have no member at a right angle to it. Equivalently, with at most two full ones among nine bases a colouring with that direction at 1 always exists. One hypothesis, `SearchEmpty 1`: a finite search over graphs, done by the program of the text ([056am](../math-model/base-types/056am-two-full-triples.md)) |
+| `TenDetermine/` | **in a system of 29 directions from which none can be left out, any ten directions that together meet every base determine all others**, by taking again and again the direction at right angles to two known ones. For 30 directions eleven are enough. Four hypotheses, all finite searches: `NineSearch` (this text) and `NoSigns 14`, `NoPlacement`, `ForcedZeroRule` (earlier ones). Conway–Kochen and Peres are worked out without them ([059c](../math-model/pair-components/059c-nine-pairs.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

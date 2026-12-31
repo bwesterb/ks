@@ -1,5 +1,5 @@
-// Read square-free graphs of minimum degree two, orders 3..12, in graph6.
-// See 072g. Each outside neighbour of a vertex in U is in R.
+// Read square-free graphs of minimum degree two, orders 3..14, in graph6.
+// See 072g and 072h. Each outside neighbour of a vertex in U is in R.
 // A mark is on its endpoint in U. Several marks can have one outside ray.
 #include <algorithm>
 #include <bit>
@@ -11,7 +11,11 @@
 
 using namespace std;
 using Mask = unsigned;
-constexpr int N = 12;
+#ifndef KS_COMPONENTS
+#define KS_COMPONENTS 12
+#endif
+constexpr int N = KS_COMPONENTS;
+static_assert(N<=14);
 constexpr Mask bit(int i) { return 1u << i; }
 #define FOR(i,m) for (Mask t_##i=(m), i; t_##i && (i=countr_zero(t_##i),true); t_##i&=t_##i-1)
 
@@ -91,8 +95,37 @@ struct Component {
         return best;
     }
 
+    // Contract each crossing pair to a group, and keep each single mark.
+    // A triangle here supplies a quadratic reduction on at least five rays.
+    bool triangle(Mask singles) const {
+        Mask groups[N], near[N];
+        int k=0;
+        for (Mask p:pairs) groups[k++]=p;
+        FOR(i,singles) groups[k++]=bit(i);
+        for (int i=0;i<k;++i) {
+            Mask neighbours=0;
+            FOR(j,groups[i]) neighbours|=g[j];
+            near[i]=0;
+            for (int j=0;j<i;++j) if (neighbours&groups[j]) {
+                if (near[i]&near[j]) return true;
+                near[i]|=bit(j);
+            }
+        }
+        return false;
+    }
+
     void inspect(Mask b, Mask cross) {
-        for (Mask h:triples) if (!(h&~b)) return;
+        Mask conics=0;
+        for (Mask h:triples) {
+            Mask deep=h&~b;
+            if (!deep) return;
+            if (n>=13 && has_single_bit(deep)) {
+                // Two wings at one axis, 072f.
+                if (conics&deep) return;
+                conics|=deep;
+            }
+        }
+        if (n>=13 && triangle(b^cross)) return;
         auto& c=count_at[n];
         ++c.marks;
         // Outside a crossing pair, blocking more marks can only hurt.
@@ -119,12 +152,12 @@ struct Component {
         Mask seen=0, forced=all, either[N]{};
         for (Mask z:bad) { seen|=z; forced&=z; }
         if (n>=8 && forced) return;
-        if (n==12 && (b&~seen)) return;
+        if (n>=12 && (b&~seen)) return;
         if (n>=11) FOR(i,b) {
             // either[i] comprises j such that all bad masks hit {i,j}.
             either[i]=b;
             for (Mask z:bad) if (!(z&bit(i))) either[i]&=z;
-            if (n==12 && either[i]) return;
+            if (n>=12 && either[i]) return;
         }
         if (n==11) FOR(i,b) FOR(j,b&(bit(i)-1)) if (g[i]&g[j]) {
             // Their outside neighbours are necessarily distinct.

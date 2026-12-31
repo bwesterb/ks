@@ -63,6 +63,25 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CoveredGraphs.Examples
+import CoveredGraphs.Fast
+import CoveredGraphs.Main
+import CoveredGraphs.Order1
+import CoveredGraphs.Order10
+import CoveredGraphs.Order11
+import CoveredGraphs.Order12
+import CoveredGraphs.Order13
+import CoveredGraphs.Order14
+import CoveredGraphs.Order2
+import CoveredGraphs.Order3
+import CoveredGraphs.Order4
+import CoveredGraphs.Order5
+import CoveredGraphs.Order6
+import CoveredGraphs.Order7
+import CoveredGraphs.Order8
+import CoveredGraphs.Order9
+import CoveredGraphs.Sound
+import CoveredGraphs.Statement
 import CompleteSeven.Colour
 import CompleteSeven.Data
 import CompleteSeven.Examples
@@ -12401,4 +12420,40 @@ section
 #print axioms CompleteSeven.Examples.degree_sharp
 #print axioms CompleteSeven.Examples.degree_needs
 #print axioms CompleteSeven.Examples.dropping
+end
+
+section
+#print axioms CoveredGraphs.complete
+#print axioms CoveredGraphs.listA
+#print axioms CoveredGraphs.Fast.soundA
+#print axioms CoveredGraphs.Fast.soundB
+#print axioms CoveredGraphs.Order1.complete
+#print axioms CoveredGraphs.Order2.complete
+#print axioms CoveredGraphs.Order3.complete
+#print axioms CoveredGraphs.Order4.complete
+#print axioms CoveredGraphs.Order5.complete
+#print axioms CoveredGraphs.Order6.complete
+#print axioms CoveredGraphs.Order7.complete
+#print axioms CoveredGraphs.Order8.complete
+#print axioms CoveredGraphs.Order9.complete
+#print axioms CoveredGraphs.Order10.complete
+#print axioms CoveredGraphs.Order11.complete
+#print axioms CoveredGraphs.Order12.complete
+#print axioms CoveredGraphs.Order13.complete
+#print axioms CoveredGraphs.Order14.complete
+#print axioms CoveredGraphs.listComplete
+#print axioms CoveredGraphs.exactHull
+#print axioms CoveredGraphs.largest_seven
+#print axioms CoveredGraphs.largest_nine
+#print axioms CoveredGraphs.largest_ten
+#print axioms CoveredGraphs.needs_seven
+#print axioms CoveredGraphs.needs_ten
+#print axioms CoveredGraphs.oppositeTen
+#print axioms CoveredGraphs.tables
+#print axioms CoveredGraphs.Examples.sizes
+#print axioms CoveredGraphs.Examples.gap_fails
+#print axioms CoveredGraphs.Examples.empty_fails
+#print axioms CoveredGraphs.Examples.squareFree_12
+#print axioms CoveredGraphs.Examples.covered_12
+#print axioms CoveredGraphs.Examples.none_four
 end

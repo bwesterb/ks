@@ -214,6 +214,20 @@ entry point from 028b can give a compiler warning.
     g++ -std=c++20 -O3 -march=native larger.cpp -o /tmp/ks-larger
     /tmp/ks-covered --list 15 | /tmp/ks-larger
 
-For an independent check of the permutation reduction,
-add `-DKS_NO_ORBITS` to the second compilation. The search
-then visits more nodes. No numerical geometry is used.
+For a second check I compiled with Clang and added
+`-DKS_NO_ORBITS` to the second compilation, so every edge
+is tried separately. The allocation counts and both loss
+tests agree with the table. The search order can affect how
+early the sign contradictions are found. These are the counts
+without the permutation reduction.
+
+| m | Search nodes | Leaves | Passing final signs |
+|---:|---:|---:|---:|
+| 15 | 59,148,580 | 0 | 0 |
+| 16 | 18,998,170 | 0 | 0 |
+| 17 | 9,360,180 | 208 | 0 |
+| 18 | 2,803,867 | 38,048 | 0 |
+| 19 | 65,313 | 0 | 0 |
+
+Again m from 20 to 22 gives no allocations. No numerical
+geometry is used.

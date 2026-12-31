@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and seventy-nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -224,6 +224,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `AngularCost/` | **the exact price of forbidding that all marked directions near a viewpoint are 0** ([065b](../math-model/cap-types/065b-angular-cost.md)): with every mark less than 45 degrees from the viewpoint and one in every base, the sum of asin(tan² angle), counted once per base, is at least 180 degrees. Equality holds only for two equal rings of 3, 7, 11, … bases, and those examples are built. No hypothesis |
 | `AlternatingPaths/` | **Kempe chains between the four sections of a frame** ([056aw](../math-model/base-types/056aw-six-alternating-paths.md)): if an uncolourable system has exactly four required bases off the three planes of a frame that is not itself required, then every two of them are joined by a chain of right angles in which the two colourings alternate. The six shortest chains have together at least 18 right angles, and one has at least 5. 18 is attained by an uncolourable system of 112 directions with whole-number coordinates. No hypothesis |
 | `PrescribedCuts/` | **the price list for prescribing colours at a viewpoint** ([056ax](../math-model/base-types/056ax-terminal-budgets-at-a-plane-cut.md)): each prescribed 1 or 0 has a price, and as long as the total stays below the budget there is a colouring that obeys them all. No 1 may be asked for on the viewpoint's own direction. Also: four selections for any system in which two directions at a right angle, without a common base, are as busy as possible. No hypothesis |
+| `UnreachedComponent/` | **what an island cannot recover** ([064c](../math-model/island-skeleton/064c-the-unreached-component.md)): start from the 1s of a selection that misses exactly one base, in a system of at most 30 directions and 13 bases from which no direction can be left out, and keep adding every direction at a right angle to two known ones. What stays out has 0, 3, 7, 10, 11 or 12 directions, and from 7 on its shape is known. The enumeration is done in the kernel. Eight earlier results are hypotheses (`Searches`): the four of `OneFailure`, and 037b, 056bk, 056bm, 056bl |
+| `OutsideTwoPlanes/` | **at least eleven directions are at a right angle to neither of two given ones**, if at least one of the two is not in the system; for every uncolourable system, however large ([057zn](../math-model/large-stars/057zn-outside-two-planes.md)). Uses the three searches of 030c as hypotheses; without any hypothesis at least eight. Twelve follows from one more search each for 057zo and 057zp, stated as hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

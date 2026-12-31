@@ -63,6 +63,30 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OutsideTwoPlanes.Adjoin
+import OutsideTwoPlanes.Blocks
+import OutsideTwoPlanes.Examples
+import OutsideTwoPlanes.General
+import OutsideTwoPlanes.Geometry
+import OutsideTwoPlanes.Inequality
+import OutsideTwoPlanes.Main
+import OutsideTwoPlanes.Statement
+import OutsideTwoPlanes.Twelve
+import OutsideTwoPlanes.Types
+import UnreachedComponent.Combine
+import UnreachedComponent.Costs
+import UnreachedComponent.Examples
+import UnreachedComponent.Exclude
+import UnreachedComponent.General
+import UnreachedComponent.Geometry
+import UnreachedComponent.Hand
+import UnreachedComponent.Interface
+import UnreachedComponent.Label
+import UnreachedComponent.Main
+import UnreachedComponent.Rules
+import UnreachedComponent.Signs
+import UnreachedComponent.Sound
+import UnreachedComponent.Statement
 import PrescribedCuts.Blocks
 import PrescribedCuts.Cover
 import PrescribedCuts.Deleted
@@ -8848,4 +8872,77 @@ section
 #print axioms PrescribedCuts.Examples.short_list
 #print axioms PrescribedCuts.Examples.one_on_axis
 #print axioms PrescribedCuts.Examples.no_hypothesis
+end
+
+section
+#print axioms UnreachedComponent.forces_of_available
+#print axioms UnreachedComponent.outer_of
+#print axioms UnreachedComponent.exists_std
+#print axioms UnreachedComponent.shut_mate
+#print axioms UnreachedComponent.shut_one
+#print axioms UnreachedComponent.canBeOne_of
+#print axioms UnreachedComponent.blk_ne
+#print axioms UnreachedComponent.side_bases
+#print axioms UnreachedComponent.tests
+#print axioms UnreachedComponent.tests_general
+#print axioms UnreachedComponent.exhaust
+#print axioms UnreachedComponent.dt_co
+#print axioms UnreachedComponent.Hand.twelve
+#print axioms UnreachedComponent.Hand.eleven
+#print axioms UnreachedComponent.Hand.ten
+#print axioms UnreachedComponent.Signs.path
+#print axioms UnreachedComponent.Signs.sound
+#print axioms UnreachedComponent.no41
+#print axioms UnreachedComponent.no40
+#print axioms UnreachedComponent.no51
+#print axioms UnreachedComponent.no63
+#print axioms UnreachedComponent.component_sizes
+#print axioms UnreachedComponent.sizes
+#print axioms UnreachedComponent.recovers_all
+#print axioms UnreachedComponent.below_ten
+#print axioms UnreachedComponent.without_signs
+#print axioms UnreachedComponent.small_any_order
+#print axioms UnreachedComponent.small_generates
+#print axioms UnreachedComponent.nine_any_order
+#print axioms UnreachedComponent.twelve_any_order
+#print axioms UnreachedComponent.Examples.case_three
+#print axioms UnreachedComponent.Examples.ck_generates
+#print axioms UnreachedComponent.Examples.pentagon_passes
+#print axioms UnreachedComponent.Examples.ten_passes
+#print axioms UnreachedComponent.Examples.axis_test_needed
+end
+
+section
+#print axioms OutsideTwoPlanes.weight_sum
+#print axioms OutsideTwoPlanes.weight_unique
+#print axioms OutsideTwoPlanes.plane_of_three
+#print axioms OutsideTwoPlanes.no_three
+#print axioms OutsideTwoPlanes.singletons_at
+#print axioms OutsideTwoPlanes.card_singletons
+#print axioms OutsideTwoPlanes.matching
+#print axioms OutsideTwoPlanes.types
+#print axioms OutsideTwoPlanes.exists_blocks
+#print axioms OutsideTwoPlanes.count
+#print axioms OutsideTwoPlanes.two_present
+#print axioms OutsideTwoPlanes.two
+#print axioms OutsideTwoPlanes.one
+#print axioms OutsideTwoPlanes.one_uncovered
+#print axioms OutsideTwoPlanes.final
+#print axioms OutsideTwoPlanes.nonorthogonal
+#print axioms OutsideTwoPlanes.orthogonal
+#print axioms OutsideTwoPlanes.outside
+#print axioms OutsideTwoPlanes.eleven
+#print axioms OutsideTwoPlanes.eleven_planes
+#print axioms OutsideTwoPlanes.eight
+#print axioms OutsideTwoPlanes.both_present
+#print axioms OutsideTwoPlanes.present_covered
+#print axioms OutsideTwoPlanes.ten_covered
+#print axioms OutsideTwoPlanes.same_direction
+#print axioms OutsideTwoPlanes.elevenAbsent_of
+#print axioms OutsideTwoPlanes.elevenOne_of
+#print axioms OutsideTwoPlanes.twelve_absent
+#print axioms OutsideTwoPlanes.twelve_one
+#print axioms OutsideTwoPlanes.Examples.met
+#print axioms OutsideTwoPlanes.Examples.two_sharp
+#print axioms OutsideTwoPlanes.Examples.uncolourable_needed
 end

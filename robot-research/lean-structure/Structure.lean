@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OrdinaryMatching.Check
+import OrdinaryMatching.Counts
+import OrdinaryMatching.Data
+import OrdinaryMatching.DataA
+import OrdinaryMatching.DataB
+import OrdinaryMatching.DataC
+import OrdinaryMatching.Examples
+import OrdinaryMatching.Form
+import OrdinaryMatching.Frame
+import OrdinaryMatching.Main
+import OrdinaryMatching.Statement
 import AveragedFrames.CellsH
 import AveragedFrames.CellsM
 import AveragedFrames.Complete
@@ -12893,4 +12904,39 @@ section
 #print axioms AveragedFrames.table_two
 #print axioms AveragedFrames.table_six
 #print axioms AveragedFrames.triangle_ok
+end
+
+section
+#print axioms OrdinaryMatching.ordinaryMatching
+#print axioms OrdinaryMatching.highPair
+#print axioms OrdinaryMatching.rules
+#print axioms OrdinaryMatching.linkRules
+#print axioms OrdinaryMatching.flat12
+#print axioms OrdinaryMatching.load_kk
+#print axioms OrdinaryMatching.at_most_four
+#print axioms OrdinaryMatching.two_extra
+#print axioms OrdinaryMatching.at_least_three
+#print axioms OrdinaryMatching.small_of
+#print axioms OrdinaryMatching.exists_frame
+#print axioms OrdinaryMatching.Frame.load_first
+#print axioms OrdinaryMatching.Frame.load_second
+#print axioms OrdinaryMatching.Frame.rest
+#print axioms OrdinaryMatching.Frame.free_bound
+#print axioms OrdinaryMatching.Frame.unpaired
+#print axioms OrdinaryMatching.Frame.bare_plane
+#print axioms OrdinaryMatching.Frame.ordinary_split
+#print axioms OrdinaryMatching.Frame.paired_once
+#print axioms OrdinaryMatching.Frame.mates_sides
+#print axioms OrdinaryMatching.Frame.sides_apart
+#print axioms OrdinaryMatching.Frame.none_repeated
+#print axioms OrdinaryMatching.one_plane
+#print axioms OrdinaryMatching.three_pairs
+#print axioms OrdinaryMatching.private_end
+#print axioms OrdinaryMatching.ordinary_row
+#print axioms OrdinaryMatching.extra_general
+#print axioms OrdinaryMatching.extra_total
+#print axioms OrdinaryMatching.Control.rules_met
+#print axioms OrdinaryMatching.Control.colouring_needed
+#print axioms OrdinaryMatching.Control.long_end
+#print axioms OrdinaryMatching.Control.small_load
 end

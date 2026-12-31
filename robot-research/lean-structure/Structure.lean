@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CubicSelections.Diag
+import CubicSelections.Examples
+import CubicSelections.Main
+import CubicSelections.NormalForm
+import CubicSelections.Potential
+import CubicSelections.SpecialRay
+import CubicSelections.StarHit
+import CubicSelections.StarRule
+import CubicSelections.Statement
+import CubicSelections.Trig
 import SavingsProof.Angle
 import SavingsProof.Area
 import SavingsProof.Bounds
@@ -9385,4 +9395,27 @@ open SavingsProof
 #print axioms Examples.at_45
 #print axioms Examples.entry_false
 #print axioms Examples.check_can_fail
+end
+
+section
+open CubicSelections
+#print axioms exists_special
+#print axioms exists_edge
+#print axioms classification
+#print axioms diag_selection
+#print axioms star_selection
+#print axioms star_three
+#print axioms four_three
+#print axioms diagonal_three
+#print axioms three_coherent_selections
+#print axioms three_selections
+#print axioms zero_frames_colourable
+#print axioms seven_listed_bases
+#print axioms ks_seven_listed
+#print axioms forced_one_full
+#print axioms coherent_omitting
+#print axioms third_of_weight
+#print axioms bases_missing_full
+#print axioms Examples.star_example
+#print axioms Examples.harmonic_needed
 end

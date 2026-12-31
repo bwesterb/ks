@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -165,6 +165,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SeparatedTargets/` | at most 11 bases: a direction that lies in one base and has just one right angle outside it (a source) forces the direction at the other end (its target) to be 1 once its own base is left out. **Different sources then have different targets, and all other neighbours of a target lie in one base only.** Two hypotheses, each used for a few of the statements. One step of the text is proved here only with an exception: a target that lies in two bases and has a source next to it in one of them ([055e](../math-model/pentagon-types/055e-separated-targets.md)) |
 | `ThirtyFiveContacts/` | **every uncolourable list of bases has at least 35 contacts** (pairs of bases that share no direction but have a right angle between them), by averaging a score over all positions of the axes. One hypothesis, about numbers only: a single contact clashes with chance at most 4032782986/2^37 = 2.935%, as a C++ program calculates it. The step from directions in space to that number is proved ([063b](../math-model/winner-contact/063b-thirty-five-contacts.md)) |
 | `MarkovOrbit/` | **systems from one family**: choose axes so that all directions off the three coordinate planes belong to one orbit of the side moves. Then at least 31 directions are needed, 31 or 32 always contain the 31 of Conway and Kochen, and 33 contain those or their 33. The search is checked in Lean. No hypothesis ([061b](../math-model/frame-skeleton/061b-the-markov-orbit.md)) |
+| `CommonMate/` | **two directions v, z that are neither equal nor at a right angle**: the bases through v, plus those through z, plus the larger of their two loads, are at most the number of all bases minus 4, plus 0, 1 or 2 for how their common perpendicular shares bases with them. The load of a direction counts, over all its neighbours, the bases that contain the neighbour but not the direction. Also the exact cost at a direction in three bases when there are twelve bases. No hypothesis ([056y](../math-model/base-types/056y-the-cost-of-a-common-mate.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

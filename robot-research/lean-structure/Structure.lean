@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CommonMate.Contacts
+import CommonMate.Core
+import CommonMate.Examples
+import CommonMate.Main
+import CommonMate.Private
+import CommonMate.Statement
+import CommonMate.Sum
 import MarkovOrbit.Bound
 import MarkovOrbit.Check
 import MarkovOrbit.Count
@@ -5896,4 +5903,44 @@ section
 #print axioms MarkovOrbit.one_orbit_needed
 #print axioms MarkovOrbit.test
 #print axioms MarkovOrbit.Sys.ineq
+end
+
+section
+open CommonMate
+#print axioms pole_bound
+#print axioms first_inequality
+#print axioms both_eq
+#print axioms second_inequality
+#print axioms tight_iff
+#print axioms equality_extra
+#print axioms equality_mate
+#print axioms equality_loads
+#print axioms high_common_mate
+#print axioms high_le_mul
+#print axioms five
+#print axioms six
+#print axioms one_end
+#print axioms sum_inequality
+#print axioms two_ends
+#print axioms twelve_example
+#print axioms twelve_example_private
+#print axioms four_needs_three
+#print axioms five_of_low
+#print axioms inequality_three
+#print axioms inequality_three_twelve
+#print axioms inequality_three_all
+#print axioms private_total
+#print axioms private_ordinary
+#print axioms nine_zero
+#print axioms drop_private
+#print axioms two_extra
+#print axioms three_extra
+#print axioms two_or_three
+#print axioms low_contact
+#print axioms low_contact_twelve
+#print axioms Examples.ck_two
+#print axioms Examples.ck_one
+#print axioms Examples.ck_four
+#print axioms Examples.none_sharp
+#print axioms Examples.forced_needed
 end

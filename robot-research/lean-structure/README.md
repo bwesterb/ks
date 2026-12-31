@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and eighteen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last hundred and twenty folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -163,6 +163,8 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FrameCover/` | **covering the space of bases**: for every choice of axes in general position an uncolourable system has a direction more than 45° from all three axes. A fixed direction is that far from random axes with chance 3/√2 − 2 (12.13%), and is the only such one with chance at most 1 − 3√2 log 2/π (6.39%); being the only one takes at least three bases through it, spread over more than 11.95°. Also the version with one fixed axis. No hypothesis ([062](../math-model/frame-cover/062-three-missing-labels.md), [062b](../math-model/frame-cover/062b-spinning-a-frame.md)) |
 | `FourLoose/` | **14 bases on 29 directions, each direction in at most two of them: with four or more bases that share no direction a colouring always exists.** So an uncolourable list of this kind has at most three such bases. The ten other bases can be placed in space in a one-parameter family, and that family is checked in Lean. No hypothesis; about an hour to build ([046d](../math-model/four-loose/046d-four-loose-bases.md)) |
 | `SeparatedTargets/` | at most 11 bases: a direction that lies in one base and has just one right angle outside it (a source) forces the direction at the other end (its target) to be 1 once its own base is left out. **Different sources then have different targets, and all other neighbours of a target lie in one base only.** Two hypotheses, each used for a few of the statements. One step of the text is proved here only with an exception: a target that lies in two bases and has a source next to it in one of them ([055e](../math-model/pentagon-types/055e-separated-targets.md)) |
+| `ThirtyFiveContacts/` | **every uncolourable list of bases has at least 35 contacts** (pairs of bases that share no direction but have a right angle between them), by averaging a score over all positions of the axes. One hypothesis, about numbers only: a single contact clashes with chance at most 4032782986/2^37 = 2.935%, as a C++ program calculates it. The step from directions in space to that number is proved ([063b](../math-model/winner-contact/063b-thirty-five-contacts.md)) |
+| `MarkovOrbit/` | **systems from one family**: choose axes so that all directions off the three coordinate planes belong to one orbit of the side moves. Then at least 31 directions are needed, 31 or 32 always contain the 31 of Conway and Kochen, and 33 contain those or their 33. The search is checked in Lean. No hypothesis ([061b](../math-model/frame-skeleton/061b-the-markov-orbit.md)) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

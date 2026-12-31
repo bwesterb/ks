@@ -63,6 +63,45 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import MarkovOrbit.Bound
+import MarkovOrbit.Check
+import MarkovOrbit.Count
+import MarkovOrbit.DB33
+import MarkovOrbit.Examples
+import MarkovOrbit.Ext
+import MarkovOrbit.ExtSound
+import MarkovOrbit.Last
+import MarkovOrbit.Main
+import MarkovOrbit.Numbers
+import MarkovOrbit.Rays
+import MarkovOrbit.Reduce
+import MarkovOrbit.Search30
+import MarkovOrbit.Search33
+import MarkovOrbit.Search33_0
+import MarkovOrbit.Search33_1
+import MarkovOrbit.Search33_2
+import MarkovOrbit.Search33_3
+import MarkovOrbit.Sound
+import MarkovOrbit.Statement
+import MarkovOrbit.Symm
+import MarkovOrbit.System
+import MarkovOrbit.Tables
+import MarkovOrbit.Test
+import MarkovOrbit.Trees
+import ThirtyFiveContacts.Average
+import ThirtyFiveContacts.Core
+import ThirtyFiveContacts.Count
+import ThirtyFiveContacts.Examples
+import ThirtyFiveContacts.Fold
+import ThirtyFiveContacts.Limit
+import ThirtyFiveContacts.Main
+import ThirtyFiveContacts.Range
+import ThirtyFiveContacts.Reduce
+import ThirtyFiveContacts.Score
+import ThirtyFiveContacts.Six
+import ThirtyFiveContacts.Slice
+import ThirtyFiveContacts.Statement
+import ThirtyFiveContacts.Ties
 import SeparatedTargets.Basic
 import SeparatedTargets.Count
 import SeparatedTargets.Examples
@@ -5808,4 +5847,53 @@ section
 #print axioms SeparatedTargets.Examples.eleven_needed_disjoint
 #print axioms SeparatedTargets.Examples.uncolourable_needed
 #print axioms SeparatedTargets.restore
+end
+
+section
+open ThirtyFiveContacts
+#print axioms average_theorem
+#print axioms average_count_theorem
+#print axioms score_smul
+#print axioms score_map
+#print axioms measurable_score
+#print axioms ties_null
+#print axioms strict_ranking
+#print axioms frames_invariant
+#print axioms reduction_theorem
+#print axioms all_angles_theorem
+#print axioms count_theorem
+#print axioms thirty_five
+#print axioms thirty_five_ks
+#print axioms price_theorem
+#print axioms thirty_five_price
+#print axioms heights
+#print axioms test_mono
+#print axioms Six.cos_ω
+#print axioms Six.C_six_neg
+#print axioms Six.C_ge
+#print axioms Six.irrational
+#print axioms Six.steps
+#print axioms Six.mean_spin
+#print axioms Six.C_eq_mean
+#print axioms Examples.hypotheses_met
+#print axioms Examples.not_clash_zero
+#print axioms Examples.clash_one
+#print axioms Examples.no_colouring_needed
+#print axioms Examples.cMax_lt
+end
+
+section
+#print axioms MarkovOrbit.at_least_31
+#print axioms MarkovOrbit.at_least_31_markov
+#print axioms MarkovOrbit.classification
+#print axioms MarkovOrbit.classification_markov
+#print axioms MarkovOrbit.through_32
+#print axioms MarkovOrbit.exactly_31
+#print axioms MarkovOrbit.exactly_33
+#print axioms MarkovOrbit.met31
+#print axioms MarkovOrbit.met33
+#print axioms MarkovOrbit.stops_at_33
+#print axioms MarkovOrbit.one_orbit_needed
+#print axioms MarkovOrbit.test
+#print axioms MarkovOrbit.Sys.ineq
 end

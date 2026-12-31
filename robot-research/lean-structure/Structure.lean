@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Tetrahedra.Colour
+import Tetrahedra.Copy
+import Tetrahedra.Data
+import Tetrahedra.Examples
+import Tetrahedra.Main
+import Tetrahedra.Pattern
+import Tetrahedra.Place
+import Tetrahedra.Statement
 import TwoDeletions.Check
 import TwoDeletions.Data12061
 import TwoDeletions.Data14734
@@ -13129,4 +13137,20 @@ section
 #print axioms TwoDeletions.L3365.disjoint_pair
 #print axioms TwoDeletions.L14734.disjoint_pair
 #print axioms TwoDeletions.L19899.disjoint_pair
+end
+
+section
+#print axioms Tetrahedra.two_patterns
+#print axioms Tetrahedra.size_five_reduces
+#print axioms Tetrahedra.all_placements
+#print axioms Tetrahedra.conditions_exclusive
+#print axioms Tetrahedra.one_extra
+#print axioms Tetrahedra.separator_consequence
+#print axioms Tetrahedra.colourings_five
+#print axioms Tetrahedra.colourings_six
+#print axioms Tetrahedra.whole_examples
+#print axioms Tetrahedra.Examples.five_occurs
+#print axioms Tetrahedra.Examples.six_occurs
+#print axioms Tetrahedra.Examples.needs_separated
+#print axioms Tetrahedra.Examples.each_extra_occurs
 end

@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import BalancedCuts.Basics
+import BalancedCuts.Count
+import BalancedCuts.Cut
+import BalancedCuts.Examples
+import BalancedCuts.Main
+import BalancedCuts.Marks
+import BalancedCuts.Nine
+import BalancedCuts.One
+import BalancedCuts.Statement
+import BalancedCuts.Three
+import BalancedCuts.Two
 import StrongLinks.Count
 import StrongLinks.Criterion
 import StrongLinks.Examples
@@ -12244,4 +12255,28 @@ open StrongLinks
 #print axioms nineBases
 #print axioms Examples.exists_pattern
 #print axioms Examples.exists_26
+end
+
+section
+#print axioms BalancedCuts.four_marks
+#print axioms BalancedCuts.four_marks_exception
+#print axioms BalancedCuts.marks_covered
+#print axioms BalancedCuts.diagonals_apart
+#print axioms BalancedCuts.thrice_cover
+#print axioms BalancedCuts.array_of
+#print axioms BalancedCuts.nine_pairs
+#print axioms BalancedCuts.ten_across
+#print axioms BalancedCuts.ten_across_ks
+#print axioms BalancedCuts.glue
+#print axioms BalancedCuts.two_copies
+#print axioms BalancedCuts.one_base
+#print axioms BalancedCuts.two_bases
+#print axioms BalancedCuts.three_bases
+#print axioms BalancedCuts.crossings_card
+#print axioms BalancedCuts.exists_setup
+#print axioms BalancedCuts.table
+#print axioms BalancedCuts.seven_across
+#print axioms BalancedCuts.Examples.cut_exists
+#print axioms BalancedCuts.Examples.exception
+#print axioms BalancedCuts.Examples.equal_seventeen
 end

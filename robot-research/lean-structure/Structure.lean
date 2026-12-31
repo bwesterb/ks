@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import IntegralRank.Binary
+import IntegralRank.Components
+import IntegralRank.Examples
+import IntegralRank.Factor
+import IntegralRank.Main
+import IntegralRank.Profile
+import IntegralRank.Smith
+import IntegralRank.Statement
 import SelectedAfterDeletion.Active
 import SelectedAfterDeletion.Arith
 import SelectedAfterDeletion.Bound
@@ -11914,4 +11922,30 @@ open SelectedAfterDeletion
 #print axioms every_ray_can_be_one
 #print axioms Examples.ck_control
 #print axioms Examples.sixty_one
+end
+
+section
+#print axioms IntegralRank.factorCount
+#print axioms IntegralRank.rank_le
+#print axioms IntegralRank.units
+#print axioms IntegralRank.rightInverse
+#print axioms IntegralRank.twice
+#print axioms IntegralRank.no_more
+#print axioms IntegralRank.dodecahedralFactor
+#print axioms IntegralRank.even_shape
+#print axioms IntegralRank.binaryRank
+#print axioms IntegralRank.realRelations
+#print axioms IntegralRank.equalAbs
+#print axioms IntegralRank.three
+#print axioms IntegralRank.sides
+#print axioms IntegralRank.componentBound
+#print axioms IntegralRank.lower
+#print axioms IntegralRank.all_mates
+#print axioms IntegralRank.profile
+#print axioms IntegralRank.oddRank
+#print axioms IntegralRank.oneFactor
+#print axioms IntegralRank.integerValues
+#print axioms IntegralRank.dodeca_no_inverse
+#print axioms IntegralRank.four_triples
+#print axioms IntegralRank.copy_of_place
 end

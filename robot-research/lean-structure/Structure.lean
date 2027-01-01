@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SlidingBasis.Choice
+import SlidingBasis.Main
+import SlidingBasis.Path
+import SlidingBasis.Statement
 import MovingHole.Claim
 import MovingHole.Examples
 import MovingHole.Long
@@ -17395,4 +17399,36 @@ section
 #print axioms MovingHole.moving
 #print axioms MovingHole.maxima
 #print axioms MovingHole.sums
+end
+
+section
+#print axioms SlidingBasis.Choice.twice
+#print axioms SlidingBasis.Choice.one
+#print axioms SlidingBasis.exists_choice
+#print axioms SlidingBasis.Choice.move
+#print axioms SlidingBasis.Move.adj
+#print axioms SlidingBasis.Choice.exists_move
+#print axioms SlidingBasis.Family.thin
+#print axioms SlidingBasis.Family.le_two
+#print axioms SlidingBasis.Family.critical
+#print axioms SlidingBasis.Choice.blocked
+#print axioms SlidingBasis.Choice.sum_blk
+#print axioms SlidingBasis.not_two
+#print axioms SlidingBasis.input
+#print axioms SlidingBasis.oneBlocker
+#print axioms SlidingBasis.three_interiors
+#print axioms SlidingBasis.Family.degree
+#print axioms SlidingBasis.pendant_mem
+#print axioms SlidingBasis.ends
+#print axioms SlidingBasis.atMostFive
+#print axioms SlidingBasis.sliding
+#print axioms SlidingBasis.common_eq
+#print axioms SlidingBasis.common_two
+#print axioms SlidingBasis.second
+#print axioms SlidingBasis.step
+#print axioms SlidingBasis.no_end
+#print axioms SlidingBasis.Kept.step
+#print axioms SlidingBasis.path
+#print axioms SlidingBasis.cycle
+#print axioms SlidingBasis.compatible
 end

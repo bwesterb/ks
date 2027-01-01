@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExternalFourteen.Examples
+import ExternalFourteen.Main
+import ExternalFourteen.Statement
+import ExternalFourteen.Sweep
+import ExternalFourteen.Table
 import RepeatedInterior.Cases
 import RepeatedInterior.Exclude
 import RepeatedInterior.Fourth
@@ -16420,4 +16425,70 @@ section
 #print axioms RepeatedInterior.bound
 #print axioms RepeatedInterior.Re.low
 #print axioms RepeatedInterior.type_thirteen
+end
+
+section
+#print axioms ExternalFourteen.group_iff
+#print axioms ExternalFourteen.group_of_mem
+#print axioms ExternalFourteen.sum_groups
+#print axioms ExternalFourteen.one_label
+#print axioms ExternalFourteen.two_labels
+#print axioms ExternalFourteen.cost_one
+#print axioms ExternalFourteen.cost_two
+#print axioms ExternalFourteen.row_sums
+#print axioms ExternalFourteen.shape_card
+#print axioms ExternalFourteen.shape_weight
+#print axioms ExternalFourteen.shape_extra
+#print axioms ExternalFourteen.shape_option
+#print axioms ExternalFourteen.shape_zero
+#print axioms ExternalFourteen.shape_sc
+#print axioms ExternalFourteen.typeU_shape
+#print axioms ExternalFourteen.exists_row
+#print axioms ExternalFourteen.alone_at
+#print axioms ExternalFourteen.got_eq
+#print axioms ExternalFourteen.extras_sum
+#print axioms ExternalFourteen.cost_count
+#print axioms ExternalFourteen.options_sum
+#print axioms ExternalFourteen.ancs_card
+#print axioms ExternalFourteen.order_count
+#print axioms ExternalFourteen.sides_sum
+#print axioms ExternalFourteen.one_le_rr
+#print axioms ExternalFourteen.two_le_rr
+#print axioms ExternalFourteen.at_most_four
+#print axioms ExternalFourteen.three_labels
+#print axioms ExternalFourteen.row_nonempty
+#print axioms ExternalFourteen.row_u
+#print axioms ExternalFourteen.tabled
+#print axioms ExternalFourteen.start_anchor
+#print axioms ExternalFourteen.start_two
+#print axioms ExternalFourteen.start_even
+#print axioms ExternalFourteen.miss_unique
+#print axioms ExternalFourteen.others_miss
+#print axioms ExternalFourteen.exists_sweep
+#print axioms ExternalFourteen.state_zero
+#print axioms ExternalFourteen.state_rev
+#print axioms ExternalFourteen.rev_eq
+#print axioms ExternalFourteen.cmp_rev
+#print axioms ExternalFourteen.cmp_pos
+#print axioms ExternalFourteen.cmp_neg
+#print axioms ExternalFourteen.cmp_zero
+#print axioms ExternalFourteen.cmp_swap
+#print axioms ExternalFourteen.signs_rev
+#print axioms ExternalFourteen.reverse
+#print axioms ExternalFourteen.exists_even
+#print axioms ExternalFourteen.exists_start
+#print axioms ExternalFourteen.reduction
+#print axioms ExternalFourteen.not_six29
+#print axioms ExternalFourteen.not_six30
+#print axioms ExternalFourteen.throughTwentyNine
+#print axioms ExternalFourteen.fourteenBases
+#print axioms ExternalFourteen.one_horizontal
+#print axioms ExternalFourteen.planeMeets
+#print axioms ExternalFourteen.normalPresent
+#print axioms ExternalFourteen.cost_formula
+#print axioms ExternalFourteen.excess_formula
+#print axioms ExternalFourteen.rows_differ
+#print axioms ExternalFourteen.order_control
+#print axioms ExternalFourteen.flip_control
+#print axioms ExternalFourteen.flip_first
 end

@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LowLines.Examples
+import LowLines.Frame
+import LowLines.Main
+import LowLines.Statement
 import ExtraPairThirty.Examples
 import ExtraPairThirty.Main
 import ExtraPairThirty.Statement
@@ -16830,4 +16834,25 @@ section
 #print axioms ExtraPairThirty.no_perfect_matching
 #print axioms ExtraPairThirty.Examples.counts
 #print axioms ExtraPairThirty.Examples.records
+end
+
+section
+#print axioms LowLines.form_image
+#print axioms LowLines.interiors
+#print axioms LowLines.restricted
+#print axioms LowLines.needed_all
+#print axioms LowLines.critical
+#print axioms LowLines.covered_of
+#print axioms LowLines.no_line
+#print axioms LowLines.count21
+#print axioms LowLines.count22
+#print axioms LowLines.line21
+#print axioms LowLines.line22
+#print axioms LowLines.left31_length
+#print axioms LowLines.bound26
+#print axioms LowLines.patterns
+#print axioms LowLines.twentySix
+#print axioms LowLines.Examples.degrees
+#print axioms LowLines.Examples.below
+#print axioms LowLines.Examples.full_bases
 end

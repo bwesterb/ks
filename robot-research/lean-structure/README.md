@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-one folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -406,6 +406,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `EightOffFrame/` | **At most 30 directions: after leaving out the three directions of any frame, at least eight bases remain** ([057zj](../math-model/large-stars/057zj-eight-off-frame.md)). Many libraries here have this as a hypothesis; now it follows from the thirteen runs of the text and earlier results. Named hypotheses: these runs, each stated as "no ray-critical family with such a frame that exactly seven bases avoid" with the multiplicities and the facts proved by hand, and the cited results |
 | `LargePairs/` | **At most 30 directions: any two directions are missed by at least seven bases** ([057zk](../math-model/large-stars/057zk-two-large-stars.md)). Builds on `EightOffFrame/`. Named hypotheses: the fourteen runs of the text, stated in the same way, and the cited results |
 | `ExtraPairThirty/` | **Twelve bases on at most 30 directions: of the two ends of every right angle outside a base, at least one lies in only one base** ([066k](../math-model/flat-cycles/066k-no-ordinary-extra-through-thirty.md)). `NineOffAny/` had this as a hypothesis. Named hypotheses: the six runs of the text, one for each way the sides can lie, and the cited results |
+| `LowLines/` | **Twelve bases on 29 directions in bases: at least 26 right angles outside the bases, so at least 62 in all** ([066f](../math-model/flat-cycles/066f-three-interior-edges.md)). Two of the patterns of bases (lines 21 and 22 of the list) are impossible altogether, and 31 of the 53 remain. Named hypotheses: the two runs of the text, the lower bound of each pattern from earlier texts, and the cited results |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

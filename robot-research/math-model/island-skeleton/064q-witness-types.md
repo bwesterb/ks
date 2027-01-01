@@ -63,6 +63,10 @@ remaining case of type 17. Thus **at most one blocker** has
 perpendicular projections of the two interiors, even without
 requiring listed bases for these right angles.
 
+[064zs](064zs-two-uses-of-the-same-pair.md) excludes type 15.
+A blocker and an interior cannot project perpendicularly
+at both other blockers.
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

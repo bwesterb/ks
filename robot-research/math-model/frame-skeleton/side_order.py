@@ -1,0 +1,110 @@
+"""Replay 095b with Python 3 and a C++20 compiler supporting uint128."""
+import argparse
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+HERE = Path(__file__).resolve().parent
+OLD = HERE.parent/'interior'
+sys.path.insert(0, str(OLD))
+from verify12 import plane_graph
+
+# No isolated vertices, then after intersection of permitted root subtrees.
+SIZES = {12: (4123004, 3672156), 13: (2239398, 1746533), 14: (630634, 355835)}
+
+
+def replace(s, before, after):
+    assert s.count(before) == 1, before
+    return s.replace(before, after)
+
+
+def sources(work):
+    # Reuse the full 047f search. The 30 signed variables fit its 32-bit mask.
+    h = (OLD/'log_order.hpp').read_text()
+    (work/'log_order.hpp').write_text(replace(h, 'Limit<=14', 'Limit<=15'))
+    s = (OLD/'relations.cpp').read_text()
+    s = replace(s, 'struct Pattern {',
+                '#include <root_test.hpp>\nstruct Pattern {\n    Bend h;')
+    s = replace(s, '        return true;\n    }\n\n    // Reject if',
+                '        return h.test(adjacent,forest);\n    }\n'
+                '#include <forced_directions.inc>\n\n    // Reject if')
+    s = replace(s, '    State root;',
+                '    if(!prescribe()||!acyclic())return;\n    State root;')
+    s = replace(s, '        logs.fill();', '''        logs.fill();
+        for(int x=0;x<n;x++)if(p.lead[x]){
+            int j=cyclic(p.lead[x]),k=cyclic(j);
+            logs.row[j].lt(2*x,2*x+1);
+            logs.row[k].lt(2*x+1,2*x);
+        }''')
+    s = replace(s, '    while(cin>>s){', '''    long long pass=0;
+    while(cin>>s){''')
+    s = replace(s, '        if(p.read(s))p.assign(0,-1);',
+                '''        assert(s.size()==19 && s[0]==63+15);
+        if(p.read(s)){
+            pass++;
+#ifdef KS_ONLY_ROOTS
+            cout<<s<<'\\n';
+#else
+            p.assign(0,-1);
+#endif
+        }''')
+    s = replace(s, '    assert(cin.eof()&&cout.good());',
+                '''    cout.flush();assert(cin.eof()&&cout.good());
+    cerr<<"after roots "<<pass<<endl;''')
+    (work/'side_order.cpp').write_text(s)
+    s = (OLD/'logs13.cpp').read_text()
+    for before, after in [('constexpr int n = 13,', 'constexpr int n = 15,'),
+                          ('s.size()<=24', 's.size()<=32'),
+                          ('value>>78', 'value>>105'),
+                          ('name.size()==14', 'name.size()==19')]:
+        s = replace(s, before, after)
+    (work/'logs15.cpp').write_text(s)
+
+
+def compile_all(work):
+    sources(work)
+    for name, src in [('graphs', HERE/'side_graphs.cpp'),
+                      ('order', work/'side_order.cpp'),
+                      ('roots', work/'side_order.cpp'),
+                      ('logs', work/'logs15.cpp'), ('planes', OLD/'planes.cpp')]:
+        subprocess.run([os.environ.get('CXX', 'c++'), '-O3', '-std=c++20',
+                        '-DKS_INTERIORS=15', '-DKS_SIGNED_ORDERS',
+                        *(['-DKS_ONLY_ROOTS'] if name == 'roots' else []),
+                        '-I', HERE, src, '-o', work/name], check=True)
+
+
+def classify(work, sides):
+    raw = work/'graphs.g6'
+    with raw.open('wb') as out:
+        subprocess.run([work/'graphs', str(sides)], stdout=out, check=True)
+    total, after = SIZES[sides]
+    assert raw.stat().st_size == 20*total
+    with raw.open('rb') as f, (work/'rows').open('wb') as out:
+        data = subprocess.run([work/'order'], stdin=f, stdout=out,
+                              stderr=subprocess.PIPE, check=True).stderr
+    print(sides, data.decode('ascii'), flush=True)
+    assert f'after roots {after}\n'.encode() in data
+    with (work/'rows').open('rb') as f:
+        rows = subprocess.check_output([work/'logs'], stdin=f).decode('ascii').splitlines()
+    data = ''.join(plane_graph(s) for s in rows).encode('ascii')
+    passed = subprocess.check_output([work/'planes'], input=data).split()
+    print('sides', sides, 'input', total, 'after roots', after,
+          'after logs', len(rows), 'after intervals', len(passed), flush=True)
+    assert not passed
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--sides', type=int, nargs='+', choices=SIZES, default=[14, 13, 12])
+    args = parser.parse_args()
+    with tempfile.TemporaryDirectory() as tmp:
+        work = Path(tmp)
+        compile_all(work)
+        for f in args.sides:
+            classify(work, f)
+
+
+if __name__ == '__main__':
+    main()

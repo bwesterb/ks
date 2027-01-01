@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThirteenBelowThirty.Examples
+import ThirteenBelowThirty.Main
+import ThirteenBelowThirty.Statement
 import LowLines.Examples
 import LowLines.Frame
 import LowLines.Main
@@ -16855,4 +16858,22 @@ section
 #print axioms LowLines.Examples.degrees
 #print axioms LowLines.Examples.below
 #print axioms LowLines.Examples.full_bases
+end
+
+section
+#print axioms ThirteenBelowThirty.flat
+#print axioms ThirteenBelowThirty.degrees
+#print axioms ThirteenBelowThirty.no_star
+#print axioms ThirteenBelowThirty.two_ordinary
+#print axioms ThirteenBelowThirty.mates_le
+#print axioms ThirteenBelowThirty.facts
+#print axioms ThirteenBelowThirty.order_26
+#print axioms ThirteenBelowThirty.frame_at
+#print axioms ThirteenBelowThirty.end_degree
+#print axioms ThirteenBelowThirty.no_critical
+#print axioms ThirteenBelowThirty.part_le
+#print axioms ThirteenBelowThirty.thirteenBases
+#print axioms ThirteenBelowThirty.thirty
+#print axioms ThirteenBelowThirty.Examples.sums
+#print axioms ThirteenBelowThirty.Examples.root_three
 end

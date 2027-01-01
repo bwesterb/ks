@@ -26,8 +26,8 @@ x and C from some two-hole labelling, if one exists, so that
 
 With thirteen bases this leaves at most four paths. Four paths
 require four or five partners and an almost prescribed graph K.
-A finite check of this remaining case can work with K directly,
-then reinsert D.
+[107h](107h-three-runs-through-thirteen.md) excludes this case
+through order 30 by working with K directly and reinserting D.
 
 ## 1. The odd cycles give the entire graph
 
@@ -118,8 +118,8 @@ holds one private hole fixed and gives conditions on possible
 next mates. Here C is fixed too, yielding the complete graph of
 moves for this choice. In the graph joining bases where they
 share a ray, the partners are edges. In the flat case their
-path components from §1 trace paths of these edges. Different
-paths might still meet at a basis if its pair lacks a move.
+path components from §1 trace trails of these edges. A trail
+can close or two trails meet at a basis if its pair lacks a move.
 
 ## 3. Counting the gaps
 

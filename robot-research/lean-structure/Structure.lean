@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SecondReturn.Abc
+import SecondReturn.Back
+import SecondReturn.Far
+import SecondReturn.Large
+import SecondReturn.Like
+import SecondReturn.Positive
+import SecondReturn.Tests
+import SecondReturn.Three
 import IndividualDescents.Bound
 import IndividualDescents.Core
 import IndividualDescents.Examples
@@ -15767,4 +15775,39 @@ section
 #print axioms IndividualDescents.ratios
 #print axioms IndividualDescents.weak_table
 #print axioms IndividualDescents.sides_only
+end
+
+section
+#print axioms SecondReturn.Nin.ut
+#print axioms SecondReturn.Nin.ab
+#print axioms SecondReturn.Nin.be
+#print axioms SecondReturn.Nin.ad
+#print axioms SecondReturn.Nin.ce
+#print axioms SecondReturn.inF'
+#print axioms SecondReturn.Nin.bed
+#print axioms SecondReturn.Nin.bec
+#print axioms SecondReturn.Nin.bac
+#print axioms SecondReturn.far_numbers
+#print axioms SecondReturn.far_products
+#print axioms SecondReturn.Nin.bce
+#print axioms SecondReturn.nodup_three
+#print axioms SecondReturn.words_two
+#print axioms SecondReturn.three_blockers
+#print axioms SecondReturn.Nin.abc
+#print axioms SecondReturn.basics
+#print axioms SecondReturn.f_le_g
+#print axioms SecondReturn.Nin.near_pos
+#print axioms SecondReturn.Nin.near_neg
+#print axioms SecondReturn.Nin.far_neg
+#print axioms SecondReturn.Nin.be_pos
+#print axioms SecondReturn.large_square
+#print axioms SecondReturn.Nin.bed_far
+#print axioms SecondReturn.Nin.ce_pos
+#print axioms SecondReturn.Nin.far_pos
+#print axioms SecondReturn.Nin.cross
+#print axioms SecondReturn.Nin.mirror
+#print axioms SecondReturn.Nin.left
+#print axioms SecondReturn.Nin.right
+#print axioms SecondReturn.Nin.false
+#print axioms SecondReturn.type_nine
 end

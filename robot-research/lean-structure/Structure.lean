@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RestoredHoles.Count
+import RestoredHoles.Examples
+import RestoredHoles.Gaps
+import RestoredHoles.Main
+import RestoredHoles.Pair
+import RestoredHoles.Restore
+import RestoredHoles.Statement
+import RestoredHoles.Sweep
 import ActivatedGaps.Bound
 import ActivatedGaps.Clip
 import ActivatedGaps.Examples
@@ -16610,4 +16618,65 @@ section
 #print axioms ActivatedGaps.hexagon
 #print axioms ActivatedGaps.joint_example
 #print axioms ActivatedGaps.at_four
+end
+
+section
+#print axioms RestoredHoles.coo_smul
+#print axioms RestoredHoles.coo_cont
+#print axioms RestoredHoles.mx_cont
+#print axioms RestoredHoles.meas_Evt
+#print axioms RestoredHoles.Evt_map
+#print axioms RestoredHoles.Evt_neg
+#print axioms RestoredHoles.ax_orth
+#print axioms RestoredHoles.chance_eq
+#print axioms RestoredHoles.Conf.symm
+#print axioms RestoredHoles.holes
+#print axioms RestoredHoles.mean_restored
+#print axioms RestoredHoles.res_of_Evt
+#print axioms RestoredHoles.sign_excl
+#print axioms RestoredHoles.Seq.mono
+#print axioms RestoredHoles.Seq.mono'
+#print axioms RestoredHoles.Seq.image
+#print axioms RestoredHoles.Seq.inj
+#print axioms RestoredHoles.Seq.inj'
+#print axioms RestoredHoles.Seq.sum_nb
+#print axioms RestoredHoles.Seq.erase
+#print axioms RestoredHoles.pt_inner
+#print axioms RestoredHoles.exists_seq
+#print axioms RestoredHoles.sgb_not
+#print axioms RestoredHoles.sgb_sq
+#print axioms RestoredHoles.sgb_ne
+#print axioms RestoredHoles.pt_add
+#print axioms RestoredHoles.Seq.side_lt
+#print axioms RestoredHoles.Seq.gap_pos
+#print axioms RestoredHoles.Seq.far
+#print axioms RestoredHoles.Seq.others
+#print axioms RestoredHoles.axis_pt
+#print axioms RestoredHoles.pair
+#print axioms RestoredHoles.half_jensen
+#print axioms RestoredHoles.half_le
+#print axioms RestoredHoles.half_big
+#print axioms RestoredHoles.half_four
+#print axioms RestoredHoles.upper
+#print axioms RestoredHoles.two_small
+#print axioms RestoredHoles.three_small2
+#print axioms RestoredHoles.three_small
+#print axioms RestoredHoles.endTable_ge
+#print axioms RestoredHoles.half_three
+#print axioms RestoredHoles.ray
+#print axioms RestoredHoles.earn_pair
+#print axioms RestoredHoles.earn_exc
+#print axioms RestoredHoles.arith
+#print axioms RestoredHoles.count
+#print axioms RestoredHoles.num_table
+#print axioms RestoredHoles.num_le
+#print axioms RestoredHoles.allowance
+#print axioms RestoredHoles.ofReal_bound
+#print axioms RestoredHoles.sixtyNine
+#print axioms RestoredHoles.obstruction
+#print axioms RestoredHoles.ks_thirty
+#print axioms RestoredHoles.slots
+#print axioms RestoredHoles.tight
+#print axioms RestoredHoles.allowance_values
+#print axioms RestoredHoles.opposite
 end

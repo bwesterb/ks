@@ -58,6 +58,10 @@ two sign cases when the three blockers have positive mutual
 products after orientation.
 [064zo](064zo-one-arrow-forces-positive-signs.md) rules out a
 negative product of the three overlaps in type 17.
+[064zq](064zq-eliminating-the-one-arrow-type.md) excludes the
+remaining case of type 17. Thus **at most one blocker** has
+perpendicular projections of the two interiors, even without
+requiring listed bases for these right angles.
 
 ## 1. Choosing witnesses
 

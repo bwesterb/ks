@@ -148,6 +148,7 @@ void checks(){
     assert(g.lo>=1294868 && g.hi<=1295530);
     std::cout<<"P "<<p.lo<<" "<<p.hi<<"\nG "<<g.lo<<" "<<g.hi<<std::endl;
 }
+#ifndef KS_GAP_LIBRARY
 int main() {
     setup();
     checks();
@@ -158,3 +159,4 @@ int main() {
         std::cout<<id<<" "<<a.lo<<" "<<a.hi<<std::endl;
     }
 }
+#endif

@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ReturnTypes.Cases
+import ReturnTypes.Eight
+import ReturnTypes.EightEnd
+import ReturnTypes.EightType
+import ReturnTypes.Far
+import ReturnTypes.Front
+import ReturnTypes.Scalars
+import ReturnTypes.Sectors
 import UnequalIntervals.Frame
 import UnequalIntervals.Main
 import UnequalIntervals.Star
@@ -15294,4 +15302,47 @@ section
 #print axioms UnequalIntervals.pjr
 #print axioms UnequalIntervals.unequal_frame
 #print axioms UnequalIntervals.unequal
+end
+
+section
+#print axioms ReturnTypes.front
+#print axioms ReturnTypes.nz
+#print axioms ReturnTypes.slope
+#print axioms ReturnTypes.Ret.ne
+#print axioms ReturnTypes.Ret.ab
+#print axioms ReturnTypes.Ret.be
+#print axioms ReturnTypes.Ret.ad
+#print axioms ReturnTypes.Ret.cd
+#print axioms ReturnTypes.ad3
+#print axioms ReturnTypes.inF
+#print axioms ReturnTypes.Ret.bed
+#print axioms ReturnTypes.frac
+#print axioms ReturnTypes.frac'
+#print axioms ReturnTypes.max_mul
+#print axioms ReturnTypes.mul_max
+#print axioms ReturnTypes.Ret.sectors
+#print axioms ReturnTypes.low
+#print axioms ReturnTypes.Ret.pos
+#print axioms ReturnTypes.Ret.neg
+#print axioms ReturnTypes.s2
+#print axioms ReturnTypes.Ret.one
+#print axioms ReturnTypes.at_le
+#print axioms ReturnTypes.Ret.two
+#print axioms ReturnTypes.key_s
+#print axioms ReturnTypes.Ret.three
+#print axioms ReturnTypes.max_lt'
+#print axioms ReturnTypes.lt_max'
+#print axioms ReturnTypes.Ret.hj
+#print axioms ReturnTypes.Ret.high
+#print axioms ReturnTypes.Ret.uu
+#print axioms ReturnTypes.Ret.ad1
+#print axioms ReturnTypes.Ret.ad2
+#print axioms ReturnTypes.Ret.cd1
+#print axioms ReturnTypes.Ret.cd2
+#print axioms ReturnTypes.Ret.be1
+#print axioms ReturnTypes.Ret.positive
+#print axioms ReturnTypes.three_abs
+#print axioms ReturnTypes.Ret.negative
+#print axioms ReturnTypes.Ret.mirror
+#print axioms ReturnTypes.type_eight
 end

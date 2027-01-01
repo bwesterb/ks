@@ -63,6 +63,22 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RepeatedNine.Bases
+import RepeatedNine.Bases0
+import RepeatedNine.Bases1
+import RepeatedNine.Bases2
+import RepeatedNine.Checks
+import RepeatedNine.Closures
+import RepeatedNine.Examples
+import RepeatedNine.Exceptional
+import RepeatedNine.Field
+import RepeatedNine.Graphs
+import RepeatedNine.Main
+import RepeatedNine.Occur
+import RepeatedNine.Orders
+import RepeatedNine.Slots
+import RepeatedNine.Sources
+import RepeatedNine.Statement
 import MissedAngles.Bridge
 import MissedAngles.Energy
 import MissedAngles.Examples
@@ -14213,4 +14229,37 @@ section
 #print axioms MissedAngles.Examples.order
 #print axioms MissedAngles.Examples.stuck
 #print axioms MissedAngles.Examples.equiangular
+end
+
+section
+#print axioms RepeatedNine.main_reductions
+#print axioms RepeatedNine.main_sources
+#print axioms RepeatedNine.one_slot
+#print axioms RepeatedNine.same_slot
+#print axioms RepeatedNine.same_target_iff
+#print axioms RepeatedNine.all_angles
+#print axioms RepeatedNine.reconstruct
+#print axioms RepeatedNine.seed_frame
+#print axioms RepeatedNine.Placed.perp_iff
+#print axioms RepeatedNine.Placed.cos
+#print axioms RepeatedNine.weak_sign
+#print axioms RepeatedNine.root_between
+#print axioms RepeatedNine.value_quadratic
+#print axioms RepeatedNine.third_triangle
+#print axioms RepeatedNine.exceptional_frame
+#print axioms RepeatedNine.exceptional_rigid
+#print axioms RepeatedNine.exceptional_exists
+#print axioms RepeatedNine.good
+#print axioms RepeatedNine.order_all
+#print axioms RepeatedNine.nine_of
+#print axioms RepeatedNine.main_classified
+#print axioms RepeatedNine.main_gaps
+#print axioms RepeatedNine.main_disjoint
+#print axioms RepeatedNine.main_occur
+#print axioms RepeatedNine.main_rigid
+#print axioms RepeatedNine.main_moves
+#print axioms RepeatedNine.nine_met
+#print axioms RepeatedNine.searches_met
+#print axioms RepeatedNine.tables
+#print axioms RepeatedNine.loose_rays
 end

@@ -1,5 +1,5 @@
-// Minimal sets of extra perpendicularities for 088i.
-// One 128-bit mask suffices for the at most 91 candidate edges.
+// Minimal sets of extra perpendicularities for 088i and 088j.
+// One 128-bit mask suffices for the at most 120 candidate edges.
 #include <algorithm>
 #include <bit>
 #include <cassert>
@@ -20,7 +20,7 @@ int sizeB(B a) {
 B bit(int i) { return B(1) << i; }
 
 struct Search {
-    static constexpr int maxn = 14;
+    static constexpr int maxn = 16;
     int n, m = 0;
     U context[6], fixed[maxn]{}, g[maxn]{};
     int a[128], b[128], idx[maxn][maxn];

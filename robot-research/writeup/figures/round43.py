@@ -267,4 +267,18 @@ def small_only():
     f.save()
 
 
-ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early, by_a_maximum, two_reductions, small_only]
+def loose_contacts():
+    """for-math-model 13: the 703 ways the two loose bases of line 41 meet the seven ordinary rays, by number of contacts"""
+    N = [1, 3, 16, 41, 113, 176, 214, 108, 31]; assert sum(N) == 703
+    f = Fig('loose-contacts', 760, 330, 'The 703 ways in which the two loose bases on line 41 can meet the ordinary rays, by number of right angles')
+    f.text(40, 32, 'Right angles between two loose bases and the seven shared rays', 16, INK, bold=True)
+    for k, n in enumerate(N):
+        x = 60 + 72 * k; h = 180 * n / 214
+        f.rect(x, 250 - h, 50, h, ORANGE if k in (0, 8) else BLUE, r=2); f.text(x + 25, 243 - h, str(n), 13, INK, 'middle'); f.text(x + 25, 269, str(k), 13, INK, 'middle')
+    f.line((50, 250), (700, 250), '#999', 1)
+    f.text(40, 293, 'Number of right angles; above each bar the number of ways. At 0 and at 8 an uncolourable', 13, INK)
+    f.text(40, 311, 'ray-critical graph was found, so neither end can be excluded by the graph alone.', 13, INK)
+    f.save()
+
+
+ALL = [one_and_two, saddle, cap, whole, rings, stopped_too_early, by_a_maximum, two_reductions, small_only, loose_contacts]

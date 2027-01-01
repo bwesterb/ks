@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+<title>The 703 ways in which the two loose bases on line 41 can meet the ordinary rays, by number of right angles</title>
+<rect width="760" height="330" rx="10" fill="#ffffff"/>
+<text x="40.0" y="32.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Right angles between two loose bases and the seven shared rays</text>
+<rect x="60.0" y="249.2" width="50.0" height="0.8" rx="2" fill="#f47230"/>
+<text x="85.0" y="242.2" font-size="13" fill="#191919" text-anchor="middle">1</text>
+<text x="85.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">0</text>
+<rect x="132.0" y="247.5" width="50.0" height="2.5" rx="2" fill="#257de0"/>
+<text x="157.0" y="240.5" font-size="13" fill="#191919" text-anchor="middle">3</text>
+<text x="157.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">1</text>
+<rect x="204.0" y="236.5" width="50.0" height="13.5" rx="2" fill="#257de0"/>
+<text x="229.0" y="229.5" font-size="13" fill="#191919" text-anchor="middle">16</text>
+<text x="229.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">2</text>
+<rect x="276.0" y="215.5" width="50.0" height="34.5" rx="2" fill="#257de0"/>
+<text x="301.0" y="208.5" font-size="13" fill="#191919" text-anchor="middle">41</text>
+<text x="301.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">3</text>
+<rect x="348.0" y="155.0" width="50.0" height="95.0" rx="2" fill="#257de0"/>
+<text x="373.0" y="148.0" font-size="13" fill="#191919" text-anchor="middle">113</text>
+<text x="373.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">4</text>
+<rect x="420.0" y="102.0" width="50.0" height="148.0" rx="2" fill="#257de0"/>
+<text x="445.0" y="95.0" font-size="13" fill="#191919" text-anchor="middle">176</text>
+<text x="445.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">5</text>
+<rect x="492.0" y="70.0" width="50.0" height="180.0" rx="2" fill="#257de0"/>
+<text x="517.0" y="63.0" font-size="13" fill="#191919" text-anchor="middle">214</text>
+<text x="517.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">6</text>
+<rect x="564.0" y="159.2" width="50.0" height="90.8" rx="2" fill="#257de0"/>
+<text x="589.0" y="152.2" font-size="13" fill="#191919" text-anchor="middle">108</text>
+<text x="589.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">7</text>
+<rect x="636.0" y="223.9" width="50.0" height="26.1" rx="2" fill="#f47230"/>
+<text x="661.0" y="216.9" font-size="13" fill="#191919" text-anchor="middle">31</text>
+<text x="661.0" y="269.0" font-size="13" fill="#191919" text-anchor="middle">8</text>
+<path d="M50.0 250.0L700.0 250.0" fill="none" stroke="#999" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40.0" y="293.0" font-size="13" fill="#191919" text-anchor="start">Number of right angles; above each bar the number of ways. At 0 and at 8 an uncolourable</text>
+<text x="40.0" y="311.0" font-size="13" fill="#191919" text-anchor="start">ray-critical graph was found, so neither end can be excluded by the graph alone.</text>
+</svg>

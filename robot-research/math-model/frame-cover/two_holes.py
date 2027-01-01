@@ -119,7 +119,7 @@ def prove(q, f):
     assert value<3*M
 
 
-def run():
+def run(check=prove):
     here = Path(__file__).resolve().parent
     with tempfile.TemporaryDirectory() as work:
         def compute(name, arg, data=""):
@@ -134,7 +134,7 @@ def run():
         assert [i for i,v in q] == list(range(1441))
         f = compute("restore_leaf", 2048, t)
         assert len(f) == 481 and all(len(row) == 481 for row in f)
-        prove([v for i,v in q], f)
+        check([v for i,v in q], f)
 
 
 if __name__ == "__main__":

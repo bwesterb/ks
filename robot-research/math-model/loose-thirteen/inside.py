@@ -1,4 +1,4 @@
-"""An extra pair between two path or cycle edges at 13 bases, order 29."""
+"""An extra pair between two ordinary rays at 13 bases, order 29."""
 from collections import Counter
 from itertools import combinations_with_replacement, product
 from pathlib import Path
@@ -23,12 +23,33 @@ def types(z, upper):
                                   for _ in range(r))
 
 
+def channels(code):
+    """Codes 3 and 4 use both normals of one old pair."""
+    if code <= 2:
+        yield from types(code, 3)
+        return
+    pair = ((0, 1, 1), (1, 1, 1))
+    if code == 3:
+        yield pair
+        for sign in range(2):
+            yield pair + ((sign, -1, 1),)
+    if code == 4:
+        for sign in range(2):
+            yield pair + ((sign, 2, 1),)
+
+
+def pattern(ch, k, r):
+    if k < 0:
+        return -r
+    return 2 if sum(u == k for _, u, _ in ch) > 1 else 1
+
+
 def records(trial):
     x, y = map(int, trial[:2])
-    assert 0 <= x <= y <= 2 and len(trial) in (2, 5)
+    assert 0 <= x <= y <= 4 and len(trial) in (2, 5)
     geom = [((0,)+p, tuple(i ^ d for i in (0,)+p))
             for p in ((1, 2, 3), (2, 1, 3)) for d in range(4)]
-    for ss in product(types(x, 3), types(y, 3), types(0, 3)):
+    for ss in product(channels(x), channels(y), types(0, 3)):
         s = tuple(map(len, ss))
         if sum(s) > 5 or (x == y and s[0] > s[1]):
             continue
@@ -50,7 +71,7 @@ def records(trial):
             if len(set(t)) != 4:
                 continue
             ws = t+side
-            pat = (0,)*g + tuple(1 if k > 0 else -r for ch in ss for _, k, r in ch)
+            pat = (0,)*g + tuple(pattern(ch, k, r) for ch in ss for _, k, r in ch)
             tags = tuple(zip(ws, pat))
             keep = []
             for f in geo:
@@ -77,7 +98,7 @@ def emit(key):
     print(key, sum(count.values()), len(count), file=sys.stderr)
 
 
-def build(work):
+def build(work, restriction='simple'):
     folder = HERE.parent/'eight-off'
     sys.path.insert(0, str(folder))
     import residual
@@ -92,11 +113,28 @@ def build(work):
     rep('constexpr int R=8;', 'constexpr int R=9;')
     rep('weight(v)>min(T-10,T-6-r[1])', 'weight(v)>2')
     rep('weight(v)>5-s[i]', 'weight(v)>6-s[i]')
-    rep('if(d[x]+d[y]+d[w]>T-6)return;', 'if(d[x]+d[y]+d[w]>5)return;')
+    assert restriction in ('simple', 'all', 'full')
+    rep('if(d[x]+d[y]+d[w]>T-6)return;', 'if(d[x]+d[y]+d[w]>5)return;'
+        if restriction == 'simple' else '')
     rep('        auto send=[&](int kind){','''        int loose=0;
         for(int j=0;j<T;j++)if(d[B[j][0]]+d[B[j][1]]+d[B[j][2]]==3)loose++;
         if(loose>2)return;
         auto send=[&](int kind){''')
+    if restriction != 'simple':
+        check = '''        int degb[13]{};
+        for(int i=0;i<T;i++)for(int x:B[i])degb[i]+=d[x]-1;
+        for(int i=0;i<T;i++)if(degb[i]==3){
+           int leaf=0;
+           for(int j=0;j<T;j++)if(j!=i)for(int x:B[i])for(int y:B[j])if(x==y){
+              if(degb[j]==3)return;
+              leaf+=(degb[j]==1);
+           }
+           if(leaf<2)return;
+        }
+'''
+        if restriction == 'full':
+            check += '        if(*max_element(degb,degb+13)!=3)return;\n'
+        rep('        auto send=', check+'        auto send=')
     rep('id[4][3]', 'id[4][4]')
     rep('v>=-2', 'v>=-3')
     rep('        if(!present && t>=2 && abs(norm[t-1])==3 && norm[t-1]==-norm[t-2])send(9);','''        // The third plane has at most three normals. Permute an
@@ -121,6 +159,6 @@ def build(work):
 
 if __name__ == '__main__':
     if sys.argv[1] == 'build':
-        build(Path(sys.argv[2]).resolve())
+        build(Path(sys.argv[2]).resolve(), *sys.argv[3:])
     else:
         emit(sys.argv[1])

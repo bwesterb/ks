@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EveryRay.Count
+import EveryRay.Examples
+import EveryRay.Gap
+import EveryRay.Geometry
+import EveryRay.Main
+import EveryRay.Selection
+import EveryRay.Slack
+import EveryRay.Statement
 import CommonVertex.Examples
 import CommonVertex.Graphs
 import CommonVertex.Main
@@ -13672,4 +13680,96 @@ section
 #print axioms CommonVertex.extension
 #print axioms CommonVertex.one_needed
 #print axioms CommonVertex.keystone_ks
+end
+
+section
+#print axioms EveryRay.forty_five
+#print axioms EveryRay.same_arm
+#print axioms EveryRay.one_partner
+#print axioms EveryRay.IsRays.self
+#print axioms EveryRay.IsRays.sq_lt
+#print axioms EveryRay.IsRays.abs_lt
+#print axioms EveryRay.IsRays.frame
+#print axioms EveryRay.IsRays.one_perp
+#print axioms EveryRay.IsRays.reach_compat
+#print axioms EveryRay.IsRays.reach_of_close
+#print axioms EveryRay.mem_nb
+#print axioms EveryRay.mem_basesAt
+#print axioms EveryRay.mem_extra
+#print axioms EveryRay.base_mem
+#print axioms EveryRay.base_eq
+#print axioms EveryRay.base_adj
+#print axioms EveryRay.IsRays.base_unique
+#print axioms EveryRay.IsRays.third_mem
+#print axioms EveryRay.IsRays.plane
+#print axioms EveryRay.Good.choice
+#print axioms EveryRay.Good.arm_card
+#print axioms EveryRay.arms_card
+#print axioms EveryRay.mem_cap
+#print axioms EveryRay.mem_reached
+#print axioms EveryRay.IsRays.good_cap
+#print axioms EveryRay.IsRays.good_reached
+#print axioms EveryRay.IsRays.select_remote
+#print axioms EveryRay.IsRays.select_wider
+#print axioms EveryRay.swap_card
+#print axioms EveryRay.base_erase
+#print axioms EveryRay.IsRays.nb_split
+#print axioms EveryRay.IsRays.sum_nb
+#print axioms EveryRay.IsRays.degree
+#print axioms EveryRay.close_comm
+#print axioms EveryRay.sum_close
+#print axioms EveryRay.IsRays.arm_sum
+#print axioms EveryRay.no_four
+#print axioms EveryRay.IsRays.three_apart
+#print axioms EveryRay.delete_ends
+#print axioms EveryRay.IsRays.close_count
+#print axioms EveryRay.IsRays.surplus_eq
+#print axioms EveryRay.Covered.nonempty
+#print axioms EveryRay.IsRays.surplus_nonneg
+#print axioms EveryRay.IsRays.surplus_exceptional
+#print axioms EveryRay.IsRays.count_all
+#print axioms EveryRay.IsRays.surplus_sum
+#print axioms EveryRay.IsRays.count
+#print axioms EveryRay.IsRays.thirty
+#print axioms EveryRay.IsRays.thirty_equality
+#print axioms EveryRay.IsRays.remaining
+#print axioms EveryRay.weight_eq
+#print axioms EveryRay.weight_lt
+#print axioms EveryRay.IsRays.weighted_cap
+#print axioms EveryRay.IsRays.weighted_reach
+#print axioms EveryRay.IsRays.ks_test
+#print axioms EveryRay.loss_deriv
+#print axioms EveryRay.slope_anti
+#print axioms EveryRay.tangent
+#print axioms EveryRay.arcsin_ge
+#print axioms EveryRay.arcsin_le
+#print axioms EveryRay.arg_sq
+#print axioms EveryRay.arg_nonneg
+#print axioms EveryRay.num3
+#print axioms EveryRay.num2
+#print axioms EveryRay.num4
+#print axioms EveryRay.full2
+#print axioms EveryRay.full3
+#print axioms EveryRay.full4
+#print axioms EveryRay.constant
+#print axioms EveryRay.extra_gap
+#print axioms EveryRay.slack
+#print axioms EveryRay.gaps_sum
+#print axioms EveryRay.gaps_length
+#print axioms EveryRay.gaps_nonneg
+#print axioms EveryRay.gaps_mem
+#print axioms EveryRay.chain
+#print axioms EveryRay.IsRays.exceptional_gap
+#print axioms EveryRay.six_inner
+#print axioms EveryRay.six_adj
+#print axioms EveryRay.six_rays
+#print axioms EveryRay.extra_iff
+#print axioms EveryRay.of_closePairs
+#print axioms EveryRay.of_ties
+#print axioms EveryRay.six_extra
+#print axioms EveryRay.six_base
+#print axioms EveryRay.six_close
+#print axioms EveryRay.six_exceptional
+#print axioms EveryRay.six_short
+#print axioms EveryRay.three_ok
 end

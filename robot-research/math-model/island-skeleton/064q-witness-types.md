@@ -79,6 +79,11 @@ blockers cannot both use the same blocker. Thus only **types
 a path through all three blockers, ending at the unique
 blocker where the two interiors project perpendicularly.
 
+[064zzd](064zzd-no-path-using-the-same-interior.md)
+excludes type 13. Only **type 14** remains at this point.
+The path must use a different interior for each of its
+two arrows.
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

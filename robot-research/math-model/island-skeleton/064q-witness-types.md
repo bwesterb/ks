@@ -19,10 +19,13 @@ F and the three marked bases use exactly **14−t distinct rays**.
 There are 19 formal types in the table below. One is impossible
 by strict descent and one is excluded by
 [064o](064o-three-points-on-one-conic.md).
-Type 5 is excluded in [064x](064x-two-reciprocal-blockers.md).
-Type 6 is excluded in [064z](064z-a-chain-of-three-witnesses.md).
-Type 7 is excluded in [064za](064za-two-witnesses-using-the-interiors.md).
-Type 1 is excluded in [064zc](064zc-two-intersecting-witnesses.md).
+
+The exclusions of types [0](064ze-one-common-interior.md)
+and [1](064zc-two-intersecting-witnesses.md) now give
+**t ≤ 1 and at least 13 different rays**. Further hand
+proofs exclude types [5](064x-two-reciprocal-blockers.md),
+[6](064z-a-chain-of-three-witnesses.md) and
+[7](064za-two-witnesses-using-the-interiors.md).
 
 ## 1. Choosing witnesses
 

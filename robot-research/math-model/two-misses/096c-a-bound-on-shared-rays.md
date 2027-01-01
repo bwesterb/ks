@@ -14,6 +14,11 @@ Equivalently, if N counts only the rays in bases, every
 vertex cover of the shared-ray graph has weight at least
 **2T+7−N**.
 
+The bound is sharp. In [097](../six-choices/097-six-is-sharp.md)
+six mutually compatible rays each have multiplicity 15 in
+a list of 91 bases, giving weight 84. Each listed basis is
+essential even with all perpendicularities imposed.
+
 A violation has a witness of at most five shared rays. Extra
 perpendicularities between shared rays count in this test.
 For applications to partial graphs, a witness found before
@@ -127,6 +132,5 @@ does not certify their placement.
 
 The threshold seven excludes none of these completed graphs
 by itself. The sample suggests looking for a stronger lower
-bound, but gives no proof of one. In particular a universal
-bound greater than nine would lose an example in the first
-row.
+bound at small orders. An improvement there would have to
+exploit the size of the system, given the example in 097.

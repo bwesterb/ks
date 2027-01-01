@@ -19,6 +19,11 @@ subdivision of parameter boxes or automated polynomial
 check is needed. The hand proof is long. The table in §1
 and the seven replacements below give its reading order.
 
+The constant six is sharp. In [097](../six-choices/097-six-is-sharp.md)
+six independent rays meet 90 of 91 required bases. The
+construction needs 177 rays. It leaves room for a stronger
+bound at small orders.
+
 ## 1. Proof and dependency guide
 
 An independent selection means that no two chosen rays are

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eighty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eighty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -429,6 +429,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `GeneratingClasses/` | **In a smallest system of at most 30 directions and 14 bases, directions without a right angle among them that meet all bases but one fix the whole system through cross products**, with one possible exception: the missed base consists of three directions in no other base, with one extra right angle each, and then they fix everything but that base ([107i](../math-model/two-hole-repair/107i-two-generating-classes.md)). Named hypotheses: four searches, and the results it cites (among them 064, 093, 091m and 092e) |
 | `NineFromFourteen/` | **From 14 bases on, at least nine bases contain none of any three directions at right angles to each other**, in a smallest system of at most 30 directions, also when some of the three are not in the system; so at 14 bases the three directions of a base are in at most seven bases, counted for each direction ([092e](../math-model/eight-off/092e-nine-at-fourteen.md)). Named hypotheses: six runs, and those of `NineOff/` |
 | `InteriorBases/` | **At 14 bases on 29 directions in a smallest system: if the three directions of a base are in seven bases, counted for each direction, at least three bases have no right angle with any of the three** ([092g](../math-model/eight-off/092g-three-interior-bases.md)). Named hypotheses: nine runs, and 056ay, 057zh and 047f |
+| `EssentialActive/` | **If a direction misses at most eleven bases of a system without a 0/1 colouring, and exactly twenty directions are active for it (neither the direction itself nor at a right angle to it), then none of the twenty can be left out**: without it there is a colouring in which the chosen direction is 1 ([030k](../math-model/active-extension/030k-delete-at-twenty.md)). Named hypotheses: the run of 030k, 030i, 091w and 091g |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

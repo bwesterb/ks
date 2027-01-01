@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EssentialActive.Main
 import InteriorBases.Main
 import NineFromFourteen.Main
 import GeneratingClasses.Classes
@@ -17763,4 +17764,26 @@ section
 #print axioms InteriorBases.touch_sum
 #print axioms InteriorBases.counts
 #print axioms InteriorBases.three_interior
+end
+
+section
+#print axioms EssentialActive.Problem.part
+#print axioms EssentialActive.Problem.card
+#print axioms EssentialActive.contexts_part
+#print axioms EssentialActive.reduce
+#print axioms EssentialActive.problem
+#print axioms EssentialActive.contexts_le
+#print axioms EssentialActive.context_of
+#print axioms EssentialActive.bases_sub
+#print axioms EssentialActive.covered
+#print axioms EssentialActive.selects_of_choice
+#print axioms EssentialActive.Selects.mono
+#print axioms EssentialActive.essential
+#print axioms EssentialActive.adjoin
+#print axioms EssentialActive.extra_of_private
+#print axioms EssentialActive.extra_of_one
+#print axioms EssentialActive.extra_of_one_shared
+#print axioms EssentialActive.active_card
+#print axioms EssentialActive.away_card
+#print axioms EssentialActive.no_private
 end

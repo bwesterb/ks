@@ -617,6 +617,7 @@ For **exactly eleven geometric bases covering 29 rays**, at most **five of the o
 * The [flat incidence lists](flat-data/README.md) give stable line numbers and an independent checker for the 486 flat patterns with 11 to 13 bases on 29 rays.
 * [021, matching the ends of extra pairs](transversals/021-matching-extra-ends.md) gives upper bounds on E for complete flat systems. With 29 rays the bounds are 40, 39, 38 and 36 for 11 to 14 bases respectively. For four bow-ties and three loose bases, 011 and 021 together give **32 ≤ E ≤ 38**.
 * [022, flat realizations](loose/022-flat-realizations.md) classifies the geometry of the required triples alone through 13 shared rays. Four forbidden subgraphs suffice. All but one of the 479 patterns with 12 or 13 bases on 29 rays admit placements with no additional orthogonal pairs. A KS exclusion in these cases must also use the extra orthogonalities or their consequences.
+* [108, the graph of bases](basis-graph/108-what-the-graph-of-bases-determines.md) treats **arbitrary multiplicities**. At 3T−N ≤ 13 every realizable incidence structure has a faithful rational placement with full row rank. At 3T−N ≤ 16 its basis pairs admit a proper three-colouring. Extra perpendicularities must be tested separately.
 
 The [flat11 line 7](flat-data/flat11.txt#L7) pattern of four bow-ties and three loose bases **is impossible**, counting all bases. There are now two proofs. The original 026 series uses a graph search. [043c](winner-promotion/043c-four-bowties-colour.md) gives a direct averaging proof with numerical angle bounds.
 

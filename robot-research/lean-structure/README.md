@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy-three folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy-four folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -418,6 +418,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `LastRange/` | **Five directions never suffice, type 4 is complete**, without hypotheses ([064zk](../math-model/island-skeleton/064zk-the-third-witness-uses-both.md) §7, [064zzk](../math-model/island-skeleton/064zzk-two-tests-for-the-third-witness.md)). With it the theorem of `SixForOneMiss/` has two named hypotheses left: type 17, and the case where one direction of the base has two blockers |
 | `MovingHole/` | **A hole can be moved.** Flat KS systems with every direction in a base: some 3-colouring with two holes lets one hole change places with a neighbour, through 64 right angles on 29 directions and 63 on 30; through 65 and 64 with one more hypothesis ([107f](../math-model/two-hole-repair/107f-moving-through-sixty-five.md) §1–3). Named hypotheses: the values of a computed integral, and for the last step the local estimate of [107e](../math-model/two-hole-repair/107e-seventy-two-pairs.md) §1 |
 | `SlidingBasis/` | **The missed base can slide along a chain of any length.** Thirteen bases on at most 30 directions, each direction in one or two bases, no 010 colouring: if six directions without a right angle among them meet all bases but one, each direction of that base is at a right angle to exactly one of the six, and the same holds after every move along the chain ([097g](../math-model/six-choices/097g-moving-the-missed-basis.md)). Named hypotheses: the seven runs, and the results of 087g, 048f, 097d and 094e that it uses |
+| `InternalRays/` | **Inside the chains and rings, shared directions are never at an extra right angle.** 29 directions, 13 bases, each direction in one or two bases, no base with all three directions shared, no 010 colouring ([094d](../math-model/loose-thirteen/094d-internal-rays.md)). Named hypotheses: three runs, and the results of 087g, 094 and 057zh that it uses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

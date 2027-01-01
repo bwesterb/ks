@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import InternalRays.Main
+import InternalRays.Statement
+import InternalRays.Table
 import SlidingBasis.Choice
 import SlidingBasis.Main
 import SlidingBasis.Path
@@ -17431,4 +17434,15 @@ section
 #print axioms SlidingBasis.path
 #print axioms SlidingBasis.cycle
 #print axioms SlidingBasis.compatible
+end
+
+section
+#print axioms InternalRays.mate
+#print axioms InternalRays.two_sides
+#print axioms InternalRays.sides_of
+#print axioms InternalRays.Sides.symm
+#print axioms InternalRays.internalApart
+#print axioms InternalRays.matchingFree
+#print axioms InternalRays.Table.number
+#print axioms InternalRays.Table.table
 end

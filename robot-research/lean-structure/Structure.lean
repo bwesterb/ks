@@ -63,6 +63,25 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourteenContacts.Basic
+import FourteenContacts.Bound
+import FourteenContacts.Charge
+import FourteenContacts.Code
+import FourteenContacts.Converse
+import FourteenContacts.Examples
+import FourteenContacts.Exception
+import FourteenContacts.Large0
+import FourteenContacts.Large1
+import FourteenContacts.Large2
+import FourteenContacts.Main
+import FourteenContacts.Places
+import FourteenContacts.Product
+import FourteenContacts.Real
+import FourteenContacts.Rigid
+import FourteenContacts.Section5
+import FourteenContacts.Statement
+import FourteenContacts.Table
+import FourteenContacts.TableUse
 import FourBases.Chain
 import FourBases.Main
 import FourBases.Rows
@@ -14336,4 +14355,18 @@ section
 #print axioms FourBases.blocked_choice
 #print axioms FourBases.sharp
 #print axioms FourBases.closed_cap_fails
+end
+
+section
+#print axioms FourteenContacts.fourteen_or_sixteen
+#print axioms FourteenContacts.every_figure_ok
+#print axioms FourteenContacts.product_obstruction_ok
+#print axioms FourteenContacts.not_fifteen
+#print axioms FourteenContacts.normal
+#print axioms FourteenContacts.figure_of
+#print axioms FourteenContacts.second_loose
+#print axioms FourteenContacts.count
+#print axioms FourteenContacts.table
+#print axioms FourteenContacts.example_fourteen
+#print axioms FourteenContacts.seventeen
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and forty-one folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and forty-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -386,6 +386,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SamePairTwice/` | **Five directions: type 15 is impossible** ([064zs](../math-model/island-skeleton/064zs-two-uses-of-the-same-pair.md)). One of the types of `FiveTools/`, for any number of directions. Two tests with unequal intervals make several steps of the text unnecessary. No hypotheses |
 | `ExternalSeven/` | **Sixteen bases: seven avoid every plane with an absent normal** ([101zi](../math-model/azimuth-order/101zi-seven-at-an-external-pole.md)). For systems without a colouring on at most 30 directions. If just six bases avoid the plane, counting directions gives two lower bounds on their number; these have no hypotheses. The result for sixteen bases uses two earlier results as named hypotheses. One step of the text, on even counts, fails when groups lie opposite each other; it is repaired here |
 | `ExternalFifteen/` | **Fifteen bases: seven avoid every plane with an absent normal** ([101zj](../math-model/azimuth-order/101zj-fifteen-at-an-external-pole.md)). For smallest systems on at most 30 directions. Turn a quarter round the normal and follow how the directions cross from one quadrant into the next. Proved here: everything the program uses about such a system. Named hypotheses: the outcome of the two searches together with their general tests and the completeness of the enumeration, and four earlier results; the first is as strong as the case that is left |
+| `IndividualDescents/` | **When a direction cannot be 0, at least two bases descend** ([101zl](../math-model/zero-arcs/101zl-individual-descents.md), sections 1 and 2). Look at the bases that contain a direction at a right angle to the given one, when just six bases do not: at least two of them have a neighbour that lies higher, and if there are only two, they satisfy strong extra conditions. The general inequality has no hypotheses; the numbers use one table as a named hypothesis. Section 3 is not included |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

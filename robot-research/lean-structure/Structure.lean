@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import IndividualDescents.Bound
+import IndividualDescents.Core
+import IndividualDescents.Examples
+import IndividualDescents.External
+import IndividualDescents.Main
+import IndividualDescents.Select
+import IndividualDescents.Statement
 import ExternalFifteen.Examples
 import ExternalFifteen.Main
 import ExternalFifteen.Order
@@ -15684,4 +15691,80 @@ section
 #print axioms ExternalFifteen.fifteenBases
 #print axioms ExternalFifteen.path_example
 #print axioms ExternalFifteen.order_matters
+end
+
+section
+#print axioms IndividualDescents.not_flat_self
+#print axioms IndividualDescents.height_pos
+#print axioms IndividualDescents.foot
+#print axioms IndividualDescents.base_orth
+#print axioms IndividualDescents.Family.v_notMem
+#print axioms IndividualDescents.Family.good
+#print axioms IndividualDescents.Family.flat_uniq
+#print axioms IndividualDescents.mem_untouched
+#print axioms IndividualDescents.mem_sides
+#print axioms IndividualDescents.mem_anchors
+#print axioms IndividualDescents.anchor_active
+#print axioms IndividualDescents.height_lt
+#print axioms IndividualDescents.Family.trio
+#print axioms IndividualDescents.Family.exists_side
+#print axioms IndividualDescents.quarter
+#print axioms IndividualDescents.dir_or
+#print axioms IndividualDescents.aligned_half
+#print axioms IndividualDescents.aligned_of_dir
+#print axioms IndividualDescents.ovl_zero
+#print axioms IndividualDescents.Flanks.ovt
+#print axioms IndividualDescents.Flanks.ov
+#print axioms IndividualDescents.Flanks.isTable
+#print axioms IndividualDescents.Flanks.row
+#print axioms IndividualDescents.Flanks.isSided
+#print axioms IndividualDescents.A1_flat
+#print axioms IndividualDescents.w0_le
+#print axioms IndividualDescents.A0_sub
+#print axioms IndividualDescents.null_arcs
+#print axioms IndividualDescents.null_gap
+#print axioms IndividualDescents.Mends.trio
+#print axioms IndividualDescents.Mends.side
+#print axioms IndividualDescents.Mends.notMem
+#print axioms IndividualDescents.Mends.colour
+#print axioms IndividualDescents.cover
+#print axioms IndividualDescents.null_union
+#print axioms IndividualDescents.null_biUnion
+#print axioms IndividualDescents.null_if
+#print axioms IndividualDescents.miss_meas
+#print axioms IndividualDescents.row_bound
+#print axioms IndividualDescents.drop_nonneg
+#print axioms IndividualDescents.le_drop
+#print axioms IndividualDescents.drop_le
+#print axioms IndividualDescents.height_le
+#print axioms IndividualDescents.add_drop_le
+#print axioms IndividualDescents.bad_row
+#print axioms IndividualDescents.Flanks.side_cost
+#print axioms IndividualDescents.Flanks.bad_cost
+#print axioms IndividualDescents.delta_nonneg
+#print axioms IndividualDescents.delta_zero
+#print axioms IndividualDescents.bad_pair
+#print axioms IndividualDescents.cost_zero
+#print axioms IndividualDescents.sum_bound
+#print axioms IndividualDescents.mem_descending
+#print axioms IndividualDescents.exists_mends
+#print axioms IndividualDescents.repairBound
+#print axioms IndividualDescents.sumBound
+#print axioms IndividualDescents.cost_le
+#print axioms IndividualDescents.cost_le'
+#print axioms IndividualDescents.sixResult
+#print axioms IndividualDescents.sevenResult
+#print axioms IndividualDescents.totalResult
+#print axioms IndividualDescents.strong_degree
+#print axioms IndividualDescents.degreeResult
+#print axioms IndividualDescents.aligned_iff
+#print axioms IndividualDescents.dir_ne
+#print axioms IndividualDescents.example_side
+#print axioms IndividualDescents.exampleResult
+#print axioms IndividualDescents.mem_lift
+#print axioms IndividualDescents.external
+#print axioms IndividualDescents.untouched_lift
+#print axioms IndividualDescents.ratios
+#print axioms IndividualDescents.weak_table
+#print axioms IndividualDescents.sides_only
 end

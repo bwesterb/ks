@@ -162,3 +162,7 @@ If the three witnesses are disjoint, at most one of them
 uses a different blocker. Only type 17 remains after 064o.
 Thus for coplanar blockers only types **10 and 17** need
 be considered.
+
+[064zb](064zb-three-blockers-span.md) now rules out both
+coplanar cases by hand. Hence A,B,C span in every remaining
+case.

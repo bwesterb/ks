@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DoubleGroup.Edge
+import DoubleGroup.Like
+import DoubleGroup.LikeTests
+import DoubleGroup.Low
+import DoubleGroup.Main
+import DoubleGroup.Opp
+import DoubleGroup.OppTests
+import DoubleGroup.Sectors
+import DoubleGroup.Setup
+import DoubleGroup.Tools
+import DoubleGroup.Two
 import OrdinaryExtra.Main
 import OrdinaryExtra.Statement
 import OrdinaryExtra.Table
@@ -17489,4 +17500,77 @@ section
 #print axioms OrdinaryExtra.matchingFree
 #print axioms OrdinaryExtra.privateOnly
 #print axioms OrdinaryExtra.Table.table
+end
+
+section
+#print axioms DoubleGroup.drop_three_two
+#print axioms DoubleGroup.unequal_frame
+#print axioms DoubleGroup.unequal
+#print axioms DoubleGroup.drop_bounds
+#print axioms DoubleGroup.tri
+#print axioms DoubleGroup.triNeg
+#print axioms DoubleGroup.rescale
+#print axioms DoubleGroup.st_inner
+#print axioms DoubleGroup.conf_of
+#print axioms DoubleGroup.Conf.cd
+#print axioms DoubleGroup.Conf.ex
+#print axioms DoubleGroup.Conf.non
+#print axioms DoubleGroup.Conf.wA
+#print axioms DoubleGroup.Conf.wB
+#print axioms DoubleGroup.coordinates
+#print axioms DoubleGroup.bd
+#print axioms DoubleGroup.bdm
+#print axioms DoubleGroup.Conf.ts
+#print axioms DoubleGroup.Conf.ts'
+#print axioms DoubleGroup.Conf.at
+#print axioms DoubleGroup.Conf.ad
+#print axioms DoubleGroup.Conf.ab
+#print axioms DoubleGroup.Conf.abn
+#print axioms DoubleGroup.Conf.be
+#print axioms DoubleGroup.Sg.smul
+#print axioms DoubleGroup.sector
+#print axioms DoubleGroup.four
+#print axioms DoubleGroup.sg3
+#print axioms DoubleGroup.swap4
+#print axioms DoubleGroup.Conf.acd
+#print axioms DoubleGroup.Conf.abe
+#print axioms DoubleGroup.Conf.ae
+#print axioms DoubleGroup.Conf.aec
+#print axioms DoubleGroup.Conf.abd
+#print axioms DoubleGroup.pick
+#print axioms DoubleGroup.quo
+#print axioms DoubleGroup.below
+#print axioms DoubleGroup.Conf.two
+#print axioms DoubleGroup.Conf.aC
+#print axioms DoubleGroup.Conf.bD
+#print axioms DoubleGroup.Conf.bcd
+#print axioms DoubleGroup.Conf.low
+#print axioms DoubleGroup.small
+#print axioms DoubleGroup.Conf.first
+#print axioms DoubleGroup.Conf.range1
+#print axioms DoubleGroup.final5
+#print axioms DoubleGroup.Conf.range5
+#print axioms DoubleGroup.Conf.range6
+#print axioms DoubleGroup.Conf.like
+#print axioms DoubleGroup.Conf.exd
+#print axioms DoubleGroup.Conf.far
+#print axioms DoubleGroup.Conf.far'
+#print axioms DoubleGroup.Conf.neg
+#print axioms DoubleGroup.Conf.neg'
+#print axioms DoubleGroup.Conf.posr
+#print axioms DoubleGroup.Conf.abd1
+#print axioms DoubleGroup.Conf.abd2
+#print axioms DoubleGroup.Conf.mid
+#print axioms DoubleGroup.Conf.hor
+#print axioms DoubleGroup.Conf.high1
+#print axioms DoubleGroup.Conf.high
+#print axioms DoubleGroup.Conf.six1
+#print axioms DoubleGroup.Conf.six2
+#print axioms DoubleGroup.edge12
+#print axioms DoubleGroup.Conf.edge
+#print axioms DoubleGroup.Conf.low1
+#print axioms DoubleGroup.Conf.opp
+#print axioms DoubleGroup.double_blocker
+#print axioms DoubleGroup.five_miss_two
+#print axioms DoubleGroup.fewer
 end

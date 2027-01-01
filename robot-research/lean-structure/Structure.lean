@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import HorizontalCentres.Chain
+import HorizontalCentres.Main
+import HorizontalCentres.Seven
+import HorizontalCentres.Turns
 import StarsAndBases.Closure
 import StarsAndBases.Forbidden
 import StarsAndBases.Main
@@ -14443,4 +14447,27 @@ section
 #print axioms StarsAndBases.two_further
 #print axioms StarsAndBases.two_stars_two_bases
 #print axioms StarsAndBases.three_outside
+end
+
+section
+#print axioms HorizontalCentres.q_le_one
+#print axioms HorizontalCentres.turn
+#print axioms HorizontalCentres.q_mono
+#print axioms HorizontalCentres.q_seven
+#print axioms HorizontalCentres.dir_inner
+#print axioms HorizontalCentres.dir_norm
+#print axioms HorizontalCentres.dir_neg
+#print axioms HorizontalCentres.exists_turn
+#print axioms HorizontalCentres.Inv.step
+#print axioms HorizontalCentres.Inv.no_conflict
+#print axioms HorizontalCentres.no_conflict
+#print axioms HorizontalCentres.six_centres
+#print axioms HorizontalCentres.seven_needed
+#print axioms HorizontalCentres.exists_s
+#print axioms HorizontalCentres.lam_prod
+#print axioms HorizontalCentres.ctx_on
+#print axioms HorizontalCentres.W_pos
+#print axioms HorizontalCentres.closes
+#print axioms HorizontalCentres.not_selectable
+#print axioms HorizontalCentres.seven_enough
 end

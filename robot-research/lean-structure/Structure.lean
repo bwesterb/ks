@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExceptionalBases.Examples
+import ExceptionalBases.Main
+import ExceptionalBases.Rays
+import ExceptionalBases.Reduce
+import ExceptionalBases.Slots
+import ExceptionalBases.Statement
 import Widening.Main
 import Widening.Plane
 import LeafMeasure.Mass
@@ -14710,4 +14716,22 @@ section
 #print axioms Widening.half_meets
 #print axioms Widening.widening
 #print axioms Widening.ends_suffice
+end
+
+section
+#print axioms ExceptionalBases.twoExceptional
+#print axioms ExceptionalBases.supportedCentre
+#print axioms ExceptionalBases.noCentre
+#print axioms ExceptionalBases.full_listed
+#print axioms ExceptionalBases.forced_case
+#print axioms ExceptionalBases.star_listed
+#print axioms ExceptionalBases.four_contacts
+#print axioms ExceptionalBases.three_contacts
+#print axioms ExceptionalBases.contact_apart
+#print axioms ExceptionalBases.slots_square
+#print axioms ExceptionalBases.slots_control
+#print axioms ExceptionalBases.centre_cross
+#print axioms ExceptionalBases.base_cross
+#print axioms ExceptionalBases.IsCK.whole
+#print axioms ExceptionalBases.kochen_family
 end

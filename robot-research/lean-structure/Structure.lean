@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExternalFifteen.Examples
+import ExternalFifteen.Main
+import ExternalFifteen.Order
+import ExternalFifteen.Signs
+import ExternalFifteen.Statement
+import ExternalFifteen.Table
 import ExternalSeven.Core
 import ExternalSeven.Count
 import ExternalSeven.Examples
@@ -15614,4 +15620,68 @@ section
 #print axioms ExternalSeven.tightFifteen
 #print axioms ExternalSeven.cnt_four
 #print axioms ExternalSeven.opposite_pairs_odd
+end
+
+section
+#print axioms ExternalFifteen.polar
+#print axioms ExternalFifteen.cmp_lt
+#print axioms ExternalFifteen.cmp_gt
+#print axioms ExternalFifteen.read
+#print axioms ExternalFifteen.path_rule
+#print axioms ExternalFifteen.up_inner
+#print axioms ExternalFifteen.up_orth
+#print axioms ExternalFifteen.orth_of_up
+#print axioms ExternalFifteen.up_pos
+#print axioms ExternalFifteen.up_a
+#print axioms ExternalFifteen.plane_ne
+#print axioms ExternalFifteen.area_ne
+#print axioms ExternalFifteen.path_sign
+#print axioms ExternalFifteen.lab_hor
+#print axioms ExternalFifteen.lab_act
+#print axioms ExternalFifteen.lab_alone
+#print axioms ExternalFifteen.mate_of_orth
+#print axioms ExternalFifteen.lab_eq_hor
+#print axioms ExternalFifteen.mates_of_lab
+#print axioms ExternalFifteen.lab_hh
+#print axioms ExternalFifteen.lab_ha
+#print axioms ExternalFifteen.lab_aa
+#print axioms ExternalFifteen.lab_group
+#print axioms ExternalFifteen.rank_lt
+#print axioms ExternalFifteen.rank_eq
+#print axioms ExternalFifteen.eq_of_rank
+#print axioms ExternalFifteen.angle_lab
+#print axioms ExternalFifteen.exists_rank
+#print axioms ExternalFifteen.axes_first
+#print axioms ExternalFifteen.angle_nonneg
+#print axioms ExternalFifteen.state_moved
+#print axioms ExternalFifteen.state_ok
+#print axioms ExternalFifteen.crossing
+#print axioms ExternalFifteen.planar_dot
+#print axioms ExternalFifteen.reading
+#print axioms ExternalFifteen.alone_lone
+#print axioms ExternalFifteen.two_not_lone
+#print axioms ExternalFifteen.rays_eq
+#print axioms ExternalFifteen.opt_iff
+#print axioms ExternalFifteen.ledger_eq
+#print axioms ExternalFifteen.near_gg
+#print axioms ExternalFifteen.one_le_near
+#print axioms ExternalFifteen.near_shape
+#print axioms ExternalFifteen.got_le
+#print axioms ExternalFifteen.lonely_normal
+#print axioms ExternalFifteen.pair_ones
+#print axioms ExternalFifteen.Pair.symm
+#print axioms ExternalFifteen.table
+#print axioms ExternalFifteen.labels_P
+#print axioms ExternalFifteen.count
+#print axioms ExternalFifteen.not_hor
+#print axioms ExternalFifteen.apart_one
+#print axioms ExternalFifteen.apart_two
+#print axioms ExternalFifteen.apart_three
+#print axioms ExternalFifteen.three_labels
+#print axioms ExternalFifteen.two_mul_le
+#print axioms ExternalFifteen.at_most_four
+#print axioms ExternalFifteen.reduction
+#print axioms ExternalFifteen.fifteenBases
+#print axioms ExternalFifteen.path_example
+#print axioms ExternalFifteen.order_matters
 end

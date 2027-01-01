@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharedRays.Examples
+import SharedRays.Main
+import SharedRays.Statement
 import EveryRay.Count
 import EveryRay.Examples
 import EveryRay.Gap
@@ -13772,4 +13775,42 @@ section
 #print axioms EveryRay.six_exceptional
 #print axioms EveryRay.six_short
 #print axioms EveryRay.three_ok
+end
+
+section
+#print axioms SharedRays.mem_missed
+#print axioms SharedRays.base_orth
+#print axioms SharedRays.Sel.one
+#print axioms SharedRays.count
+#print axioms SharedRays.Sel.insert
+#print axioms SharedRays.System.miss
+#print axioms SharedRays.blockers_differ
+#print axioms SharedRays.exists_available
+#print axioms SharedRays.missed_insert
+#print axioms SharedRays.seven
+#print axioms SharedRays.weight_eq
+#print axioms SharedRays.shared_bound
+#print axioms SharedRays.mem_rays
+#print axioms SharedRays.total
+#print axioms SharedRays.cover_bound
+#print axioms SharedRays.stars_and_bases
+#print axioms SharedRays.witness
+#print axioms SharedRays.tight_iff
+#print axioms SharedRays.Tight.insert
+#print axioms SharedRays.Tight.dominates
+#print axioms SharedRays.Tight.extra
+#print axioms SharedRays.Tight.exchange
+#print axioms SharedRays.Tight.exchange_one
+#print axioms SharedRays.forced_steps
+#print axioms SharedRays.reaches_blocked
+#print axioms SharedRays.thirteen_three
+#print axioms SharedRays.thirteen_two
+#print axioms SharedRays.fourteen
+#print axioms SharedRays.fifteen
+#print axioms SharedRays.ex_inner
+#print axioms SharedRays.ex_rays
+#print axioms SharedRays.ex_base
+#print axioms SharedRays.ex_mult
+#print axioms SharedRays.six_needed
+#print axioms SharedRays.uncol_needed
 end

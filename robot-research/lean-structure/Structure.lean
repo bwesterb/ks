@@ -63,6 +63,20 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeNeighbours.Check
+import ThreeNeighbours.Data
+import ThreeNeighbours.DataA
+import ThreeNeighbours.DataB
+import ThreeNeighbours.DataC
+import ThreeNeighbours.DataD
+import ThreeNeighbours.Examples
+import ThreeNeighbours.Identity
+import ThreeNeighbours.Matching
+import ThreeNeighbours.Pair
+import ThreeNeighbours.Rows
+import ThreeNeighbours.Small
+import ThreeNeighbours.Span
+import ThreeNeighbours.Statement
 import AcyclicContacts.Capacity
 import AcyclicContacts.Examples
 import AcyclicContacts.Hitting
@@ -13588,4 +13602,46 @@ section
 #print axioms AcyclicContacts.not_four
 #print axioms AcyclicContacts.rectangle
 #print axioms AcyclicContacts.ring_of_contacts
+end
+
+section
+#print axioms ThreeNeighbours.not_planar_of
+#print axioms ThreeNeighbours.span_top
+#print axioms ThreeNeighbours.three_le
+#print axioms ThreeNeighbours.two_origins
+#print axioms ThreeNeighbours.identity
+#print axioms ThreeNeighbours.term_nonneg
+#print axioms ThreeNeighbours.part_le
+#print axioms ThreeNeighbours.pair_bound
+#print axioms ThreeNeighbours.pair_numbers
+#print axioms ThreeNeighbours.pair_five
+#print axioms ThreeNeighbours.one_side_high
+#print axioms ThreeNeighbours.matching_independent
+#print axioms ThreeNeighbours.matching_k
+#print axioms ThreeNeighbours.matching_m
+#print axioms ThreeNeighbours.perfect
+#print axioms ThreeNeighbours.two_on_a_base
+#print axioms ThreeNeighbours.not_apart
+#print axioms ThreeNeighbours.third_private
+#print axioms ThreeNeighbours.third_bound
+#print axioms ThreeNeighbours.third_automatic
+#print axioms ThreeNeighbours.loads_three
+#print axioms ThreeNeighbours.smallRules
+#print axioms ThreeNeighbours.noOrdinaryExtra
+#print axioms ThreeNeighbours.matching_free
+#print axioms ThreeNeighbours.matching_iff
+#print axioms ThreeNeighbours.Setting.enough
+#print axioms ThreeNeighbours.Setting.shortage
+#print axioms ThreeNeighbours.Setting.row_one
+#print axioms ThreeNeighbours.Setting.row_two
+#print axioms ThreeNeighbours.Setting.row_origin
+#print axioms ThreeNeighbours.covered_setting
+#print axioms ThreeNeighbours.covered_three
+#print axioms ThreeNeighbours.system_pair
+#print axioms ThreeNeighbours.Control.peres_met
+#print axioms ThreeNeighbours.Control.bound_needed
+#print axioms ThreeNeighbours.Control.independence_needed
+#print axioms ThreeNeighbours.Control.uncolourable_needed
+#print axioms ThreeNeighbours.Control.small_met
+#print axioms ThreeNeighbours.Control.small_colouring_needed
 end

@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SameInteriors.Scalars
+import SameInteriors.Sectors
+import SameInteriors.Signs
+import SameInteriors.Tests
 import NineTrees.Examples
 import NineTrees.Lines
 import NineTrees.Main
@@ -15031,4 +15035,32 @@ section
 #print axioms NineTrees.exists_19
 #print axioms NineTrees.exists_47
 #print axioms NineTrees.table_refused
+end
+
+section
+#print axioms SameInteriors.q_lt
+#print axioms SameInteriors.h_lt
+#print axioms SameInteriors.r_le
+#print axioms SameInteriors.cauchy
+#print axioms SameInteriors.lastone
+#print axioms SameInteriors.pws_lt
+#print axioms SameInteriors.Sev.of
+#print axioms SameInteriors.Sev.de
+#print axioms SameInteriors.Sev.both
+#print axioms SameInteriors.Sev.bc
+#print axioms SameInteriors.Sev.num
+#print axioms SameInteriors.Sev.ne
+#print axioms SameInteriors.Sev.bd
+#print axioms SameInteriors.Sev.neg
+#print axioms SameInteriors.Sev.far
+#print axioms SameInteriors.Sev.opposite
+#print axioms SameInteriors.Sev.like
+#print axioms SameInteriors.Sev.ce
+#print axioms SameInteriors.memSB
+#print axioms SameInteriors.memSC
+#print axioms SameInteriors.acute
+#print axioms SameInteriors.sectors
+#print axioms SameInteriors.Sev.same
+#print axioms SameInteriors.Sev.false
+#print axioms SameInteriors.type_seven
 end

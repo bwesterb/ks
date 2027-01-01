@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import AcyclicContacts.Capacity
+import AcyclicContacts.Examples
+import AcyclicContacts.Hitting
+import AcyclicContacts.Main
+import AcyclicContacts.Position
+import AcyclicContacts.Sharp
+import AcyclicContacts.Statement
+import AcyclicContacts.Weighted
 import TwelveOff29.Examples
 import TwelveOff29.Forms
 import TwelveOff29.Graph
@@ -13568,4 +13576,16 @@ section
 #print axioms TwelveOff29.at_least_13_forms
 #print axioms TwelveOff29.path4_middle
 #print axioms TwelveOff29.line_codes
+end
+
+section
+#print axioms AcyclicContacts.main_acyclic
+#print axioms AcyclicContacts.main_hitting
+#print axioms AcyclicContacts.main_capacities
+#print axioms AcyclicContacts.main_sharp
+#print axioms AcyclicContacts.main_weighted
+#print axioms AcyclicContacts.attained
+#print axioms AcyclicContacts.not_four
+#print axioms AcyclicContacts.rectangle
+#print axioms AcyclicContacts.ring_of_contacts
 end

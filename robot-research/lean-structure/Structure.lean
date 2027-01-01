@@ -63,6 +63,38 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineTrees.Examples
+import NineTrees.Lines
+import NineTrees.Main
+import NineTrees.Normals
+import NineTrees.Part0
+import NineTrees.Part1
+import NineTrees.Part10
+import NineTrees.Part11
+import NineTrees.Part12
+import NineTrees.Part13
+import NineTrees.Part14
+import NineTrees.Part15
+import NineTrees.Part16
+import NineTrees.Part17
+import NineTrees.Part18
+import NineTrees.Part19
+import NineTrees.Part2
+import NineTrees.Part20
+import NineTrees.Part21
+import NineTrees.Part22
+import NineTrees.Part23
+import NineTrees.Part24
+import NineTrees.Part25
+import NineTrees.Part3
+import NineTrees.Part4
+import NineTrees.Part5
+import NineTrees.Part6
+import NineTrees.Part7
+import NineTrees.Part8
+import NineTrees.Part9
+import NineTrees.Rigid
+import NineTrees.Statement
 import SecondInterior.End
 import SecondInterior.Inner
 import SecondInterior.Last
@@ -14983,4 +15015,20 @@ section
 #print axioms SecondInterior.Sq.seven
 #print axioms SecondInterior.Thr.false
 #print axioms SecondInterior.type_three
+end
+
+section
+#print axioms NineTrees.extends_all
+#print axioms NineTrees.colourable_19
+#print axioms NineTrees.colourable_47
+#print axioms NineTrees.normals_of_19
+#print axioms NineTrees.normals_of_47
+#print axioms NineTrees.nine_colourable
+#print axioms NineTrees.nine_thirty
+#print axioms NineTrees.nine_thirty_31
+#print axioms NineTrees.nine_thirty_29
+#print axioms NineTrees.averages_31
+#print axioms NineTrees.exists_19
+#print axioms NineTrees.exists_47
+#print axioms NineTrees.table_refused
 end

@@ -5,7 +5,7 @@ from itertools import product
 UNIT = 10**6  # one millionth, in the trillionths of loss_arcs
 
 
-def angles(q, f):
+def angles(q, f, reserve=lambda j: 0):
     # Slack from the tangent at h degrees. An input bin is
     # [j/16,(j+1)/16] degrees. Use concavity as in two_holes.py.
     def slack(h, j):
@@ -27,7 +27,10 @@ def angles(q, f):
         for j in range(N):
             v[j] = min(v[j], t+(1000*row[j//2] if j < 960 else 0))
     assert min(v) >= 0
-    array = [[slack(30, j)+w*v[j] for j in range(N)] for w in range(5)]
+    # 062i can reserve a part for changes lost at small short gaps.
+    saved = [slack(30, j)-reserve(j) for j in range(N)]
+    assert min(saved) >= 0
+    array = [[saved[j]+w*v[j] for j in range(N)] for w in range(5)]
 
     @lru_cache(None)
     def minimum(a, b, c):

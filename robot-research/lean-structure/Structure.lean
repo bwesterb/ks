@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeProjections.Fill
+import ThreeProjections.Main
+import ThreeProjections.Numbers
 import Extension.Main
 import ExceptionalBases.Examples
 import ExceptionalBases.Main
@@ -14757,4 +14760,38 @@ section
 #print axioms Extension.reduce
 #print axioms Extension.two_centres
 #print axioms Extension.short_test
+end
+
+section
+#print axioms ThreeProjections.link
+#print axioms ThreeProjections.sign_chain
+#print axioms ThreeProjections.mixed_turn
+#print axioms ThreeProjections.five
+#print axioms ThreeProjections.span_top
+#print axioms ThreeProjections.expand
+#print axioms ThreeProjections.Tri.nums
+#print axioms ThreeProjections.Tri.cof
+#print axioms ThreeProjections.Tri.neg
+#print axioms ThreeProjections.adj
+#print axioms ThreeProjections.perp_proj
+#print axioms ThreeProjections.Tri.good
+#print axioms ThreeProjections.Tri.goods
+#print axioms ThreeProjections.Tri.opp
+#print axioms ThreeProjections.Tri.signs
+#print axioms ThreeProjections.turn_form
+#print axioms ThreeProjections.Tri.four
+#print axioms ThreeProjections.Tri.five
+#print axioms ThreeProjections.mid
+#print axioms ThreeProjections.Tri.repeat_
+#print axioms ThreeProjections.Tri.back
+#print axioms ThreeProjections.fourth
+#print axioms ThreeProjections.all_words
+#print axioms ThreeProjections.arc_nz
+#print axioms ThreeProjections.arc_of
+#print axioms ThreeProjections.Arc.smul
+#print axioms ThreeProjections.fill_of_arcs
+#print axioms ThreeProjections.Tri.fill
+#print axioms ThreeProjections.three_stars
+#print axioms ThreeProjections.sharp
+#print axioms ThreeProjections.four_centres
 end

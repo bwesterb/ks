@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PentagonsFromDegrees.Count
+import PentagonsFromDegrees.Examples
+import PentagonsFromDegrees.Main
+import PentagonsFromDegrees.Statement
 import ForcedZeroBound.Colour
 import ForcedZeroBound.Example
 import ForcedZeroBound.Examples
@@ -17066,4 +17070,37 @@ section
 #print axioms ForcedZeroBound.forcedZero
 #print axioms ForcedZeroBound.Examples.root_exists
 #print axioms ForcedZeroBound.Examples.planes
+end
+
+section
+#print axioms PentagonsFromDegrees.sum_I
+#print axioms PentagonsFromDegrees.deg_I
+#print axioms PentagonsFromDegrees.nb_sum
+#print axioms PentagonsFromDegrees.parts
+#print axioms PentagonsFromDegrees.inner_pt
+#print axioms PentagonsFromDegrees.edges_I
+#print axioms PentagonsFromDegrees.tri_I
+#print axioms PentagonsFromDegrees.far_edges
+#print axioms PentagonsFromDegrees.inner_eq
+#print axioms PentagonsFromDegrees.same_eq
+#print axioms PentagonsFromDegrees.far_card
+#print axioms PentagonsFromDegrees.pairs_of
+#print axioms PentagonsFromDegrees.pent_of
+#print axioms PentagonsFromDegrees.across_card
+#print axioms PentagonsFromDegrees.pentAt_eq
+#print axioms PentagonsFromDegrees.pentAt_sum
+#print axioms PentagonsFromDegrees.identity
+#print axioms PentagonsFromDegrees.small_pair
+#print axioms PentagonsFromDegrees.small_one
+#print axioms PentagonsFromDegrees.charge_pair
+#print axioms PentagonsFromDegrees.charge_one
+#print axioms PentagonsFromDegrees.bound
+#print axioms PentagonsFromDegrees.table_bound
+#print axioms PentagonsFromDegrees.some_vertex
+#print axioms PentagonsFromDegrees.Examples.order29
+#print axioms PentagonsFromDegrees.Examples.order30
+#print axioms PentagonsFromDegrees.Examples.rays
+#print axioms PentagonsFromDegrees.Examples.charges
+#print axioms PentagonsFromDegrees.Examples.minima
+#print axioms PentagonsFromDegrees.Examples.cycle
 end

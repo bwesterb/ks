@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and twenty-six folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and twenty-seven folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -371,6 +371,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FirstTypes/` | **The first two of these types are impossible** ([064zc](../math-model/island-skeleton/064zc-two-intersecting-witnesses.md), [064ze](../math-model/island-skeleton/064ze-one-common-interior.md)). Types 0 and 1 of `FiveTools/` cannot occur, for any number of directions. Proved by hand, with every inequality checked; no hypotheses. Sixteen types and the second pattern remain |
 | `PairTypes/` | **Five directions: type 5 is impossible** ([064x](../math-model/island-skeleton/064x-two-reciprocal-blockers.md)). One of the types of `FiveTools/`, for any number of directions, by hand. No hypotheses |
 | `PointsBack/` | **Five directions: type 2 is impossible** ([064zg](../math-model/island-skeleton/064zg-the-third-witness-points-back.md)). One of the types of `FiveTools/`, for any number of directions, by hand. No hypotheses |
+| `SecondInterior/` | **Five directions: type 3 is impossible** ([064zi](../math-model/island-skeleton/064zi-the-last-blocker-uses-b.md)). One of the types of `FiveTools/`, for any number of directions, by hand. No hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

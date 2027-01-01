@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SecondInterior.End
+import SecondInterior.Inner
+import SecondInterior.Last
+import SecondInterior.Outer
+import SecondInterior.Signs
+import SecondInterior.Tests
 import PointsBack.Back
 import PointsBack.Narrow
 import PointsBack.Signs
@@ -14944,4 +14950,37 @@ section
 #print axioms PointsBack.Sq.narrow
 #print axioms PointsBack.Two.false
 #print axioms PointsBack.type_two
+end
+
+section
+#print axioms SecondInterior.Thr.bc
+#print axioms SecondInterior.mkBd
+#print axioms SecondInterior.Thr.ab
+#print axioms SecondInterior.Thr.bd
+#print axioms SecondInterior.Thr.ce
+#print axioms SecondInterior.near_test
+#print axioms SecondInterior.Thr.swapped
+#print axioms SecondInterior.ok1
+#print axioms SecondInterior.Thr.ace_pos
+#print axioms SecondInterior.lin
+#print axioms SecondInterior.Thr.ace_mid
+#print axioms SecondInterior.Thr.ace_near
+#print axioms SecondInterior.Sq.nu
+#print axioms SecondInterior.Sq.small
+#print axioms SecondInterior.tee
+#print axioms SecondInterior.Sq.ce_pos
+#print axioms SecondInterior.Sq.one
+#print axioms SecondInterior.Sq.two
+#print axioms SecondInterior.Sq.three
+#print axioms SecondInterior.Sq.five
+#print axioms SecondInterior.Sq.eight
+#print axioms SecondInterior.Sq.ten
+#print axioms SecondInterior.after_five
+#print axioms SecondInterior.scalar
+#print axioms SecondInterior.Sq.nine
+#print axioms SecondInterior.slope_D
+#print axioms SecondInterior.okc
+#print axioms SecondInterior.Sq.seven
+#print axioms SecondInterior.Thr.false
+#print axioms SecondInterior.type_three
 end

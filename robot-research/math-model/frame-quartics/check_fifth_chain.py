@@ -174,6 +174,8 @@ def sharp():
 
 def geometry_checks():
     rays, extra = sharp()
+    for _, _, normal in rays[2:]:
+        assert normal.lo > Fr(".08") or normal.hi < -Fr(".08")  # 101y §6
     bases = [tuple(range(i, i+3)) for i in range(2, 17, 3)]
     edges = extra | {e for b in bases for e in combinations(b, 2)}
     for i, j in combinations(range(17), 2):

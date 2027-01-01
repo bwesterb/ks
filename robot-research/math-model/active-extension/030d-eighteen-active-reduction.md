@@ -7,9 +7,9 @@ eighteen** active rays, even if all pairs spanning v are imposed as
 contexts. In particular any KS system containing a contradictory
 subset on at most seventeen active rays at v has deg(v) ≤ n − 20.
 
-The remaining case of a minimal contradiction on eighteen active
-rays is under separate computation. The theorem here uses only the
-completed searches through seventeen.
+[030e](030e-nineteen-companions.md) now excludes the remaining
+case over the reals, using the reduction here and the
+ten-context classification of 091g.
 
 ## Why this leaves a single problem
 

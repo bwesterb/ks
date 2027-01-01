@@ -10,7 +10,8 @@ neighbours respectively. All geometric orthogonalities may be
 counted, even for an uncolourable family with fewer listed constraints.
 The proof extends [030](030-seventeen-nonorthogonal.md). No
 criticality assumption or earlier bound on the order of a KS set
-enters.
+enters. For real rays the bound is now **nineteen** companions
+by [030e](030e-nineteen-companions.md).
 
 ## The reduction
 

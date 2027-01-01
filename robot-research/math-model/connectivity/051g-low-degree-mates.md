@@ -1,5 +1,9 @@
 # Low-degree mates of a forced one
 
+**Update.** [051t](051t-four-and-five-horizontal.md) completes
+the order-18 input below. The conclusions now hold without
+the pending computation assumption.
+
 **Verified result.** Suppose a colourable set of at most 24 real
 rays forces u to one. Some mate of u in a base has degree at
 least four. On at most 23 rays all neighbours of u have degree

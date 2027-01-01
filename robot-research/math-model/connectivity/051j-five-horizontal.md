@@ -1,5 +1,9 @@
 # Five horizontal rays at order 24
 
+**Update.** [051t](051t-four-and-five-horizontal.md) completes
+the order-18 input below. The conclusions now hold without
+the pending computation assumption.
+
 **Conditional result.** Assume the order-18 context enumeration
 passes the tests of [051g](051g-low-degree-mates.md)
 and this note. Then in a system of

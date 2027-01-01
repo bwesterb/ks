@@ -124,8 +124,8 @@ done
 ~~~
 
 The box calculations give the following leaf counts.
-Of these four checks only type 4 is still needed. The others
-have direct alternatives for
+All four now have direct alternatives for
+[type 4](064zzk-two-tests-for-the-third-witness.md),
 [type 9](064zzj-a-single-interval-for-the-second-return.md),
 [type 14](064zy3-two-triples-suffice.md) and
 [type 17](064zzi-a-discriminant-for-one-arrow.md).

@@ -1,7 +1,8 @@
 # The third witness uses both interiors
 
-**Theorem with a bounded rational check.** Type 4 in [064q](064q-witness-types.md)
-is impossible. Suppose five independent real rays meet
+**Theorem, now by hand via [064zzk](064zzk-two-tests-for-the-third-witness.md).**
+Type 4 in [064q](064q-witness-types.md) is impossible.
+Suppose five independent real rays meet
 all listed bases except F. Three blockers A,B,C are
 perpendicular to distinct axes of F and D,E block none.
 The projected right angles
@@ -461,6 +462,11 @@ plane use
 
     T(1+cd)−(1+cf)(δ+df)
       = B₀ p²(1+KV)+B₀ p(1+Ky)+K(V−y)(1−y) > 0.
+
+For the hand proof, if either bound in (8) fails apply
+[064zzk](064zzk-two-tests-for-the-third-witness.md), then
+continue with §9. The original alternative with a bounded
+rational calculation follows.
 
 ### A,C,E test
 

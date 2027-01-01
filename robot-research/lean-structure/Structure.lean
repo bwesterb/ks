@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PointsBack.Back
+import PointsBack.Narrow
+import PointsBack.Signs
+import PointsBack.Tests
+import PointsBack.Three
 import PairTypes.Coordinates
 import PairTypes.Five
 import PairTypes.FiveEnd
@@ -14913,4 +14918,30 @@ section
 #print axioms PairTypes.Fifth.neg
 #print axioms PairTypes.Fifth.false
 #print axioms PairTypes.type_five
+end
+
+section
+#print axioms PointsBack.nz
+#print axioms PointsBack.Two.bc
+#print axioms PointsBack.Two.V0
+#print axioms PointsBack.scale
+#print axioms PointsBack.Two.ab
+#print axioms PointsBack.Two.cd
+#print axioms PointsBack.Two.bd
+#print axioms PointsBack.far_test
+#print axioms PointsBack.below
+#print axioms PointsBack.Two.acd
+#print axioms PointsBack.Two.five
+#print axioms PointsBack.Sq.nu
+#print axioms PointsBack.Sq.ab
+#print axioms PointsBack.Sq.cd0
+#print axioms PointsBack.Sq.acd
+#print axioms PointsBack.Sq.big
+#print axioms PointsBack.Sq.small
+#print axioms PointsBack.Sq.nine
+#print axioms PointsBack.Sq.wide
+#print axioms PointsBack.ok_of
+#print axioms PointsBack.Sq.narrow
+#print axioms PointsBack.Two.false
+#print axioms PointsBack.type_two
 end

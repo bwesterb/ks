@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and twenty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and twenty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -370,6 +370,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FiveTools/` | **Five directions that miss exactly one base: the list of types** ([064p](../math-model/island-skeleton/064p-blockers-by-octants.md), [064q](../math-model/island-skeleton/064q-witness-types.md)). In a system without a colouring, such a five has one of two patterns on the axes of the missed base; the first pattern has 19 types, one of which is impossible at once. The sorting is proved without hypotheses. That five never suffice is proved here only under the assumption that the other 18 types and the second pattern cannot occur; `FirstTypes/` does two of them |
 | `FirstTypes/` | **The first two of these types are impossible** ([064zc](../math-model/island-skeleton/064zc-two-intersecting-witnesses.md), [064ze](../math-model/island-skeleton/064ze-one-common-interior.md)). Types 0 and 1 of `FiveTools/` cannot occur, for any number of directions. Proved by hand, with every inequality checked; no hypotheses. Sixteen types and the second pattern remain |
 | `PairTypes/` | **Five directions: type 5 is impossible** ([064x](../math-model/island-skeleton/064x-two-reciprocal-blockers.md)). One of the types of `FiveTools/`, for any number of directions, by hand. No hypotheses |
+| `PointsBack/` | **Five directions: type 2 is impossible** ([064zg](../math-model/island-skeleton/064zg-the-third-witness-points-back.md)). One of the types of `FiveTools/`, for any number of directions, by hand. No hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

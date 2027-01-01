@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import MovingHole.Claim
+import MovingHole.Examples
+import MovingHole.Long
+import MovingHole.Maximum
+import MovingHole.Real
+import MovingHole.Savings
 import LastRange.Algebra
 import LastRange.Main
 import LastRange.Range
@@ -17346,4 +17352,47 @@ section
 #print axioms LastRange.type_four
 #print axioms LastRange.five_miss_two
 #print axioms LastRange.fewer
+end
+
+section
+#print axioms MovingHole.Move.after
+#print axioms MovingHole.Frame.plain
+#print axioms MovingHole.sum_split
+#print axioms MovingHole.holes_le
+#print axioms MovingHole.claim
+#print axioms MovingHole.ell_half
+#print axioms MovingHole.Q_half
+#print axioms MovingHole.meas_By
+#print axioms MovingHole.by_le
+#print axioms MovingHole.er_le
+#print axioms MovingHole.Er_by
+#print axioms MovingHole.er_pos
+#print axioms MovingHole.ex_lab
+#print axioms MovingHole.frame
+#print axioms MovingHole.Flat.rays
+#print axioms MovingHole.Flat.two_holes
+#print axioms MovingHole.mean_six
+#print axioms MovingHole.line
+#print axioms MovingHole.deg_two
+#print axioms MovingHole.plain
+#print axioms MovingHole.dt_anti
+#print axioms MovingHole.cut
+#print axioms MovingHole.total
+#print axioms MovingHole.tot_step
+#print axioms MovingHole.tot_up
+#print axioms MovingHole.top29
+#print axioms MovingHole.top30
+#print axioms MovingHole.tot_top
+#print axioms MovingHole.tot_lt
+#print axioms MovingHole.sl_le
+#print axioms MovingHole.sl_five
+#print axioms MovingHole.sl_low
+#print axioms MovingHole.sl_flat
+#print axioms MovingHole.sl_few
+#print axioms MovingHole.Numbered.slots
+#print axioms MovingHole.square
+#print axioms MovingHole.few_le
+#print axioms MovingHole.moving
+#print axioms MovingHole.maxima
+#print axioms MovingHole.sums
 end

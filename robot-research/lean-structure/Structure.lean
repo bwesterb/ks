@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NoSharedExtra.Count
+import NoSharedExtra.Main
+import NoSharedExtra.Odd
+import NoSharedExtra.Statement
+import NoSharedExtra.Table
 import ThreeConnected.Frames
 import ThreeConnected.Incidence
 import ThreeConnected.Main
@@ -17851,4 +17856,23 @@ section
 #print axioms ThreeConnected.four_bases
 #print axioms ThreeConnected.result_one
 #print axioms ThreeConnected.result_two
+end
+
+section
+#print axioms NoSharedExtra.two_bases
+#print axioms NoSharedExtra.kk_eq
+#print axioms NoSharedExtra.side_of_extra
+#print axioms NoSharedExtra.two_extras
+#print axioms NoSharedExtra.side_pos
+#print axioms NoSharedExtra.le_two_mates
+#print axioms NoSharedExtra.frame
+#print axioms NoSharedExtra.exists_ranked
+#print axioms NoSharedExtra.tests
+#print axioms NoSharedExtra.noExtra
+#print axioms NoSharedExtra.matchingFree
+#print axioms NoSharedExtra.one_part
+#print axioms NoSharedExtra.many_edges
+#print axioms NoSharedExtra.matching_of
+#print axioms NoSharedExtra.threeOdd
+#print axioms NoSharedExtra.Table.table
 end

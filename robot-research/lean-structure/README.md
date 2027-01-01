@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eighty-eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eighty-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -433,6 +433,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ThreePartnerPaths/` | **Through 30 directions and 13 bases, each direction in one or two: if leaving out two directions gives a colouring with three colours, one of the two and a colour can be chosen so that all directions that could take the place of the other one form an odd ring or at most three separate paths** ([107h](../math-model/two-hole-repair/107h-three-runs-through-thirteen.md)), on top of `OddCycleMoves/`. Named hypothesis: the seven rows of its search, including the way the starting cases are listed |
 | `FifteenForests/` | **For any three directions at right angles in a smallest system of at most 30 directions, at least sixteen directions are at a right angle to none of the three, or exactly fifteen are and three of those form a base** ([095e](../math-model/frame-skeleton/095e-fifteen-interiors-need-a-basis.md)); also the counting that leaves only six possible forests when the sides number eight or nine. Named hypotheses: 047f, and the number of directions, right angles and bases of the four systems in the classification of 095e |
 | `ThreeConnected/` | **Two graphs made from a smallest system stay in one piece after removing any two points** ([108c](../math-model/basis-graph/108c-completing-the-pairs.md), first two results): the graph of bases with a base added for every extra right angle, through 31 directions, and the graph that shows which bases and directions meet, through 30; for the second the one possible exception at 31 directions is described. The second graph is taken as defined by the table of links in the text. Named hypotheses: 051e (a forced 0 needs 20 directions) and 093 (a forced 1 needs 25) |
+| `NoSharedExtra/` | **At 13 bases on 29 directions, each direction in one or two and no base with all three shared: in a system without a 0/1 colouring, two shared directions are at a right angle only inside a common base** ([094g](../math-model/loose-thirteen/094g-no-extra-ordinary-pair.md)). So no six shared directions can lie in twelve different bases, which leaves 15 of the 29 arrangements. Named hypotheses: five searches, and 087g, 094, 093, 094d and 097h, with 094c for the last part |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

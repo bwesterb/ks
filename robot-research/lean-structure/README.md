@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -380,6 +380,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SeventyTwo/` | **29 directions have at most 72 right angles** ([104c](../math-model/projective-incidences/104c-seventy-two-by-pentagons.md), with parts of [104b](../math-model/projective-incidences/104b-triangles-and-quadrilaterals.md)). For any `n ≥ 4` different directions in space with `m` right angles, `328 m ≤ 11 n² + 513 n − 210`: at most 72 at 29 directions, 76 at 30 and 80 at 31; sharper when every direction has at least three right angles. Replace each direction by the great circle at a right angle to it and count the triangles, quadrilaterals and pentagons the circles cut out of the sphere. No hypotheses and no cited theorem |
 | `UnequalIntervals/` | **A test with unequal intervals for three stars** ([064zu](../math-model/island-skeleton/064zu-unequal-intervals.md)). Three centres, each with its own interval of slopes: four comparisons of their ends are enough to choose from every base through the centres. The tool for the later types of `FiveTools/`. Only that the test suffices is proved. No hypotheses |
 | `ReturnTypes/` | **Five directions: type 8 is impossible** ([064zl](../math-model/island-skeleton/064zl-a-return-to-the-first-interior.md)). One of the types of `FiveTools/`, for any number of directions. One test with unequal intervals replaces two steps of the text. No hypotheses |
+| `HoleLimits/` | **Two holes suffice for a three-colouring through 29 directions** ([062d](../math-model/frame-cover/062d-two-holes-through-twenty-nine.md), [062e](../math-model/frame-cover/062e-prescribing-a-hole.md)). Leave out at most two of at most 29 directions that lie in bases (28 need no condition), and the rest has a colouring with three colours, different at every right angle. Of thirty directions in bases one may prescribe a hole, and two others suffice. If a system without a colouring has every direction in one or two bases, it needs exactly two holes, at least one of them in two bases. Choose three axes at random, and colour every direction by the nearest. One hypothesis: a table of values of one explicit integral, computed by a program. The limit of right angles comes from `SeventyTwo/` |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

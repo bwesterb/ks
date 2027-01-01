@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import HoleLimits.Arc
+import HoleLimits.Circle
+import HoleLimits.Coord
+import HoleLimits.Cost
+import HoleLimits.Examples
+import HoleLimits.Main
+import HoleLimits.Mean
+import HoleLimits.Prob
+import HoleLimits.Statement
+import HoleLimits.Turn
 import ReturnTypes.Cases
 import ReturnTypes.Eight
 import ReturnTypes.EightEnd
@@ -15345,4 +15355,94 @@ section
 #print axioms ReturnTypes.Ret.negative
 #print axioms ReturnTypes.Ret.mirror
 #print axioms ReturnTypes.type_eight
+end
+
+section
+#print axioms HoleLimits.mx_ge
+#print axioms HoleLimits.mx_eq
+#print axioms HoleLimits.lo_eq
+#print axioms HoleLimits.nn_eq
+#print axioms HoleLimits.ellpq_nonneg
+#print axioms HoleLimits.alg
+#print axioms HoleLimits.arc_sorted
+#print axioms HoleLimits.ex_mx
+#print axioms HoleLimits.mx_perm
+#print axioms HoleLimits.nn_perm
+#print axioms HoleLimits.sort3
+#print axioms HoleLimits.arc
+#print axioms HoleLimits.rep_mem
+#print axioms HoleLimits.rep0_mem
+#print axioms HoleLimits.coe_rep
+#print axioms HoleLimits.coe_rep0
+#print axioms HoleLimits.eq_of_coe
+#print axioms HoleLimits.exists_gaps
+#print axioms HoleLimits.first
+#print axioms HoleLimits.arc_volume
+#print axioms HoleLimits.sum_steps
+#print axioms HoleLimits.sum_arc
+#print axioms HoleLimits.mx_smul
+#print axioms HoleLimits.nn_smul
+#print axioms HoleLimits.lo_smul
+#print axioms HoleLimits.ell_smul
+#print axioms HoleLimits.ell_abs
+#print axioms HoleLimits.ell_ab
+#print axioms HoleLimits.beats_smul
+#print axioms HoleLimits.meas_mx
+#print axioms HoleLimits.meas_lo
+#print axioms HoleLimits.meas_nn
+#print axioms HoleLimits.meas_ell
+#print axioms HoleLimits.meas_beats
+#print axioms HoleLimits.ell_bounds
+#print axioms HoleLimits.ell_nonneg
+#print axioms HoleLimits.Axis.expand
+#print axioms HoleLimits.Axis.perp
+#print axioms HoleLimits.Axis.facts
+#print axioms HoleLimits.arc_angles
+#print axioms HoleLimits.rot_iso
+#print axioms HoleLimits.inner_rot
+#print axioms HoleLimits.inner_rot_axis
+#print axioms HoleLimits.meas_ErB
+#print axioms HoleLimits.turn_le
+#print axioms HoleLimits.ball_finite
+#print axioms HoleLimits.meas_ab1
+#print axioms HoleLimits.meas_ab2
+#print axioms HoleLimits.coo_ax
+#print axioms HoleLimits.ell_ab_ax
+#print axioms HoleLimits.gen_ab
+#print axioms HoleLimits.meas_gen
+#print axioms HoleLimits.plane_null
+#print axioms HoleLimits.ae_gen
+#print axioms HoleLimits.law
+#print axioms HoleLimits.ae_gen_frame
+#print axioms HoleLimits.int_min
+#print axioms HoleLimits.Q_eq
+#print axioms HoleLimits.mean_min
+#print axioms HoleLimits.erase_le
+#print axioms HoleLimits.LossTable.line
+#print axioms HoleLimits.LossTable.jensen
+#print axioms HoleLimits.ex_axis
+#print axioms HoleLimits.ex_angle
+#print axioms HoleLimits.pt_pi
+#print axioms HoleLimits.cost_le
+#print axioms HoleLimits.meas_Er
+#print axioms HoleLimits.proper
+#print axioms HoleLimits.mean_le
+#print axioms HoleLimits.of_mean
+#print axioms HoleLimits.part1
+#print axioms HoleLimits.table29
+#print axioms HoleLimits.mean_29
+#print axioms HoleLimits.through28
+#print axioms HoleLimits.part3
+#print axioms HoleLimits.angles_drop
+#print axioms HoleLimits.part2
+#print axioms HoleLimits.HolesSuffice.comp
+#print axioms HoleLimits.proper_subsets
+#print axioms HoleLimits.weight_three
+#print axioms HoleLimits.ks
+#print axioms HoleLimits.ks_flat
+#print axioms HoleLimits.restore
+#print axioms HoleLimits.table_consistent
+#print axioms HoleLimits.axes
+#print axioms HoleLimits.no_hole_needed
+#print axioms HoleLimits.one_conflict_needed
 end

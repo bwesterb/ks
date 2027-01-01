@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LooseFull.Cycles
+import LooseFull.Examples
+import LooseFull.Family
+import LooseFull.Graph
+import LooseFull.Main
+import LooseFull.Statement
 import HoleLimits.Arc
 import HoleLimits.Circle
 import HoleLimits.Coord
@@ -15445,4 +15451,53 @@ section
 #print axioms HoleLimits.axes
 #print axioms HoleLimits.no_hole_needed
 #print axioms HoleLimits.one_conflict_needed
+end
+
+section
+#print axioms LooseFull.rank_order
+#print axioms LooseFull.prof_coe
+#print axioms LooseFull.prof_mem
+#print axioms LooseFull.prof_count
+#print axioms LooseFull.exists_max
+#print axioms LooseFull.three_loose
+#print axioms LooseFull.five_or_ten
+#print axioms LooseFull.two_full
+#print axioms LooseFull.full_edge
+#print axioms LooseFull.one_normal
+#print axioms LooseFull.base_adj
+#print axioms LooseFull.base_card
+#print axioms LooseFull.mem_of_two
+#print axioms LooseFull.base_eq
+#print axioms LooseFull.mul_eq
+#print axioms LooseFull.other
+#print axioms LooseFull.degree_eq
+#print axioms LooseFull.sum_mul
+#print axioms LooseFull.bg_triangle
+#print axioms LooseFull.bg_square
+#print axioms LooseFull.Flat.thin
+#print axioms LooseFull.Flat.ten
+#print axioms LooseFull.Flat.degree
+#print axioms LooseFull.Flat.le_three
+#print axioms LooseFull.Flat.card_bas
+#print axioms LooseFull.Flat.sum_degree
+#print axioms LooseFull.Flat.full_iff
+#print axioms LooseFull.Flat.loose_iff
+#print axioms LooseFull.Flat.numLoose
+#print axioms LooseFull.Flat.critical
+#print axioms LooseFull.private_extra
+#print axioms LooseFull.one_pair
+#print axioms LooseFull.avoid_of
+#print axioms LooseFull.sides_ge
+#print axioms LooseFull.sum_kk
+#print axioms LooseFull.final_bound
+#print axioms LooseFull.five_sides
+#print axioms LooseFull.atMostTwoLoose
+#print axioms LooseFull.cycle_shape
+#print axioms LooseFull.bg_of_not_disjoint
+#print axioms LooseFull.noFullMeetsTwo
+#print axioms LooseFull.fullDisjoint
+#print axioms LooseFull.maximum_is_not_enough
+#print axioms LooseFull.degree_any
+#print axioms LooseFull.cycles_occur
+#print axioms LooseFull.three_needed
 end

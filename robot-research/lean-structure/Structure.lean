@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwelveOff29.Examples
+import TwelveOff29.Forms
+import TwelveOff29.Graph
+import TwelveOff29.Lines
+import TwelveOff29.Main
+import TwelveOff29.Neighbours
+import TwelveOff29.Path
+import TwelveOff29.Rules
+import TwelveOff29.Statement
+import TwelveOff29.StatementForms
 import RootedFrames.Examples
 import RootedFrames.Forms
 import RootedFrames.Labels
@@ -13524,4 +13534,38 @@ section
 #print axioms RootedFrames.at4
 #print axioms RootedFrames.place4
 #print axioms RootedFrames.four_turned
+end
+
+section
+#print axioms TwelveOff29.seventeen
+#print axioms TwelveOff29.exists_numbers
+#print axioms TwelveOff29.exists_middle
+#print axioms TwelveOff29.three_le
+#print axioms TwelveOff29.neighbours_span
+#print axioms TwelveOff29.neighbours_span_top
+#print axioms TwelveOff29.matching_rows
+#print axioms TwelveOff29.no_perfect
+#print axioms TwelveOff29.repair_of_placed
+#print axioms TwelveOff29.fifteen_of_placed
+#print axioms TwelveOff29.rules_at
+#print axioms TwelveOff29.rules_of
+#print axioms TwelveOff29.star_rules
+#print axioms TwelveOff29.star_count
+#print axioms TwelveOff29.no_star
+#print axioms TwelveOff29.degree_two
+#print axioms TwelveOff29.pattern
+#print axioms TwelveOff29.nine_off
+#print axioms TwelveOff29.no_even_paths
+#print axioms TwelveOff29.no_ring
+#print axioms TwelveOff29.middle_form
+#print axioms TwelveOff29.no_twelve
+#print axioms TwelveOff29.at_least_13
+#print axioms TwelveOff29.at_least_13_deep
+#print axioms TwelveOff29.labels_of
+#print axioms TwelveOff29.further_of
+#print axioms TwelveOff29.line_falls
+#print axioms TwelveOff29.line45
+#print axioms TwelveOff29.at_least_13_forms
+#print axioms TwelveOff29.path4_middle
+#print axioms TwelveOff29.line_codes
 end

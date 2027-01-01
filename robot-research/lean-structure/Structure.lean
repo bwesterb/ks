@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LargePairs.Examples
+import LargePairs.Hand
+import LargePairs.Main
+import LargePairs.Statement
 import EightOffFrame.Examples
 import EightOffFrame.Hand
 import EightOffFrame.Main
@@ -16760,4 +16764,50 @@ section
 #print axioms EightOffFrame.pair_bound
 #print axioms EightOffFrame.Examples.order_needed
 #print axioms EightOffFrame.Examples.profiles
+end
+
+section
+#print axioms LargePairs.act_symm
+#print axioms LargePairs.mem_off
+#print axioms LargePairs.off_symm
+#print axioms LargePairs.not_both
+#print axioms LargePairs.common
+#print axioms LargePairs.count_off
+#print axioms LargePairs.untouched_eq
+#print axioms LargePairs.plane
+#print axioms LargePairs.centre_in
+#print axioms LargePairs.third_mate
+#print axioms LargePairs.only_base
+#print axioms LargePairs.alone
+#print axioms LargePairs.contact_le
+#print axioms LargePairs.touch_self
+#print axioms LargePairs.contacts
+#print axioms LargePairs.contacts'
+#print axioms LargePairs.twice
+#print axioms LargePairs.card_out
+#print axioms LargePairs.left_ge
+#print axioms LargePairs.nine_left
+#print axioms LargePairs.share_le
+#print axioms LargePairs.share_one
+#print axioms LargePairs.share_get
+#print axioms LargePairs.out_cases
+#print axioms LargePairs.marks_le
+#print axioms LargePairs.shared_le
+#print axioms LargePairs.marked_of
+#print axioms LargePairs.half_of
+#print axioms LargePairs.marked_three
+#print axioms LargePairs.centres
+#print axioms LargePairs.Centres.symm
+#print axioms LargePairs.only_two
+#print axioms LargePairs.seven_critical
+#print axioms LargePairs.seven_part
+#print axioms LargePairs.part_filter_le
+#print axioms LargePairs.seven_off
+#print axioms LargePairs.right_angle
+#print axioms LargePairs.twoRays
+#print axioms LargePairs.anyTwo
+#print axioms LargePairs.others_two
+#print axioms LargePairs.Examples.profiles
+#print axioms LargePairs.Examples.left
+#print axioms LargePairs.Examples.peres
 end

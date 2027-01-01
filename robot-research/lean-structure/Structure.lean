@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SevenChoices.Main
+import SevenChoices.Statement
+import SevenChoices.Table
 import NoSharedExtra.Count
 import NoSharedExtra.Main
 import NoSharedExtra.Odd
@@ -17875,4 +17878,15 @@ section
 #print axioms NoSharedExtra.matching_of
 #print axioms NoSharedExtra.threeOdd
 #print axioms NoSharedExtra.Table.table
+end
+
+section
+#print axioms SevenChoices.unique
+#print axioms SevenChoices.card_met
+#print axioms SevenChoices.fiveTwo
+#print axioms SevenChoices.clauses
+#print axioms SevenChoices.exists_fiveTwo
+#print axioms SevenChoices.onePair
+#print axioms SevenChoices.dichotomy
+#print axioms SevenChoices.Table.table
 end

@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EvenPatterns.Checker
+import EvenPatterns.Examples
+import EvenPatterns.Main
+import EvenPatterns.SixCopies
+import EvenPatterns.Sound
+import EvenPatterns.Split
+import EvenPatterns.Statement
+import EvenPatterns.Tables
 import ChainOfThree.Choice
 import ChainOfThree.Middle
 import ChainOfThree.Negative
@@ -15106,4 +15114,24 @@ section
 #print axioms ChainOfThree.upper
 #print axioms ChainOfThree.Bch.negative
 #print axioms ChainOfThree.type_six
+end
+
+section
+#print axioms EvenPatterns.tree_sound
+#print axioms EvenPatterns.checkAll_sound
+#print axioms EvenPatterns.twiceFamily
+#print axioms EvenPatterns.copy
+#print axioms EvenPatterns.onePattern
+#print axioms EvenPatterns.fourAtThirty
+#print axioms EvenPatterns.twenties
+#print axioms EvenPatterns.fivePatterns
+#print axioms EvenPatterns.equalAbs
+#print axioms EvenPatterns.realRelations
+#print axioms EvenPatterns.binaryRank
+#print axioms EvenPatterns.sixCandidates
+#print axioms EvenPatterns.threePatterns
+#print axioms EvenPatterns.example_family
+#print axioms EvenPatterns.not_lists_nil
+#print axioms EvenPatterns.never_all
+#print axioms EvenPatterns.rejects
 end

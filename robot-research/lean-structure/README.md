@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -375,6 +375,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `NineTrees/` | **Any nine bases of a system on at most 31 directions have at most 30 contacts** ([056bp39](../math-model/base-types/056bp39-nine-through-thirty-one.md)). Nine bases with 31 contacts would have one of 78 graphs on their 27 directions; Lean checks for each of them, by its own case tree, that at most four further directions never prevent a colouring. Hypotheses: the earlier theorems that lead to the 78 graphs, and the table of common normals of each graph, which is proved for two of them |
 | `SameInteriors/` | **Five directions: type 7 is impossible** ([064za](../math-model/island-skeleton/064za-two-witnesses-using-the-interiors.md)). One of the types of `FiveTools/`, for any number of directions, by hand. No hypotheses |
 | `ChainOfThree/` | **Five directions: type 6 is impossible** ([064z](../math-model/island-skeleton/064z-a-chain-of-three-witnesses.md)). One of the types of `FiveTools/`, for any number of directions, by hand. No hypotheses |
+| `EvenPatterns/` | **The even patterns through 31 directions, from lists of graphs** ([057zzam](../math-model/even-bases/057zzam-minimum-even-bases.md), [057zzas](../math-model/even-bases/057zzas-two-partitions.md), [057zzau](../math-model/even-bases/057zzau-all-even-patterns.md)). A family of bases with every direction in an even number of them is one of five patterns. This folder holds the checker and the argument: the theorems assume that the lists of cubic graphs are complete and that every other graph in them is refuted. The certificates for that second part are checked by Lean in separate tables, which are not in this folder |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

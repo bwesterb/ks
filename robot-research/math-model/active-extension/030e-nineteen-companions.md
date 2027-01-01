@@ -139,6 +139,8 @@ is unresolved. This contradicts uncolourability.
 Use Python with assertions and a C++20 compiler. From this
 directory run
 
+    mkdir -p "$HOME/tmp"
+    export TMPDIR="$HOME/tmp"
     python3 -B companions.py
 
 [companions.py](companions.py) builds the classifier directly
@@ -148,12 +150,32 @@ extension checks. To save and reuse separate logs for
 [051t](../connectivity/051t-four-and-five-horizontal.md),
 choose a scratch directory and run
 
-    python3 -B companions.py --generate /tmp/ks-companions
-    python3 -B companions.py --logs /tmp/ks-companions/part{0,1,2,3,4,5}
+    mkdir -p "$HOME/tmp"
+    export TMPDIR="$HOME/tmp"
+    w=$(mktemp -d "$TMPDIR/ks-companions.XXXXXXXX")
+    python3 -B companions.py --generate "$w"
+    python3 -B companions.py --logs "$w"/part{0,1,2,3,4,5}
 
 To split generation use `--part i` with each of 0 through
 5 on the first command. These indices follow the table in
 §2. All six logs are required for verification.
+
+### Complete rerun
+
+On 1 January 2027 the compact generation and verification
+above finished for all six parts. The run counted 4,567,345
+bare graphs and reproduced every entry of §2. For k = 6 the
+five classifier counts were
+
+    1,162,954   1,057,301,997   311,853,055   25,081,461   18,406.
+
+All 18,406 survivor records at k = 6 and all 3,940 at k = 7
+also matched the original T ≥ 11 records byte for byte.
+Both the all-compact run and a verification combining the new
+k = 6,7 logs with the original complete logs at the remaining
+k gave 13,191 groups and the same final outcomes on 565 graphs,
+with 395, 154 and 16 resolved as in §3. No incomplete stream
+is needed for the result.
 
 ### Audit of the original inputs
 

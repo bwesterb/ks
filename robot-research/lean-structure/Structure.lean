@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PendantPairs.Main
+import PendantPairs.Statement
+import PendantPairs.Table
 import InternalRays.Main
 import InternalRays.Statement
 import InternalRays.Table
@@ -17445,4 +17448,17 @@ section
 #print axioms InternalRays.matchingFree
 #print axioms InternalRays.Table.number
 #print axioms InternalRays.Table.table
+end
+
+section
+#print axioms PendantPairs.max_011
+#print axioms PendantPairs.twoPendants
+#print axioms PendantPairs.Pair.mem
+#print axioms PendantPairs.Pair.degree
+#print axioms PendantPairs.code_of
+#print axioms PendantPairs.shape2
+#print axioms PendantPairs.shapes
+#print axioms PendantPairs.atMostFive
+#print axioms PendantPairs.Table.table
+#print axioms PendantPairs.Table.four
 end

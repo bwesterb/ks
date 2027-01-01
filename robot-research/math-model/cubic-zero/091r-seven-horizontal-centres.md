@@ -29,8 +29,9 @@ For k = 7 this gives 53 rays including X and 22 bases.
 For comparison, [056aq](../base-types/056aq-seventeen-binary-pairs.md)
 minimises the **total number** of pair contexts for a
 single full basis and gives seventeen. We count distinct
-centres instead. We do not settle the least number of pair
-contexts at seven centres.
+centres instead. At seven centres the least number of pair
+contexts is nineteen by
+[091s](091s-nineteen-pairs-at-seven-centres.md).
 
 ## 1. Compressing a projection chain
 

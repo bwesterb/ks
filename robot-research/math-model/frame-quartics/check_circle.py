@@ -108,17 +108,21 @@ class Rule:
 MARKS = tuple(product((0,1), repeat=3))
 
 
-def test(box, rules, target):
+def test(box, rules, target, spread):
     """Use units of S for the three coordinates t=sqrt(x/(1-x))."""
+    width = 300_000_000 if spread else 0
+    ratio = 3117 if spread else 3100
     (a,b,c),(A,B,C) = box
     ab,bc,ac = arc(a*b//S),arc(b*c//S),arc(a*c//S)
     loss = u = v = w = 0
     rest = [0]*8
     for r in rules:
-        if c > r.hi:
+        if c > r.hi+width:
             # fixed selection of just the largest slot throughout
             continue
         lo,weight,f = r.lo,r.w,r.f
+        # In 101d both cutoffs can move to the right by up to width/S.
+        last = lo+width if lo else 0
         t,j,k = f(a),f(b),f(c)
         T,J,K = f(A)+1,f(B)+1,f(C)+1
         # Possible active slots form a suffix. Each tuple holds
@@ -127,12 +131,12 @@ def test(box, rules, target):
         if A >= lo:
             x,y,z = max(0,ab-T-J),max(0,ac-T-K),max(0,bc-J-K)
             choices.append((12*(UP-t-j-k),5*min(x,y),5*min(x,z),5*min(y,z)))
-        if a < lo <= B:
+        if a < last and lo <= B:
             g = 5*max(0,bc-J-K)
             choices.append((12*(UP-j-k),0,g,g))
-        if b < lo <= C:
+        if b < last and lo <= C:
             choices.append((12*(UP-k),0,0,6*max(0,PI-K)))
-        if c < lo:
+        if c < last:
             choices.append((12*UP,0,0,0))
         assert choices
         if C > r.hi:
@@ -147,11 +151,11 @@ def test(box, rules, target):
             for i,(l,m,n) in enumerate(MARKS):
                 rest[i] += weight*max(L-l*U-m*V-n*W for L,U,V,W in choices)
     # A triangle with h shared slots contributes 3-h/2 distinct rays.
-    return all(31*(loss+rest[i]-u*l-v*m-w*n) < target*(6-l-m-n)
+    return all(ratio*(loss+rest[i]-u*l-v*m-w*n) < 100*target*(6-l-m-n)
                for i,(l,m,n) in enumerate(MARKS))
 
 
-def cell(b,B,h,H):
+def cell(b,B,h,H,spread):
     # b <= middle squared height <= B, h <= quartic sum <= H.
     # (largest - smallest)**2 = 2K - 1 + 2y - 3y**2 at middle height y.
     if 3*b <= S <= 3*B:
@@ -164,7 +168,7 @@ def cell(b,B,h,H):
     bot = (2*h-S)*S + min(b*(2*S-3*b),B*(2*S-3*B))
     d,D = isqrt(max(0,bot)),isqrt(top)+1
     a,A = max(0,(S-B-D)//2),min(B,ceild(S-b-d,2))
-    c,C = max(b,(S-B+d)//2),min(ceild(2*S,3),ceild(S-b+D,2))
+    c,C = max(b,(S-B+d)//2),min(667*S//1000 if spread else ceild(2*S,3),ceild(S-b+D,2))
     if a>A or c>C:
         return None
     def t(x):
@@ -172,19 +176,26 @@ def cell(b,B,h,H):
     return (t(a),t(b),t(c)),(t(A)+1,t(B)+1,t(C)+1)
 
 
-def verify_slab(data):
+def verify_slab(data,spread=False):
     low,high,table=data
     assert type(low) is int and type(high) is int and low < high
     rules = [Rule(*r) for r in table]
     assert rules
     target = 6*PI*sum(r.w for r in rules)
-    stack=[(S//6,S//2,low*(S//10000),high*(S//10000))]
+    if spread:
+        lipschitz = sum(
+            Fraction(r.w*r.den, r.step)*max(b-a for a,b in zip(r.val,r.val[1:]))
+            for r in rules)
+        assert lipschitz <= 34*sum(r.w for r in rules)
+        stack=[(S//7,51*S//100,low*(S//10000),high*(S//10000)+1000)]
+    else:
+        stack=[(S//6,S//2,low*(S//10000),high*(S//10000))]
     visits=0
     while stack:
         b,B,h,H = stack.pop()
         visits+=1
-        box=cell(b,B,h,H)
-        if box is None or test(box,rules,target):
+        box=cell(b,B,h,H,spread)
+        if box is None or test(box,rules,target,spread):
             continue
         assert max(B-b,H-h)>1,(visits,b,B,h,H)
         if B-b >= H-h:
@@ -199,13 +210,19 @@ def verify_slab(data):
 def main():
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
+    from sys import argv
+    assert argv[1:] in ([],["spread"])
+    spread = len(argv) == 2
     check_pi()
     data = json.loads(Path(__file__).with_name("circle_rules.json").read_text())
+    if spread:
+        assert data[9][1] == data[10][0] == 4925
+        data[9][1] = data[10][0] = 4929
     assert data and 3*data[0][0] <= 10000 and data[-1][1] >= 5000
     assert all(x[1] == y[0] for x,y in zip(data,data[1:]))
     visits=0
     for row in data:
-        count=verify_slab(row)
+        count=verify_slab(row,spread)
         print(*row[:2], "rules", len(row[2]), "boxes", count)
         visits+=count
     print("verified",len(data),"intervals and",visits,"boxes")

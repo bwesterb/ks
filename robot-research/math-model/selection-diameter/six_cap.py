@@ -52,6 +52,10 @@ def preliminary():
     assert a*a < (1-D)*(1-2*D) and b*b > 2
     assert 5*(1+a-D*b)**2 > 16
 
+    angular(D)
+
+
+def angular(bound):
     # 027e section 3, at most three pairs.
     check.check_pi()
     path = check.HERE / 'margin7.txt'
@@ -61,7 +65,7 @@ def preliminary():
     lows = [min(U[i]+U[k-i]-Q[i,k-i] for i in range(k+1))
             for k in range(N, -1, -1)]
     assert B == lows[0]
-    x = N*D
+    x = N*bound
     i, t = int(x), x-int(x)
     A = min([L, *lows[:i+1], (1-t)*lows[i]+t*lows[i+1]])
     assert 3*A+3*L > 5*P+15*C
@@ -156,18 +160,18 @@ def generate(binary, groups):
     assert next(stream, None) is None
 
 
-def examine(H, extra, lines, count):
+def examine(H, extra, lines, count, bound=D):
     pole, v = cap.eliminate(H)
     low = [cap.minus(pole, v[a], v[b]) for a, b in (g for g in H if len(g) == 2)]
     graph = edges(H) + list(extra)
     zeros = [(y, cap.minus(y, pole)) for y in v] + [(v[a], v[b]) for a, b in graph]
 
-    def visit(inequalities, last=None):
+    def visit(inequalities, ordered=()):
         op, *row = next(lines).split()
         count[op] += 1
         args = tuple(map(int, row))
         if op == 'L':
-            cap.check_form(args, pole, low, zeros, inequalities, D)
+            cap.check_form(args, pole, low, zeros, inequalities, bound)
             return
         if op == 'W':
             x, *three = args
@@ -176,10 +180,10 @@ def examine(H, extra, lines, count):
             for i, j in combinations(three, 2):
                 for z, y in [(i, j), (j, i)]:
                     A = [(1, v[z], cap.minus(v[y], v[z]))]
-                    visit(inequalities+[A], (x, y, z))
+                    visit(inequalities+[A], ordered+((x, y, z),))
             return
 
-        assert op == 'S' and args == last
+        assert op == 'S' and args in ordered
         # The same-side branch distinguished y (larger) and z (smaller).
         x, y, z = args
         X, Y, Z = v[x], v[y], v[z]
@@ -190,10 +194,10 @@ def examine(H, extra, lines, count):
             # r h + s B + t L + u M
             return [(r, pole, pole), (-r, X, X), (s, Y, Y), (t, Z, Z), (u, Y, Z)]
 
-        visit(inequalities + [form(0, 4, -5, 0)])
-        visit(inequalities + [form(-24, 25, -1, 0)])
-        visit(inequalities + [form(0, -3, -17, 20), form(-91, 100, -9, 0)])
-        visit(inequalities + [form(0, -21, -79, 100)])
+        visit(inequalities + [form(0, 4, -5, 0)], ordered)
+        visit(inequalities + [form(-24, 25, -1, 0)], ordered)
+        visit(inequalities + [form(0, -3, -17, 20), form(-91, 100, -9, 0)], ordered)
+        visit(inequalities + [form(0, -21, -79, 100)], ordered)
 
     visit([])
 

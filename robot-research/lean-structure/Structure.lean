@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveFurther.Count
+import FiveFurther.Main
+import FiveFurther.Matching
+import FiveFurther.Needed
+import FiveFurther.Rigid
+import FiveFurther.Table
 import HorizontalCentres.Chain
 import HorizontalCentres.Main
 import HorizontalCentres.Seven
@@ -14470,4 +14476,73 @@ section
 #print axioms HorizontalCentres.closes
 #print axioms HorizontalCentres.not_selectable
 #print axioms HorizontalCentres.seven_enough
+end
+
+section
+#print axioms FiveFurther.τ_sq
+#print axioms FiveFurther.val_mul
+#print axioms FiveFurther.val_add
+#print axioms FiveFurther.val_zero
+#print axioms FiveFurther.toE_inner
+#print axioms FiveFurther.toE_ne
+#print axioms FiveFurther.ray_zero
+#print axioms FiveFurther.ray_norm
+#print axioms FiveFurther.T_ne
+#print axioms FiveFurther.X_norm
+#print axioms FiveFurther.all_on
+#print axioms FiveFurther.Good.selectable
+#print axioms FiveFurther.forced
+#print axioms FiveFurther.sel_good
+#print axioms FiveFurther.good_of
+#print axioms FiveFurther.up_old
+#print axioms FiveFurther.old_all
+#print axioms FiveFurther.good_old
+#print axioms FiveFurther.four_forced
+#print axioms FiveFurther.heights
+#print axioms FiveFurther.five_force
+#print axioms FiveFurther.none_horizontal
+#print axioms FiveFurther.each_needed
+#print axioms FiveFurther.S_ne
+#print axioms FiveFurther.closing
+#print axioms FiveFurther.counts
+#print axioms FiveFurther.colouring
+#print axioms FiveFurther.frame_of
+#print axioms FiveFurther.of_frame
+#print axioms FiveFurther.frame_inner
+#print axioms FiveFurther.Blocks.disc_sq
+#print axioms FiveFurther.Blocks.root
+#print axioms FiveFurther.unit_same
+#print axioms FiveFurther.Blocks.same
+#print axioms FiveFurther.exists_base
+#print axioms FiveFurther.split
+#print axioms FiveFurther.two_bases
+#print axioms FiveFurther.g_eq
+#print axioms FiveFurther.g_ne
+#print axioms FiveFurther.disc_eq
+#print axioms FiveFurther.table
+#print axioms FiveFurther.toE_cross
+#print axioms FiveFurther.cr_perp
+#print axioms FiveFurther.once
+#print axioms FiveFurther.Blocks.turn
+#print axioms FiveFurther.contacts
+#print axioms FiveFurther.ray_zero'
+#print axioms FiveFurther.closing_contacts
+#print axioms FiveFurther.Same.zero
+#print axioms FiveFurther.Same.symm
+#print axioms FiveFurther.Same.trans
+#print axioms FiveFurther.I.mono
+#print axioms FiveFurther.hundred_and_four
+#print axioms FiveFurther.free
+#print axioms FiveFurther.tab_free
+#print axioms FiveFurther.free_slot
+#print axioms FiveFurther.omit_good
+#print axioms FiveFurther.omit_common
+#print axioms FiveFurther.all_needed
+#print axioms FiveFurther.table_rows
+#print axioms FiveFurther.slopes
+#print axioms FiveFurther.leaf
+#print axioms FiveFurther.Par.zero
+#print axioms FiveFurther.slot
+#print axioms FiveFurther.slots
+#print axioms FiveFurther.rigid
 end

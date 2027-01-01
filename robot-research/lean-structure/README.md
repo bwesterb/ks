@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fourteen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fifteen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -359,6 +359,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FourteenContacts/` | **Nine bases with 31 pairs in contact use sixteen right angles, or fourteen in one figure** ([056bp45](../math-model/base-types/056bp45-fourteen-distinct-contacts.md)). If nine bases have 31 pairs in contact, and any eight of them at most 25, then these contacts use at least sixteen different right angles, or exactly fourteen; in the last case the bases form one explicit figure around the thirteen directions of Yu and Oh, and every such figure works. The case count of the text is replaced by a table that Lean checks itself. No hypotheses |
 | `StarsAndBases/` | **Two directions can be 0 together** ([091j](../math-model/cubic-zero/091j-two-stars-and-two-bases.md)). Take two directions and the direction at a right angle to both. If at most two of the bases avoid all three, there is a choice from all the bases in which that third direction is 1, so both others are 0; the number of bases through the three may be anything. No hypotheses |
 | `HorizontalCentres/` | **One full base needs seven stars** ([091r](../math-model/cubic-zero/091r-seven-horizontal-centres.md)). Let all bases but one contain one of `k` directions in the plane at a right angle to `h`. For `k ≤ 6` the direction `h` can be 1 in a choice from all the bases, and one may prescribe a highest direction in the last base. For seven it can fail: an example with 22 bases. No hypotheses. Longer families and the smallest number of directions are not included |
+| `FiveFurther/` | **Two stars and five more bases can force a 0** ([091n](../math-model/cubic-zero/091n-four-and-five-further-bases.md)). An explicit example: two directions with all bases through them, and five further bases, such that the direction at a right angle to both cannot be 1. Exactly 104 choices of the fifth base do this, each of the bases is needed, and the figure is rigid. No hypotheses. The sorting of the 104 into 14 classes is not included |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

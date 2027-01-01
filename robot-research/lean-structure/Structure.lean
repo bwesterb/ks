@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import IndependentHoles.Comb
+import IndependentHoles.Count
+import IndependentHoles.Examples
+import IndependentHoles.Geo
+import IndependentHoles.Main
+import IndependentHoles.Matching
+import IndependentHoles.Relabel
+import IndependentHoles.Statement
 import SeventyFive.Alloc
 import SeventyFive.Cyc
 import SeventyFive.Examples
@@ -15882,4 +15890,79 @@ section
 #print axioms SeventyFive.table
 #print axioms SeventyFive.cube_weighted
 #print axioms SeventyFive.parallel_needed
+end
+
+section
+#print axioms IndependentHoles.Cf.symm
+#print axioms IndependentHoles.pick_of
+#print axioms IndependentHoles.star
+#print axioms IndependentHoles.eight
+#print axioms IndependentHoles.pick_or_bridge
+#print axioms IndependentHoles.mem_Cs
+#print axioms IndependentHoles.mem_ba
+#print axioms IndependentHoles.ba_disj
+#print axioms IndependentHoles.ind3_of_pick
+#print axioms IndependentHoles.ind3_or_bridge
+#print axioms IndependentHoles.Bridge.symm
+#print axioms IndependentHoles.Bridge.ne
+#print axioms IndependentHoles.Bridge.all
+#print axioms IndependentHoles.few_labels
+#print axioms IndependentHoles.relabel
+#print axioms IndependentHoles.half0
+#print axioms IndependentHoles.half1
+#print axioms IndependentHoles.half
+#print axioms IndependentHoles.same_index
+#print axioms IndependentHoles.normal_first
+#print axioms IndependentHoles.not_both
+#print axioms IndependentHoles.top_iff
+#print axioms IndependentHoles.Top.uniq
+#print axioms IndependentHoles.dot
+#print axioms IndependentHoles.no_mono
+#print axioms IndependentHoles.one_small
+#print axioms IndependentHoles.bridge_labels
+#print axioms IndependentHoles.tau_rho
+#print axioms IndependentHoles.tau_le
+#print axioms IndependentHoles.sum_tau
+#print axioms IndependentHoles.two_r_le
+#print axioms IndependentHoles.sum_rho
+#print axioms IndependentHoles.brs_le
+#print axioms IndependentHoles.column
+#print axioms IndependentHoles.column0
+#print axioms IndependentHoles.brs_bound
+#print axioms IndependentHoles.meas_ab
+#print axioms IndependentHoles.meas_top
+#print axioms IndependentHoles.meas_same
+#print axioms IndependentHoles.meas_gp
+#print axioms IndependentHoles.sum_ind
+#print axioms IndependentHoles.pick_frame
+#print axioms IndependentHoles.ae_fine
+#print axioms IndependentHoles.lb_top
+#print axioms IndependentHoles.same_iff
+#print axioms IndependentHoles.Same.symm
+#print axioms IndependentHoles.uniq
+#print axioms IndependentHoles.nice
+#print axioms IndependentHoles.threeHoles
+#print axioms IndependentHoles.ev_iff
+#print axioms IndependentHoles.out_adj
+#print axioms IndependentHoles.cs_eq
+#print axioms IndependentHoles.sum_ev
+#print axioms IndependentHoles.meas_fl
+#print axioms IndependentHoles.fl_le
+#print axioms IndependentHoles.flagged
+#print axioms IndependentHoles.through77
+#print axioms IndependentHoles.angles_30
+#print axioms IndependentHoles.through30
+#print axioms IndependentHoles.bv_le
+#print axioms IndependentHoles.bridges_31
+#print axioms IndependentHoles.through31
+#print axioms IndependentHoles.fourLabels
+#print axioms IndependentHoles.holes_of_hit
+#print axioms IndependentHoles.ends
+#print axioms IndependentHoles.matching
+#print axioms IndependentHoles.many_matchings
+#print axioms IndependentHoles.keep
+#print axioms IndependentHoles.forced_equal
+#print axioms IndependentHoles.three_31
+#print axioms IndependentHoles.exception
+#print axioms IndependentHoles.numbers
 end

@@ -16,6 +16,11 @@ be oriented with positive mutual inner products, it uses
 at most **three projections in a row**. The result also
 constructs a common invariant cone in ordinary space.
 
+[064zf](064zf-three-projections-suffice.md) shortens the
+bound to three projections for **both** signs and gives a sharp
+example. The proof here provides the invariant cone and the
+first reduction for that result.
+
 ## 1. Test
 
 Write Hᵢ for the common normal of the other two centres,

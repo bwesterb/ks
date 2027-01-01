@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SeventeenPairs.Core
+import SeventeenPairs.Main
+import SeventeenPairs.Numbers
+import SeventeenPairs.Track
+import SeventeenPairs.Walk
 import FiveShared.Bare
 import FiveShared.Basics
 import FiveShared.Examples
@@ -14575,4 +14580,65 @@ section
 #print axioms FiveShared.size_needed
 #print axioms FiveShared.base_type
 #print axioms FiveShared.form_example
+end
+
+section
+#print axioms SeventeenPairs.cos_le_exp
+#print axioms SeventeenPairs.q_le_exp
+#print axioms SeventeenPairs.q_lt_one
+#print axioms SeventeenPairs.Track.newN
+#print axioms SeventeenPairs.new0
+#print axioms SeventeenPairs.cnt_succ_new
+#print axioms SeventeenPairs.cnt_succ_old
+#print axioms SeventeenPairs.Track.loss
+#print axioms SeventeenPairs.cnt_pos
+#print axioms SeventeenPairs.Track.anti
+#print axioms SeventeenPairs.Track.loss_exp
+#print axioms SeventeenPairs.mem_rec
+#print axioms SeventeenPairs.Track.cnt_all
+#print axioms SeventeenPairs.Track.cnt_up
+#print axioms SeventeenPairs.cnt_between
+#print axioms SeventeenPairs.Track.height
+#print axioms SeventeenPairs.cos_up
+#print axioms SeventeenPairs.q_up
+#print axioms SeventeenPairs.cap_bound
+#print axioms SeventeenPairs.cap_sum
+#print axioms SeventeenPairs.prod_sq
+#print axioms SeventeenPairs.exp_low
+#print axioms SeventeenPairs.exp_join
+#print axioms SeventeenPairs.exp_sq
+#print axioms SeventeenPairs.cap_mono
+#print axioms SeventeenPairs.i3
+#print axioms SeventeenPairs.Three.rec_t
+#print axioms SeventeenPairs.Three.idx
+#print axioms SeventeenPairs.Three.inj
+#print axioms SeventeenPairs.Three.shared
+#print axioms SeventeenPairs.Three.inter_le_one
+#print axioms SeventeenPairs.Three.three_sets
+#print axioms SeventeenPairs.Three.parts
+#print axioms SeventeenPairs.Three.mem_eqs
+#print axioms SeventeenPairs.Three.inter_all
+#print axioms SeventeenPairs.Three.inter_last
+#print axioms SeventeenPairs.Three.cap_i
+#print axioms SeventeenPairs.Three.low
+#print axioms SeventeenPairs.Three.gap_bounds
+#print axioms SeventeenPairs.Three.not_two
+#print axioms SeventeenPairs.Three.no_eqs
+#print axioms SeventeenPairs.Three.seventeen
+#print axioms SeventeenPairs.X_dir
+#print axioms SeventeenPairs.dd
+#print axioms SeventeenPairs.ray_inner
+#print axioms SeventeenPairs.on_line
+#print axioms SeventeenPairs.leaf_rel
+#print axioms SeventeenPairs.dir_odd
+#print axioms SeventeenPairs.Leaf.partner
+#print axioms SeventeenPairs.Chain.extend
+#print axioms SeventeenPairs.Chain.anti
+#print axioms SeventeenPairs.Chain.reverse
+#print axioms SeventeenPairs.Chain.track
+#print axioms SeventeenPairs.near_odd
+#print axioms SeventeenPairs.track_of
+#print axioms SeventeenPairs.cyclic
+#print axioms SeventeenPairs.conflicts
+#print axioms SeventeenPairs.seventeen_pairs
 end

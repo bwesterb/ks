@@ -22,6 +22,7 @@ by strict descent and one is excluded by
 Type 5 is excluded in [064x](064x-two-reciprocal-blockers.md).
 Type 6 is excluded in [064z](064z-a-chain-of-three-witnesses.md).
 Type 7 is excluded in [064za](064za-two-witnesses-using-the-interiors.md).
+Type 1 is excluded in [064zc](064zc-two-intersecting-witnesses.md).
 
 ## 1. Choosing witnesses
 

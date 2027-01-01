@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SeventyTwo.Centres
+import SeventyTwo.Core
+import SeventyTwo.Euler
+import SeventyTwo.Examples
+import SeventyTwo.Faces
+import SeventyTwo.Geometry
+import SeventyTwo.Main
+import SeventyTwo.Statement
+import SeventyTwo.Vectors
+import SeventyTwo.Walk
 import SmallThreeColours.Check15x0
 import SmallThreeColours.Check15x1
 import SmallThreeColours.Check16x0
@@ -15209,4 +15219,64 @@ section
 #print axioms SmallThreeColours.Examples.list_needed
 #print axioms SmallThreeColours.Examples.start_needed
 #print axioms SmallThreeColours.Examples.sixteen_sharp
+end
+
+section
+#print axioms SeventyTwo.Arr.miss_unique
+#print axioms SeventyTwo.Arr.mem_cen
+#print axioms SeventyTwo.Arr.cen_od
+#print axioms SeventyTwo.Arr.wing
+#print axioms SeventyTwo.Arr.cov_three
+#print axioms SeventyTwo.Arr.cov_unique
+#print axioms SeventyTwo.Arr.cov_le
+#print axioms SeventyTwo.Arr.cov_sum
+#print axioms SeventyTwo.Arr.three_cen
+#print axioms SeventyTwo.Arr.five
+#print axioms SeventyTwo.Arr.cen_le
+#print axioms SeventyTwo.Arr.sum_sec
+#print axioms SeventyTwo.Arr.sum_fv
+#print axioms SeventyTwo.Arr.sum_cv
+#print axioms SeventyTwo.Arr.positions
+#print axioms SeventyTwo.Arr.pent_bound
+#print axioms SeventyTwo.Arr.arrangement
+#print axioms SeventyTwo.mem_faces
+#print axioms SeventyTwo.mem_verts
+#print axioms SeventyTwo.Good.ne
+#print axioms SeventyTwo.side_point
+#print axioms SeventyTwo.side_of_point
+#print axioms SeventyTwo.X_self_cross
+#print axioms SeventyTwo.ends_two
+#print axioms SeventyTwo.sides_two
+#print axioms SeventyTwo.face_side
+#print axioms SeventyTwo.turn_ne
+#print axioms SeventyTwo.along_four
+#print axioms SeventyTwo.vert_unique
+#print axioms SeventyTwo.vert_order
+#print axioms SeventyTwo.mem_FS
+#print axioms SeventyTwo.cut_add
+#print axioms SeventyTwo.FS_euler
+#print axioms SeventyTwo.co_X
+#print axioms SeventyTwo.mem_nb
+#print axioms SeventyTwo.zer_co
+#print axioms SeventyTwo.card_zer_co
+#print axioms SeventyTwo.good
+#print axioms SeventyTwo.ray_vert
+#print axioms SeventyTwo.ray_inj
+#print axioms SeventyTwo.heavy
+#print axioms SeventyTwo.pairs_count
+#print axioms SeventyTwo.six
+#print axioms SeventyTwo.sum_deg
+#print axioms SeventyTwo.weightedBound
+#print axioms SeventyTwo.paths
+#print axioms SeventyTwo.cauchy
+#print axioms SeventyTwo.drop
+#print axioms SeventyTwo.bound_pos
+#print axioms SeventyTwo.bound
+#print axioms SeventyTwo.bound104
+#print axioms SeventyTwo.table
+#print axioms SeventyTwo.cube_rays
+#print axioms SeventyTwo.cube_angles
+#print axioms SeventyTwo.cube_deg
+#print axioms SeventyTwo.cube_weighted
+#print axioms SeventyTwo.parallel_needed
 end

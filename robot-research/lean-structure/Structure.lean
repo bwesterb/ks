@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoUses.Constant
+import TwoUses.Inequality
+import TwoUses.Main
+import TwoUses.Statement
 import ThreeBases.Main
 import ThreeBases.Sharp
 import ThreeBases.Statement
@@ -14284,4 +14288,26 @@ section
 #print axioms ThreeBases.configuration
 #print axioms ThreeBases.sharp
 #print axioms ThreeBases.closed_cap_fails
+end
+
+section
+#print axioms TwoUses.branch_scalar
+#print axioms TwoUses.branch_vector
+#print axioms TwoUses.branch
+#print axioms TwoUses.ineq_one
+#print axioms TwoUses.variant
+#print axioms TwoUses.ineq_four
+#print axioms TwoUses.bounds
+#print axioms TwoUses.par
+#print axioms TwoUses.gap_bounds
+#print axioms TwoUses.gap_left
+#print axioms TwoUses.gap_right
+#print axioms TwoUses.exists_l
+#print axioms TwoUses.data
+#print axioms TwoUses.value
+#print axioms TwoUses.lower
+#print axioms TwoUses.base_cr
+#print axioms TwoUses.attained
+#print axioms TwoUses.D_unique
+#print axioms TwoUses.D_digits
 end

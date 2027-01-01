@@ -1,4 +1,4 @@
-"""Components of maximum degree two on flat12 lines. See 087c."""
+"""Components of maximum degree two on flat12 lines. See 087c and 087e."""
 import argparse
 from itertools import combinations_with_replacement, product
 import os
@@ -92,6 +92,15 @@ def solver(tight):
     return s
 
 
+def matching_solver():
+    # For paths at order 29. Choose a middle vertex on a longest path
+    # maximising the sum of k over such vertices.
+    sys.path.insert(0,str(HERE.parent/'matching-cuts'))
+    import strongest
+    s=strongest.solver()
+    return replace_once(s,'    lower(h);','    lower(h);\n'+(HERE/'matching.hpp').read_text())
+
+
 def generate(work,key,order,f):
     pattern={'3':49,'4':41}.get(key[0],33)
     with (work/'words').open('w+',encoding='ascii') as g:
@@ -107,7 +116,11 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('line',type=int,choices=sorted(CASES))
     parser.add_argument('--emit',action='store_true',help='only output the forms used')
+    parser.add_argument('--matching',action='store_true',
+                        help='compare equivalent path roots and impose matching bounds')
     args=parser.parse_args()
+    if args.matching and args.line not in (25,26,31,32):
+        parser.error('Use --matching on paths 25,26,31,32')
     i=args.line
     key=patterns()[i]
     tight=i in (40,44,45,49,53)
@@ -131,7 +144,7 @@ def main():
                 for line in data:
                     sys.stdout.write(line)
             else:
-                rooted.link.q.build(work,solver(tight))
+                rooted.link.q.build(work,matching_solver() if args.matching else solver(tight))
                 subprocess.run([work/'flat'],stdin=data,check=True)
 
 

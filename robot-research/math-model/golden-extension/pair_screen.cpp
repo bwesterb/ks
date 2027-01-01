@@ -34,7 +34,7 @@ V quad(L v,L w){
 int n,y[maxn],mate[maxn];
 m g[maxn],U;
 L v[maxn];
-I ng[8],nm[8],nt[8],sol[8],zero[8],one[8];
+I ng[12],nm[12],nt[12],sol[12],zero[12],one[12];
 string word;
 bool indep(m available,int wanted){
  if(!wanted)return true;
@@ -48,7 +48,11 @@ bool indep(m available,int wanted){
 // The cross product of two independent rows must lie on ac=b^2.
 // No division or assumption on a specialised parameter is used.
 void test(){
+#ifdef GOLDEN_VIRTUAL
+ int h=n;
+#else
  int h=n/2;
+#endif
  ++nt[h];
  V ref{},pt{};
  for(int i=0;i<n;++i)each(j,g[i]&(bit(i)-1)){
@@ -92,7 +96,8 @@ void place(m seen,m colours){
       V r=cross(A[a],A[a==2?7:2]),t=cross(A[a],D(r));
       v[i]={r,t};
    }else v[i]=rot(v[countr_zero(g[i]&seen)],a);
-   v[j]=rot(v[i],a);y[i]=y[j]=a;
+   if(i!=j)v[j]=rot(v[i],a);
+   y[i]=y[j]=a;
    place(seen|bit(i)|bit(j),colours&masks[a]);
  }
 }
@@ -106,6 +111,53 @@ void match(m left){
     mate[i]=j;mate[j]=i;match(left^bit(i)^bit(j));
  }
 }
+#ifdef GOLDEN_VIRTUAL
+// In this variant there is one additional required edge z,w.
+// Its endpoints can each be unmatched in the ordinary matching.
+int z,w;
+m req[12];
+
+bool satisfiable(int t,m available){
+ if(!t)return true;
+ each(i,req[t-1]&available)
+    if(satisfiable(t-1,available&~g[i]))return true;
+ return false;
+}
+
+void finish_matching(m left,int t){
+ if(!left){
+   req[t++]=bit(z)|bit(w);
+   if(satisfiable(t,U))return;
+   for(int a=0;a<t;++a){
+      swap(req[a],req[t-1]);
+      bool ok=satisfiable(t-1,U);
+      swap(req[a],req[t-1]);
+      if(!ok)return;
+   }
+   ++nm[n];place(0,bit(30)-1);
+   return;
+ }
+ int i=countr_zero(left);
+ each(j,left&g[i]){
+    mate[i]=j;mate[j]=i;
+    req[t]=bit(i)|bit(j);
+    finish_matching(left^bit(i)^bit(j),t+1);
+ }
+}
+
+void virtual_edge(int next,m left,int t){
+ if(next==2){finish_matching(left,t);return;}
+ int i=next?w:z;
+ mate[i]=i;
+ virtual_edge(next+1,left,t);
+ each(j,left&g[i]){
+    mate[i]=j;mate[j]=i;
+    req[t]=bit(i)|bit(j);
+    virtual_edge(next+1,left^bit(j),t+1);
+ }
+}
+#endif
+
 int main(){
  assert((phi*phi-phi-1)%p==0);
  for(int i=0;i<13;++i){
@@ -128,7 +180,11 @@ int main(){
  assert(ne==23);
  while(cin>>word){
    n=word[0]-63;
+#ifdef GOLDEN_VIRTUAL
+   if(n>11)continue;
+#else
    if(n%2)continue;
+#endif
    assert(word.size()==size_t(1+(n*(n-1)/2+5)/6));
    assert(n<=maxn);
    U=bit(n)-1;
@@ -139,7 +195,9 @@ int main(){
      g[i]|=bit(j);g[j]|=bit(i);
     }
    }
+#ifndef GOLDEN_VIRTUAL
    if(indep(U,n/2))continue;
+#endif
    bool ok=true;
    each(i,U){
     if(popcount(g[i])<2)ok=false;
@@ -148,9 +206,18 @@ int main(){
    m r=1;
    for(int i=0;i<n;i++)each(j,r)r|=g[j];
    if(!ok||r!=U)continue;
+#ifdef GOLDEN_VIRTUAL
+   ++ng[n];
+   for(z=0;z<n;++z)each(j,g[z]& (bit(z)-1)){
+       w=j;
+       virtual_edge(0,U^bit(z)^bit(w),0);
+   }
+#else
    ++ng[n/2];match(U);
+#endif
  }
- for(int t=1;t<=7;t++){
+ for(int t=1;t<=11;t++){
+   if(t>7&&!ng[t])continue;
    cerr<<t<<" "<<ng[t]<<" "<<nm[t]<<" "<<nt[t]<<" "<<sol[t]<<" "<<zero[t]<<" "<<one[t]<<endl;
  }
 }

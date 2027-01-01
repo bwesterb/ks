@@ -13,7 +13,8 @@ This deals with the common-pair case of the 1,1,1 row in
 [064p](064p-blockers-by-octants.md). There is **no bound on the
 number of bases** at any of the five rays. The proof uses
 two-star repairs, a three-star construction and a few polynomial
-inequalities. The latter have a short exact checker in §7.
+inequalities. [064zzo](064zzo-hand-inequalities-on-the-conic.md)
+proves them by hand. A short exact checker is in §7.
 The other patterns of right angles in 1,1,1 are left open here.
 
 There is also a useful hand restriction. If the three right
@@ -312,6 +313,9 @@ z−ρ/q, nonzero since either z > h > a > 1/(qw), or z < −w.
 This proves the compatibility and finishes the construction.
 
 ## 7. Exact polynomial checks
+
+For a hand proof use [064zzo](064zzo-hand-inequalities-on-the-conic.md)
+in place of this section.
 
 Run [conic_check.py](conic_check.py) with assertions and SymPy.
 

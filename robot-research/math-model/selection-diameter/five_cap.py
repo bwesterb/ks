@@ -30,8 +30,12 @@ def minus(a, *rows):
 
 
 def check(key, pole, low, zeros, nonnegative=()):
-    """Verify twice a weighted quadratic form with integer coefficients."""
-    raw = certificates.pop(key)
+    inequalities = [[(1, u, v)] for u, v in nonnegative]
+    check_form(certificates.pop(key), pole, low, zeros, inequalities, BOUND)
+
+
+def check_form(raw, pole, low, zeros, inequalities, bound):
+    """Check twice a weighted form. Inequalities are sums of inner products."""
     weights = iter(raw)
     n = len(pole)
     matrix = [[0]*n for _ in range(n)]
@@ -49,15 +53,16 @@ def check(key, pole, low, zeros, nonnegative=()):
         w = next(weights)
         assert w >= 0
         total += w
-        dot(v, v, BOUND.denominator*w)
+        dot(v, v, bound.denominator*w)
     assert total > 0
-    dot(pole, pole, -BOUND.numerator*total)
-    for u, v in nonnegative:
+    dot(pole, pole, -bound.numerator*total)
+    for terms in inequalities:
         w = next(weights)
         assert w >= 0
-        dot(u, v, -BOUND.denominator*w)
+        for coeff, u, v in terms:
+            dot(u, v, -bound.denominator*w*coeff)
     for u, v in zeros:
-        dot(u, v, BOUND.denominator*next(weights))
+        dot(u, v, bound.denominator*next(weights))
     assert next(weights, None) is None
     propagation.positive_definite(matrix)
 

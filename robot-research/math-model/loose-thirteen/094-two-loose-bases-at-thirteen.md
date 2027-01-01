@@ -230,7 +230,7 @@ thirteen bases and the flat stratum.
 | Initial trials reaching the time limit | 10 | 1 | 2 |
 | Clipped trials reaching the conflict cap | 143 | 35 | 5 |
 | Weighted probes, count | 31 | 6 | 5 |
-| Weighted probes, sum of estimates in hours | 884.68 | 179.55 | 135.36 |
+| Weighted probes, sum of estimates in hours | 884.69 | 179.55 | 135.36 |
 
 In particular the tests cut work in expensive cases. The weighted
 probes cover only twenty distinct incidence patterns. The sums

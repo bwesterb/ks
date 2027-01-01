@@ -10,7 +10,7 @@ MODEL = Path(__file__).resolve().parents[1]
 ROOT = Path(os.environ.get('KS_RESULTS', '~/ks-results')).expanduser()/'agents'
 
 
-def profile(line):
+def details(line):
     tokens = line.strip().split()
     if tokens[0] == 'S':
         tokens = tokens[3:]
@@ -24,15 +24,21 @@ def profile(line):
     best = max(keys, key=lambda a: (sum(a), a), default=(0, 0, 0))
     key = ''.join(map(str, best))
     fork = any(a.count(2) >= 2 for a in keys)
-    return key, d.count(0), fork
+    return key, d.count(0), fork, any(2 in a for a in keys)
+
+
+def profile(line):
+    return details(line)[:3]
 
 
 def group(line):
-    key, h, fork = profile(line)
+    key, h, fork, meet = details(line)
     if h >= 3:
         return 'three loose'
     if fork:
         return 'two neighbours'
+    if meet:
+        return 'adjacent'
     return 'remaining ' + key
 
 
@@ -42,8 +48,10 @@ def count():
     for key in sorted({k for k, _, _ in table}):
         print(key, *[sum(table[key, h, f] for f in (True, False)) for h in range(6)],
               'additional fork exclusions', sum(table[key, h, True] for h in range(3)))
-    print('total', sum(table.values()), 'removed',
+    print('total', sum(table.values()), 'removed by 094',
           sum(n for (_, h, f), n in table.items() if h >= 3 or f))
+    for k, n in sorted(Counter(map(group, p.read_text().splitlines())).items()):
+        print(k, n)
 
 
 def timings():

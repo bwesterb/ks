@@ -109,7 +109,7 @@ def build(work):
     sys.path.insert(0, str(HERE.parent/'eight-off'))
     import run
     work.mkdir(parents=True, exist_ok=True)
-    for name in ('flat', 'cycles', 'second'):
+    for name in ('flat', 'cycles', 'second', 'adjacent'):
         flags = [] if name == 'flat' else ['-D' + name.upper()]
         subprocess.run([os.environ.get('CXX', 'g++'), '-std=c++20', '-O3', '-march=native',
                         *flags, HERE/'flat.cpp', '-o', work/name], check=True)

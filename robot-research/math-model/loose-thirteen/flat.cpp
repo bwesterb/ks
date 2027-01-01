@@ -155,6 +155,9 @@ struct Record{
         }
         if(loose<0 ? isolated>=-loose : isolated<loose)return false;
         int target=0;
+#ifdef ADJACENT
+        int best_score=0;
+#endif
 #ifdef SECOND
         bool higher=false;
 #endif
@@ -166,7 +169,9 @@ struct Record{
             }
             int score=n*16+small*4+mid;
             if(i==0)target=score;
-#ifdef SECOND
+#ifdef ADJACENT
+            best_score=max(best_score,score);
+#elif defined(SECOND)
             // Extra run rooted at 022 with a better root of type 112.
             if(i==0)assert(target==64);
             higher|=score>target;
@@ -175,7 +180,11 @@ struct Record{
             if(score>target)return false;
 #endif
         }
-#ifdef SECOND
+#ifdef ADJACENT
+        // A 002 or 012 root with an overall maximum of 011 or 111.
+        assert(target==32 || target==49);
+        return best_score==34 || best_score==55;
+#elif defined(SECOND)
         return higher;
 #else
         return true;

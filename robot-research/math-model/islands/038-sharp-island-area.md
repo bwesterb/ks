@@ -12,8 +12,9 @@ f in the earlier work on islands. The single-island constant is
 
     F(1) = 1/4 − 3 asin(1/3)/(π√2) = 0.02052946418…
 
-The maximum is sharp **for the three blockers**. A KS system could
-impose further restrictions on an actual island.
+The maximum is sharp **even for an actual island of a ray-critical
+KS system**, by [099a](../local-forcing/099a-a-largest-island.md).
+The construction there uses many rays.
 
 ## Setup
 

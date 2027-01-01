@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CycleOfBlockers.Acute
+import CycleOfBlockers.Exclude
+import CycleOfBlockers.Interval
+import CycleOfBlockers.Last
+import CycleOfBlockers.Low
+import CycleOfBlockers.Middle
+import CycleOfBlockers.Positive
+import CycleOfBlockers.Span
+import CycleOfBlockers.Tests
 import RestoredHoles.Count
 import RestoredHoles.Examples
 import RestoredHoles.Gaps
@@ -16679,4 +16688,36 @@ section
 #print axioms RestoredHoles.tight
 #print axioms RestoredHoles.allowance_values
 #print axioms RestoredHoles.opposite
+end
+
+section
+#print axioms CycleOfBlockers.ne_of_sq
+#print axioms CycleOfBlockers.Cy.mirror
+#print axioms CycleOfBlockers.Cy.ad
+#print axioms CycleOfBlockers.Cy.bd
+#print axioms CycleOfBlockers.Cy.ce
+#print axioms CycleOfBlockers.Cy.abc
+#print axioms CycleOfBlockers.dac
+#print axioms CycleOfBlockers.qlt
+#print axioms CycleOfBlockers.qq
+#print axioms CycleOfBlockers.nums
+#print axioms CycleOfBlockers.Cy.inner
+#print axioms CycleOfBlockers.Cy.low
+#print axioms CycleOfBlockers.cost
+#print axioms CycleOfBlockers.axisC
+#print axioms CycleOfBlockers.Cy.adPos
+#print axioms CycleOfBlockers.Cy.inner'
+#print axioms CycleOfBlockers.Cy.back
+#print axioms CycleOfBlockers.Cy.front
+#print axioms CycleOfBlockers.Mid.facts
+#print axioms CycleOfBlockers.Cy.abcMid
+#print axioms CycleOfBlockers.Cy.abcNear
+#print axioms CycleOfBlockers.Cy.adMid
+#print axioms CycleOfBlockers.Cy.bdMid
+#print axioms CycleOfBlockers.Mid.axis
+#print axioms CycleOfBlockers.Cy.ceNeg
+#print axioms CycleOfBlockers.Cy.ceFar
+#print axioms CycleOfBlockers.Cy.far
+#print axioms CycleOfBlockers.Cy.middle
+#print axioms CycleOfBlockers.type_twelve
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fifty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fifty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -402,6 +402,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ConicBlockers/` | **Five directions: type 18 is impossible** ([064o](../math-model/island-skeleton/064o-three-points-on-one-conic.md), [064zzo](../math-model/island-skeleton/064zzo-hand-inequalities-on-the-conic.md)). One of the types of `FiveTools/`, for any number of directions: two directions are at a right angle to the third direction of every base that blocks. No hypotheses |
 | `ActivatedGaps/` | **When a direction cannot be 0, at least three bases descend or have crossing horizontals** ([101zm](../math-model/zero-arcs/101zm-clip-the-activated-gaps.md)). For a direction that just six bases avoid. Count the bases that have a higher neighbour or whose horizontal direction is at a right angle to another such one, and add the number of those that are blocked on both sides: together at least six. Sharper than `IndividualDescents/`, and right angles between horizontal directions are now allowed. The general inequality has no hypotheses; the numbers use one table as a named hypothesis |
 | `RestoredHoles/` | **Two holes suffice for 30 directions in bases with at most 69 right angles** ([062h](../math-model/frame-cover/062h-sixty-nine-pairs.md)). So a system on 30 directions in bases that needs three has 70 to 75 right angles. Continues `HoleLimits/`, by counting how often a direction that was left out can be put back. Named hypotheses: more values of the same integral, and a computed table of lower bounds for the chance that a direction can be put back; that the program's integral bounds this chance is part of the hypothesis |
+| `CycleOfBlockers/` | **Five directions: type 12 is impossible** ([064zv](../math-model/island-skeleton/064zv-the-cycle-with-two-acute-angles.md), [064zx](../math-model/island-skeleton/064zx-the-cycle-obtuse-at-the-second-blocker.md), [064zz](../math-model/island-skeleton/064zz-the-cycle-forces-a-negative-product.md), [064zzb](../math-model/island-skeleton/064zzb-no-cycle-with-one-repeated-interior.md)). One of the types of `FiveTools/`, for any number of directions: three of the five directions block one another in a cycle. No hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

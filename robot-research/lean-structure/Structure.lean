@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExternalSeven.Core
+import ExternalSeven.Count
+import ExternalSeven.Examples
+import ExternalSeven.Main
+import ExternalSeven.Statement
+import ExternalSeven.Sweep
+import ExternalSeven.Tight
 import SamePairTwice.Like
 import SamePairTwice.Negative
 import SamePairTwice.Opposite
@@ -15548,4 +15555,63 @@ section
 #print axioms SamePairTwice.Pa.mixed
 #print axioms SamePairTwice.Pa.false
 #print axioms SamePairTwice.type_fifteen
+end
+
+section
+#print axioms ExternalSeven.even_of_pairs
+#print axioms ExternalSeven.parity
+#print axioms ExternalSeven.bas
+#print axioms ExternalSeven.axes_group
+#print axioms ExternalSeven.group_le_two
+#print axioms ExternalSeven.counts
+#print axioms ExternalSeven.four_lone
+#print axioms ExternalSeven.mem_hors
+#print axioms ExternalSeven.Six.card_sds
+#print axioms ExternalSeven.Six.act_or
+#print axioms ExternalSeven.Six.one_hor
+#print axioms ExternalSeven.Six.one_side
+#print axioms ExternalSeven.Six.card_opts
+#print axioms ExternalSeven.anc_act
+#print axioms ExternalSeven.Six.rays
+#print axioms ExternalSeven.Six.total
+#print axioms ExternalSeven.mate_eq
+#print axioms ExternalSeven.mate_mates
+#print axioms ExternalSeven.mate_mate
+#print axioms ExternalSeven.Six.pairs
+#print axioms ExternalSeven.Six.around_le
+#print axioms ExternalSeven.Six.fibres
+#print axioms ExternalSeven.Six.two
+#print axioms ExternalSeven.Six.le_around
+#print axioms ExternalSeven.gg_le
+#print axioms ExternalSeven.gg_act
+#print axioms ExternalSeven.Six.le_two
+#print axioms ExternalSeven.Six.pay
+#print axioms ExternalSeven.Six.ledger
+#print axioms ExternalSeven.repeated
+#print axioms ExternalSeven.allDifferent
+#print axioms ExternalSeven.no_partial
+#print axioms ExternalSeven.rest_ks
+#print axioms ExternalSeven.noThin
+#print axioms ExternalSeven.thin_le
+#print axioms ExternalSeven.sixteen_more
+#print axioms ExternalSeven.atFifteen
+#print axioms ExternalSeven.sevenUntouched
+#print axioms ExternalSeven.allBases_eq
+#print axioms ExternalSeven.sum_degree_le
+#print axioms ExternalSeven.Six.two_of
+#print axioms ExternalSeven.Six.doubles_le
+#print axioms ExternalSeven.not_bare
+#print axioms ExternalSeven.Six.side_or
+#print axioms ExternalSeven.mem_near
+#print axioms ExternalSeven.near_sum
+#print axioms ExternalSeven.near_card_le
+#print axioms ExternalSeven.Six.not_lone
+#print axioms ExternalSeven.Six.sum_mate
+#print axioms ExternalSeven.mem_paired
+#print axioms ExternalSeven.mem_lonely
+#print axioms ExternalSeven.Six.thin_of
+#print axioms ExternalSeven.tight
+#print axioms ExternalSeven.tightFifteen
+#print axioms ExternalSeven.cnt_four
+#print axioms ExternalSeven.opposite_pairs_odd
 end

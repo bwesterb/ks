@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirty-nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and forty folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -384,6 +384,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `LooseFull/` | **Thirteen bases on 29 directions: at most two loose bases, and full bases do not meet** ([094](../math-model/loose-thirteen/094-two-loose-bases-at-thirteen.md), [094b](../math-model/loose-thirteen/094b-disjoint-full-bases.md)). For systems in which every direction is in one or two bases. Proved here: which base to start from, and that the cases searched cover everything. Named hypotheses: the searches, together with the translation of the problem into their input, and two earlier results. The statement for a full base that meets two others needs the one on loose bases first, which the text does not say |
 | `NineOffAny/` | **At least nine bases avoid both directions of every extra right angle, through 30 directions** ([092f](../math-model/eight-off/092f-extra-pairs-through-thirty.md)). Continues `NineOff/`: from smallest systems to every system without a colouring, and to every three axes of which one is absent. The last search and the earlier results are named hypotheses |
 | `SamePairTwice/` | **Five directions: type 15 is impossible** ([064zs](../math-model/island-skeleton/064zs-two-uses-of-the-same-pair.md)). One of the types of `FiveTools/`, for any number of directions. Two tests with unequal intervals make several steps of the text unnecessary. No hypotheses |
+| `ExternalSeven/` | **Sixteen bases: seven avoid every plane with an absent normal** ([101zi](../math-model/azimuth-order/101zi-seven-at-an-external-pole.md)). For systems without a colouring on at most 30 directions. If just six bases avoid the plane, counting directions gives two lower bounds on their number; these have no hypotheses. The result for sixteen bases uses two earlier results as named hypotheses. One step of the text, on even counts, fails when groups lie opposite each other; it is repaired here |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

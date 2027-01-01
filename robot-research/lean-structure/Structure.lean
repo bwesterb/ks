@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixForOneMiss.Main
 import ThirdWitness.Large
 import ThirdWitness.LargeEnd
 import ThirdWitness.LargeLast
@@ -17150,4 +17151,10 @@ section
 #print axioms ThirdWitness.Sf.mid_ce2
 #print axioms ThirdWitness.Sf.rest
 #print axioms ThirdWitness.type_four
+end
+
+section
+#print axioms SixForOneMiss.no_type
+#print axioms SixForOneMiss.five_miss_two
+#print axioms SixForOneMiss.fewer
 end

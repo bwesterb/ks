@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -412,6 +412,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ForcedZeroBound/` | **A system and a direction missed by at most ten bases: those bases cover at least 23 directions**, and the number of right angles at that direction is bounded ([091m](../math-model/cubic-zero/091m-forced-zero-through-twenty-three.md), parts 2 and 3, with [091](../math-model/cubic-zero/091-ten-bases-forcing-zero.md) §4). Several libraries here had this as a hypothesis. Named hypotheses: five runs, each as its own text states it. The bound of 30 directions is not needed |
 | `PentagonsFromDegrees/` | **The number of rings of five right angles follows from the degrees and the pairs far apart; so there is a lower bound on them from the number of right angles alone** ([052i](../math-model/odd-holes/052i-pentagons-from-the-degrees.md)), for graphs with every direction in a base. No hypotheses. Not included: the averages over single right angles and the count on known systems |
 | `ThirdWitness/` | **Five directions never suffice, type 4: everything except one small range of positions** ([064zk](../math-model/island-skeleton/064zk-the-third-witness-uses-both.md)). Named hypothesis: no arrangement of this type lies in that range, which is written out exactly; the text closes it with [064zzk](../math-model/island-skeleton/064zzk-two-tests-for-the-third-witness.md). Two of the cases have a shorter proof than the text |
+| `SixForOneMiss/` | **In a system without a 010 colouring: if directions of which no two are at a right angle meet all bases but one, there are at least six of them**, from three cases that are still open in Lean ([064zzh](../math-model/island-skeleton/064zzh-six-for-one-miss.md); it also gives [096](../math-model/two-misses/096-four-centres-and-two-bases.md)). The other types are all proved. Named hypotheses: the small range left in type 4, type 17, and the case where one direction of the base has two blockers |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

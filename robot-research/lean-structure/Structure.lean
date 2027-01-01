@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneTrigger.Examples
+import OneTrigger.Geo
+import OneTrigger.Main
+import OneTrigger.Statement
 import SameBlocker.Fourth
 import SameBlocker.Signs
 import SameBlocker.Tests
@@ -16222,4 +16226,32 @@ section
 #print axioms SameBlocker.Sb.opposite_low
 #print axioms SameBlocker.Sb.false
 #print axioms SameBlocker.type_sixteen
+end
+
+section
+#print axioms OneTrigger.exists_perp
+#print axioms OneTrigger.lift
+#print axioms OneTrigger.null_balls
+#print axioms OneTrigger.null_neg
+#print axioms OneTrigger.twice
+#print axioms OneTrigger.refl_arc
+#print axioms OneTrigger.norm_half
+#print axioms OneTrigger.refl_half
+#print axioms OneTrigger.refl_mp
+#print axioms OneTrigger.half_left
+#print axioms OneTrigger.mem_An
+#print axioms OneTrigger.exists_flank
+#print axioms OneTrigger.cover1
+#print axioms OneTrigger.A0_meas
+#print axioms OneTrigger.half_cost
+#print axioms OneTrigger.dropA_nonneg
+#print axioms OneTrigger.dropA_le
+#print axioms OneTrigger.le_dropA
+#print axioms OneTrigger.good_row
+#print axioms OneTrigger.row_bound1
+#print axioms OneTrigger.oneBound
+#print axioms OneTrigger.twoResult
+#print axioms OneTrigger.triggerResult
+#print axioms OneTrigger.pos_self
+#print axioms OneTrigger.deltaA_le
 end

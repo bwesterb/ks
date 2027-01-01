@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ForcedConway.Colour
+import ForcedConway.Examples
+import ForcedConway.Formula
+import ForcedConway.Graphs
+import ForcedConway.Kochen
+import ForcedConway.Main
+import ForcedConway.Search
+import ForcedConway.Statement
+import ForcedConway.Values
 import StarFilling.Examples
 import StarFilling.Fill
 import StarFilling.Main
@@ -13931,4 +13940,20 @@ section
 #print axioms StarFilling.Examples.met
 #print axioms StarFilling.Examples.eleven
 #print axioms StarFilling.Examples.uncol_needed
+end
+
+section
+#print axioms ForcedConway.main_formula
+#print axioms ForcedConway.main_lists
+#print axioms ForcedConway.good_all
+#print axioms ForcedConway.no_graph
+#print axioms ForcedConway.placed
+#print axioms ForcedConway.nine_forced
+#print axioms ForcedConway.ten_forced
+#print axioms ForcedConway.main_forced
+#print axioms ForcedConway.main_table
+#print axioms ForcedConway.ck_lists
+#print axioms ForcedConway.attained
+#print axioms ForcedConway.nineteen_met
+#print axioms ForcedConway.colouring_needed
 end

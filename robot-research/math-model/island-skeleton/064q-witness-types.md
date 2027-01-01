@@ -84,6 +84,11 @@ excludes type 13. Only **type 14** remains at this point.
 The path must use a different interior for each of its
 two arrows.
 
+[064zy](064zy-the-path-with-different-interiors.md) gives
+four two-star comparisons for type 14. The case T > 0 is
+excluded by [064zy1](064zy1-positive-parameter-on-the-path.md)
+and [064zy2](064zy2-three-tests-on-the-path.md).
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

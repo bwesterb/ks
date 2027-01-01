@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FifteenForests.Forest
+import FifteenForests.Main
 import ThreePartnerPaths.Main
 import EssentialActive.Main
 import InteriorBases.Main
@@ -17800,4 +17802,16 @@ section
 #print axioms ThreePartnerPaths.twice
 #print axioms ThreePartnerPaths.edge_of
 #print axioms ThreePartnerPaths.three_paths
+end
+
+section
+#print axioms FifteenForests.part_sum
+#print axioms FifteenForests.forests
+#print axioms FifteenForests.fifteen_le
+#print axioms FifteenForests.sixteen_or_base
+#print axioms FifteenForests.base_off
+#print axioms FifteenForests.third_interior
+#print axioms FifteenForests.side_mate
+#print axioms FifteenForests.sides_le
+#print axioms FifteenForests.six_forests
 end

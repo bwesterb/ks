@@ -1,6 +1,6 @@
 # A return to the second interior
 
-**Theorem, with polynomial sign checks.** Type 9 of
+**Theorem, now by hand.** Type 9 of
 [064q](064q-witness-types.md) is impossible at every order.
 Five independent real rays A,B,C,D,E meet every required
 basis except F. The first three block different axes of F
@@ -13,8 +13,9 @@ suffice for colourability with every perpendicularity respected.
 We drop two or three of the selections. One range uses
 three centres B,C,E with A,D and the axis at B prescribed.
 [064zzj](064zzj-a-single-interval-for-the-second-return.md)
-handles that range without subdivision. Of the eight sign
-checks in §8, only seven are now needed.
+handles that range without subdivision.
+[064zzl](064zzl-signs-for-the-second-return.md) gives
+hand proofs for §§2,7 below, so all checks in §8 are optional.
 
 ## 1. Setup
 
@@ -79,7 +80,8 @@ For the remaining products it suffices to check
 Indeed the positive entries are at most ρ/z and the
 largest negative magnitude increases with m up to P/z.
 
-For u ≥ 0, check 1 of §8 gives U j > z when M ≤ u+5/4.
+For u positive (2) follows directly from 064zzl §1.
+Alternatively for u ≥ 0, check 1 of §8 gives U j > z when M ≤ u+5/4.
 So M > u+5/4 and check 2 proves (2). For u < 0 use
 check 3, since 0 < −u z < 1 and t ≤ 1/2.
 
@@ -346,22 +348,10 @@ derivative there is y−2K u > 0. Thus
 
 This upper bound is increasing in y,T. Also
 T ≤ 5u/(20u²+4) since 2u(√L−u) ≥ 2(√2−1) > 4/5.
-Check 4 of §8 gives a strict contradiction at y = y₀
-even with that upper bound on T.
-
-For 1 ≤ u ≤ 6/5 we can still use C,E at n = P u as in
-the first case. Here y > y₀ > u³ and again y > u.
-For the product with H₀ we use L(1+y²) > u²R².
-Indeed w = u−L/R increases with y, and at y₀ gives
-
-    (u y₀−1)/R₀ = (2u²+1/2)/(3u+3/(2u)),    R₀ = u+y₀.
-
-Its square exceeds u²−1 throughout this range. After
-clearing denominators the required difference multiplied
-by 4u² is −20u⁶+8u⁴+28u²+9, positive since it is
-decreasing in u² ≥ 1 and positive at u = 6/5.
-
-Finally take u ≥ 6/5. By checks 5–8 of §8,
+[064zzl §§2–4](064zzl-signs-for-the-second-return.md)
+proves y > y₀ by substitution. For 1 ≤ u² ≤ 3/2 it gives
+the two C,E comparisons up to n = P u. For u² ≥ 3/2 it
+proves by hand
 
     n₀ = (Z P+R T)/(Z y−R) < min(n₁,n₂).
 
@@ -378,7 +368,11 @@ j/n > P/(n y), together with Z > 1+u/y. The fifth uses
 n ≤ Pu and the last uses the displayed inequality and
 y+j < R. This finishes the proof.
 
-## 8. Polynomial checks
+## 8. Optional polynomial checks
+
+For reference these include the original check of n₀
+starting at u = 6/5. In the proof above the switch to n₀
+now occurs at u² = 3/2.
 
 Run `python3 -B second_signs.py` with assertions enabled
 and SymPy. The [script](second_signs.py) checks positivity

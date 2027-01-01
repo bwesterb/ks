@@ -141,4 +141,5 @@ The other scripts check polynomial signs or identities in
 [064o](064o-three-points-on-one-conic.md),
 [064zl](064zl-a-return-to-the-first-interior.md) and
 [064zn](064zn-a-return-to-the-second-interior.md).
+The last of these has a [hand alternative](064zzl-signs-for-the-second-return.md).
 All seven were run again when assembling this note.

@@ -148,3 +148,6 @@ all required triples and all imposed pairs again.
 The first check proves minimality under deleting constraints
 from this particular list. It leaves open how few rays and
 required bases can realise equality in general.
+
+For equality with all geometric triples required see
+[097a](097a-six-is-sharp-with-all-bases.md).

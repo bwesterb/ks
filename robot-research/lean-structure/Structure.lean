@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Extension.Main
 import ExceptionalBases.Examples
 import ExceptionalBases.Main
 import ExceptionalBases.Rays
@@ -14734,4 +14735,26 @@ section
 #print axioms ExceptionalBases.base_cross
 #print axioms ExceptionalBases.IsCK.whole
 #print axioms ExceptionalBases.kochen_family
+end
+
+section
+#print axioms Extension.Bases.leaf
+#print axioms Extension.proj_leaf
+#print axioms Extension.pr_ne
+#print axioms Extension.avail_leaf
+#print axioms Extension.exact
+#print axioms Extension.obstruct
+#print axioms Extension.coplanar_fill
+#print axioms Extension.pr_map
+#print axioms Extension.coplanar
+#print axioms Extension.height
+#print axioms Extension.restore
+#print axioms Extension.formula
+#print axioms Extension.along_le
+#print axioms Extension.long_words
+#print axioms Extension.pr_idem
+#print axioms Extension.two_words
+#print axioms Extension.reduce
+#print axioms Extension.two_centres
+#print axioms Extension.short_test
 end

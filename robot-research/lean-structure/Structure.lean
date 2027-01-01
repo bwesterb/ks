@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SamePairTwice.Like
+import SamePairTwice.Negative
+import SamePairTwice.Opposite
+import SamePairTwice.Sectors
+import SamePairTwice.Tests
 import NineOffAny.Examples
 import NineOffAny.Main
 import NineOffAny.Statement
@@ -15518,4 +15523,29 @@ section
 #print axioms NineOffAny.pairBound
 #print axioms NineOffAny.threefold
 #print axioms NineOffAny.absent_needed
+end
+
+section
+#print axioms SamePairTwice.Pa.basic
+#print axioms SamePairTwice.Pa.swap
+#print axioms SamePairTwice.Pa.be
+#print axioms SamePairTwice.Pa.bd
+#print axioms SamePairTwice.Pa.cd
+#print axioms SamePairTwice.inF'
+#print axioms SamePairTwice.Pa.bae
+#print axioms SamePairTwice.Pa.cd_opp
+#print axioms SamePairTwice.pq_le
+#print axioms SamePairTwice.Pa.op
+#print axioms SamePairTwice.Op.lam
+#print axioms SamePairTwice.Pa.ebc
+#print axioms SamePairTwice.flip
+#print axioms SamePairTwice.mono
+#print axioms SamePairTwice.mono'
+#print axioms SamePairTwice.Op.bounds
+#print axioms SamePairTwice.Pa.dae
+#print axioms SamePairTwice.Pa.minus
+#print axioms SamePairTwice.Pa.plus
+#print axioms SamePairTwice.Pa.mixed
+#print axioms SamePairTwice.Pa.false
+#print axioms SamePairTwice.type_fifteen
 end

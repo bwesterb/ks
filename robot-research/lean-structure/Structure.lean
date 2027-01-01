@@ -63,6 +63,16 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveShared.Bare
+import FiveShared.Basics
+import FiveShared.Examples
+import FiveShared.Form
+import FiveShared.Free
+import FiveShared.FreeStatement
+import FiveShared.Main
+import FiveShared.Statement
+import FiveShared.Test
+import FiveShared.Three
 import FiveFurther.Count
 import FiveFurther.Main
 import FiveFurther.Matching
@@ -14545,4 +14555,24 @@ section
 #print axioms FiveFurther.slot
 #print axioms FiveFurther.slots
 #print axioms FiveFurther.rigid
+end
+
+section
+#print axioms FiveShared.reduction
+#print axioms FiveShared.threeListed
+#print axioms FiveShared.fourListed
+#print axioms FiveShared.atMostFour
+#print axioms FiveShared.separator
+#print axioms FiveShared.expansion
+#print axioms FiveShared.twoGroups
+#print axioms FiveShared.real_indep
+#print axioms FiveShared.exists_form
+#print axioms FiveShared.two_multiple
+#print axioms FiveShared.twice_le
+#print axioms FiveShared.freeListed
+#print axioms FiveShared.freeMarks
+#print axioms FiveShared.freeSeparator
+#print axioms FiveShared.size_needed
+#print axioms FiveShared.base_type
+#print axioms FiveShared.form_example
 end

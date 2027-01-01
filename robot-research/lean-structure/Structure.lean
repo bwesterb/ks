@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DenseStarts.Core
+import DenseStarts.Count
+import DenseStarts.Examples
+import DenseStarts.Main
+import DenseStarts.Numbers
+import DenseStarts.Parts
+import DenseStarts.Rows
+import DenseStarts.Statement
 import PathsAndCycle.Degree
 import PathsAndCycle.Examples
 import PathsAndCycle.Main
@@ -16286,4 +16294,104 @@ section
 #print axioms PathsAndCycle.loose_count
 #print axioms PathsAndCycle.nine_shape
 #print axioms PathsAndCycle.two_cycles
+end
+
+section
+#print axioms DenseStarts.one_poly
+#print axioms DenseStarts.Comp.three
+#print axioms DenseStarts.Comp.few
+#print axioms DenseStarts.Comp.seven
+#print axioms DenseStarts.Comp.last
+#print axioms DenseStarts.hand1
+#print axioms DenseStarts.hand2
+#print axioms DenseStarts.hand3
+#print axioms DenseStarts.hand4
+#print axioms DenseStarts.dense1
+#print axioms DenseStarts.dense2
+#print axioms DenseStarts.dense3
+#print axioms DenseStarts.dense4
+#print axioms DenseStarts.pairs_symm
+#print axioms DenseStarts.pairs_union_left
+#print axioms DenseStarts.pairs_union_right
+#print axioms DenseStarts.pairs_union
+#print axioms DenseStarts.common_le
+#print axioms DenseStarts.mem_touch
+#print axioms DenseStarts.pairs_touch
+#print axioms DenseStarts.comp_numbers
+#print axioms DenseStarts.dg_split
+#print axioms DenseStarts.dg_mono
+#print axioms DenseStarts.dg_pos
+#print axioms DenseStarts.dg_le_one
+#print axioms DenseStarts.two_mem
+#print axioms DenseStarts.far_bd
+#print axioms DenseStarts.mem_far
+#print axioms DenseStarts.mem_bd
+#print axioms DenseStarts.not_both
+#print axioms DenseStarts.cut
+#print axioms DenseStarts.total
+#print axioms DenseStarts.closed_le
+#print axioms DenseStarts.mem_co
+#print axioms DenseStarts.co_eq
+#print axioms DenseStarts.comp_sub
+#print axioms DenseStarts.comp_of
+#print axioms DenseStarts.comp_nonempty
+#print axioms DenseStarts.comp_eq
+#print axioms DenseStarts.comp_nb
+#print axioms DenseStarts.comp_disj
+#print axioms DenseStarts.sum_comps
+#print axioms DenseStarts.comp_fill
+#print axioms DenseStarts.sub_cl
+#print axioms DenseStarts.self_cl
+#print axioms DenseStarts.cl_sub
+#print axioms DenseStarts.touch_fill
+#print axioms DenseStarts.no_far
+#print axioms DenseStarts.touched
+#print axioms DenseStarts.block
+#print axioms DenseStarts.hits_card
+#print axioms DenseStarts.hits_bd
+#print axioms DenseStarts.hits_new
+#print axioms DenseStarts.hits_le
+#print axioms DenseStarts.comp_dg
+#print axioms DenseStarts.pairs_bd
+#print axioms DenseStarts.pairs_far
+#print axioms DenseStarts.bd_card
+#print axioms DenseStarts.sizes
+#print axioms DenseStarts.all_pairs
+#print axioms DenseStarts.few_far
+#print axioms DenseStarts.delete
+#print axioms DenseStarts.sum_bound
+#print axioms DenseStarts.some_far
+#print axioms DenseStarts.Rays.square
+#print axioms DenseStarts.sub_rays
+#print axioms DenseStarts.sub_deg
+#print axioms DenseStarts.sub_angles
+#print axioms DenseStarts.wt_ge
+#print axioms DenseStarts.formula
+#print axioms DenseStarts.hand_bound
+#print axioms DenseStarts.dense_bound
+#print axioms DenseStarts.dense
+#print axioms DenseStarts.start
+#print axioms DenseStarts.row
+#print axioms DenseStarts.handRows
+#print axioms DenseStarts.denseRows
+#print axioms DenseStarts.critical_of
+#print axioms DenseStarts.rich_of
+#print axioms DenseStarts.rays_of
+#print axioms DenseStarts.three_of
+#print axioms DenseStarts.interior_iff
+#print axioms DenseStarts.dense_ks
+#print axioms DenseStarts.fills_of
+#print axioms DenseStarts.cl_insert_cl
+#print axioms DenseStarts.last_interior
+#print axioms DenseStarts.anyEndBase
+#print axioms DenseStarts.path_exists
+#print axioms DenseStarts.twoMoreRays
+#print axioms DenseStarts.more
+#print axioms DenseStarts.fills_more
+#print axioms DenseStarts.last_any
+#print axioms DenseStarts.base_cl
+#print axioms DenseStarts.threeMoreRays
+#print axioms DenseStarts.twoFromEvery
+#print axioms DenseStarts.base_alone
+#print axioms DenseStarts.thresholds
 end

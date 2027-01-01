@@ -89,6 +89,12 @@ four two-star comparisons for type 14. The case T > 0 is
 excluded by [064zy1](064zy1-positive-parameter-on-the-path.md)
 and [064zy2](064zy2-three-tests-on-the-path.md).
 
+The remaining sign T < 0 is excluded by
+[064zzf](064zzf-negative-parameter-on-the-path.md).
+This finishes the table. See
+[064zzh](064zzh-six-for-one-miss.md) for the combined
+theorem, consequences and checks.
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

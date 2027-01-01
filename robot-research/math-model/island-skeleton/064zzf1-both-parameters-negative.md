@@ -134,7 +134,8 @@ since 2v Δ ≤ 1+w/2 < w+1/w. It follows that
 
 We also have q > L/2. If R ≥ 1 then
 p w < √(P/R)/(2√K) = 1/(2R) by (4),(5).
-If R < 1 then R d p < √K d < L/2 by L ≥ d²+1/2.
+If R < 1 then R p² < p t < P by (4) and the bound
+on t²+p t+K. Thus R d p < √K d < L/2 by L ≥ d²+1/2.
 
 ### Return to AD
 

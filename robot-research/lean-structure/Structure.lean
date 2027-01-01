@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SameBlocker.Fourth
+import SameBlocker.Signs
+import SameBlocker.Tests
+import SameBlocker.Third
 import BridgeIntegral.Examples
 import BridgeIntegral.Local
 import BridgeIntegral.Main
@@ -16197,4 +16201,25 @@ section
 #print axioms BridgeIntegral.bridge_bound
 #print axioms BridgeIntegral.bridgeChance
 #print axioms BridgeIntegral.through31
+end
+
+section
+#print axioms SameBlocker.Sb.basic
+#print axioms SameBlocker.Sb.swap
+#print axioms SameBlocker.Sb.bd
+#print axioms SameBlocker.Sb.ad
+#print axioms SameBlocker.Sb.uv
+#print axioms SameBlocker.Sb.ad_nonneg
+#print axioms SameBlocker.Sb.plus_low
+#print axioms SameBlocker.Sb.minus_pos
+#print axioms SameBlocker.Sb.minus_neg
+#print axioms SameBlocker.Sb.minus
+#print axioms SameBlocker.Sb.ce
+#print axioms SameBlocker.certificate
+#print axioms SameBlocker.Sb.opposite_mid
+#print axioms SameBlocker.Sb.bcd
+#print axioms SameBlocker.Sb.dae
+#print axioms SameBlocker.Sb.opposite_low
+#print axioms SameBlocker.Sb.false
+#print axioms SameBlocker.type_sixteen
 end

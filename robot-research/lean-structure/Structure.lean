@@ -63,6 +63,60 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SmallThreeColours.Check15x0
+import SmallThreeColours.Check15x1
+import SmallThreeColours.Check16x0
+import SmallThreeColours.Check16x1
+import SmallThreeColours.Check16x2
+import SmallThreeColours.Check16x3
+import SmallThreeColours.Check16x4
+import SmallThreeColours.Check16x5
+import SmallThreeColours.Check16x6
+import SmallThreeColours.Check16x7
+import SmallThreeColours.Check16x8
+import SmallThreeColours.Check16x9
+import SmallThreeColours.Closure
+import SmallThreeColours.Data15x0
+import SmallThreeColours.Data15x1
+import SmallThreeColours.Data16x0
+import SmallThreeColours.Data16x1
+import SmallThreeColours.Data16x2
+import SmallThreeColours.Data16x3
+import SmallThreeColours.Data16x4
+import SmallThreeColours.Data16x5
+import SmallThreeColours.Data16x6
+import SmallThreeColours.Data16x7
+import SmallThreeColours.Data16x8
+import SmallThreeColours.Data16x9
+import SmallThreeColours.Examples
+import SmallThreeColours.Interval
+import SmallThreeColours.Join16x0
+import SmallThreeColours.Join16x1
+import SmallThreeColours.Join16x2
+import SmallThreeColours.Join16x3
+import SmallThreeColours.Main
+import SmallThreeColours.Order1
+import SmallThreeColours.Order10
+import SmallThreeColours.Order11
+import SmallThreeColours.Order12
+import SmallThreeColours.Order13
+import SmallThreeColours.Order14
+import SmallThreeColours.Order15
+import SmallThreeColours.Order16
+import SmallThreeColours.Order2
+import SmallThreeColours.Order3
+import SmallThreeColours.Order4
+import SmallThreeColours.Order5
+import SmallThreeColours.Order6
+import SmallThreeColours.Order7
+import SmallThreeColours.Order8
+import SmallThreeColours.Order9
+import SmallThreeColours.Start16x0
+import SmallThreeColours.Start16x1
+import SmallThreeColours.Start16x2
+import SmallThreeColours.Start16x3
+import SmallThreeColours.Tree15
+import SmallThreeColours.Tree16
 import EvenPatterns.Checker
 import EvenPatterns.Examples
 import EvenPatterns.Main
@@ -15134,4 +15188,25 @@ section
 #print axioms EvenPatterns.not_lists_nil
 #print axioms EvenPatterns.never_all
 #print axioms EvenPatterns.rejects
+end
+
+section
+#print axioms SmallThreeColours.refuted_sound
+#print axioms SmallThreeColours.states
+#print axioms SmallThreeColours.colorable
+#print axioms SmallThreeColours.survivors
+#print axioms SmallThreeColours.Order14.survivors
+#print axioms SmallThreeColours.Order15.survivors
+#print axioms SmallThreeColours.Order16.survivors
+#print axioms SmallThreeColours.search14
+#print axioms SmallThreeColours.search16
+#print axioms SmallThreeColours.threeColours16
+#print axioms SmallThreeColours.nineCrossings16
+#print axioms SmallThreeColours.tables
+#print axioms SmallThreeColours.Examples.twelve_refuted
+#print axioms SmallThreeColours.Examples.edge_needed
+#print axioms SmallThreeColours.Examples.empty_certificate
+#print axioms SmallThreeColours.Examples.list_needed
+#print axioms SmallThreeColours.Examples.start_needed
+#print axioms SmallThreeColours.Examples.sixteen_sharp
 end

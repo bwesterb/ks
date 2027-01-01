@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fifty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fifty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -399,6 +399,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `DenseStarts/` | **With many right angles, one base and two more directions fix all the others** ([034g](../math-model/skeleton-general/034g-two-starts-at-high-edge-counts.md)). For smallest systems with at least 69 right angles on 29 directions, or 72 on 30: every other direction is found by taking, again and again, the direction at a right angle to two known ones. Also for any directions that are each at a right angle to three others, from 70 right angles at 29; that part has no hypotheses. Named hypotheses for the rest: the largest numbers of right angles on 13 to 18 directions, and four earlier results |
 | `RepeatedInterior/` | **Five directions: type 13 is impossible** ([064zzd](../math-model/island-skeleton/064zzd-no-path-using-the-same-interior.md) and its three parts). One of the types of `FiveTools/`, for any number of directions. One inequality of the text is false in general, but only a weaker one is needed, and that one is proved. No hypotheses |
 | `ExternalFourteen/` | **Fourteen bases: seven avoid every plane with an absent normal** ([101zk](../math-model/azimuth-order/101zk-fourteen-through-twenty-nine.md), [101zo](../math-model/azimuth-order/101zo-fourteen-through-thirty.md)). For smallest systems on at most 30 directions. So with 14 bases, a plane through four directions that are each in two bases has its normal in the system. Proved here: the complete table of groups, and everything the program uses. Named hypotheses: the outcome of the searches together with their general tests, and five earlier results |
+| `ConicBlockers/` | **Five directions: type 18 is impossible** ([064o](../math-model/island-skeleton/064o-three-points-on-one-conic.md), [064zzo](../math-model/island-skeleton/064zzo-hand-inequalities-on-the-conic.md)). One of the types of `FiveTools/`, for any number of directions: two directions are at a right angle to the third direction of every base that blocks. No hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

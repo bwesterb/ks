@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ConicBlockers.Exclude
+import ConicBlockers.Ineq
+import ConicBlockers.Mixed
+import ConicBlockers.Rest
+import ConicBlockers.Tests
 import ExternalFourteen.Examples
 import ExternalFourteen.Main
 import ExternalFourteen.Statement
@@ -16491,4 +16496,34 @@ section
 #print axioms ExternalFourteen.order_control
 #print axioms ExternalFourteen.flip_control
 #print axioms ExternalFourteen.flip_first
+end
+
+section
+#print axioms ConicBlockers.Rel.symm
+#print axioms ConicBlockers.Tri.symm
+#print axioms ConicBlockers.Co.swap01
+#print axioms ConicBlockers.Co.swap12
+#print axioms ConicBlockers.Co.mirror
+#print axioms ConicBlockers.Co.exch
+#print axioms ConicBlockers.Co.drop
+#print axioms ConicBlockers.Co.three
+#print axioms ConicBlockers.gap_const
+#print axioms ConicBlockers.gap_linear
+#print axioms ConicBlockers.Rg.facts
+#print axioms ConicBlockers.Rg.F
+#print axioms ConicBlockers.Rg.H
+#print axioms ConicBlockers.Rg.I
+#print axioms ConicBlockers.Rg.J
+#print axioms ConicBlockers.Co.low
+#print axioms ConicBlockers.Co.low'
+#print axioms ConicBlockers.core
+#print axioms ConicBlockers.Co.reduce
+#print axioms ConicBlockers.Co.rest
+#print axioms ConicBlockers.Co.top
+#print axioms ConicBlockers.Co.same_sign
+#print axioms ConicBlockers.Co.all_pos
+#print axioms ConicBlockers.Co.one_neg
+#print axioms ConicBlockers.Co.false
+#print axioms ConicBlockers.plane
+#print axioms ConicBlockers.type_eighteen
 end

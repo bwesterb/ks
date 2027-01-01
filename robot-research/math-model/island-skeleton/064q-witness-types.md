@@ -48,6 +48,8 @@ the other selections kept and no axis prescribed.
 For type 17, [064zm](064zm-one-arrow-on-a-conic.md) rules out
 two sign cases when the three blockers have positive mutual
 products after orientation.
+[064zo](064zo-one-arrow-forces-positive-signs.md) rules out a
+negative product of the three overlaps in type 17.
 
 ## 1. Choosing witnesses
 

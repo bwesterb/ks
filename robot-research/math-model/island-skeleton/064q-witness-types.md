@@ -20,14 +20,21 @@ There are 19 formal types in the table below. One is impossible
 by strict descent and one is excluded by
 [064o](064o-three-points-on-one-conic.md).
 
-The exclusions of types [0](064ze-one-common-interior.md)
-and [1](064zc-two-intersecting-witnesses.md) now give
-**t ≤ 1 and at least 13 different rays**. Further hand
-proofs exclude types [5](064x-two-reciprocal-blockers.md),
+Types [0](064ze-one-common-interior.md),
+[1](064zc-two-intersecting-witnesses.md),
+[2](064zg-the-third-witness-points-back.md),
+[3](064zi-the-last-blocker-uses-b.md),
+[4](064zk-the-third-witness-uses-both.md),
+[5](064x-two-reciprocal-blockers.md),
 [6](064z-a-chain-of-three-witnesses.md) and
-[7](064za-two-witnesses-using-the-interiors.md).
-Type 2 is excluded in [064zg](064zg-the-third-witness-points-back.md).
-Type 3 is excluded in [064zi](064zi-the-last-blocker-uses-b.md).
+[7](064za-two-witnesses-using-the-interiors.md) are excluded.
+The proofs are by hand except for a bounded rational check
+in type 4. In particular **t ≤ 1 and at least 13 different
+rays occur**. Moreover **no projected right angle among
+A,B,C is possible**, even without requiring a listed basis
+for it. Such an angle and witnesses at the other two blockers
+would suffice for one of these eight exclusions.
+
 Type 8 is excluded in [064zl](064zl-a-return-to-the-first-interior.md).
 
 By [064zj](064zj-axes-are-free.md), dropping any nonempty

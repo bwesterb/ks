@@ -19,6 +19,7 @@ F and the three marked bases use exactly **14−t distinct rays**.
 There are 19 formal types in the table below. One is impossible
 by strict descent and one is excluded by
 [064o](064o-three-points-on-one-conic.md).
+Type 5 is excluded in [064x](064x-two-reciprocal-blockers.md).
 
 ## 1. Choosing witnesses
 

@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import BothInteriors.Acute
+import BothInteriors.Coplanar
+import BothInteriors.Exclude
+import BothInteriors.Meeting
+import BothInteriors.Obtuse
+import BothInteriors.Side
+import BothInteriors.Tests
+import BothInteriors.Third
 import GapIntegrals.Arcs
 import GapIntegrals.Event
 import GapIntegrals.Examples
@@ -16067,4 +16075,52 @@ section
 #print axioms GapIntegrals.through30
 #print axioms GapIntegrals.through77
 #print axioms GapIntegrals.through31
+end
+
+section
+#print axioms BothInteriors.Ten.ut
+#print axioms BothInteriors.Ten.mt
+#print axioms BothInteriors.Ten.zg
+#print axioms BothInteriors.Ten.mirror
+#print axioms BothInteriors.Ten.swap
+#print axioms BothInteriors.Ten.ab
+#print axioms BothInteriors.Ten.be
+#print axioms BothInteriors.Ten.ad
+#print axioms BothInteriors.Ten.cd
+#print axioms BothInteriors.square_root
+#print axioms BothInteriors.Ten.cd_four
+#print axioms BothInteriors.Ten.ce_four
+#print axioms BothInteriors.Ten.both_neg
+#print axioms BothInteriors.first_comparison
+#print axioms BothInteriors.Ten.opposite_facts
+#print axioms BothInteriors.Ten.ad_pos
+#print axioms BothInteriors.Ten.ad_neg
+#print axioms BothInteriors.Ten.obtuse
+#print axioms BothInteriors.compare
+#print axioms BothInteriors.compare_ratio
+#print axioms BothInteriors.cauchy
+#print axioms BothInteriors.Ten.cd_middle
+#print axioms BothInteriors.Ten.cd_high
+#print axioms BothInteriors.Ten.cd_low
+#print axioms BothInteriors.Ten.dae
+#print axioms BothInteriors.four
+#print axioms BothInteriors.Ten.ad_short
+#print axioms BothInteriors.Ten.middle
+#print axioms BothInteriors.Ten.high
+#print axioms BothInteriors.Ten.one_obtuse
+#print axioms BothInteriors.no_crossing
+#print axioms BothInteriors.no_crossed
+#print axioms BothInteriors.Ten.adc
+#print axioms BothInteriors.Ten.ade
+#print axioms BothInteriors.flat_ce
+#print axioms BothInteriors.flat_cd
+#print axioms BothInteriors.Ten.turn
+#print axioms BothInteriors.Ten.ad_three
+#print axioms BothInteriors.Ten.ad_opposite
+#print axioms BothInteriors.Ten.ad_negative
+#print axioms BothInteriors.Ten.early
+#print axioms BothInteriors.Ten.mixed
+#print axioms BothInteriors.Ten.acute
+#print axioms BothInteriors.Ten.false
+#print axioms BothInteriors.type_ten
 end

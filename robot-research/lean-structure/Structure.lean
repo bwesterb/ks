@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourBases.Chain
+import FourBases.Main
+import FourBases.Rows
 import TwoUses.Constant
 import TwoUses.Inequality
 import TwoUses.Main
@@ -14310,4 +14313,27 @@ section
 #print axioms TwoUses.attained
 #print axioms TwoUses.D_unique
 #print axioms TwoUses.D_digits
+end
+
+section
+#print axioms FourBases.form_scalar
+#print axioms FourBases.form_vector
+#print axioms FourBases.chain
+#print axioms FourBases.far
+#print axioms FourBases.both
+#print axioms FourBases.weights_a
+#print axioms FourBases.weights_b
+#print axioms FourBases.HH_two_one
+#print axioms FourBases.rows
+#print axioms FourBases.on3
+#print axioms FourBases.no_block3'
+#print axioms FourBases.margin_four'
+#print axioms FourBases.strict_of_margin
+#print axioms FourBases.choice_of_margins
+#print axioms FourBases.four_bases_choice
+#print axioms FourBases.cap_extends
+#print axioms FourBases.cap_misses_five
+#print axioms FourBases.blocked_choice
+#print axioms FourBases.sharp
+#print axioms FourBases.closed_cap_fails
 end

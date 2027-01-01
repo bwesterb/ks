@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeConnected.Frames
+import ThreeConnected.Incidence
+import ThreeConnected.Main
+import ThreeConnected.Transfer
 import FifteenForests.Forest
 import FifteenForests.Main
 import ThreePartnerPaths.Main
@@ -17814,4 +17818,37 @@ section
 #print axioms FifteenForests.side_mate
 #print axioms FifteenForests.sides_le
 #print axioms FifteenForests.six_forests
+end
+
+section
+#print axioms ThreeConnected.Sep.symm
+#print axioms ThreeConnected.no_removed
+#print axioms ThreeConnected.frame_card
+#print axioms ThreeConnected.transfer
+#print axioms ThreeConnected.another
+#print axioms ThreeConnected.card_le_degree
+#print axioms ThreeConnected.cut_frames
+#print axioms ThreeConnected.two_apart
+#print axioms ThreeConnected.simple_frames
+#print axioms ThreeConnected.three_frames
+#print axioms ThreeConnected.no_tri
+#print axioms ThreeConnected.simple_bases
+#print axioms ThreeConnected.simple_ray
+#print axioms ThreeConnected.one_extra
+#print axioms ThreeConnected.one_base
+#print axioms ThreeConnected.anc_link
+#print axioms ThreeConnected.cut_incidence
+#print axioms ThreeConnected.three_incidence
+#print axioms ThreeConnected.Given.one23
+#print axioms ThreeConnected.table_31
+#print axioms ThreeConnected.two_into
+#print axioms ThreeConnected.two_large
+#print axioms ThreeConnected.two_small
+#print axioms ThreeConnected.reach_closed
+#print axioms ThreeConnected.sides_of
+#print axioms ThreeConnected.section3
+#print axioms ThreeConnected.rule
+#print axioms ThreeConnected.four_bases
+#print axioms ThreeConnected.result_one
+#print axioms ThreeConnected.result_two
 end

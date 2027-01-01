@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fifty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and fifty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -395,6 +395,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `BridgeIntegral/` | **Three independent holes for 31 directions, from four integrals** ([062g](../math-model/frame-cover/062g-independent-holes-through-thirty-one.md) sections 4 and 5). The chance that three linked right angles all go wrong at once in a random choice of axes is at most an explicit integral. With `GapIntegrals/` the whole theorem of `IndependentHoles/` now rests only on the values of four integrals, computed by programs; these are the named hypotheses |
 | `SameBlocker/` | **Five directions: type 16 is impossible** ([064zw](../math-model/island-skeleton/064zw-the-same-blocker-and-different-interiors.md), [064zw1](../math-model/island-skeleton/064zw1-two-uses-with-opposite-signs.md)). One of the types of `FiveTools/`, for any number of directions. No hypotheses |
 | `OneTrigger/` | **If only two bases descend, one higher neighbour explains everything** ([101zl](../math-model/zero-arcs/101zl-individual-descents.md), section 3). Continues `IndividualDescents/`: with six bases untouched and exactly two that descend, each of the two has one higher neighbour that fits all the directions that block it. The general inequality has no hypotheses; the two numerical results use one table as a named hypothesis |
+| `PathsAndCycle/` | **Thirteen bases on 29 directions: three chains and at most one ring** ([094c](../math-model/loose-thirteen/094c-three-paths-and-a-cycle.md)). For systems in which every direction is in one or two bases. Every base that shares all its directions has a neighbour that shares only one; leave out one such neighbour each time, and the other bases form three chains and possibly one ring of five to nine bases. The step from this to the shape is proved for any graph with 13 points and 10 lines. Named hypotheses: one more search, and those of `LooseFull/` |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

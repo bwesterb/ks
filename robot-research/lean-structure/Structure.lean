@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PathsAndCycle.Degree
+import PathsAndCycle.Examples
+import PathsAndCycle.Main
+import PathsAndCycle.Shape
+import PathsAndCycle.Statement
 import OneTrigger.Examples
 import OneTrigger.Geo
 import OneTrigger.Main
@@ -16254,4 +16259,31 @@ section
 #print axioms OneTrigger.triggerResult
 #print axioms OneTrigger.pos_self
 #print axioms OneTrigger.deltaA_le
+end
+
+section
+#print axioms PathsAndCycle.no_three
+#print axioms PathsAndCycle.Chain.le
+#print axioms PathsAndCycle.exists_chain
+#print axioms PathsAndCycle.Chain.adj
+#print axioms PathsAndCycle.path_or_cycle
+#print axioms PathsAndCycle.degree_iso
+#print axioms PathsAndCycle.sum_path
+#print axioms PathsAndCycle.sum_cycle
+#print axioms PathsAndCycle.only
+#print axioms PathsAndCycle.inj
+#print axioms PathsAndCycle.full_mem
+#print axioms PathsAndCycle.rest_degree
+#print axioms PathsAndCycle.full_le
+#print axioms PathsAndCycle.part_degree
+#print axioms PathsAndCycle.sum_parts
+#print axioms PathsAndCycle.parts
+#print axioms PathsAndCycle.shape
+#print axioms PathsAndCycle.max_111
+#print axioms PathsAndCycle.flat_apart
+#print axioms PathsAndCycle.fullHasPendant
+#print axioms PathsAndCycle.threePathsOneCycle
+#print axioms PathsAndCycle.loose_count
+#print axioms PathsAndCycle.nine_shape
+#print axioms PathsAndCycle.two_cycles
 end

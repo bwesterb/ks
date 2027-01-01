@@ -10,8 +10,7 @@ using g T = a T(1−a T). We also have
 
     M+a w = 1+a u+R(1−a T) > 0.
 
-The argument is by hand except for the last subcase
-of §3. Every three-star test uses
+The hand argument uses three-star tests from
 [064zu](064zu-unequal-intervals.md) with the centres
 in the order stated. As in 064zy, prescribe the
 axis of the dropped blocker and all retained selections.
@@ -211,5 +210,7 @@ max(1/u, Δ/j). Since n Δ/j < 1, failure requires
 
     n ≥ u V.
 
-This last case is excluded in
-[064zy2](064zy2-three-tests-on-the-path.md).
+[064zy3](064zy3-two-triples-suffice.md) excludes this last
+case by hand. It uses the interval comparison in the first
+part of [064zy2](064zy2-three-tests-on-the-path.md), which
+also has an independent bounded calculation.

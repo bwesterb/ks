@@ -54,7 +54,9 @@ In particular T > s. We will use
 
 The last two follow from (1) and exchange. For the first,
 the right hand side of (1) is at least
-2p√(H(1+s²)) ≥ 2p(1+p).
+2p√(H(1+s²)) ≥ 2p(1+p). In particular we also have
+
+    a²−a²/H = p²H/k² ≤ k²/[4(1+s²)] < 1/4.
 
 For any further selected ray R consider the two ratios
 
@@ -144,7 +146,7 @@ following table gives the output slope from input slope q.
 The projections of C have slopes r,0,−py/J in A,B,D
 respectively. Those of E have slopes
 
-    q_E = r+μx/(1+μ+rx),       x,       (x−py)/J,       μ = a²/H.
+    q_E = r+a²x/(1+μ+rx),       x,       (x−py)/J,       μ = a²/H.
 
 These formulas follow by subtracting the component along
 each centre. The fourth prescription is f_A or f_B.
@@ -199,7 +201,8 @@ Assume 0 < d < a and use §3 with f_A. Put
 
     l = py/J,       Q = max(t,q_E).
 
-We have r < q_E < r+x ≤ 2r and lQ < 1. Indeed
+Since a²−μ < 1/4, we have r < q_E < r+x ≤ 2r.
+Also lQ < 1. Indeed
 l ≤ p/(2k) gives 2lr < 1 by (2). Also y < a/k and
 (1) give
 
@@ -339,9 +342,10 @@ and for B to D use M/J ≤ N. For D to B we have N ≤ M
 and P < Q. All common normals are included. For prescribed
 projections note
 
-    q_E = r−μX/(1+μ−rX) > r−X > −M
+    q_E = r−a²X/(1+μ−rX) > r−X > −M
 
-and q_E < r. In D the slopes from C,E are P,P−X/J.
+and q_E < r, since a²−μ+rX < 1/4+p² < 1.
+In D the slopes from C,E are P,P−X/J.
 The remaining checks follow immediately from M ≥ X,1/t.
 
 ### Checking the widths

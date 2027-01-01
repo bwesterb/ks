@@ -40,6 +40,9 @@ Type 9 is excluded in [064zn](064zn-a-return-to-the-second-interior.md).
 Thus any intersection of the marked bases requires type 10.
 By [064zp](064zp-intersecting-witnesses-force-positive-signs.md)
 such an intersection requires **(A·B)(B·C)(C·A) > 0**.
+After orienting for positive inner products, the projected
+angles at both meeting blockers are acute by
+[064zr](064zr-the-two-meeting-blockers.md).
 
 By [064zj](064zj-axes-are-free.md), dropping any nonempty
 subset of A,B,C must already fail on their stars with

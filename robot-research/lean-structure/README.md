@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and twelve folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirteen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -357,6 +357,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwoUses/` | **The exact bound when one direction is used twice** ([088d](../math-model/selection-diameter/088d-two-uses-of-a-ray.md)). Three bases and one more direction, tied together by four right angles: how low must one of the directions in question lie, seen from any given direction? The sharp number is 0.149033…, with an example that reaches it. This is the hardest case for four bases. No hypotheses |
 | `FourBases/` | **The exact cap for four bases** ([088e](../math-model/selection-diameter/088e-sharp-four-bases.md)). The same as `ThreeBases/` for four bases: the number is 0.149033…, and it is sharp. So in a system without a colouring, the directions inside a cap with `sin²ρ` below that number leave at least five bases without a 1. No hypotheses |
 | `FourteenContacts/` | **Nine bases with 31 pairs in contact use sixteen right angles, or fourteen in one figure** ([056bp45](../math-model/base-types/056bp45-fourteen-distinct-contacts.md)). If nine bases have 31 pairs in contact, and any eight of them at most 25, then these contacts use at least sixteen different right angles, or exactly fourteen; in the last case the bases form one explicit figure around the thirteen directions of Yu and Oh, and every such figure works. The case count of the text is replaced by a table that Lean checks itself. No hypotheses |
+| `StarsAndBases/` | **Two directions can be 0 together** ([091j](../math-model/cubic-zero/091j-two-stars-and-two-bases.md)). Take two directions and the direction at a right angle to both. If at most two of the bases avoid all three, there is a choice from all the bases in which that third direction is 1, so both others are 0; the number of bases through the three may be anything. No hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

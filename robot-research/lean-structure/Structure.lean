@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import StarsAndBases.Closure
+import StarsAndBases.Forbidden
+import StarsAndBases.Main
+import StarsAndBases.Numbers
+import StarsAndBases.Slots
+import StarsAndBases.Statement
 import FourteenContacts.Basic
 import FourteenContacts.Bound
 import FourteenContacts.Charge
@@ -14369,4 +14375,72 @@ section
 #print axioms FourteenContacts.table
 #print axioms FourteenContacts.example_fourteen
 #print axioms FourteenContacts.seventeen
+end
+
+section
+#print axioms StarsAndBases.sy
+#print axioms StarsAndBases.Contexts.heights
+#print axioms StarsAndBases.Contexts.other
+#print axioms StarsAndBases.exists_pref
+#print axioms StarsAndBases.extend
+#print axioms StarsAndBases.Forced.single
+#print axioms StarsAndBases.Forced.unwind
+#print axioms StarsAndBases.extend_of
+#print axioms StarsAndBases.partner
+#print axioms StarsAndBases.Low.symm
+#print axioms StarsAndBases.Rel.symm
+#print axioms StarsAndBases.Rel.pp
+#print axioms StarsAndBases.Rel.s2
+#print axioms StarsAndBases.Rel.sum
+#print axioms StarsAndBases.Rel.q
+#print axioms StarsAndBases.Rel.J
+#print axioms StarsAndBases.low_X
+#print axioms StarsAndBases.Rel.fa
+#print axioms StarsAndBases.Rel.aa'
+#print axioms StarsAndBases.Rel.rd
+#print axioms StarsAndBases.sqrt2_bounds
+#print axioms StarsAndBases.Rel.fa'
+#print axioms StarsAndBases.Rel.ba'
+#print axioms StarsAndBases.low_mean
+#print axioms StarsAndBases.Rel.ab
+#print axioms StarsAndBases.Rel.a'b'
+#print axioms StarsAndBases.Forb.symm
+#print axioms StarsAndBases.Forb.uv
+#print axioms StarsAndBases.Forb.w
+#print axioms StarsAndBases.Forb.u2
+#print axioms StarsAndBases.Forb.h9
+#print axioms StarsAndBases.opposite
+#print axioms StarsAndBases.Forb.near
+#print axioms StarsAndBases.Forb.cauchy
+#print axioms StarsAndBases.plane_inner
+#print axioms StarsAndBases.Setup.rel
+#print axioms StarsAndBases.Setup.table
+#print axioms StarsAndBases.lo_sum
+#print axioms StarsAndBases.low_self
+#print axioms StarsAndBases.Setup.low
+#print axioms StarsAndBases.three_contacts
+#print axioms StarsAndBases.conv_gt
+#print axioms StarsAndBases.no_three
+#print axioms StarsAndBases.Setup.gen0
+#print axioms StarsAndBases.Setup.no_three
+#print axioms StarsAndBases.bad_of
+#print axioms StarsAndBases.one_bad
+#print axioms StarsAndBases.Setup.norms
+#print axioms StarsAndBases.Setup.Xgen
+#print axioms StarsAndBases.cs
+#print axioms StarsAndBases.Setup.with_X
+#print axioms StarsAndBases.Setup.proj_pos
+#print axioms StarsAndBases.Setup.no_two
+#print axioms StarsAndBases.Setup.slot
+#print axioms StarsAndBases.forced_shape
+#print axioms StarsAndBases.self_conflict
+#print axioms StarsAndBases.extend_pairs
+#print axioms StarsAndBases.leaves
+#print axioms StarsAndBases.contexts_of
+#print axioms StarsAndBases.selectable_of
+#print axioms StarsAndBases.prescribed
+#print axioms StarsAndBases.high_slot
+#print axioms StarsAndBases.two_further
+#print axioms StarsAndBases.two_stars_two_bases
+#print axioms StarsAndBases.three_outside
 end

@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SeventyFive.Alloc
+import SeventyFive.Cyc
+import SeventyFive.Examples
+import SeventyFive.Heavy
+import SeventyFive.Main
+import SeventyFive.Ordinary
+import SeventyFive.Sep
+import SeventyFive.Statement
+import SeventyFive.Sums
 import SecondReturn.Abc
 import SecondReturn.Back
 import SecondReturn.Far
@@ -15810,4 +15819,67 @@ section
 #print axioms SecondReturn.Nin.right
 #print axioms SecondReturn.Nin.false
 #print axioms SecondReturn.type_nine
+end
+
+section
+#print axioms SeventyFive.Inv.even
+#print axioms SeventyFive.Inv.card_le
+#print axioms SeventyFive.Inv.card_eq
+#print axioms SeventyFive.changes
+#print axioms SeventyFive.linear_sign
+#print axioms SeventyFive.same_pos
+#print axioms SeventyFive.opp_neg
+#print axioms SeventyFive.sep
+#print axioms SeventyFive.mem_darts
+#print axioms SeventyFive.oth_spec
+#print axioms SeventyFive.sig_inv
+#print axioms SeventyFive.tau_inv
+#print axioms SeventyFive.connected
+#print axioms SeventyFive.card_darts
+#print axioms SeventyFive.cn_flip
+#print axioms SeventyFive.oe_sig
+#print axioms SeventyFive.end_of
+#print axioms SeventyFive.tri_side
+#print axioms SeventyFive.mem_darts_of
+#print axioms SeventyFive.exists_dart
+#print axioms SeventyFive.yy_change
+#print axioms SeventyFive.rq_ends
+#print axioms SeventyFive.heavy_vertex
+#print axioms SeventyFive.Opp.symm
+#print axioms SeventyFive.Opp.uniq
+#print axioms SeventyFive.exists_opp
+#print axioms SeventyFive.In.start
+#print axioms SeventyFive.In.step
+#print axioms SeventyFive.In.not_tri
+#print axioms SeventyFive.Mk.out
+#print axioms SeventyFive.mark_one
+#print axioms SeventyFive.mark_two
+#print axioms SeventyFive.mark_three
+#print axioms SeventyFive.mk_both
+#print axioms SeventyFive.sum_side
+#print axioms SeventyFive.sum_point
+#print axioms SeventyFive.exists_pays
+#print axioms SeventyFive.four_quads
+#print axioms SeventyFive.corners
+#print axioms SeventyFive.N_if
+#print axioms SeventyFive.yy_iff
+#print axioms SeventyFive.rq_end
+#print axioms SeventyFive.oo_edge
+#print axioms SeventyFive.four_sectors
+#print axioms SeventyFive.darts_od
+#print axioms SeventyFive.ordinary_vertex
+#print axioms SeventyFive.exchange
+#print axioms SeventyFive.sum_swap
+#print axioms SeventyFive.payments
+#print axioms SeventyFive.strips_bound
+#print axioms SeventyFive.others
+#print axioms SeventyFive.arrangement
+#print axioms SeventyFive.six
+#print axioms SeventyFive.wt_nonneg
+#print axioms SeventyFive.weightedBound
+#print axioms SeventyFive.bound_pos
+#print axioms SeventyFive.bound
+#print axioms SeventyFive.table
+#print axioms SeventyFive.cube_weighted
+#print axioms SeventyFive.parallel_needed
 end

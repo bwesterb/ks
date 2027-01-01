@@ -15,8 +15,9 @@ squared inner product with X on unit representatives.
   further bases have no horizontal slots. The example uses
   30 rays with X of degree two.
 
-These are hand arguments. Whether X at one is always possible
-at k = 4 without a prescription remains open here.
+These examples use hand arguments. The subsequent
+[091q](091q-two-stars-and-four-bases.md) proves X can
+always receive one at k = 4 without a prescription.
 
 ## 1. Four choices forced low
 

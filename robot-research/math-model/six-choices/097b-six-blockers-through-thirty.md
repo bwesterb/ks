@@ -161,7 +161,9 @@ with assertions enabled,
 
 ~~~bash
 set -eo pipefail
-w=$(mktemp -d)
+export TMPDIR="$HOME/tmp"
+mkdir -p "$TMPDIR"
+w=$(mktemp -d "$TMPDIR/six.XXXXXXXX")
 python3 -B side_build.py "$w"
 python3 -B octant_blocks.py > "$w/blocks"
 for t in {12..20}

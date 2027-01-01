@@ -186,7 +186,9 @@ C++20 compiler.
 
 ~~~bash
 set -eo pipefail
-w=$(mktemp -d)
+export TMPDIR="$HOME/tmp"
+mkdir -p "$TMPDIR"
+w=$(mktemp -d "$TMPDIR/six.XXXXXXXX")
 python3 -B support_build.py "$w"
 for t in 20 19
 do

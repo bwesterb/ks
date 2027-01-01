@@ -152,7 +152,9 @@ with assertions enabled,
 
 ~~~bash
 set -eo pipefail
-w=$(mktemp -d)
+export TMPDIR="$HOME/tmp"
+mkdir -p "$TMPDIR"
+w=$(mktemp -d "$TMPDIR/six.XXXXXXXX")
 python3 -B one_build.py "$w" 12 13 14
 for t in 12 13 14
 do

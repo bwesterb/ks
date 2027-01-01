@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import MissThree.Examples
+import MissThree.Exceptional
+import MissThree.ExceptionalTwo
+import MissThree.Main
+import MissThree.Setting
+import MissThree.TwoCommon
 import ForcedConway.Colour
 import ForcedConway.Examples
 import ForcedConway.Formula
@@ -13956,4 +13962,63 @@ section
 #print axioms ForcedConway.attained
 #print axioms ForcedConway.nineteen_met
 #print axioms ForcedConway.colouring_needed
+end
+
+section
+#print axioms MissThree.fill_gen
+#print axioms MissThree.top_of
+#print axioms MissThree.fill_pair
+#print axioms MissThree.same_filling
+#print axioms MissThree.frame_coords
+#print axioms MissThree.Ctx.swap
+#print axioms MissThree.Ctx.swapAB
+#print axioms MissThree.Ctx.swapBC
+#print axioms MissThree.Ctx.swapCD
+#print axioms MissThree.Bl.swapAB
+#print axioms MissThree.Bl.swapBC
+#print axioms MissThree.Bl.ab
+#print axioms MissThree.Bl.ac
+#print axioms MissThree.Bl.bc
+#print axioms MissThree.Bl.r
+#print axioms MissThree.Ctx.one
+#print axioms MissThree.finish_one
+#print axioms MissThree.finish_two
+#print axioms MissThree.free3
+#print axioms MissThree.ray_eq
+#print axioms MissThree.axis_form
+#print axioms MissThree.case_one
+#print axioms MissThree.case_two
+#print axioms MissThree.negative_numbers
+#print axioms MissThree.case_three_le
+#print axioms MissThree.case_three
+#print axioms MissThree.two_common
+#print axioms MissThree.second_of
+#print axioms MissThree.first_of
+#print axioms MissThree.three_core
+#print axioms MissThree.three_exceptional
+#print axioms MissThree.octant_match
+#print axioms MissThree.slopes_two
+#print axioms MissThree.two_exceptional
+#print axioms MissThree.octant_second
+#print axioms MissThree.exists_interior
+#print axioms MissThree.three_axes
+#print axioms MissThree.mkBl
+#print axioms MissThree.Ctx.pair
+#print axioms MissThree.witness
+#print axioms MissThree.plain_core
+#print axioms MissThree.three_common
+#print axioms MissThree.two_common_all
+#print axioms MissThree.blocked_pair
+#print axioms MissThree.four_miss_three
+#print axioms MissThree.root_form
+#print axioms MissThree.no_three_blocked
+#print axioms MissThree.two_blocked
+#print axioms MissThree.three_miss_four
+#print axioms MissThree.equality_three
+#print axioms MissThree.centres
+#print axioms MissThree.sums
+#print axioms MissThree.shared_bound
+#print axioms MissThree.Examples.peres
+#print axioms MissThree.Examples.uncol_needed
+#print axioms MissThree.Examples.slopes_met
 end

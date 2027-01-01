@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and forty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and forty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -390,6 +390,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SecondReturn/` | **Five directions: type 9 is impossible** ([064zn](../math-model/island-skeleton/064zn-a-return-to-the-second-interior.md), [064zn1](../math-model/island-skeleton/064zn1-tables-for-the-second-return.md)). One of the types of `FiveTools/`, for any number of directions. Mostly tests with unequal intervals, with fewer cases than the text. No hypotheses |
 | `SeventyFive/` | **30 directions have at most 75 right angles, and 31 at most 79** ([104d](../math-model/projective-incidences/104d-seventy-five-on-thirty.md)). For any `n ≥ 4` different directions in space with `m` right angles, `336 m ≤ 11 n² + 529 n − 250`; sharper when every direction has at least three right angles. Continues `SeventyTwo/`, by following the neighbours of a direction in a circle. No hypotheses and no cited theorem |
 | `IndependentHoles/` | **Any 31 directions have a colouring with four colours, one of them used at most three times** ([062f](../math-model/frame-cover/062f-three-independent-holes.md), [062g](../math-model/frame-cover/062g-independent-holes-through-thirty-one.md)). Different at every right angle; so at most three directions need to be left out for three colours, and these have no right angles between them. The same for any number of directions with at most 77 right angles. Named hypotheses: three chances in a random choice of axes, each computed by a program after a reduction by hand that is not proved here |
+| `GapIntegrals/` | **From three integrals to the chances of `IndependentHoles/`** ([062c](../math-model/frame-cover/062c-three-neighbours.md) section 3, [062f](../math-model/frame-cover/062f-three-independent-holes.md) section 3). In a random choice of axes, the chance that two directions at a right angle are nearest to the same axis is at most an explicit integral; likewise with a condition on the third direction of their base. So three holes suffice for 30 directions, with only the values of three integrals as hypotheses, computed by programs. For 31 directions one chance remains a hypothesis |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

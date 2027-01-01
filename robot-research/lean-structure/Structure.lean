@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import GapIntegrals.Arcs
+import GapIntegrals.Event
+import GapIntegrals.Examples
+import GapIntegrals.Group
+import GapIntegrals.Main
+import GapIntegrals.Sphere
+import GapIntegrals.Statement
 import IndependentHoles.Comb
 import IndependentHoles.Count
 import IndependentHoles.Examples
@@ -15965,4 +15972,99 @@ section
 #print axioms IndependentHoles.three_31
 #print axioms IndependentHoles.exception
 #print axioms IndependentHoles.numbers
+end
+
+section
+#print axioms GapIntegrals.ofIso_apply
+#print axioms GapIntegrals.iso_apply
+#print axioms GapIntegrals.det_iso
+#print axioms GapIntegrals.mv_mul
+#print axioms GapIntegrals.meas_mv
+#print axioms GapIntegrals.meas_mv_left
+#print axioms GapIntegrals.meas_mv_right
+#print axioms GapIntegrals.on_mv
+#print axioms GapIntegrals.ex_mv
+#print axioms GapIntegrals.nu_right
+#print axioms GapIntegrals.haar_eq
+#print axioms GapIntegrals.tu_on
+#print axioms GapIntegrals.mv_tu
+#print axioms GapIntegrals.meas_tu
+#print axioms GapIntegrals.spin
+#print axioms GapIntegrals.third_axis
+#print axioms GapIntegrals.near_add
+#print axioms GapIntegrals.meas_near
+#print axioms GapIntegrals.window
+#print axioms GapIntegrals.L_nonneg
+#print axioms GapIntegrals.overlap
+#print axioms GapIntegrals.two_arcs
+#print axioms GapIntegrals.one_arc
+#print axioms GapIntegrals.near_of
+#print axioms GapIntegrals.M_bounds
+#print axioms GapIntegrals.near_M
+#print axioms GapIntegrals.near_U
+#print axioms GapIntegrals.centres
+#print axioms GapIntegrals.ax_null
+#print axioms GapIntegrals.polar
+#print axioms GapIntegrals.near_shift
+#print axioms GapIntegrals.ab_unit
+#print axioms GapIntegrals.tu_two
+#print axioms GapIntegrals.top_near
+#print axioms GapIntegrals.gp_near
+#print axioms GapIntegrals.centres'
+#print axioms GapIntegrals.null_add
+#print axioms GapIntegrals.gamma_bounds
+#print axioms GapIntegrals.spin_both
+#print axioms GapIntegrals.spin_one
+#print axioms GapIntegrals.third
+#print axioms GapIntegrals.spin_flag
+#print axioms GapIntegrals.meas_cy
+#print axioms GapIntegrals.slice
+#print axioms GapIntegrals.shift
+#print axioms GapIntegrals.reflect
+#print axioms GapIntegrals.split
+#print axioms GapIntegrals.fold
+#print axioms GapIntegrals.sphere
+#print axioms GapIntegrals.meas_A
+#print axioms GapIntegrals.meas_M
+#print axioms GapIntegrals.meas_U
+#print axioms GapIntegrals.meas_L
+#print axioms GapIntegrals.meas_H
+#print axioms GapIntegrals.L_le
+#print axioms GapIntegrals.H_nonneg
+#print axioms GapIntegrals.H_le
+#print axioms GapIntegrals.A_bounds
+#print axioms GapIntegrals.meas_ha
+#print axioms GapIntegrals.meas_hb
+#print axioms GapIntegrals.to_real
+#print axioms GapIntegrals.meas_F1
+#print axioms GapIntegrals.meas_F3
+#print axioms GapIntegrals.meas_F5
+#print axioms GapIntegrals.root_pos
+#print axioms GapIntegrals.half_range
+#print axioms GapIntegrals.sin_gt
+#print axioms GapIntegrals.sin_le
+#print axioms GapIntegrals.int_F1
+#print axioms GapIntegrals.int_F3
+#print axioms GapIntegrals.int_F5
+#print axioms GapIntegrals.meas_both
+#print axioms GapIntegrals.top_neg
+#print axioms GapIntegrals.gp_neg
+#print axioms GapIntegrals.index_free
+#print axioms GapIntegrals.triple
+#print axioms GapIntegrals.bessel
+#print axioms GapIntegrals.meas_cr
+#print axioms GapIntegrals.add_cr
+#print axioms GapIntegrals.both_le
+#print axioms GapIntegrals.flag_le
+#print axioms GapIntegrals.mean_cr
+#print axioms GapIntegrals.ex_third
+#print axioms GapIntegrals.top_unit
+#print axioms GapIntegrals.P_range
+#print axioms GapIntegrals.edge_bound
+#print axioms GapIntegrals.edgeChance
+#print axioms GapIntegrals.flag_bound
+#print axioms GapIntegrals.flagChance
+#print axioms GapIntegrals.through30
+#print axioms GapIntegrals.through77
+#print axioms GapIntegrals.through31
 end

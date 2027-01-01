@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CompletedPairs.Cliques
+import CompletedPairs.Match
+import CompletedPairs.Obstruction
+import CompletedPairs.Rays
 import OddCycleMoves.Count
 import OddCycleMoves.Gaps
 import OddCycleMoves.Main
@@ -17651,4 +17655,45 @@ section
 #print axioms OddCycleMoves.main
 #print axioms OddCycleMoves.thirteen
 #print axioms OddCycleMoves.sys_of_rays
+end
+
+section
+#print axioms CompletedPairs.mem_star
+#print axioms CompletedPairs.Sys.eq
+#print axioms CompletedPairs.Extra.symm
+#print axioms CompletedPairs.added_pair
+#print axioms CompletedPairs.added_card
+#print axioms CompletedPairs.Sys.base_iff
+#print axioms CompletedPairs.Sys.added_iff
+#print axioms CompletedPairs.Sys.frame_adj
+#print axioms CompletedPairs.Sys.adj_iff
+#print axioms CompletedPairs.Sys.once
+#print axioms CompletedPairs.Sys.triangle
+#print axioms CompletedPairs.star_clique
+#print axioms CompletedPairs.Sys.clique_ray
+#print axioms CompletedPairs.Sys.big_iff
+#print axioms CompletedPairs.Sys.star_inj
+#print axioms CompletedPairs.Sys.cliques_at
+#print axioms CompletedPairs.Sys.k_eq
+#print axioms CompletedPairs.Sys.d_eq
+#print axioms CompletedPairs.Critical.covered
+#print axioms CompletedPairs.Critical.k_ge
+#print axioms CompletedPairs.Critical.d_ge
+#print axioms CompletedPairs.Sys.full_iff
+#print axioms CompletedPairs.big_map
+#print axioms CompletedPairs.ray_map
+#print axioms CompletedPairs.recover
+#print axioms CompletedPairs.covers_iff
+#print axioms CompletedPairs.parts_le
+#print axioms CompletedPairs.covers_of
+#print axioms CompletedPairs.verts_disj
+#print axioms CompletedPairs.oddIn_parts
+#print axioms CompletedPairs.parts_oddIn
+#print axioms CompletedPairs.matching_iff
+#print axioms CompletedPairs.Sys.family_iff
+#print axioms CompletedPairs.Sys.colouring_matching
+#print axioms CompletedPairs.Sys.colourable_iff
+#print axioms CompletedPairs.Sys.edge_bases
+#print axioms CompletedPairs.Sys.two_next
+#print axioms CompletedPairs.of_rays
 end

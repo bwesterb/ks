@@ -97,7 +97,7 @@ The right side is strictly smaller than
     1/(4x) + 2R²/(1+y²).
 
 To see this use T < 1/(4u). The product
-[1+Z/(L+RT)](1+uT/L) is less than two. Subtracting
+(1+Z/(L+RT))(1+uT/L) is less than two. Subtracting
 two and dividing by RT/(L+RT) gives
 
     2u/R + L/R² + (uT/L)(1+L/R²) − 1 < 0,

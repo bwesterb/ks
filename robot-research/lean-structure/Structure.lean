@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RootedFrames.Examples
+import RootedFrames.Forms
+import RootedFrames.Labels
+import RootedFrames.Main
+import RootedFrames.Statement
 import CaseTrees.Bits
 import CaseTrees.Checks
 import CaseTrees.EightAAll
@@ -13431,4 +13436,92 @@ section
 #print axioms CaseTrees.Examples.refused
 #print axioms CaseTrees.Examples.triangle_not
 #print axioms CaseTrees.Examples.not_closed
+end
+
+section
+#print axioms RootedFrames.sel_free
+#print axioms RootedFrames.sel_hits
+#print axioms RootedFrames.may_symm
+#print axioms RootedFrames.three_of
+#print axioms RootedFrames.repair
+#print axioms RootedFrames.closed_free
+#print axioms RootedFrames.closed_hits
+#print axioms RootedFrames.unlisted
+#print axioms RootedFrames.off_cases
+#print axioms RootedFrames.triple_or_side
+#print axioms RootedFrames.fourth
+#print axioms RootedFrames.triple_word
+#print axioms RootedFrames.side_cases
+#print axioms RootedFrames.side_word
+#print axioms RootedFrames.axis_cases
+#print axioms RootedFrames.on_axis
+#print axioms RootedFrames.count
+#print axioms RootedFrames.four_triples
+#print axioms RootedFrames.oneSign_hits
+#print axioms RootedFrames.two_triples
+#print axioms RootedFrames.three_triples
+#print axioms RootedFrames.avoid_iff
+#print axioms RootedFrames.isAxis_iff
+#print axioms RootedFrames.isPlane_iff
+#print axioms RootedFrames.isInner_iff
+#print axioms RootedFrames.trio_forall
+#print axioms RootedFrames.trio_exists
+#print axioms RootedFrames.mem_basesOf
+#print axioms RootedFrames.sideB_iff
+#print axioms RootedFrames.commonB_iff
+#print axioms RootedFrames.passes_iff
+#print axioms RootedFrames.octant_of
+#print axioms RootedFrames.in_sel
+#print axioms RootedFrames.omits_sel
+#print axioms RootedFrames.strongest
+#print axioms RootedFrames.may_of_orth
+#print axioms RootedFrames.axis_orth
+#print axioms RootedFrames.label_axis
+#print axioms RootedFrames.label_plane
+#print axioms RootedFrames.label_inner
+#print axioms RootedFrames.adj_may
+#print axioms RootedFrames.base_types
+#print axioms RootedFrames.not_coloured
+#print axioms RootedFrames.repair_test
+#print axioms RootedFrames.repair_fails
+#print axioms RootedFrames.frame_unlisted
+#print axioms RootedFrames.share
+#print axioms RootedFrames.frame_of_base
+#print axioms RootedFrames.form_of
+#print axioms RootedFrames.exists_form
+#print axioms RootedFrames.different
+#print axioms RootedFrames.exists_passes
+#print axioms RootedFrames.discard
+#print axioms RootedFrames.ks_form
+#print axioms RootedFrames.turn_pos
+#print axioms RootedFrames.turn_self
+#print axioms RootedFrames.turn_sg
+#print axioms RootedFrames.turn_sg'
+#print axioms RootedFrames.shift_frame
+#print axioms RootedFrames.exists_form_at
+#print axioms RootedFrames.search
+#print axioms RootedFrames.perm_others
+#print axioms RootedFrames.perm_octant
+#print axioms RootedFrames.permute_frame
+#print axioms RootedFrames.act_frame
+#print axioms RootedFrames.IsSymm.iff
+#print axioms RootedFrames.clique_map
+#print axioms RootedFrames.Exact.comp
+#print axioms RootedFrames.coloured_comp
+#print axioms RootedFrames.start_form
+#print axioms RootedFrames.forms_suffice
+#print axioms RootedFrames.bad_only_repair
+#print axioms RootedFrames.bad_discarded
+#print axioms RootedFrames.good_passes
+#print axioms RootedFrames.bad_coloured
+#print axioms RootedFrames.sw_sw
+#print axioms RootedFrames.swap33_symm
+#print axioms RootedFrames.swapped_passes
+#print axioms RootedFrames.peres
+#print axioms RootedFrames.inner4
+#print axioms RootedFrames.adj4
+#print axioms RootedFrames.e4_orthonormal
+#print axioms RootedFrames.at4
+#print axioms RootedFrames.place4
+#print axioms RootedFrames.four_turned
 end

@@ -63,6 +63,17 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PathTwoInteriors.Common
+import PathTwoInteriors.Exclude
+import PathTwoInteriors.Main
+import PathTwoInteriors.NegOne
+import PathTwoInteriors.NegThree
+import PathTwoInteriors.NegTwo
+import PathTwoInteriors.PosFour
+import PathTwoInteriors.PosOne
+import PathTwoInteriors.PosThree
+import PathTwoInteriors.PosTwo
+import PathTwoInteriors.Tests
 import ThirteenBelowThirty.Examples
 import ThirteenBelowThirty.Main
 import ThirteenBelowThirty.Statement
@@ -16876,4 +16887,62 @@ section
 #print axioms ThirteenBelowThirty.thirty
 #print axioms ThirteenBelowThirty.Examples.sums
 #print axioms ThirteenBelowThirty.Examples.root_three
+end
+
+section
+#print axioms PathTwoInteriors.Pa.mirror
+#print axioms PathTwoInteriors.Pa.ad
+#print axioms PathTwoInteriors.Pa.be
+#print axioms PathTwoInteriors.Pa.ce
+#print axioms PathTwoInteriors.Pa.cd
+#print axioms PathTwoInteriors.Pa.co
+#print axioms PathTwoInteriors.Co.pos
+#print axioms PathTwoInteriors.Co.id1
+#print axioms PathTwoInteriors.Co.axis
+#print axioms PathTwoInteriors.mxl
+#print axioms PathTwoInteriors.mxr
+#print axioms PathTwoInteriors.Pa.ad'
+#print axioms PathTwoInteriors.Pa.be'
+#print axioms PathTwoInteriors.Pa.ce'
+#print axioms PathTwoInteriors.Pa.cd'
+#print axioms PathTwoInteriors.rec1
+#print axioms PathTwoInteriors.rpos
+#print axioms PathTwoInteriors.rneg
+#print axioms PathTwoInteriors.Co.gT
+#print axioms PathTwoInteriors.Co.neg
+#print axioms PathTwoInteriors.Pa.cdPos
+#print axioms PathTwoInteriors.Pa.cePos
+#print axioms PathTwoInteriors.Co.entries
+#print axioms PathTwoInteriors.Co.adId
+#print axioms PathTwoInteriors.Pa.adPosT
+#print axioms PathTwoInteriors.Pa.negN
+#print axioms PathTwoInteriors.Pa.negPos
+#print axioms PathTwoInteriors.Co.neg2
+#print axioms PathTwoInteriors.sqlt
+#print axioms PathTwoInteriors.Pa.ceB
+#print axioms PathTwoInteriors.Co.ord
+#print axioms PathTwoInteriors.Pa.negNegPos
+#print axioms PathTwoInteriors.Pa.negNegNeg
+#print axioms PathTwoInteriors.Pa.negT
+#print axioms PathTwoInteriors.Co.posT
+#print axioms PathTwoInteriors.Pa.beZero
+#print axioms PathTwoInteriors.Pa.posA
+#print axioms PathTwoInteriors.Pa.posB
+#print axioms PathTwoInteriors.Pa.posC
+#print axioms PathTwoInteriors.tri
+#print axioms PathTwoInteriors.triNeg
+#print axioms PathTwoInteriors.Co.proj
+#print axioms PathTwoInteriors.pjC
+#print axioms PathTwoInteriors.ng
+#print axioms PathTwoInteriors.Pa.bed
+#print axioms PathTwoInteriors.mkIn
+#print axioms PathTwoInteriors.Pa.ebd
+#print axioms PathTwoInteriors.Pa.cda
+#print axioms PathTwoInteriors.Pa.bcd
+#print axioms PathTwoInteriors.Co.far
+#print axioms PathTwoInteriors.Pa.posD
+#print axioms PathTwoInteriors.Pa.posE
+#print axioms PathTwoInteriors.Pa.posF
+#print axioms PathTwoInteriors.Pa.posAll
+#print axioms PathTwoInteriors.type_fourteen
 end

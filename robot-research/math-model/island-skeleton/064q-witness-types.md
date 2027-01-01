@@ -43,6 +43,11 @@ such an intersection requires **(A·B)(B·C)(C·A) > 0**.
 After orienting for positive inner products, the projected
 angles at both meeting blockers are acute by
 [064zr](064zr-the-two-meeting-blockers.md).
+[064zt](064zt-no-intersecting-witnesses.md) excludes this
+last case. Thus **the three witnesses are pairwise disjoint**,
+and the five choices, F and the witnesses require **fourteen
+distinct rays**. Only the six formal types 12 through 17 remain
+at this step.
 
 By [064zj](064zj-axes-are-free.md), dropping any nonempty
 subset of A,B,C must already fail on their stars with

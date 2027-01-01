@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import InteriorBases.Main
 import NineFromFourteen.Main
 import GeneratingClasses.Classes
 import GeneratingClasses.Main
@@ -17753,4 +17754,13 @@ section
 #print axioms NineFromFourteen.fourfold_sum
 #print axioms NineFromFourteen.fourfold_rest
 #print axioms NineFromFourteen.fourfold_threes
+end
+
+section
+#print axioms InteriorBases.one_side
+#print axioms InteriorBases.touch_card
+#print axioms InteriorBases.inner_card
+#print axioms InteriorBases.touch_sum
+#print axioms InteriorBases.counts
+#print axioms InteriorBases.three_interior
 end

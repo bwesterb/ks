@@ -27,6 +27,7 @@ proofs exclude types [5](064x-two-reciprocal-blockers.md),
 [6](064z-a-chain-of-three-witnesses.md) and
 [7](064za-two-witnesses-using-the-interiors.md).
 Type 2 is excluded in [064zg](064zg-the-third-witness-points-back.md).
+Type 3 is excluded in [064zi](064zi-the-last-blocker-uses-b.md).
 
 ## 1. Choosing witnesses
 

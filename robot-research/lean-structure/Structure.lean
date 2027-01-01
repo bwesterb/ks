@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import GeneratingClasses.Classes
+import GeneratingClasses.Main
+import GeneratingClasses.Statement
 import SixtyNineAngles.Main
 import CompletedPairs.Cliques
 import CompletedPairs.Match
@@ -17704,4 +17707,28 @@ section
 #print axioms SixtyNineAngles.sixty_nine
 #print axioms SixtyNineAngles.obstruction
 #print axioms SixtyNineAngles.ks_thirty
+end
+
+section
+#print axioms GeneratingClasses.signs_free
+#print axioms GeneratingClasses.Generation.obstacle
+#print axioms GeneratingClasses.three_of_available
+#print axioms GeneratingClasses.through_nine
+#print axioms GeneratingClasses.deg091
+#print axioms GeneratingClasses.selectable_ten
+#print axioms GeneratingClasses.unsigned
+#print axioms GeneratingClasses.generates
+#print axioms GeneratingClasses.not_reached
+#print axioms GeneratingClasses.fails_iff
+#print axioms GeneratingClasses.mem_bases
+#print axioms GeneratingClasses.sys
+#print axioms GeneratingClasses.mul_eq
+#print axioms GeneratingClasses.one_failure
+#print axioms GeneratingClasses.fails_at
+#print axioms GeneratingClasses.two_labels
+#print axioms GeneratingClasses.two_classes
+#print axioms GeneratingClasses.nx
+#print axioms GeneratingClasses.th
+#print axioms GeneratingClasses.generates_shared
+#print axioms GeneratingClasses.class_of_ten
 end

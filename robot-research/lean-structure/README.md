@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eighty-one folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eighty-two folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -426,6 +426,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OddCycleMoves/` | **The places a second hole can move to form one odd ring or separate paths**, without hypotheses: each direction in one or two bases, no 010 colouring, and a three-colouring that leaves out two directions. For a suitable such colouring, hold one left-out direction and one whole colour class fixed: the possible second holes are the directions common to all odd rings of what remains, and the moves between them form one odd ring or separate paths; at 13 bases at most four paths ([107g](../math-model/two-hole-repair/107g-which-holes-keep-a-class.md) §1–3) |
 | `CompletedPairs/` | **Give every extra right angle a base of its own, and a 010 colouring becomes a matching**: in a smallest system the graph on these bases determines the system's right angles and bases; once the values of the directions in three or more of these bases are chosen, the colourings are the matchings that cover all bases still without a 1, and if there is none, removing some of the bases leaves too many odd parts ([108c](../math-model/basis-graph/108c-completing-the-pairs.md) §1, §5). No hypotheses |
 | `SixtyNineAngles/` | **Thirty directions, each in a base, with at most 69 right angles: leave out at most two and the rest has a three-colouring** ([062h](../math-model/frame-cover/062h-sixty-nine-pairs.md)). The chance in `RestoredHoles/` is now replaced by integrals, through `RestorationChance/`. Named hypotheses: the computed values of two integrals and the comparisons in `extra_pairs.py` |
+| `GeneratingClasses/` | **In a smallest system of at most 30 directions and 14 bases, directions without a right angle among them that meet all bases but one fix the whole system through cross products**, with one possible exception: the missed base consists of three directions in no other base, with one extra right angle each, and then they fix everything but that base ([107i](../math-model/two-hole-repair/107i-two-generating-classes.md)). Named hypotheses: four searches, and the results it cites (among them 064, 093, 091m and 092e) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

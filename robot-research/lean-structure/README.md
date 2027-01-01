@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -415,6 +415,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SixForOneMiss/` | **In a system without a 010 colouring: if directions of which no two are at a right angle meet all bases but one, there are at least six of them**, from three cases that are still open in Lean ([064zzh](../math-model/island-skeleton/064zzh-six-for-one-miss.md); it also gives [096](../math-model/two-misses/096-four-centres-and-two-bases.md)). The other types are all proved. Named hypotheses: the small range left in type 4, type 17, and the case where one direction of the base has two blockers |
 | `RestorationChance/` | **The chance that a deleted direction can be put back is at least an explicit integral** ([062d](../math-model/frame-cover/062d-two-holes-through-twenty-nine.md) §7). Until now `RestoredHoles/` assumed this. One named hypothesis is left: the table of the program is at most that integral |
 | `BasisGraph/` | **The graph of bases determines the whole structure**: which bases share which direction, and how many directions each base has for itself. Also an exact count of the 010 colourings of the bases alone, and two ways to make a structure smaller without changing the question ([108](../math-model/basis-graph/108-what-the-graph-of-bases-determines.md) §1–2). No hypotheses. Not included: the results in §3–5 that need a program |
+| `LastRange/` | **Five directions never suffice, type 4 is complete**, without hypotheses ([064zk](../math-model/island-skeleton/064zk-the-third-witness-uses-both.md) §7, [064zzk](../math-model/island-skeleton/064zzk-two-tests-for-the-third-witness.md)). With it the theorem of `SixForOneMiss/` has two named hypotheses left: type 17, and the case where one direction of the base has two blockers |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

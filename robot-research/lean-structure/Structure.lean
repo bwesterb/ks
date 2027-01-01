@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LastRange.Algebra
+import LastRange.Main
+import LastRange.Range
+import LastRange.TestThree
+import LastRange.TestTwo
+import LastRange.Tests
 import BasisGraph.Count
 import BasisGraph.Examples
 import BasisGraph.Place
@@ -17319,4 +17325,25 @@ section
 #print axioms BasisGraph.ring5_str
 #print axioms BasisGraph.ring5_count
 #print axioms BasisGraph.ring5_tight
+end
+
+section
+#print axioms LastRange.core
+#print axioms LastRange.first_row
+#print axioms LastRange.Rng.lV
+#print axioms LastRange.Rng.u_big
+#print axioms LastRange.Rng.QN
+#print axioms LastRange.Rng.quot
+#print axioms LastRange.Rng.small
+#print axioms LastRange.Rng.not_small
+#print axioms LastRange.Rng.Xy
+#print axioms LastRange.Rng.third
+#print axioms LastRange.Pos.bdc
+#print axioms LastRange.Pos.aec
+#print axioms LastRange.Pos.bae
+#print axioms LastRange.rng_of_rest
+#print axioms LastRange.four_rest
+#print axioms LastRange.type_four
+#print axioms LastRange.five_miss_two
+#print axioms LastRange.fewer
 end

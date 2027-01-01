@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RestorationChance.Examples
+import RestorationChance.Law
+import RestorationChance.Main
+import RestorationChance.Region
+import RestorationChance.Statement
+import RestorationChance.Two
+import RestorationChance.Volume
 import SixForOneMiss.Main
 import ThirdWitness.Large
 import ThirdWitness.LargeEnd
@@ -17157,4 +17164,82 @@ section
 #print axioms SixForOneMiss.no_type
 #print axioms SixForOneMiss.five_miss_two
 #print axioms SixForOneMiss.fewer
+end
+
+section
+#print axioms RestorationChance.mx_two
+#print axioms RestorationChance.forall_ne
+#print axioms RestorationChance.beats_scale
+#print axioms RestorationChance.beats_two
+#print axioms RestorationChance.trig
+#print axioms RestorationChance.evt_of_region
+#print axioms RestorationChance.nz_map
+#print axioms RestorationChance.px_map
+#print axioms RestorationChance.py_map
+#print axioms RestorationChance.meas_nz
+#print axioms RestorationChance.meas_px
+#print axioms RestorationChance.meas_py
+#print axioms RestorationChance.co_iso
+#print axioms RestorationChance.co_map
+#print axioms RestorationChance.meas_co
+#print axioms RestorationChance.ex_rot2
+#print axioms RestorationChance.two_map
+#print axioms RestorationChance.law2
+#print axioms RestorationChance.lint3
+#print axioms RestorationChance.meas_pt
+#print axioms RestorationChance.lintE
+#print axioms RestorationChance.lint_scale
+#print axioms RestorationChance.outer
+#print axioms RestorationChance.inner3
+#print axioms RestorationChance.int_s
+#print axioms RestorationChance.int_rt
+#print axioms RestorationChance.region_iff
+#print axioms RestorationChance.meas_region
+#print axioms RestorationChance.meas_Cs
+#print axioms RestorationChance.pt_in
+#print axioms RestorationChance.pt_norm
+#print axioms RestorationChance.nz_smul
+#print axioms RestorationChance.RR_pos
+#print axioms RestorationChance.WW_pos
+#print axioms RestorationChance.vrel
+#print axioms RestorationChance.first
+#print axioms RestorationChance.second
+#print axioms RestorationChance.nx
+#print axioms RestorationChance.ny
+#print axioms RestorationChance.oxy
+#print axioms RestorationChance.px_eq
+#print axioms RestorationChance.py_eq
+#print axioms RestorationChance.in_Cs
+#print axioms RestorationChance.ball1
+#print axioms RestorationChance.ball2
+#print axioms RestorationChance.meas_Ks
+#print axioms RestorationChance.second_point
+#print axioms RestorationChance.two_lower
+#print axioms RestorationChance.sg_cases
+#print axioms RestorationChance.sg_abs
+#print axioms RestorationChance.sg_sq
+#print axioms RestorationChance.coo_act
+#print axioms RestorationChance.mx_le
+#print axioms RestorationChance.abs_act
+#print axioms RestorationChance.mx_act
+#print axioms RestorationChance.nn_act
+#print axioms RestorationChance.beats_act
+#print axioms RestorationChance.evt_act
+#print axioms RestorationChance.act_on
+#print axioms RestorationChance.act_map
+#print axioms RestorationChance.meas_act
+#print axioms RestorationChance.ori_map
+#print axioms RestorationChance.meas_ori
+#print axioms RestorationChance.frame_facts
+#print axioms RestorationChance.evt_of_Cs
+#print axioms RestorationChance.meas_D
+#print axioms RestorationChance.meas_Part
+#print axioms RestorationChance.part_disj
+#print axioms RestorationChance.flip_flip
+#print axioms RestorationChance.ori_flip
+#print axioms RestorationChance.sum_D
+#print axioms RestorationChance.integral_le
+#print axioms RestorationChance.chance
+#print axioms RestorationChance.table
+#print axioms RestorationChance.region_point
 end

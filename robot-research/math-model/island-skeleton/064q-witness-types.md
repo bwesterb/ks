@@ -29,6 +29,10 @@ proofs exclude types [5](064x-two-reciprocal-blockers.md),
 Type 2 is excluded in [064zg](064zg-the-third-witness-points-back.md).
 Type 3 is excluded in [064zi](064zi-the-last-blocker-uses-b.md).
 
+By [064zj](064zj-axes-are-free.md), dropping any nonempty
+subset of A,B,C must already fail on their stars with
+the other selections kept and no axis prescribed.
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

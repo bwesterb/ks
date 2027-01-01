@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LeafMeasure.Mass
+import LeafMeasure.Pay
+import LeafMeasure.Steps
+import LeafMeasure.Tree
 import SeventeenPairs.Core
 import SeventeenPairs.Main
 import SeventeenPairs.Numbers
@@ -14641,4 +14645,51 @@ section
 #print axioms SeventeenPairs.cyclic
 #print axioms SeventeenPairs.conflicts
 #print axioms SeventeenPairs.seventeen_pairs
+end
+
+section
+#print axioms LeafMeasure.Side.symm
+#print axioms LeafMeasure.inner_axis
+#print axioms LeafMeasure.Side.axis
+#print axioms LeafMeasure.Side.sum
+#print axioms LeafMeasure.Side.other
+#print axioms LeafMeasure.sqc_sum
+#print axioms LeafMeasure.sqc_pos
+#print axioms LeafMeasure.two_lt
+#print axioms LeafMeasure.bessel
+#print axioms LeafMeasure.along
+#print axioms LeafMeasure.first_high
+#print axioms LeafMeasure.ends
+#print axioms LeafMeasure.same_label
+#print axioms LeafMeasure.consecutive
+#print axioms LeafMeasure.self_mem
+#print axioms LeafMeasure.not_mem
+#print axioms LeafMeasure.step_mem
+#print axioms LeafMeasure.compl
+#print axioms LeafMeasure.disjoint_branches
+#print axioms LeafMeasure.exists_branch
+#print axioms LeafMeasure.tree_sum
+#print axioms LeafMeasure.branch_sum
+#print axioms LeafMeasure.Sides.inj
+#print axioms LeafMeasure.mass_pos
+#print axioms LeafMeasure.one_label
+#print axioms LeafMeasure.share_side
+#print axioms LeafMeasure.one_end
+#print axioms LeafMeasure.missing
+#print axioms LeafMeasure.leaf_sum
+#print axioms LeafMeasure.coords
+#print axioms LeafMeasure.edge_one
+#print axioms LeafMeasure.leaf_count
+#print axioms LeafMeasure.mass_total
+#print axioms LeafMeasure.marginal
+#print axioms LeafMeasure.exists_arrows
+#print axioms LeafMeasure.one_arrow
+#print axioms LeafMeasure.arrows_in
+#print axioms LeafMeasure.arrow_sum
+#print axioms LeafMeasure.root
+#print axioms LeafMeasure.away
+#print axioms LeafMeasure.root_between
+#print axioms LeafMeasure.one_direction
+#print axioms LeafMeasure.three_le_pay
+#print axioms LeafMeasure.ck_three
 end

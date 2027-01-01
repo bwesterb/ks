@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventeen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eighteen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -362,6 +362,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FiveFurther/` | **Two stars and five more bases can force a 0** ([091n](../math-model/cubic-zero/091n-four-and-five-further-bases.md)). An explicit example: two directions with all bases through them, and five further bases, such that the direction at a right angle to both cannot be 1. Exactly 104 choices of the fifth base do this, each of the bases is needed, and the figure is rigid. No hypotheses. The sorting of the 104 into 14 classes is not included |
 | `FiveShared/` | **Two halves of a system share at least five directions** ([057zzbj](../math-model/small-cuts/057zzbj-five-shared-rays.md), [057zzbl](../math-model/small-cuts/057zzbl-five-free-marks.md)). Divide a system of at most 31 directions into two overlapping parts of at most 18, with every right angle inside one of them. Then the parts have at least five directions in common; and at 30 and 31 directions at least five remain free after the common bases are taken into account. The arguments by hand are proved; the programs and the earlier results are named hypotheses |
 | `SeventeenPairs/` | **One full base: a forced 0 needs seventeen further bases** ([091t](../math-model/cubic-zero/091t-forty-six-rays-with-one-full-basis.md), sections 1 to 4). Suppose every base but one contains a direction at a right angle to `h`. If `h` can never be 1, at least seventeen of these bases do not contain `h`. The proof follows chains of forced directions round `h` and adds up how much height they lose. No hypotheses. That 46 directions are needed, and the example with 46, are not included |
+| `LeafMeasure/` | **Squared cosines as a walk in a tree** ([095](../math-model/frame-skeleton/095-a-measure-on-the-leaves.md)). Fix three axes. Right angles whose plane contains an axis form a tree, and the three squared cosines of a direction are the chances of reaching a random end of the tree through its three branches. So a further right angle in the tree has to lie strictly inside a path towards the root, which gives a test before any labels are chosen. Checked on Conway and Kochen's 31 directions. No hypotheses; that the tree closes no ring is assumed in the statements and comes from [033](../math-model/README.md). The averaged inequality is not included |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

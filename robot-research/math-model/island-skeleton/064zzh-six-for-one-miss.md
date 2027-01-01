@@ -124,6 +124,9 @@ done
 ~~~
 
 The box calculations give the following leaf counts.
+Type 14 now has a [hand alternative](064zy3-two-triples-suffice.md)
+to its 518-box check. The other three rows still enter the
+proof as written.
 
 | Type | Program | Boxes | Maximum depth |
 |---:|---|---:|---:|

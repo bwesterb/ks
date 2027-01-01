@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -353,6 +353,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `EightyAngles/` | **Thirty directions with eighty right angles** ([077c](../math-model/independence/077c-eighty-right-angles.md)). If thirty directions have at least 80 right angles between them, some ten of them lie within 45° of one direction, so no two of the ten are at a right angle. The proof averages over all directions and uses an exact identity for the sum of the squared cosines. No hypotheses. Whether thirty directions with so many right angles exist is not known |
 | `MissedAngles/` | **How far apart a selection must reach if it misses two or three bases** ([088](../math-model/selection-diameter/088-two-missing-bases.md), [088c](../math-model/selection-diameter/088c-three-missing-bases.md), and section 1 of [088b](../math-model/selection-diameter/088b-sharp-three-bases.md)). Choose directions, no two at a right angle, so that two bases are left without a 1 and no choice in them fits. Then two of the chosen directions are at least about 54.58° apart; with three such bases more than 46.29°. No hypotheses. Not included: the test for 29 directions in section 4 of 088 |
 | `RepeatedNine/` | **Nine bases with 31 pairs in contact and a repeated right angle** ([056bp41](../math-model/base-types/056bp41-repeated-nine.md)). Such nine bases have one of 745 graphs on their directions. Proved without hypotheses: where such lists come from, two forms in all, the case with free pairs, and the two tables. Hypotheses: the two searches, and for some graphs the coordinates and factors they give. That no two of the 745 graphs are the same up to numbering is not shown |
+| `ThreeBases/` | **The exact cap for three bases** ([088b](../math-model/selection-diameter/088b-sharp-three-bases.md)). For any three bases and any direction `h` one can choose a direction in each base, no two at a right angle, each with squared cosine to `h` at least 0.195815…; no larger number works. So in a system without a colouring, the directions inside a cap with `sin²ρ` below that number leave at least four bases without a 1. No hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

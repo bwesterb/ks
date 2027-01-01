@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeBases.Main
+import ThreeBases.Sharp
+import ThreeBases.Statement
 import RepeatedNine.Bases
 import RepeatedNine.Bases0
 import RepeatedNine.Bases1
@@ -14262,4 +14265,23 @@ section
 #print axioms RepeatedNine.searches_met
 #print axioms RepeatedNine.tables
 #print axioms RepeatedNine.loose_rays
+end
+
+section
+#print axioms ThreeBases.exists_t0
+#print axioms ThreeBases.K_max
+#print axioms ThreeBases.D_bounds
+#print axioms ThreeBases.avail_cap
+#print axioms ThreeBases.extends_cap
+#print axioms ThreeBases.formula_one
+#print axioms ThreeBases.formula_two
+#print axioms ThreeBases.step
+#print axioms ThreeBases.three_bases_choice
+#print axioms ThreeBases.cap_extends
+#print axioms ThreeBases.cap_misses_four
+#print axioms ThreeBases.base_of
+#print axioms ThreeBases.height3
+#print axioms ThreeBases.configuration
+#print axioms ThreeBases.sharp
+#print axioms ThreeBases.closed_cap_fails
 end

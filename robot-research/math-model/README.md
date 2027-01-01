@@ -230,6 +230,7 @@ See [076, forty pointed problems](handoff/076-forty-pointed-problems.md) for a h
 * [034d, forts and counterexamples](skeleton-general/034d-forts-and-counterexamples.md) gives real ray-critical examples needing three extra rays from every base at order 44, six at order 60, and unboundedly many in a recursive family. The two-start question at 29 and 30 remains open.
 * [034e, five starting rays](skeleton-general/034e-five-starts-through-twelve-bases.md) improves six to **five beyond every base** through 12 bases on at most 30 rays. Choosing the largest available gain limits how many edges can occur later.
 * [034f, four starting rays](skeleton-general/034f-four-starts-at-eleven-bases.md) reduces this to **four beyond every base** at 11 bases on 29 or 30 rays, by keeping track of vertices still needing a base.
+* [034g, two starts at high edge counts](skeleton-general/034g-two-starts-at-high-edge-counts.md) proves **some basis and two more rays suffice at 69 perpendicular pairs on 29 rays or 72 on 30**. In fact any seven rays take at most one more start. At 75 pairs on 30 rays the two-start result holds from every basis.
 * [035, one starting ray](one-generator/035-reconstructing-from-one-ray.md) shows that a graph generated from a base and one more ray has only real placements up to a unitary transformation. Includes a 13-ray rigidity certificate inside Conway–Kochen 31 and a census. In every saved order-28 candidate, **any base and at most two other rays suffice**.
 
 ## Choosing one ray for a group of bases

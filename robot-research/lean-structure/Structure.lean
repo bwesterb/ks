@@ -63,6 +63,23 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoColumns.Columns
+import TwoColumns.Cut
+import TwoColumns.Examples
+import TwoColumns.Fano
+import TwoColumns.Few
+import TwoColumns.FewRigid
+import TwoColumns.FourMarks
+import TwoColumns.Least
+import TwoColumns.Main
+import TwoColumns.Metric
+import TwoColumns.MetricData
+import TwoColumns.Model
+import TwoColumns.Pair
+import TwoColumns.Points
+import TwoColumns.Sides
+import TwoColumns.Statement
+import TwoColumns.Strings
 import SharedRays.Examples
 import SharedRays.Main
 import SharedRays.Statement
@@ -13813,4 +13830,28 @@ section
 #print axioms SharedRays.ex_mult
 #print axioms SharedRays.six_needed
 #print axioms SharedRays.uncol_needed
+end
+
+section
+#print axioms TwoColumns.main_columns
+#print axioms TwoColumns.main_bits
+#print axioms TwoColumns.main_labels
+#print axioms TwoColumns.main_three
+#print axioms TwoColumns.pairList
+#print axioms TwoColumns.three_cases
+#print axioms TwoColumns.left
+#print axioms TwoColumns.main_four
+#print axioms TwoColumns.main_free
+#print axioms TwoColumns.main_rank
+#print axioms TwoColumns.kinds
+#print axioms TwoColumns.tied
+#print axioms TwoColumns.no_plane
+#print axioms TwoColumns.odd_col
+#print axioms TwoColumns.tame_five
+#print axioms TwoColumns.rigid_five
+#print axioms TwoColumns.four_marks
+#print axioms TwoColumns.rigid_exists
+#print axioms TwoColumns.prism_exists
+#print axioms TwoColumns.colour_needed
+#print axioms TwoColumns.six_missing
 end

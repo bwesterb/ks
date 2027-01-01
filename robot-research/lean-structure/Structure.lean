@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import StarFilling.Examples
+import StarFilling.Fill
+import StarFilling.Main
+import StarFilling.Normal
+import StarFilling.Octants
+import StarFilling.OneMiss
+import StarFilling.Statement
+import StarFilling.Tools
 import TwoColumns.Columns
 import TwoColumns.Cut
 import TwoColumns.Examples
@@ -13854,4 +13862,73 @@ section
 #print axioms TwoColumns.prism_exists
 #print axioms TwoColumns.colour_needed
 #print axioms TwoColumns.six_missing
+end
+
+section
+#print axioms StarFilling.self_pos
+#print axioms StarFilling.cs_eq
+#print axioms StarFilling.cs_lt
+#print axioms StarFilling.Same.zero
+#print axioms StarFilling.Same.rays
+#print axioms StarFilling.Same.noRight
+#print axioms StarFilling.Same.base
+#print axioms StarFilling.Same.system
+#print axioms StarFilling.Same.R
+#print axioms StarFilling.same_of_frame
+#print axioms StarFilling.R.symm
+#print axioms StarFilling.R.unique
+#print axioms StarFilling.R.smaller
+#print axioms StarFilling.frame_of
+#print axioms StarFilling.parseval
+#print axioms StarFilling.R_of_blocked
+#print axioms StarFilling.one_perp
+#print axioms StarFilling.base_split
+#print axioms StarFilling.third_mem
+#print axioms StarFilling.one_change
+#print axioms StarFilling.insert_axis
+#print axioms StarFilling.plane_inner
+#print axioms StarFilling.sector_hits
+#print axioms StarFilling.fill
+#print axioms StarFilling.fill_coord
+#print axioms StarFilling.Octant.swap
+#print axioms StarFilling.Axes.swap
+#print axioms StarFilling.Axes.inner
+#print axioms StarFilling.octant_free
+#print axioms StarFilling.octant_side
+#print axioms StarFilling.octant_opposite
+#print axioms StarFilling.octant_interior
+#print axioms StarFilling.blocker_sign
+#print axioms StarFilling.normal
+#print axioms StarFilling.eta
+#print axioms StarFilling.first_filling
+#print axioms StarFilling.isym
+#print axioms StarFilling.isym'
+#print axioms StarFilling.single_witness
+#print axioms StarFilling.close_up
+#print axioms StarFilling.Quad.swapBC
+#print axioms StarFilling.Quad.swapAB
+#print axioms StarFilling.Quad.swapCD
+#print axioms StarFilling.second_coordinate
+#print axioms StarFilling.three_fill_first
+#print axioms StarFilling.three_fill
+#print axioms StarFilling.name_witnesses
+#print axioms StarFilling.three_single
+#print axioms StarFilling.double_first
+#print axioms StarFilling.double_second
+#print axioms StarFilling.double_block
+#print axioms StarFilling.exists_miss
+#print axioms StarFilling.blocks_one
+#print axioms StarFilling.all_blocked
+#print axioms StarFilling.no_single_miss
+#print axioms StarFilling.base_ext
+#print axioms StarFilling.no_double_miss
+#print axioms StarFilling.four_miss_two
+#print axioms StarFilling.three_miss_three
+#print axioms StarFilling.centres_and_bases
+#print axioms StarFilling.multiplicities
+#print axioms StarFilling.one_octant
+#print axioms StarFilling.no_interior
+#print axioms StarFilling.Examples.met
+#print axioms StarFilling.Examples.eleven
+#print axioms StarFilling.Examples.uncol_needed
 end

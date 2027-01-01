@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreePartnerPaths.Main
 import EssentialActive.Main
 import InteriorBases.Main
 import NineFromFourteen.Main
@@ -17786,4 +17787,17 @@ section
 #print axioms EssentialActive.active_card
 #print axioms EssentialActive.away_card
 #print axioms EssentialActive.no_private
+end
+
+section
+#print axioms ThreePartnerPaths.rows
+#print axioms ThreePartnerPaths.girth_of
+#print axioms ThreePartnerPaths.count_of
+#print axioms ThreePartnerPaths.choice
+#print axioms ThreePartnerPaths.one_twice
+#print axioms ThreePartnerPaths.paths_le_marks
+#print axioms ThreePartnerPaths.exact
+#print axioms ThreePartnerPaths.twice
+#print axioms ThreePartnerPaths.edge_of
+#print axioms ThreePartnerPaths.three_paths
 end

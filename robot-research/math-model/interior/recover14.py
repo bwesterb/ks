@@ -32,7 +32,7 @@ def unit_row(i, d):
     return [int(i == j) for j in range(d)]
 
 
-def fixed_by_index(line):
+def fixed_by_index(line, *, distinct=True):
     """Affine elimination in units of log(sqrt(2)). Last column is constant."""
     eq, terms = equations(line)
     d = 2*len(line.split()[1])
@@ -83,7 +83,8 @@ def fixed_by_index(line):
         v = tuple((int(k-min(exps))+1)*(-1 if j == int(colour) else 1)
                   for j, k in enumerate(exps, 1))
         v = co.normal(v)
-        assert v not in result.values()
+        if distinct:
+            assert v not in result.values()
         result[i] = v
     return result
 

@@ -1,5 +1,6 @@
-"""Replay 095b,c with Python 3 and a C++20 compiler supporting uint128."""
+"""Replay 095b,c,d with Python 3 and a C++20 compiler supporting uint128."""
 import argparse
+from itertools import islice
 import os
 from pathlib import Path
 import subprocess
@@ -12,7 +13,8 @@ sys.path.insert(0, str(OLD))
 from verify12 import plane_graph
 
 # No isolated vertices, then after intersection of permitted root subtrees.
-SIZES = {11: (5225605, 4972158), 12: (4123004, 3672156),
+SIZES = {10: (5017706, 4925123),
+         11: (5225605, 4972158), 12: (4123004, 3672156),
          13: (2239398, 1746533), 14: (630634, 355835)}
 
 
@@ -76,12 +78,42 @@ def compile_all(work):
                         '-I', HERE, src, '-o', work/name], check=True)
 
 
+def stream(work, raw):
+    """Pipe the large intermediate stream directly into the log test."""
+    accepted = []
+    count = 0
+    with raw.open('rb') as source, (work/'counts').open('wb') as report:
+        with subprocess.Popen([work/'order'],stdin=source,stdout=subprocess.PIPE,
+                              stderr=report) as order:
+            with subprocess.Popen([work/'logs'],stdin=order.stdout,
+                                  stdout=subprocess.PIPE) as logs:
+                order.stdout.close()
+                while batch := list(islice(logs.stdout,4000)):
+                    lines = [s.decode('ascii').rstrip('\n') for s in batch]
+                    inputs = ''.join(plane_graph(s) for s in lines).encode('ascii')
+                    kept = subprocess.check_output([work/'planes'],input=inputs).split()
+                    accepted.extend(lines[int(i)] for i in kept)
+                    count += len(lines)
+                assert logs.wait() == 0
+            assert order.wait() == 0
+    return (work/'counts').read_text(),count,accepted
+
+
 def classify(work, sides):
     raw = work/'graphs.g6'
     with raw.open('wb') as out:
         subprocess.run([work/'graphs', str(sides)], stdout=out, check=True)
     total, after = SIZES[sides]
     assert raw.stat().st_size == 20*total
+    if sides == 10:
+        import ten_sides
+        data,count,accepted = stream(work,raw)
+        print(data,flush=True)
+        assert f'after roots {after}\n' in data
+        print(sides,total,after,count,len(accepted),flush=True)
+        assert count == 906741
+        ten_sides.verify(accepted)
+        return
     with raw.open('rb') as f, (work/'rows').open('wb') as out:
         data = subprocess.run([work/'order'], stdin=f, stdout=out,
                               stderr=subprocess.PIPE, check=True).stderr

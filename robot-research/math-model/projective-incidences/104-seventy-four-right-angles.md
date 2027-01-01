@@ -1,5 +1,10 @@
 # At most 74 right angles on 29 real rays
 
+**Update.** The stronger hand proofs [104b](104b-triangles-and-quadrilaterals.md)
+and [104c](104c-seventy-two-by-pentagons.md) lower the ceilings
+to **72 at 29 and 76 at 30**. The first uses adjacent faces
+and the second also uses strips of quadrilaterals.
+
 For n ≥ 4 distinct real rays in dimension three let m count
 all perpendicular pairs and let d(x) be their degrees. Then
 

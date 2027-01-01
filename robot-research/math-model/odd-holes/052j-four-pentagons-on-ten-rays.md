@@ -1,5 +1,10 @@
 # Four pentagons on ten rays
 
+**Update.** [104b](../projective-incidences/104b-triangles-and-quadrilaterals.md)
+now excludes the three edge counts in the table for real rays.
+The inequality applies to abstract graphs without four-cycles
+and to other edge counts with the term H retained.
+
 Call an edge xy a **root** if four pentagons through it have
 the following form. There are two neighbours a₁,a₂ of x
 and two neighbours b₁,b₂ of y. Every aᵢ,bⱼ has a common

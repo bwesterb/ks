@@ -1,5 +1,10 @@
 # Two deletions through 29 rays
 
+**Shorter proof now available.** [104b §5](../projective-incidences/104b-triangles-and-quadrilaterals.md)
+uses the first average alone and removes the restriction on the
+cover at 29. [104c](../projective-incidences/104c-seventy-two-by-pentagons.md)
+improves the pair count again.
+
 A proper three-colouring assigns one of three labels to each
 ray so that perpendicular rays have distinct labels. A hole
 is a ray we leave unlabelled. Use the full orthogonality graph

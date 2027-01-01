@@ -1,5 +1,10 @@
 # Pentagons from the degrees and the third sphere
 
+**Update.** Apply [104c](../projective-incidences/104c-seventy-two-by-pentagons.md)
+first. In the table below only columns through 72 at order 29
+and through 76 at order 30 are still candidates for real rays.
+The identities remain valid for all graphs without four-cycles.
+
 **Result by hand.** In a family of n distinct real rays in
 dimension three let m count all perpendicular pairs, T all
 orthogonal triples and C all unoriented pentagons of the

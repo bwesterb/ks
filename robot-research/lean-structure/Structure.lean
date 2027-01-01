@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThirdWitness.Large
+import ThirdWitness.LargeEnd
+import ThirdWitness.LargeLast
+import ThirdWitness.Main
+import ThirdWitness.Middle
+import ThirdWitness.Negative
+import ThirdWitness.NegativeEnd
+import ThirdWitness.Tests
 import PentagonsFromDegrees.Count
 import PentagonsFromDegrees.Examples
 import PentagonsFromDegrees.Main
@@ -17103,4 +17111,43 @@ section
 #print axioms PentagonsFromDegrees.Examples.charges
 #print axioms PentagonsFromDegrees.Examples.minima
 #print axioms PentagonsFromDegrees.Examples.cycle
+end
+
+section
+#print axioms ThirdWitness.Cor.bc
+#print axioms ThirdWitness.Cor.ab
+#print axioms ThirdWitness.Cor.bd
+#print axioms ThirdWitness.Fou.ce
+#print axioms ThirdWitness.Sf.pos
+#print axioms ThirdWitness.key1
+#print axioms ThirdWitness.Sf.ce_neg
+#print axioms ThirdWitness.Sf.neg_one
+#print axioms ThirdWitness.Sf.neg_two
+#print axioms ThirdWitness.Sf.neg_three
+#print axioms ThirdWitness.Sf.neg_four
+#print axioms ThirdWitness.Sf.neg_six
+#print axioms ThirdWitness.pjE
+#print axioms ThirdWitness.Sf.neg_seven
+#print axioms ThirdWitness.Sf.neg_eight
+#print axioms ThirdWitness.Sf.neg
+#print axioms ThirdWitness.Fou.cd
+#print axioms ThirdWitness.Sf.acd
+#print axioms ThirdWitness.Sf.large_one
+#print axioms ThirdWitness.Sf.large_two
+#print axioms ThirdWitness.Sf.large_cd0
+#print axioms ThirdWitness.Sf.large_cd
+#print axioms ThirdWitness.Sf.large_bd
+#print axioms ThirdWitness.Sf.large_three
+#print axioms ThirdWitness.Sf.cae
+#print axioms ThirdWitness.Sf.large_four
+#print axioms ThirdWitness.Sf.large
+#print axioms ThirdWitness.Sf.mid_ce
+#print axioms ThirdWitness.Sf.cdb
+#print axioms ThirdWitness.Sf.mid_low
+#print axioms ThirdWitness.Sf.mid_bd
+#print axioms ThirdWitness.Sf.mid_ab
+#print axioms ThirdWitness.Sf.mid_cd
+#print axioms ThirdWitness.Sf.mid_ce2
+#print axioms ThirdWitness.Sf.rest
+#print axioms ThirdWitness.type_four
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-six folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-seven folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -411,6 +411,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `PathTwoInteriors/` | **Five directions: type 14 is impossible, once type 4 is** ([064zy](../math-model/island-skeleton/064zy-the-path-with-different-interiors.md), [064zy1](../math-model/island-skeleton/064zy1-positive-parameter-on-the-path.md), [064zy3](../math-model/island-skeleton/064zy3-two-triples-suffice.md), [064zzf](../math-model/island-skeleton/064zzf-negative-parameter-on-the-path.md), [064zzf1](../math-model/island-skeleton/064zzf1-both-parameters-negative.md)). One of the types of `FiveTools/`, for any number of directions. The one hypothesis is that two of the directions are not at a right angle at a certain blocking base; with that right angle it would be type 4. The calculation with 518 boxes is not needed |
 | `ForcedZeroBound/` | **A system and a direction missed by at most ten bases: those bases cover at least 23 directions**, and the number of right angles at that direction is bounded ([091m](../math-model/cubic-zero/091m-forced-zero-through-twenty-three.md), parts 2 and 3, with [091](../math-model/cubic-zero/091-ten-bases-forcing-zero.md) §4). Several libraries here had this as a hypothesis. Named hypotheses: five runs, each as its own text states it. The bound of 30 directions is not needed |
 | `PentagonsFromDegrees/` | **The number of rings of five right angles follows from the degrees and the pairs far apart; so there is a lower bound on them from the number of right angles alone** ([052i](../math-model/odd-holes/052i-pentagons-from-the-degrees.md)), for graphs with every direction in a base. No hypotheses. Not included: the averages over single right angles and the count on known systems |
+| `ThirdWitness/` | **Five directions never suffice, type 4: everything except one small range of positions** ([064zk](../math-model/island-skeleton/064zk-the-third-witness-uses-both.md)). Named hypothesis: no arrangement of this type lies in that range, which is written out exactly; the text closes it with [064zzk](../math-model/island-skeleton/064zzk-two-tests-for-the-third-witness.md). Two of the cases have a shorter proof than the text |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

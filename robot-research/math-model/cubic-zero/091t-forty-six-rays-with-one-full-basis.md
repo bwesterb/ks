@@ -19,10 +19,11 @@ parameters up to orthogonal transformations.
   has a new **hand proof** in §§1–4. It also gives the three
   possible record counts at equality. No two pairs then
   share a leaf, and none of their leaves can be a root.
-* The ray bound uses the short rational certificates of
-  [091s](091s-nineteen-pairs-at-seven-centres.md)
-  only at seven or fewer centres. At 46 rays there must be
-  exactly eight centres and seventeen pair contexts.
+* At seven or fewer centres the ray bound follows from
+  [091s](091s-nineteen-pairs-at-seven-centres.md), with
+  a hand proof now in [091v](091v-seven-centres-by-hand.md).
+  At 46 rays there must be exactly eight centres and
+  seventeen pair contexts.
 * The construction in §§6–7 has a rational contraction
   certificate. Every geometric basis is necessary to force
   X to zero, and every ray other than X is indispensable.

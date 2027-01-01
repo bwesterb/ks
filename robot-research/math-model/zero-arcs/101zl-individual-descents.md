@@ -1,5 +1,9 @@
 # Counting the individual sides that descend
 
+The stronger [101zm](101zm-clip-the-activated-gaps.md) now
+requires three individual sides at six untouched triples.
+It uses the activation rule introduced here.
+
 **Result, using the table of [101zh](101zh-flanking-contacts.md).**
 Fix a direction X which cannot receive zero in a finite real
 family of required orthogonal triples with all perpendicularities

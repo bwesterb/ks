@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CommonVertex.Examples
+import CommonVertex.Graphs
+import CommonVertex.Main
+import CommonVertex.Minimal
+import CommonVertex.Shared
+import CommonVertex.Small
+import CommonVertex.Statement
 import ThreeNeighbours.Check
 import ThreeNeighbours.Data
 import ThreeNeighbours.DataA
@@ -13644,4 +13651,25 @@ section
 #print axioms ThreeNeighbours.Control.uncolourable_needed
 #print axioms ThreeNeighbours.Control.small_met
 #print axioms ThreeNeighbours.Control.small_colouring_needed
+end
+
+section
+#print axioms CommonVertex.shared_ray
+#print axioms CommonVertex.keystone
+#print axioms CommonVertex.section1
+#print axioms CommonVertex.extends_
+#print axioms CommonVertex.square_rules
+#print axioms CommonVertex.roots
+#print axioms CommonVertex.section3
+#print axioms CommonVertex.twenty
+#print axioms CommonVertex.main_shared
+#print axioms CommonVertex.main_twenty_one
+#print axioms CommonVertex.exterior
+#print axioms CommonVertex.least_list
+#print axioms CommonVertex.small_twenty_one
+#print axioms CommonVertex.root_graph
+#print axioms CommonVertex.sharp
+#print axioms CommonVertex.extension
+#print axioms CommonVertex.one_needed
+#print axioms CommonVertex.keystone_ks
 end

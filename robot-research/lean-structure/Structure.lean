@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveIndependent.Main
+import FiveIndependent.Table
 import PendantPairs.Main
 import PendantPairs.Statement
 import PendantPairs.Table
@@ -17461,4 +17463,13 @@ section
 #print axioms PendantPairs.atMostFive
 #print axioms PendantPairs.Table.table
 #print axioms PendantPairs.Table.four
+end
+
+section
+#print axioms FiveIndependent.family
+#print axioms FiveIndependent.sixHavePair
+#print axioms FiveIndependent.meetAtMost
+#print axioms FiveIndependent.two_contacts
+#print axioms FiveIndependent.Table.table
+#print axioms FiveIndependent.Table.odd
 end

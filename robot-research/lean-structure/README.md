@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -420,6 +420,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SlidingBasis/` | **The missed base can slide along a chain of any length.** Thirteen bases on at most 30 directions, each direction in one or two bases, no 010 colouring: if six directions without a right angle among them meet all bases but one, each direction of that base is at a right angle to exactly one of the six, and the same holds after every move along the chain ([097g](../math-model/six-choices/097g-moving-the-missed-basis.md)). Named hypotheses: the seven runs, and the results of 087g, 048f, 097d and 094e that it uses |
 | `InternalRays/` | **Inside the chains and rings, shared directions are never at an extra right angle.** 29 directions, 13 bases, each direction in one or two bases, no base with all three directions shared, no 010 colouring ([094d](../math-model/loose-thirteen/094d-internal-rays.md)). Named hypotheses: three runs, and the results of 087g, 094 and 057zh that it uses |
 | `PendantPairs/` | **At most 78 shapes are left for thirteen bases on 29 directions**, each direction in one or two bases, no 010 colouring: a base with all three directions shared has at least two neighbours that have no other neighbour ([094e](../math-model/loose-thirteen/094e-two-pendant-neighbours.md)). Also four of the 49 shapes of [097g](../math-model/six-choices/097g-moving-the-missed-basis.md) §2. Named hypotheses: the runs of 094, 094b, 094c and 094e, 087g, and one case of 046f |
+| `FiveIndependent/` | **Among any six shared directions, two are at a right angle**: 29 directions, 13 bases, each direction in one or two bases, no 010 colouring; so directions without a right angle among them, k of them, meet at most k + 5 bases ([097h](../math-model/six-choices/097h-five-at-twenty-nine.md)). Named hypotheses: one run, and those of `SlidingBasis/` |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

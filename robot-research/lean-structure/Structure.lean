@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OddCycleMoves.Count
+import OddCycleMoves.Gaps
+import OddCycleMoves.Main
+import OddCycleMoves.Odd
+import OddCycleMoves.Rays
+import OddCycleMoves.Setup
+import OddCycleMoves.Shape
 import DoubleGroup.Edge
 import DoubleGroup.Like
 import DoubleGroup.LikeTests
@@ -17573,4 +17580,75 @@ section
 #print axioms DoubleGroup.double_blocker
 #print axioms DoubleGroup.five_miss_two
 #print axioms DoubleGroup.fewer
+end
+
+section
+#print axioms OddCycleMoves.closed_part
+#print axioms OddCycleMoves.odd_cycle
+#print axioms OddCycleMoves.two_iff_colorable
+#print axioms OddCycleMoves.two_sub
+#print axioms OddCycleMoves.two_iff
+#print axioms OddCycleMoves.mark_iff
+#print axioms OddCycleMoves.common_iff
+#print axioms OddCycleMoves.Common.symm
+#print axioms OddCycleMoves.Common.mark
+#print axioms OddCycleMoves.Only.off
+#print axioms OddCycleMoves.free_iff
+#print axioms OddCycleMoves.common_iff_free
+#print axioms OddCycleMoves.both_iff
+#print axioms OddCycleMoves.Off.parity
+#print axioms OddCycleMoves.Mark.even
+#print axioms OddCycleMoves.ring_of
+#print axioms OddCycleMoves.Ring.arc
+#print axioms OddCycleMoves.Ring.three_marks
+#print axioms OddCycleMoves.Inner.walks
+#print axioms OddCycleMoves.split
+#print axioms OddCycleMoves.Seg.le
+#print axioms OddCycleMoves.Seg.mem
+#print axioms OddCycleMoves.Seg.two
+#print axioms OddCycleMoves.Seg.acyclic
+#print axioms OddCycleMoves.four_inner
+#print axioms OddCycleMoves.nxt_spec
+#print axioms OddCycleMoves.card_places
+#print axioms OddCycleMoves.gaps_le
+#print axioms OddCycleMoves.acyclic_of_index
+#print axioms OddCycleMoves.degree_of_index
+#print axioms OddCycleMoves.shape
+#print axioms OddCycleMoves.shape_le
+#print axioms OddCycleMoves.card_only
+#print axioms OddCycleMoves.Sys.eq
+#print axioms OddCycleMoves.sum_mul
+#print axioms OddCycleMoves.Sys.failures
+#print axioms OddCycleMoves.Sys.fails
+#print axioms OddCycleMoves.Sys.three_le
+#print axioms OddCycleMoves.Sys.class_inter
+#print axioms OddCycleMoves.inter_insert'
+#print axioms OddCycleMoves.notMem_cls
+#print axioms OddCycleMoves.Sys.exact
+#print axioms OddCycleMoves.flip
+#print axioms OddCycleMoves.opposite_of
+#print axioms OddCycleMoves.Sys.req_adj
+#print axioms OddCycleMoves.Opposite.common
+#print axioms OddCycleMoves.fin3
+#print axioms OddCycleMoves.add3
+#print axioms OddCycleMoves.cs3
+#print axioms OddCycleMoves.lift_proper
+#print axioms OddCycleMoves.lift_cls
+#print axioms OddCycleMoves.lower
+#print axioms OddCycleMoves.Mark.notMem
+#print axioms OddCycleMoves.partner_iff
+#print axioms OddCycleMoves.move_iff
+#print axioms OddCycleMoves.Sys.pair
+#print axioms OddCycleMoves.Exact.not_two
+#print axioms OddCycleMoves.Exact.opposite
+#print axioms OddCycleMoves.Exact.shared
+#print axioms OddCycleMoves.Exact.good
+#print axioms OddCycleMoves.shared_holes
+#print axioms OddCycleMoves.case_two
+#print axioms OddCycleMoves.Good.count
+#print axioms OddCycleMoves.Good.girth
+#print axioms OddCycleMoves.Good.outcome
+#print axioms OddCycleMoves.main
+#print axioms OddCycleMoves.thirteen
+#print axioms OddCycleMoves.sys_of_rays
 end

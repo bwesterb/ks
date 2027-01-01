@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy-eight folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and seventy-nine folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -423,6 +423,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FiveIndependent/` | **Among any six shared directions, two are at a right angle**: 29 directions, 13 bases, each direction in one or two bases, no 010 colouring; so directions without a right angle among them, k of them, meet at most k + 5 bases ([097h](../math-model/six-choices/097h-five-at-twenty-nine.md)). Named hypotheses: one run, and those of `SlidingBasis/` |
 | `OrdinaryExtra/` | **Two shared directions are at an extra right angle only if they have few shared neighbours**: at most two each and at most three together, counting the other shared directions in their bases; 29 directions, 13 bases, each direction in one or two bases, no 010 colouring ([094f](../math-model/loose-thirteen/094f-shared-mates-at-an-extra-pair.md)). Named hypotheses: seven runs, and the results of 087g, 094, 094b, 094e and 057zh that it uses |
 | `DoubleGroup/` | **Five directions never suffice, the double blocker is excluded**, without hypotheses: if five directions of which no two are at a right angle meet all bases but one, no direction of that base is at a right angle to two of the five while its other two directions are at a right angle to one each and the fifth is at a right angle to none of the three ([064t](../math-model/island-skeleton/064t-positive-blockers.md), [064v](../math-model/island-skeleton/064v-no-double-blocker.md)). The theorem of `SixForOneMiss/` has one named hypothesis left: type 17 |
+| `OddCycleMoves/` | **The places a second hole can move to form one odd ring or separate paths**, without hypotheses: each direction in one or two bases, no 010 colouring, and a three-colouring that leaves out two directions. For a suitable such colouring, hold one left-out direction and one whole colour class fixed: the possible second holes are the directions common to all odd rings of what remains, and the moves between them form one odd ring or separate paths; at 13 bases at most four paths ([107g](../math-model/two-hole-repair/107g-which-holes-keep-a-class.md) §1–3) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

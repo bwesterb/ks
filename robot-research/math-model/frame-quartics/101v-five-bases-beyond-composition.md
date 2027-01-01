@@ -19,8 +19,8 @@ and 12 additional perpendicular pairs**. Every base and every
 additional pair is necessary for the obstruction. Both terminals
 can separately have value one. Their state counts are given in §4.
 
-The exact maximum remains open. The general upper bound
-from 027g is 0.69.
+The [sharp five-base maximum](101w-sharp-five-base-overlap.md)
+is 0.644579640580586… and uses a forced list of causes.
 
 ## 1. Two pairs and three blocked triples
 

@@ -103,32 +103,35 @@ def construct():
     return rays, p
 
 
-rays, p = construct()
-assert F('.6324980358') < p.lo <= p.hi < F('.6324980361')
-bases = [tuple(range(i, i+3)) for i in range(2, 17, 3)]
-extra = {(0, 4), (0, 7), (0, 11), (1, 8), (1, 14), (2, 5),
-         (2, 9), (3, 13), (3, 15), (5, 12), (6, 10), (6, 16)}
-edges = extra | {e for b in bases for e in combinations(b, 2)}
-for i, j in combinations(range(17), 2):
-    a = dot(rays[i], rays[j])
-    assert max(abs(a.lo), abs(a.hi)) < F('.977')
-    if (i, j) in edges:
-        assert a.lo <= 0 <= a.hi  # exact identity proved in 101v
-    else:
-        assert a.lo > F('.082') or a.hi < F('-.082')
-assert bases == [b for b in combinations(range(17), 3)
-                 if set(combinations(b, 2)) <= edges]
+def verify():
+    rays, p = construct()
+    assert F('.6324980358') < p.lo <= p.hi < F('.6324980361')
+    bases = [tuple(range(i, i+3)) for i in range(2, 17, 3)]
+    extra = {(0, 4), (0, 7), (0, 11), (1, 8), (1, 14), (2, 5),
+             (2, 9), (3, 13), (3, 15), (5, 12), (6, 10), (6, 16)}
+    edges = extra | {e for b in bases for e in combinations(b, 2)}
+    for i, j in combinations(range(17), 2):
+        a = dot(rays[i], rays[j])
+        assert max(abs(a.lo), abs(a.hi)) < F('.977')
+        if (i, j) in edges:
+            assert a.lo <= 0 <= a.hi  # exact identity proved in 101v
+        else:
+            assert a.lo > F('.082') or a.hi < F('-.082')
+    assert bases == [b for b in combinations(range(17), 3)
+                     if set(combinations(b, 2)) <= edges]
+
+    def count(on, required=bases, conflicts=extra):
+        return sum(not (set(combinations(on+t, 2)) & conflicts)
+                   for t in product(*required))
+
+    counts = [count(on) for on in [(), (0,), (1,), (0, 1)]]
+    assert counts == [103, 6, 35, 0]
+    assert all(count((0, 1), conflicts=extra-{e}) > 0 for e in extra)
+    assert all(count((0, 1), required=[x for x in bases if x != b]) > 0
+               for b in bases)
+    print("rays", len(rays), "bases", len(bases), "extras", len(extra))
+    print("states 00 10 01 11", *counts)
 
 
-def count(on, required=bases, conflicts=extra):
-    return sum(not (set(combinations(on+t, 2)) & conflicts)
-               for t in product(*required))
-
-
-counts = [count(on) for on in [(), (0,), (1,), (0, 1)]]
-assert counts == [103, 6, 35, 0]
-assert all(count((0, 1), conflicts=extra-{e}) > 0 for e in extra)
-assert all(count((0, 1), required=[x for x in bases if x != b]) > 0
-           for b in bases)
-print("rays", len(rays), "bases", len(bases), "extras", len(extra))
-print("states 00 10 01 11", *counts)
+if __name__ == "__main__":
+    verify()

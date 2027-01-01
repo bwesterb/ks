@@ -183,8 +183,8 @@ and n < d < 5/8. Hence
 using P < 1/3, K > 2/3.
 
 The slopes of B,E,f_A after projection at A are respectively
-0, (l+u)/(1−u l), m. At D they are −n/V,
-(q l+u)/(V(1−u l)), m/V. These fit. Also N ≥ m > u.
+0, (l+u)/(1−u l), m. At D they are n/V,
+(q l+u)/(V(1−u l)), m/V. These fit since N ≥ m > n > u.
 At C the projection of E is the common normal with A,
 f_A is already in A⊥, and the projection of B has slope
 −e/(1+d w) in I_A.

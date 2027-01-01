@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and thirty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -382,6 +382,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ReturnTypes/` | **Five directions: type 8 is impossible** ([064zl](../math-model/island-skeleton/064zl-a-return-to-the-first-interior.md)). One of the types of `FiveTools/`, for any number of directions. One test with unequal intervals replaces two steps of the text. No hypotheses |
 | `HoleLimits/` | **Two holes suffice for a three-colouring through 29 directions** ([062d](../math-model/frame-cover/062d-two-holes-through-twenty-nine.md), [062e](../math-model/frame-cover/062e-prescribing-a-hole.md)). Leave out at most two of at most 29 directions that lie in bases (28 need no condition), and the rest has a colouring with three colours, different at every right angle. Of thirty directions in bases one may prescribe a hole, and two others suffice. If a system without a colouring has every direction in one or two bases, it needs exactly two holes, at least one of them in two bases. Choose three axes at random, and colour every direction by the nearest. One hypothesis: a table of values of one explicit integral, computed by a program. The limit of right angles comes from `SeventyTwo/` |
 | `LooseFull/` | **Thirteen bases on 29 directions: at most two loose bases, and full bases do not meet** ([094](../math-model/loose-thirteen/094-two-loose-bases-at-thirteen.md), [094b](../math-model/loose-thirteen/094b-disjoint-full-bases.md)). For systems in which every direction is in one or two bases. Proved here: which base to start from, and that the cases searched cover everything. Named hypotheses: the searches, together with the translation of the problem into their input, and two earlier results. The statement for a full base that meets two others needs the one on loose bases first, which the text does not say |
+| `NineOffAny/` | **At least nine bases avoid both directions of every extra right angle, through 30 directions** ([092f](../math-model/eight-off/092f-extra-pairs-through-thirty.md)). Continues `NineOff/`: from smallest systems to every system without a colouring, and to every three axes of which one is absent. The last search and the earlier results are named hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

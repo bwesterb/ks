@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineOffAny.Examples
+import NineOffAny.Main
+import NineOffAny.Statement
 import LooseFull.Cycles
 import LooseFull.Examples
 import LooseFull.Family
@@ -15500,4 +15503,19 @@ section
 #print axioms LooseFull.degree_any
 #print axioms LooseFull.cycles_occur
 #print axioms LooseFull.three_needed
+end
+
+section
+#print axioms NineOffAny.critical
+#print axioms NineOffAny.frame_inner
+#print axioms NineOffAny.axis_ne
+#print axioms NineOffAny.axes_apart
+#print axioms NineOffAny.fin_three
+#print axioms NineOffAny.extra_of_absent
+#print axioms NineOffAny.critical_frame
+#print axioms NineOffAny.avoid_sub
+#print axioms NineOffAny.frameBound
+#print axioms NineOffAny.pairBound
+#print axioms NineOffAny.threefold
+#print axioms NineOffAny.absent_needed
 end

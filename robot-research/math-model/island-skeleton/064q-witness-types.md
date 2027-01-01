@@ -38,6 +38,8 @@ would suffice for one of these eight exclusions.
 Type 8 is excluded in [064zl](064zl-a-return-to-the-first-interior.md).
 Type 9 is excluded in [064zn](064zn-a-return-to-the-second-interior.md).
 Thus any intersection of the marked bases requires type 10.
+By [064zp](064zp-intersecting-witnesses-force-positive-signs.md)
+such an intersection requires **(A·B)(B·C)(C·A) > 0**.
 
 By [064zj](064zj-axes-are-free.md), dropping any nonempty
 subset of A,B,C must already fail on their stars with

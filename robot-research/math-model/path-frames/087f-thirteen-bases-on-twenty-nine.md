@@ -19,7 +19,7 @@ By [056x](../base-types/056x-twelve-through-thirty.md) there
 are at least twelve geometric bases. Suppose equality holds.
 Deleting any covered ray loses at least one base, so the
 family is ray-critical by the same theorem. By
-[056ay](../base-types/056ay-ten-bases-away-from-every-ray.md)
+[056ag](../base-types/056ag-flatness-at-twenty-nine.md)
 every ray occurs once or twice. Exactly seven occur twice,
 since there are 36 slots. Join bases meeting at such a ray.
 

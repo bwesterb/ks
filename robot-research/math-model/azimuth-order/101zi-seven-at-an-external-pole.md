@@ -95,10 +95,13 @@ forced count vectors, up to cyclic shift.
   **(5,4,5,4)**. Both opposite receiving quadrants must start
   at most four.
 
-The number d is even. If d = 0, all counts are even, impossible
-at a double. If d = 2 and the two occurrences are adjacent in
-one group, each opposite pair of quadrants has odd total. This
-also precludes a double.
+The number d is even. If d = 0, all crossings have weight two.
+Starting at a double, the counts remain of type (5,5,5,3)
+until the next crossing, which therefore cannot be opposite.
+Going once around, all groups of positive weight are doubles.
+Then every count is even, a contradiction. If d = 2 and the two
+occurrences are adjacent in one group, each opposite pair of
+quadrants has odd total. This also precludes a double.
 
 There remain two singles. At either kind of weight-two crossing,
 the opposite pairs of quadrants have even totals. Both singles

@@ -19,7 +19,7 @@ six mutually compatible rays each have multiplicity 15 in
 a list of 91 bases, giving weight 84. Each listed basis is
 essential even with all perpendicularities imposed.
 
-A violation has a witness of at most five shared rays. Extra
+A violation has a witness of at most six shared rays. Extra
 perpendicularities between shared rays count in this test.
 For applications to partial graphs, a witness found before
 all perpendicularities are fixed requires some pair of its
@@ -42,9 +42,14 @@ added. The left side cannot increase in this process.
 For three and four choices the bound |S|+m ≥ 7 is
 [096](096-four-centres-and-two-bases.md). For five it is
 [064zzh](../island-skeleton/064zzh-six-for-one-miss.md).
-For six or more there is always a miss. This proves (1)
-and the witness size. Dropping rays used once never changes
-the displayed expression. The total shared weight is 3T−N
+For six or more there is always a miss. This proves (1).
+A violation would have |S| + m ≤ 6, hence |S| ≤ 6. Six can
+be needed to witness the weight inequality alone. Take six
+disjoint pairs of bases, each pair sharing one ray, in generic
+relative positions. Then T = 12 and all six shared rays have
+weight one. All six are needed to exceed five.
+
+Dropping rays used once never changes the displayed expression. The total shared weight is 3T−N
 and complements of independent sets are vertex covers.
 
 In particular, covering all bases by stars with independent

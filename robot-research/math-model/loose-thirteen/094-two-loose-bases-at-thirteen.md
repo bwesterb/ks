@@ -38,7 +38,8 @@ vertices than edges and is impossible. The only cases are then
 a ten-cycle or two five-cycles with three isolated vertices.
 
 Thus part 1 needs only seven profiles rooted at a full basis,
-and the two cycle cases. For part 2 a full basis with two full
+and the two cycle cases. For part 2 we may now assume at most
+two loose bases, as in the computation. A full basis with two full
 neighbours has a triple of at least 022. The maximiser has
 profile 022, 122, 222 or 112. In this last case there is also a
 basis with triple 022. Here we re-root at that basis and require

@@ -108,8 +108,8 @@ The latter follows from U < Z, δ > 1+a² and
     u P g < min(a²,Z−1) ≤ Z a²/(1+a²)
 
 with equality in the last comparison
-when a² = Z−1. For the first bound use g < a and
-P g² ≤ Z−1.
+when a² = Z−1. For the first bound use u < g < a and
+u P g < u² + u T < u² + R T² = Z−1, since n < 0 gives u < R T.
 
 Within C we are safe since U+R u n Z = Δ N > 0.
 The test for the overall extremes reduces to

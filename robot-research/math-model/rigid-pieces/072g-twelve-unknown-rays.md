@@ -130,7 +130,8 @@ with m = |U|.
 * For m = 12, every mark occurs in some bad mask, and every two
   marks are simultaneously absent in some bad mask. R has size
   at most 19, so use [051e](../connectivity/051e-integer-forced-zero.md)
-  and [051c](../connectivity/051c-sharp-two-zeros.md).
+  and [051c](../connectivity/051c-sharp-two-zeros.md) for distinct
+  contacts. For a common contact use 057zzg again.
 * For m = 11, take any two marks i,j with a common neighbour in U.
   Their contacts are distinct by absence of four-cycles.
   They cannot both be absent throughout, by
@@ -315,8 +316,8 @@ solution costs at most a quadratic beyond it.
 
 Two disjoint components of this form cannot occur. There are
 no edges between them. Delete both, leaving at most 19 rays.
-Give one contact of each zero simultaneously by 051c, allowing
-a common contact. Both components can then be restored.
+Give one contact of each zero simultaneously by 051c if they
+are distinct and by 057zzg if they coincide. Both components can then be restored.
 
 ## 6. Multiplying the costs
 

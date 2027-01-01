@@ -1,5 +1,5 @@
 // Short linear equations on the classes of proper three-colourings, 082f.
-// Read the --list output of low_degree_mates through order 17.
+// Read the --list output of low_degree_mates through order 18.
 #include "../base-types/dense_signs.hpp"
 #include <algorithm>
 #include <cstdlib>
@@ -12,7 +12,7 @@
 #include <vector>
 
 using M = std::uint32_t;
-constexpr int N = 17;
+constexpr int N = 18;
 constexpr M bit(int i) { return M(1) << i; }
 #define EACH(i,m) for (M iter_##i=(m), i; iter_##i && (i=std::countr_zero(iter_##i),true); iter_##i&=iter_##i-1)
 
@@ -171,4 +171,5 @@ int main() {
         std::cout << '\n';
     }
     assert(total[16]==488458 && total[17]==5231704);
+    if (total[18]) assert(total[18]==67174715);
 }

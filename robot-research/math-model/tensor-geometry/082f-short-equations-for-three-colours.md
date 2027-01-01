@@ -25,7 +25,7 @@ Here are sufficient upper bounds on the number of rays
 | 13 | At most three rays |
 | 15 | At most four rays |
 | 16 | At most seven rays |
-| 17 | At most eight rays |
+| 18 | At most eight rays |
 
 For example, through fifteen rays the only extra forms needed
 are the following. They describe properties of *every proper
@@ -149,7 +149,7 @@ mkdir -p "$TMPDIR"
 w=$(mktemp -d "$TMPDIR/ks-082f.XXXXXXXX")
 c++ -O3 -std=c++20 ../connectivity/low_degree_mates.cpp -o "$w/graph"
 c++ -O3 -std=c++20 colour_laws.cpp -o "$w/laws"
-"$w/graph" --list 17 | "$w/laws"
+"$w/graph" --list 18 | "$w/laws"
 ~~~
 
 The generator can warn about a renamed unused entry point.
@@ -168,6 +168,7 @@ in a heading gives the largest support tried.
      15    54227   37869    149   13264    2426     31     488    0   0   0   0
      16   488458  300115   2274  152281   28059   5634      88    5   1   1   0
      17  5231704 2753195  44469 1968762  387372  75907    1355  600  37   5   2
+     18 67174715 29740864 963140 29262264 5986646 1183953 23548 13033 1118 135 14
 
 All 21 graphs below order ten finish at the basis test.
 These are upper bounds on required support. Only the first

@@ -100,10 +100,12 @@ This is impossible for 0 < p ≤ 3/4.
 ## 2. Negative n
 
 Write p = −n > 0. Here t,z,h,D₀ > 0. Use CD.
-In its first column the only possible positive entry
-is α_A = e/z, since F = P h/k < 0. In the second column
-β_B < β_E < 0 and β_A < α_A. Also β_B < n < F by
-a < 0. Thus if e < 0 the table works. Assume e > 0.
+By 064zzf §1 we have F = P k/h and
+
+    β_B < n < F < β_A < α_A = e/z.
+
+Here n < F uses a < 0. Also β_B < β_E < 0.
+Thus if e < 0 the table works. Assume e > 0.
 In particular p < 1/w, J = 1−M u p > 0 and
 q = L−R d p > 0.
 

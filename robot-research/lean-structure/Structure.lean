@@ -63,6 +63,18 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FivePath.Control
+import FivePath.Count
+import FivePath.Data
+import FivePath.DataC
+import FivePath.Examples
+import FivePath.Falls
+import FivePath.Frame
+import FivePath.Main
+import FivePath.Rules
+import FivePath.Shape
+import FivePath.Starts
+import FivePath.Statement
 import MissThree.Examples
 import MissThree.Exceptional
 import MissThree.ExceptionalTwo
@@ -14021,4 +14033,23 @@ section
 #print axioms MissThree.Examples.peres
 #print axioms MissThree.Examples.uncol_needed
 #print axioms MissThree.Examples.slopes_met
+end
+
+section
+#print axioms FivePath.path_excluded
+#print axioms FivePath.line33_excluded
+#print axioms FivePath.form_of_line
+#print axioms FivePath.rules_of
+#print axioms FivePath.repair
+#print axioms FivePath.arranged_of_shape
+#print axioms FivePath.free_unpaired
+#print axioms FivePath.Rules.free_group
+#print axioms FivePath.starts_card
+#print axioms FivePath.comps_spec
+#print axioms FivePath.representative
+#print axioms FivePath.unique
+#print axioms FivePath.start_of_rules
+#print axioms FivePath.Control.rules_met
+#print axioms FivePath.Control.colouring_needed
+#print axioms FivePath.Control.shape_met
 end

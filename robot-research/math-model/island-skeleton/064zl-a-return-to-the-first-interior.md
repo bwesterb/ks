@@ -10,7 +10,8 @@ The three projected right angles
 
 suffice for colourability. All perpendicular pairs count.
 
-The proof uses two or three stars. The only lengthy arithmetic
+The proof uses two or three stars. A [hand alternative](064zzm-a-factor-for-the-first-return.md)
+finishes §6 without coefficient checks. The original arithmetic
 consists of six polynomial expansions with positive coefficients.
 The substitutions and a one-second [check](return_signs.py)
 are in §7. There is no search over configurations.
@@ -285,6 +286,9 @@ Here t |a| = (u+|a|)|a|/(1+a²). For a > 0 the only case
 left by (1),(2) has z ≥ a ≥ 1/m > 1. Now g > a since
 g = a(1+ua)/(1+a²), so g > α. Thus (3) holds, using
 Z > 1+αu.
+
+For the hand proof, continue with
+[064zzm](064zzm-a-factor-for-the-first-return.md).
 
 Next take m ≥ 1. If z ≥ min(m,R₀), then z ≥ min(1,g),
 because

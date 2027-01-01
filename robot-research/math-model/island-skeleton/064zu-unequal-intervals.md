@@ -127,3 +127,23 @@ as in 064zt1. This includes any G_l in A⊥ or D⊥ since
 its slope in that plane is already included. The first
 check of §2 gives all remaining products. This proves
 strict acuteness at G and finishes the test.
+
+## 4. Coplanar extension
+
+The same test applies for h = 0 if n,t > 0 and n t < 1.
+Set 1/q = 0 throughout. The three common normals all have
+slope zero. The maps f₀,f_n become linear contractions
+towards zero, and
+
+    V ψ(f₀(l)) = t(t+n) l/(1+t²),
+    ψ(f_n(l)) = (t+n)² l/[(1+t²)V].
+
+These follow by substitution into the formulas in 064zt1
+at h = 0. Both multipliers are positive and less than one,
+so they give the same endpoint comparisons.
+The rest of the proof is unchanged.
+
+In both versions, for a prescription already in A⊥ or
+D⊥ one can omit its projection to G from the lists.
+Indeed it already comes from the relevant interval and
+its return comparisons follow by the same endpoint bounds.

@@ -72,6 +72,13 @@ excludes type 12. Together with type 11, this rules out
 a directed three-cycle in which each blocker uses the
 next blocker and one interior for a projected right angle.
 
+[064zw](064zw-the-same-blocker-and-different-interiors.md)
+excludes type 16. Even with different interiors, two other
+blockers cannot both use the same blocker. Thus only **types
+13 and 14** remain after these exclusions. Their arrows give
+a path through all three blockers, ending at the unique
+blocker where the two interiors project perpendicularly.
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

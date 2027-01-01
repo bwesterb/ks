@@ -1,4 +1,4 @@
-"""Replay 095b with Python 3 and a C++20 compiler supporting uint128."""
+"""Replay 095b,c with Python 3 and a C++20 compiler supporting uint128."""
 import argparse
 import os
 from pathlib import Path
@@ -12,7 +12,8 @@ sys.path.insert(0, str(OLD))
 from verify12 import plane_graph
 
 # No isolated vertices, then after intersection of permitted root subtrees.
-SIZES = {12: (4123004, 3672156), 13: (2239398, 1746533), 14: (630634, 355835)}
+SIZES = {11: (5225605, 4972158), 12: (4123004, 3672156),
+         13: (2239398, 1746533), 14: (630634, 355835)}
 
 
 def replace(s, before, after):
@@ -92,10 +93,17 @@ def classify(work, sides):
     passed = subprocess.check_output([work/'planes'], input=data).split()
     print('sides', sides, 'input', total, 'after roots', after,
           'after logs', len(rows), 'after intervals', len(passed), flush=True)
-    assert not passed
+    if sides == 11:
+        import eleven_sides
+        assert len(rows) == 251326 and len(passed) == 1265
+        eleven_sides.verify([rows[int(i)] for i in passed])
+    else:
+        assert not passed
 
 
 def main():
+    if not __debug__:
+        raise SystemExit('Run with assertions enabled')
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--sides', type=int, nargs='+', choices=SIZES, default=[14, 13, 12])
     args = parser.parse_args()

@@ -32,10 +32,10 @@ def unit_row(i, d):
     return [int(i == j) for j in range(d)]
 
 
-def forced(line):
+def fixed_by_index(line):
     """Affine elimination in units of log(sqrt(2)). Last column is constant."""
     eq, terms = equations(line)
-    d = 28
+    d = 2*len(line.split()[1])
     assert len(terms[0]) == d
     pivots = {}
 
@@ -72,7 +72,7 @@ def forced(line):
         if len(pivots) == rank:
             break
 
-    result = set()
+    result = {}
     for i, colour in enumerate(line.split()[1]):
         a, b = [reduce_row(unit_row(2*i+j, d+1)) for j in (0, 1)]
         if any(a[:-1]) or any(b[:-1]):
@@ -83,9 +83,14 @@ def forced(line):
         v = tuple((int(k-min(exps))+1)*(-1 if j == int(colour) else 1)
                   for j, k in enumerate(exps, 1))
         v = co.normal(v)
-        assert v not in result
-        result.add(v)
+        assert v not in result.values()
+        result[i] = v
     return result
+
+
+def forced(line):
+    assert len(line.split()[1]) == 14
+    return set(fixed_by_index(line).values())
 
 
 def code(rays):

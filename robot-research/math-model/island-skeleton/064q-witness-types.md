@@ -45,6 +45,10 @@ By [064zj](064zj-axes-are-free.md), dropping any nonempty
 subset of A,B,C must already fail on their stars with
 the other selections kept and no axis prescribed.
 
+For type 17, [064zm](064zm-one-arrow-on-a-conic.md) rules out
+two sign cases when the three blockers have positive mutual
+products after orientation.
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

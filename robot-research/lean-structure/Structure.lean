@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import UnequalIntervals.Frame
+import UnequalIntervals.Main
+import UnequalIntervals.Star
 import SeventyTwo.Centres
 import SeventyTwo.Core
 import SeventyTwo.Euler
@@ -15279,4 +15282,16 @@ section
 #print axioms SeventyTwo.cube_deg
 #print axioms SeventyTwo.cube_weighted
 #print axioms SeventyTwo.parallel_needed
+end
+
+section
+#print axioms UnequalIntervals.third_star_two
+#print axioms UnequalIntervals.drop_three_two
+#print axioms UnequalIntervals.ends
+#print axioms UnequalIntervals.eta
+#print axioms UnequalIntervals.pj3
+#print axioms UnequalIntervals.pjs
+#print axioms UnequalIntervals.pjr
+#print axioms UnequalIntervals.unequal_frame
+#print axioms UnequalIntervals.unequal
 end

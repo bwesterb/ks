@@ -1,0 +1,160 @@
+# Three witness bases for a five-ray selection
+
+Throughout, take real rays in dimension three with all
+perpendicularities and a list of orthogonal triples.
+
+Suppose an independent selection of five meets all but one
+listed basis F in an uncolourable system. By
+[064p](064p-blockers-by-octants.md) and
+[064v](064v-no-double-blocker.md), exactly one selected
+ray blocks each axis and the other two selected rays are
+interior. Write A,B,C for the blockers and D,E for the
+interiors. A blocker is perpendicular to its axis. An
+interior is nonorthogonal to all three axes.
+
+**Hand reduction.** We can mark three more listed bases,
+one at each blocker, disjoint from F. Their intersection
+graph is a forest. If it has t edges then the five selections,
+F and the three marked bases use exactly **14−t distinct rays**.
+There are 19 formal types in the table below. One is impossible
+by strict descent and one is excluded by
+[064o](064o-three-points-on-one-conic.md).
+
+## 1. Choosing witnesses
+
+By [064m §1](064m-five-for-one-miss.md) we can choose a
+basis at A in which the other two slots are blocked by two
+different selected rays P,Q other than A. If no such basis
+existed we could replace A by its axis and choose unblocked
+slots at A. Call the chosen basis a witness at A. Its
+slots are exactly
+
+    A,  [A,P],  [A,Q],       where [U,V] is the common normal.
+
+In particular it gives the right angle
+
+    APQ   meaning   (A·A)(P·Q) = (A·P)(A·Q).                      (1)
+
+These slots do not include an axis. The axis at A has no
+other blocker, and the other axes are nonorthogonal to A.
+Choose witnesses at B,C too.
+
+Two witness bases can only meet at the common normal of
+their centres. **All three cannot meet there.** Otherwise
+all three centres are in a plane with normal H, their shared
+slot. The third slot at each centre in that plane must be
+blocked by D or E. It cannot be blocked by another centre,
+since perpendicularity within the plane determines its
+partner uniquely. A single interior blocking two of these
+three different slots would be H, perpendicular to A. This
+is impossible with only two interiors.
+
+Nor can the three witnesses meet each other at three different
+slots. Such slots would be pairwise perpendicular, and the
+first two would determine the third, making two witnesses
+coincide. Thus the intersections form a forest. The six
+noncentral slots are outside the five selections and F.
+Exactly t repetitions occur, giving the count.
+
+Whenever two witnesses meet, choose the centre of each as
+the blocker at the other's shared slot. This can be done at
+every intersection simultaneously since no slot is shared
+three ways. Conversely, if two witnesses use each other's
+centres in (1), they both contain the common normal. Thus
+**mutual uses record exactly the intersections**. Each of
+the remaining 6−2t slots has a perpendicularity to a selected
+ray in addition to its witness basis.
+
+## 2. Table
+
+Choose one word as in (1) at each of A,B,C. Right angles
+on the same unordered triple cannot occur at two vertices.
+Indeed on unit representatives (1) makes |P·Q| strictly
+smaller than both |A·P| and |A·Q|.
+
+The table is up to permutations of A,B,C and exchange of
+D,E. The numbers at left are labels for reuse in further
+arguments. Right angles other than the chosen three may hold.
+
+    Type     A     B     C      t
+
+      0     ABC   BAD   CAD     2
+      1     ABC   BAD   CAE     2
+      2     ABC   BAD   CBD     1
+      3     ABC   BAD   CBE     1
+      4     ABC   BAD   CDE     1
+      5     ABC   BCD   CBE     1
+      6     ABC   BCD   CDE     0
+      7     ABC   BDE   CDE     0
+
+      8     ABD   BAE   CAD     1
+      9     ABD   BAE   CAE     1
+     10     ABD   BAE   CDE     1
+
+     11     ABD   BCD   CAD     0
+     12     ABD   BCD   CAE     0
+     13     ABD   BCD   CDE     0
+     14     ABD   BCE   CDE     0
+     15     ABD   BDE   CBD     0
+     16     ABD   BDE   CBE     0
+     17     ABD   BDE   CDE     0
+     18     ADE   BDE   CDE     0
+
+Here is a short way of generating the list.
+
+* If a word uses both other centres, call it ABC. Neither
+  remaining word may use both other centres. If both use A
+  we get 0,1. If just one uses A call it BAD. The last uses
+  B or neither, giving 2–4. Otherwise, when B,C use each
+  other they must take different interiors, giving 5. This
+  leaves 6,7.
+* Otherwise draw an arrow for every use of a different
+  centre among A,B,C. Outdegrees are at most one. A mutual
+  pair forces ABD,BAE since the interiors must differ. Up
+  to symmetry this gives 8–10. A directed triangle has
+  either one or two interior labels, giving 11,12. Two
+  arrows without a mutual pair give a path (13,14) or a
+  common target (15,16). One or zero arrows give 17,18.
+
+In type 11 the unit overlaps satisfy
+
+    |BD| < |AD|,    |CD| < |BD|,    |AD| < |CD|,
+
+where |UV| denotes |U·V|. So this type is impossible. Type 18
+is exactly the common-pair case of 064o.
+
+## 3. Geometric data to pass on
+
+One can reconstruct the witness rays from the five selections
+alone. A necessary test for the existence of F is
+
+    1 − (A·B)² − (B·C)² − (C·A)² − 2(A·B)(B·C)(C·A) ≥ 0           (2)
+
+using unit representatives. In F coordinates the left side
+is (A₂B₃C₁ − A₃B₁C₂)². In particular, if ABC holds and
+α = |A·B|, β = |A·C|, then
+
+    α² + β² + 3α²β² ≤ 1.
+
+If a witness meets both others, ABC is compulsory at
+the central one after naming it A.
+
+There is also a coplanar reduction. Suppose A,B,C are
+in a plane with normal H. Any witness using a different
+blocker must contain H. If two witnesses meet, the third
+must use only D,E. The table then gives **type 10**. In
+that case use a unit H and write
+
+    D = A+dH,     E = B+eH
+
+after rescaling D,E. Indeed D and E block the nonshared
+slots of the first two witnesses. For a unit vector W in
+the plane perpendicular to C, meaning W in span(A,B)
+and W·C = 0, CDE becomes
+
+    de = −(W·A)(W·B).
+
+If the three witnesses are disjoint, at most one of them
+uses a different blocker. Only type 17 remains after 064o.
+Thus for coplanar blockers only types **10 and 17** need
+be considered.

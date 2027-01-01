@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineFromFourteen.Main
 import GeneratingClasses.Classes
 import GeneratingClasses.Main
 import GeneratingClasses.Statement
@@ -17731,4 +17732,25 @@ section
 #print axioms GeneratingClasses.th
 #print axioms GeneratingClasses.generates_shared
 #print axioms GeneratingClasses.class_of_ten
+end
+
+section
+#print axioms NineFromFourteen.sum3
+#print axioms NineFromFourteen.le_four
+#print axioms NineFromFourteen.base_seven
+#print axioms NineFromFourteen.base_bound
+#print axioms NineFromFourteen.extra_bound
+#print axioms NineFromFourteen.axes_adj
+#print axioms NineFromFourteen.nine
+#print axioms NineFromFourteen.sum_bases
+#print axioms NineFromFourteen.squares
+#print axioms NineFromFourteen.threefold_pair
+#print axioms NineFromFourteen.threefold_free
+#print axioms NineFromFourteen.fourfold_base
+#print axioms NineFromFourteen.fourfold_extra
+#print axioms NineFromFourteen.fourfold_counts
+#print axioms NineFromFourteen.touching_le
+#print axioms NineFromFourteen.fourfold_sum
+#print axioms NineFromFourteen.fourfold_rest
+#print axioms NineFromFourteen.fourfold_threes
 end

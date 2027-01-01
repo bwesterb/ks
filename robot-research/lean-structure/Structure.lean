@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ActivatedGaps.Bound
+import ActivatedGaps.Clip
+import ActivatedGaps.Examples
+import ActivatedGaps.Main
+import ActivatedGaps.Poles
+import ActivatedGaps.Select
+import ActivatedGaps.Statement
 import ConicBlockers.Exclude
 import ConicBlockers.Ineq
 import ConicBlockers.Mixed
@@ -16526,4 +16533,81 @@ section
 #print axioms ConicBlockers.Co.false
 #print axioms ConicBlockers.plane
 #print axioms ConicBlockers.type_eighteen
+end
+
+section
+#print axioms ActivatedGaps.exists_dir_pole'
+#print axioms ActivatedGaps.exists_dirs'
+#print axioms ActivatedGaps.near_meas
+#print axioms ActivatedGaps.pt_half
+#print axioms ActivatedGaps.trio_opp
+#print axioms ActivatedGaps.near_iff
+#print axioms ActivatedGaps.cgap_meas
+#print axioms ActivatedGaps.cgap_coords
+#print axioms ActivatedGaps.cgap_le
+#print axioms ActivatedGaps.free_sum
+#print axioms ActivatedGaps.free_clip
+#print axioms ActivatedGaps.free_blocked'
+#print axioms ActivatedGaps.osymm
+#print axioms ActivatedGaps.mem_sds
+#print axioms ActivatedGaps.mem_wings
+#print axioms ActivatedGaps.mem_counted
+#print axioms ActivatedGaps.Fam.good
+#print axioms ActivatedGaps.flat_mate
+#print axioms ActivatedGaps.two_flats
+#print axioms ActivatedGaps.v_mem_of_two
+#print axioms ActivatedGaps.flat_uniq
+#print axioms ActivatedGaps.Fam.exists_side
+#print axioms ActivatedGaps.mtrio
+#print axioms ActivatedGaps.mside
+#print axioms ActivatedGaps.side_eq
+#print axioms ActivatedGaps.mnotMem
+#print axioms ActivatedGaps.mcolour
+#print axioms ActivatedGaps.minj
+#print axioms ActivatedGaps.small_forest
+#print axioms ActivatedGaps.close_or
+#print axioms ActivatedGaps.exists_active
+#print axioms ActivatedGaps.anchor_ne
+#print axioms ActivatedGaps.near_of
+#print axioms ActivatedGaps.cover
+#print axioms ActivatedGaps.cmiss_sub
+#print axioms ActivatedGaps.row_bound
+#print axioms ActivatedGaps.bad_label
+#print axioms ActivatedGaps.le_top
+#print axioms ActivatedGaps.two_intervals
+#print axioms ActivatedGaps.both_row
+#print axioms ActivatedGaps.Rows.pair_cost
+#print axioms ActivatedGaps.Rows.cmiss_cost
+#print axioms ActivatedGaps.Rows.cost_nonneg
+#print axioms ActivatedGaps.Rows.slope_nonneg
+#print axioms ActivatedGaps.Rows.label_cost
+#print axioms ActivatedGaps.Rows.bad_cost
+#print axioms ActivatedGaps.Rows.joint_cost
+#print axioms ActivatedGaps.Rows.untouched_cost
+#print axioms ActivatedGaps.Rows.sum_bound
+#print axioms ActivatedGaps.exists_mends
+#print axioms ActivatedGaps.counted_sub
+#print axioms ActivatedGaps.mainBound
+#print axioms ActivatedGaps.charge_le
+#print axioms ActivatedGaps.countBound
+#print axioms ActivatedGaps.no_wings
+#print axioms ActivatedGaps.not_crowded
+#print axioms ActivatedGaps.labelBound
+#print axioms ActivatedGaps.count_numbers
+#print axioms ActivatedGaps.strongs_le
+#print axioms ActivatedGaps.sixResult
+#print axioms ActivatedGaps.sixCases
+#print axioms ActivatedGaps.strong_degree
+#print axioms ActivatedGaps.degreeResult
+#print axioms ActivatedGaps.fiveResult
+#print axioms ActivatedGaps.sevenResult
+#print axioms ActivatedGaps.counted_eq
+#print axioms ActivatedGaps.plainResult
+#print axioms ActivatedGaps.external
+#print axioms ActivatedGaps.external_wings
+#print axioms ActivatedGaps.sixExternal
+#print axioms ActivatedGaps.ratios
+#print axioms ActivatedGaps.hexagon
+#print axioms ActivatedGaps.joint_example
+#print axioms ActivatedGaps.at_four
 end

@@ -61,7 +61,10 @@ def profiles(n, z):
 
 
 @lru_cache(None)
-def locations(n, z, a, p):
+def locations(n, z, a, p, mode='high'):
+    # 101q uses a high pole. In 101zs the pole is low or added
+    # temporarily, in which case every fixed mate adds one leaf basis.
+    assert mode in ('high', 'low', 'external')
     # A leaf record is (size, m present, status of h slots, free bases).
     # Status 0 extra, 1 mate in own basis, 2 mates in one joint basis.
     grid = []
@@ -81,12 +84,18 @@ def locations(n, z, a, p):
                 continue
         k = sum(x[0] for x in G)
         c = sum(x[1] for x in G)
-        if not 3 <= a+c <= 5:
+        if a+c > 5:
+            continue
+        if mode == 'high' and a+c < 3:
+            continue
+        if mode == 'low' and not 1 <= a+c <= 2:
+            continue
+        if mode == 'external' and any(r-flag < 3 for r, flag, st, free in G):
             continue
         e0 = sum(x[2].count(0) for x in G)
         for e in range(p+1):
             N = 4+2*k-c+e+e0+n
-            if 26 <= N <= 30:
+            if 26 <= N-(mode == 'external') <= 30:
                 out.append((G, e, N))
     return out
 

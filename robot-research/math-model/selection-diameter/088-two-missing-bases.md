@@ -150,5 +150,6 @@ could be enlarged. Each blocked private slot requires an
 extra perpendicularity to a selected ray.
 
 The sharpness examples above are local obstructions with a
-prescribed partial selection. They do not assert that a KS
-system attains equality.
+prescribed partial selection. [099b](../local-forcing/099b-sharp-angles-in-critical-systems.md)
+shows both diameters can also be attained in ray-critical KS
+systems when the order is unrestricted.

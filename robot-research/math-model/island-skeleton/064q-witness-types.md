@@ -67,6 +67,11 @@ requiring listed bases for these right angles.
 A blocker and an interior cannot project perpendicularly
 at both other blockers.
 
+[064zzb](064zzb-no-cycle-with-one-repeated-interior.md)
+excludes type 12. Together with type 11, this rules out
+a directed three-cycle in which each blocker uses the
+next blocker and one interior for a projected right angle.
+
 ## 1. Choosing witnesses
 
 By [064m §1](064m-five-for-one-miss.md) we can choose a

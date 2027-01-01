@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RepeatedInterior.Cases
+import RepeatedInterior.Exclude
+import RepeatedInterior.Fourth
+import RepeatedInterior.Middle
+import RepeatedInterior.Tests
+import RepeatedInterior.Third
 import DenseStarts.Core
 import DenseStarts.Count
 import DenseStarts.Examples
@@ -16394,4 +16400,24 @@ section
 #print axioms DenseStarts.twoFromEvery
 #print axioms DenseStarts.base_alone
 #print axioms DenseStarts.thresholds
+end
+
+section
+#print axioms RepeatedInterior.ne_of_sq
+#print axioms RepeatedInterior.Re.mirror
+#print axioms RepeatedInterior.Re.ad
+#print axioms RepeatedInterior.Re.bd
+#print axioms RepeatedInterior.Re.ce
+#print axioms RepeatedInterior.Re.cd
+#print axioms RepeatedInterior.Re.dae
+#print axioms RepeatedInterior.Re.cda
+#print axioms RepeatedInterior.Re.dac
+#print axioms RepeatedInterior.facts
+#print axioms RepeatedInterior.Re.ce_pos
+#print axioms RepeatedInterior.Re.neg
+#print axioms RepeatedInterior.Re.pos
+#print axioms RepeatedInterior.Re.middle
+#print axioms RepeatedInterior.bound
+#print axioms RepeatedInterior.Re.low
+#print axioms RepeatedInterior.type_thirteen
 end

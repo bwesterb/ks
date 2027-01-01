@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OrdinaryExtra.Main
+import OrdinaryExtra.Statement
+import OrdinaryExtra.Table
 import FiveIndependent.Main
 import FiveIndependent.Table
 import PendantPairs.Main
@@ -17472,4 +17475,18 @@ section
 #print axioms FiveIndependent.two_contacts
 #print axioms FiveIndependent.Table.table
 #print axioms FiveIndependent.Table.odd
+end
+
+section
+#print axioms OrdinaryExtra.le_two
+#print axioms OrdinaryExtra.mates_le_sides
+#print axioms OrdinaryExtra.setup
+#print axioms OrdinaryExtra.Setup.symm
+#print axioms OrdinaryExtra.Pairs.symm
+#print axioms OrdinaryExtra.exists_pairs
+#print axioms OrdinaryExtra.exists_code
+#print axioms OrdinaryExtra.fewMates
+#print axioms OrdinaryExtra.matchingFree
+#print axioms OrdinaryExtra.privateOnly
+#print axioms OrdinaryExtra.Table.table
 end

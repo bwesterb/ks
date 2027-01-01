@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import BasisGraph.Count
+import BasisGraph.Examples
+import BasisGraph.Place
+import BasisGraph.Recover
+import BasisGraph.Reduce
+import BasisGraph.Statement
 import RestorationChance.Examples
 import RestorationChance.Law
 import RestorationChance.Main
@@ -17242,4 +17248,75 @@ section
 #print axioms RestorationChance.chance
 #print axioms RestorationChance.table
 #print axioms RestorationChance.region_point
+end
+
+section
+#print axioms BasisGraph.mem_star
+#print axioms BasisGraph.triangle
+#print axioms BasisGraph.four
+#print axioms BasisGraph.clique_ray
+#print axioms BasisGraph.star_clique
+#print axioms BasisGraph.big_iff
+#print axioms BasisGraph.star_inj
+#print axioms BasisGraph.star_pos
+#print axioms BasisGraph.shared_at
+#print axioms BasisGraph.priv_eq
+#print axioms BasisGraph.priv_card
+#print axioms BasisGraph.fibre
+#print axioms BasisGraph.map_back
+#print axioms BasisGraph.big_iso
+#print axioms BasisGraph.mult_iso
+#print axioms BasisGraph.recover
+#print axioms BasisGraph.big_image
+#print axioms BasisGraph.star_injOn
+#print axioms BasisGraph.c_eq
+#print axioms BasisGraph.choice_uniq
+#print axioms BasisGraph.used_family
+#print axioms BasisGraph.fibre_count
+#print axioms BasisGraph.count
+#print axioms BasisGraph.dot3
+#print axioms BasisGraph.cr0
+#print axioms BasisGraph.cr1
+#print axioms BasisGraph.cr2
+#print axioms BasisGraph.self_pos
+#print axioms BasisGraph.lagrange
+#print axioms BasisGraph.cross_ne
+#print axioms BasisGraph.cross_symm
+#print axioms BasisGraph.ne_of_dot
+#print axioms BasisGraph.ex_cross
+#print axioms BasisGraph.Gen.ex
+#print axioms BasisGraph.Gen.and
+#print axioms BasisGraph.Gen.all
+#print axioms BasisGraph.Gen.mono
+#print axioms BasisGraph.eval_lin
+#print axioms BasisGraph.gen_poly
+#print axioms BasisGraph.gen_lin
+#print axioms BasisGraph.free_ray
+#print axioms BasisGraph.two_rays
+#print axioms BasisGraph.mem_cov
+#print axioms BasisGraph.Fine.symm
+#print axioms BasisGraph.placed_of
+#print axioms BasisGraph.loose_split
+#print axioms BasisGraph.restore
+#print axioms BasisGraph.peel_placed
+#print axioms BasisGraph.peel_empty
+#print axioms BasisGraph.refl_dot
+#print axioms BasisGraph.refl_gen
+#print axioms BasisGraph.union_placed
+#print axioms BasisGraph.label_step
+#print axioms BasisGraph.peel_label
+#print axioms BasisGraph.step_c
+#print axioms BasisGraph.degrees
+#print axioms BasisGraph.min_degree
+#print axioms BasisGraph.no_two
+#print axioms BasisGraph.no_three
+#print axioms BasisGraph.no_four
+#print axioms BasisGraph.inl_next
+#print axioms BasisGraph.inr_next
+#print axioms BasisGraph.girth
+#print axioms BasisGraph.core_color
+#print axioms BasisGraph.priv_core
+#print axioms BasisGraph.ring5_str
+#print axioms BasisGraph.ring5_count
+#print axioms BasisGraph.ring5_tight
 end

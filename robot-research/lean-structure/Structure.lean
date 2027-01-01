@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import InteriorChoice.Main
+import InteriorChoice.Statement
+import InteriorChoice.Table
 import SevenChoices.Main
 import SevenChoices.Statement
 import SevenChoices.Table
@@ -17889,4 +17892,30 @@ section
 #print axioms SevenChoices.onePair
 #print axioms SevenChoices.dichotomy
 #print axioms SevenChoices.Table.table
+end
+
+section
+#print axioms InteriorChoice.thin
+#print axioms InteriorChoice.adj_iff
+#print axioms InteriorChoice.Family.covered
+#print axioms InteriorChoice.Family.flat
+#print axioms InteriorChoice.Choice.one
+#print axioms InteriorChoice.Choice.five
+#print axioms InteriorChoice.axes
+#print axioms InteriorChoice.signs
+#print axioms InteriorChoice.one_axis
+#print axioms InteriorChoice.side_rule
+#print axioms InteriorChoice.mate_rule
+#print axioms InteriorChoice.eq_triple
+#print axioms InteriorChoice.third
+#print axioms InteriorChoice.old_rule
+#print axioms InteriorChoice.not_axis
+#print axioms InteriorChoice.counts
+#print axioms InteriorChoice.kinds
+#print axioms InteriorChoice.input
+#print axioms InteriorChoice.hasInterior
+#print axioms InteriorChoice.family_of_flat
+#print axioms InteriorChoice.edgeRule
+#print axioms InteriorChoice.pairRule
+#print axioms InteriorChoice.Table.lists
 end

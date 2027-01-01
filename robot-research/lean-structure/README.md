@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -435,6 +435,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ThreeConnected/` | **Two graphs made from a smallest system stay in one piece after removing any two points** ([108c](../math-model/basis-graph/108c-completing-the-pairs.md), first two results): the graph of bases with a base added for every extra right angle, through 31 directions, and the graph that shows which bases and directions meet, through 30; for the second the one possible exception at 31 directions is described. The second graph is taken as defined by the table of links in the text. Named hypotheses: 051e (a forced 0 needs 20 directions) and 093 (a forced 1 needs 25) |
 | `NoSharedExtra/` | **At 13 bases on 29 directions, each direction in one or two and no base with all three shared: in a system without a 0/1 colouring, two shared directions are at a right angle only inside a common base** ([094g](../math-model/loose-thirteen/094g-no-extra-ordinary-pair.md)). So no six shared directions can lie in twelve different bases, which leaves 15 of the 29 arrangements. Named hypotheses: five searches, and 087g, 094, 093, 094d and 097h, with 094c for the last part |
 | `SevenChoices/` | **In the arrangements of `NoSharedExtra/` (13 bases on 29 directions, each direction in one or two, no base with all three shared), a system without a 0/1 colouring has five shared and two private directions without a right angle among them that meet twelve of the bases** ([097i](../math-model/six-choices/097i-seven-independent-choices.md)). Named hypotheses: one search over the fifteen arrangements, 087g, and 094g with its consequence on odd components |
+| `InteriorChoice/` | **At 13 bases on 29 directions in a smallest system, each direction in one or two: of any seven directions without a right angle among them that meet all bases but one, at least one is at a right angle to none of the three directions of the missed base** ([107j](../math-model/two-hole-repair/107j-seven-at-thirteen.md)). Named hypothesis: one search |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

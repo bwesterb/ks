@@ -103,14 +103,17 @@ Fix such a cover and write r(x) for the number of its bases
 through x. For each of these bases separately the two mates
 of x split its circle into two halves of length 90°. A half
 having k gaps costs at most G(k) = k U(90°/k). Again G is
-concave. Use the line through k = 2,3 to bound the sum on
-the two halves by
+concave. Use these two rounded upper bounds and their
+affine interpolation, taking the decimals as exact.
 
-    B(d) = (6−d)G(2)+(d−4)G(3),
-    G(2) ≤ 0.048044674420,     G(3) ≤ 0.054845757597.
+    G(2) ≤ g₂ = 0.048044674420,     G(3) ≤ g₃ = 0.054845757597,
+    B(d) = (6−d)g₂ + (d−4)g₃.
 
-Write C(x) for the sum of U on the gaps around x, so
-C(x) ≤ B(d(x)). At m = 74 the sum of B alone can exceed three.
+Write C(x) for the sum of U on the gaps around x. When
+both halves have two or three gaps, C(x) ≤ B(d(x)) by
+the half-circle bounds. For other splits §4 checks the
+slack directly against this same rounded B. At m = 74
+the sum of B alone can exceed three.
 
 ## 3. Restoring leaves
 
@@ -245,7 +248,7 @@ unlabelled is at most
 The slope is positive and m ≤ 74. Thus with 29 rays the
 last expression is at most
 
-    26 G(2) + 32 G(3) − 32 K ≤ 2.999745778024.
+    26 g₂ + 32 g₃ − 32 K ≤ 2.999745778024.
 
 This proves the second assertion. The estimates also show
 that a random frame succeeds with probability at least

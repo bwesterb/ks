@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and forty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and forty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -392,6 +392,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `IndependentHoles/` | **Any 31 directions have a colouring with four colours, one of them used at most three times** ([062f](../math-model/frame-cover/062f-three-independent-holes.md), [062g](../math-model/frame-cover/062g-independent-holes-through-thirty-one.md)). Different at every right angle; so at most three directions need to be left out for three colours, and these have no right angles between them. The same for any number of directions with at most 77 right angles. Named hypotheses: three chances in a random choice of axes, each computed by a program after a reduction by hand that is not proved here |
 | `GapIntegrals/` | **From three integrals to the chances of `IndependentHoles/`** ([062c](../math-model/frame-cover/062c-three-neighbours.md) section 3, [062f](../math-model/frame-cover/062f-three-independent-holes.md) section 3). In a random choice of axes, the chance that two directions at a right angle are nearest to the same axis is at most an explicit integral; likewise with a condition on the third direction of their base. So three holes suffice for 30 directions, with only the values of three integrals as hypotheses, computed by programs. For 31 directions one chance remains a hypothesis |
 | `BothInteriors/` | **Five directions: type 10 is impossible** ([064zt](../math-model/island-skeleton/064zt-no-intersecting-witnesses.md), with [064zp](../math-model/island-skeleton/064zp-intersecting-witnesses-force-positive-signs.md) and [064zr](../math-model/island-skeleton/064zr-the-two-meeting-blockers.md)). One of the types of `FiveTools/`, for any number of directions. No hypotheses |
+| `BridgeIntegral/` | **Three independent holes for 31 directions, from four integrals** ([062g](../math-model/frame-cover/062g-independent-holes-through-thirty-one.md) sections 4 and 5). The chance that three linked right angles all go wrong at once in a random choice of axes is at most an explicit integral. With `GapIntegrals/` the whole theorem of `IndependentHoles/` now rests only on the values of four integrals, computed by programs; these are the named hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

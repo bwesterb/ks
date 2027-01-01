@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PairTypes.Coordinates
+import PairTypes.Five
+import PairTypes.FiveEnd
+import PairTypes.Middle
 import FirstTypes.Interval
 import FirstTypes.One
 import FirstTypes.OneEnd
@@ -14876,4 +14880,37 @@ section
 #print axioms FirstTypes.rescale
 #print axioms FirstTypes.Zero.three
 #print axioms FirstTypes.type_zero
+end
+
+section
+#print axioms PairTypes.Num.eq1
+#print axioms PairTypes.Num.k1
+#print axioms PairTypes.Num.ht
+#print axioms PairTypes.Num.pst
+#print axioms PairTypes.Num.h1
+#print axioms PairTypes.Num.am
+#print axioms PairTypes.Num.p3
+#print axioms PairTypes.Num.h4
+#print axioms PairTypes.Num.a4
+#print axioms PairTypes.Num.swap
+#print axioms PairTypes.rescale
+#print axioms PairTypes.coordinates
+#print axioms PairTypes.v3
+#print axioms PairTypes.add3
+#print axioms PairTypes.memA
+#print axioms PairTypes.memB
+#print axioms PairTypes.mean
+#print axioms PairTypes.corners
+#print axioms PairTypes.drop_ABD
+#print axioms PairTypes.exchange
+#print axioms PairTypes.Fifth.swap
+#print axioms PairTypes.Fifth.bd
+#print axioms PairTypes.Fifth.bc
+#print axioms PairTypes.Fifth.sect
+#print axioms PairTypes.outBA
+#print axioms PairTypes.Fifth.pos
+#print axioms PairTypes.bound4
+#print axioms PairTypes.Fifth.neg
+#print axioms PairTypes.Fifth.false
+#print axioms PairTypes.type_five
 end

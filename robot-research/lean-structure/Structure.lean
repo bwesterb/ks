@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixtyNineAngles.Main
 import CompletedPairs.Cliques
 import CompletedPairs.Match
 import CompletedPairs.Obstruction
@@ -17696,4 +17697,11 @@ section
 #print axioms CompletedPairs.Sys.edge_bases
 #print axioms CompletedPairs.Sys.two_next
 #print axioms CompletedPairs.of_rays
+end
+
+section
+#print axioms SixtyNineAngles.Computed.tables
+#print axioms SixtyNineAngles.sixty_nine
+#print axioms SixtyNineAngles.obstruction
+#print axioms SixtyNineAngles.ks_thirty
 end

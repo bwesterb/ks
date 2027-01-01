@@ -3,6 +3,7 @@
 #include <cassert>
 #include <cmath>
 #include <iostream>
+#include <string>
 using namespace std;
 using I = long long;
 using W = __int128;
@@ -44,7 +45,7 @@ I angle(W top,W bot,bool upper){
 }
 
 int main(int argc,char** argv){
-    assert(argc==2);
+    assert(argc==2 || argc==3);
     int d=stoi(argv[1]);
     assert(d==12);
     I dp=B>>d, dq=dp>>4;
@@ -81,6 +82,13 @@ int main(int argc,char** argv){
         if(v<low){low=v;pos=i;}
     }
     I div=180*STEP*(B/dp)*(B/dq);
+    if(argc==3){
+        // 107e needs the individual lower bounds at sixteenths of a degree.
+        assert(string(argv[2])=="--table");
+        for(int i=0;i<=M;i+=16)
+            cout<<i<<" "<<I(W(result[i])*1000/div)<<'\n';
+        return 0;
+    }
     cout<<"least at "<<pos<<"/"<<STEP<<" degrees, billionths "<<I(W(low)*1000/div)<<endl;
     assert(low>=310*div);
 }

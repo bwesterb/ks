@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import Widening.Main
+import Widening.Plane
 import LeafMeasure.Mass
 import LeafMeasure.Pay
 import LeafMeasure.Steps
@@ -14692,4 +14694,20 @@ section
 #print axioms LeafMeasure.one_direction
 #print axioms LeafMeasure.three_le_pay
 #print axioms LeafMeasure.ck_three
+end
+
+section
+#print axioms Widening.slopes_pos
+#print axioms Widening.plane_eq
+#print axioms Widening.plane_ip
+#print axioms Widening.wide_iff
+#print axioms Widening.Arc.comm
+#print axioms Widening.Wide.comm
+#print axioms Widening.same_side
+#print axioms Widening.in_slopes
+#print axioms Widening.two_planes
+#print axioms Widening.half_ne
+#print axioms Widening.half_meets
+#print axioms Widening.widening
+#print axioms Widening.ends_suffice
 end

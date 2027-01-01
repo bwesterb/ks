@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and sixty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -409,6 +409,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `LowLines/` | **Twelve bases on 29 directions in bases: at least 26 right angles outside the bases, so at least 62 in all** ([066f](../math-model/flat-cycles/066f-three-interior-edges.md)). Two of the patterns of bases (lines 21 and 22 of the list) are impossible altogether, and 31 of the 53 remain. Named hypotheses: the two runs of the text, the lower bound of each pattern from earlier texts, and the cited results |
 | `ThirteenBelowThirty/` | **At most 29 directions: every system has at least thirteen bases**, whether or not all directions lie in bases ([087g](../math-model/path-frames/087g-thirteen-bases-through-twenty-nine.md), with the part of [092d](../math-model/eight-off/092d-nine-off-through-twenty-eight.md) it uses). Extends `TwelveOff29/`, and several libraries here had it as a hypothesis. Named hypotheses: the runs of both texts for 24 to 28 directions, those behind 092c, and the cited results |
 | `PathTwoInteriors/` | **Five directions: type 14 is impossible, once type 4 is** ([064zy](../math-model/island-skeleton/064zy-the-path-with-different-interiors.md), [064zy1](../math-model/island-skeleton/064zy1-positive-parameter-on-the-path.md), [064zy3](../math-model/island-skeleton/064zy3-two-triples-suffice.md), [064zzf](../math-model/island-skeleton/064zzf-negative-parameter-on-the-path.md), [064zzf1](../math-model/island-skeleton/064zzf1-both-parameters-negative.md)). One of the types of `FiveTools/`, for any number of directions. The one hypothesis is that two of the directions are not at a right angle at a certain blocking base; with that right angle it would be type 4. The calculation with 518 boxes is not needed |
+| `ForcedZeroBound/` | **A system and a direction missed by at most ten bases: those bases cover at least 23 directions**, and the number of right angles at that direction is bounded ([091m](../math-model/cubic-zero/091m-forced-zero-through-twenty-three.md), parts 2 and 3, with [091](../math-model/cubic-zero/091-ten-bases-forcing-zero.md) §4). Several libraries here had this as a hypothesis. Named hypotheses: five runs, each as its own text states it. The bound of 30 directions is not needed |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

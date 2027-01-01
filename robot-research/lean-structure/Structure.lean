@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ChainOfThree.Choice
+import ChainOfThree.Middle
+import ChainOfThree.Negative
+import ChainOfThree.Sectors
+import ChainOfThree.Signs
+import ChainOfThree.Tests
 import SameInteriors.Scalars
 import SameInteriors.Sectors
 import SameInteriors.Signs
@@ -15063,4 +15069,41 @@ section
 #print axioms SameInteriors.Sev.same
 #print axioms SameInteriors.Sev.false
 #print axioms SameInteriors.type_seven
+end
+
+section
+#print axioms ChainOfThree.Bch.toC
+#print axioms ChainOfThree.Bch.num
+#print axioms ChainOfThree.Bch.bd
+#print axioms ChainOfThree.Cch.cd
+#print axioms ChainOfThree.Cch.ce
+#print axioms ChainOfThree.Bch.neg_h
+#print axioms ChainOfThree.Bch.small
+#print axioms ChainOfThree.Bch.cd
+#print axioms ChainOfThree.Bch.large
+#print axioms ChainOfThree.Bch.wide
+#print axioms ChainOfThree.Bch.neg_neg
+#print axioms ChainOfThree.Bch.three
+#print axioms ChainOfThree.Bch.left
+#print axioms ChainOfThree.Bch.middle
+#print axioms ChainOfThree.Bch.remaining
+#print axioms ChainOfThree.type_six_partial
+#print axioms ChainOfThree.memKB
+#print axioms ChainOfThree.memKD
+#print axioms ChainOfThree.acute'
+#print axioms ChainOfThree.Bch.bde
+#print axioms ChainOfThree.Bch.equal
+#print axioms ChainOfThree.Bch.narrow
+#print axioms ChainOfThree.Bch.positive
+#print axioms ChainOfThree.type_six_negative
+#print axioms ChainOfThree.memKA
+#print axioms ChainOfThree.memKC
+#print axioms ChainOfThree.Cch.acd
+#print axioms ChainOfThree.ends
+#print axioms ChainOfThree.back
+#print axioms ChainOfThree.sl
+#print axioms ChainOfThree.delta
+#print axioms ChainOfThree.upper
+#print axioms ChainOfThree.Bch.negative
+#print axioms ChainOfThree.type_six
 end

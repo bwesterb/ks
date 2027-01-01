@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and twenty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and twenty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -367,6 +367,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ExceptionalBases/` | **Exceptional bases around the thirteen directions of Yu and Oh** ([049zza](../math-model/fields/049zza-two-exceptional-bases.md), [049zzc](../math-model/fields/049zzc-supported-centre.md)). A system of at most 31 directions that contains Yu and Oh's thirteen and is not Conway and Kochen's has, under the conditions of the texts, at least two exceptional bases; and restrictions when these share a direction. The reductions by hand are proved; the programs, with the reasoning that prepares their input, and the earlier results are named hypotheses |
 | `Extension/` | **When can prescribed directions be extended to all bases through a few centres?** ([064zh](../math-model/island-skeleton/064zh-exact-extension-by-projection.md), sections 1 to 3). Project a prescribed direction from centre to centre: the extension exists exactly if no available chain of projections ends at a right angle to a prescribed direction. For centres in one plane a simple test on all words of projections decides it for every list of bases. No hypotheses. The bound on the length of the chain is not included |
 | `ThreeProjections/` | **Three independent centres: words of three projections suffice** ([064zd](../math-model/island-skeleton/064zd-three-stars-by-inner-products.md), [064zf](../math-model/island-skeleton/064zf-three-projections-suffice.md)). If the prescribed directions pass an orientation test and every product of at most three different projections is positive, all longer products are positive too, and the prescribed directions can be extended to all bases through the three centres. Only this direction is proved, not that the tests are necessary. No hypotheses |
+| `FiveTools/` | **Five directions that miss exactly one base: the list of types** ([064p](../math-model/island-skeleton/064p-blockers-by-octants.md), [064q](../math-model/island-skeleton/064q-witness-types.md)). In a system without a colouring, such a five has one of two patterns on the axes of the missed base; the first pattern has 19 types, one of which is impossible at once. The sorting is proved without hypotheses. That five never suffice is proved here only under the assumption that the other 18 types and the second pattern cannot occur; `FirstTypes/` does two of them |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

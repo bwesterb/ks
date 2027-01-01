@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveTools.Drop
+import FiveTools.Lift
+import FiveTools.Types
 import ThreeProjections.Fill
 import ThreeProjections.Main
 import ThreeProjections.Numbers
@@ -14794,4 +14797,26 @@ section
 #print axioms ThreeProjections.three_stars
 #print axioms ThreeProjections.sharp
 #print axioms ThreeProjections.four_centres
+end
+
+section
+#print axioms FiveTools.isy
+#print axioms FiveTools.lift
+#print axioms FiveTools.two_stars
+#print axioms FiveTools.sectors
+#print axioms FiveTools.Five.perm
+#print axioms FiveTools.patterns
+#print axioms FiveTools.Five.witness
+#print axioms FiveTools.ren_ok
+#print axioms FiveTools.pairs_ok
+#print axioms FiveTools.list_complete
+#print axioms FiveTools.types
+#print axioms FiveTools.five_from_types
+#print axioms FiveTools.Five.same
+#print axioms FiveTools.Five.off
+#print axioms FiveTools.Five.refute
+#print axioms FiveTools.single_two
+#print axioms FiveTools.double_two
+#print axioms FiveTools.Five.sign
+#print axioms FiveTools.Five.drop_two
 end

@@ -160,6 +160,10 @@ Indeed dce = mz and for ℓ = p/j we have ℓce = Pz/j ≤ 1/5.
 
 ## 5. Dropping B,C,E on a bounded region
 
+The following check is optional.
+[064zzj](064zzj-a-single-interval-for-the-second-return.md)
+gives a larger region by hand.
+
 Here use the simultaneous sign choice
 
     u = −v < 0,       a = −r < 0,        z > 0,        t > 0.

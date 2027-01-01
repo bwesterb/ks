@@ -1,6 +1,6 @@
 # A return to the second interior
 
-**Theorem, with an exact interval check.** Type 9 of
+**Theorem, with polynomial sign checks.** Type 9 of
 [064q](064q-witness-types.md) is impossible at every order.
 Five independent real rays A,B,C,D,E meet every required
 basis except F. The first three block different axes of F
@@ -11,9 +11,10 @@ and the interiors D,E block none. The projected right angles
 suffice for colourability with every perpendicularity respected.
 
 We drop two or three of the selections. One range uses
-three centres B,C,E with A,D and the axis at B prescribed. Only this
-last range uses subdivision, in three bounded variables.
-We also check eight short lists of polynomial coefficients.
+three centres B,C,E with A,D and the axis at B prescribed.
+[064zzj](064zzj-a-single-interval-for-the-second-return.md)
+handles that range without subdivision. Of the eight sign
+checks in §8, only seven are now needed.
 
 ## 1. Setup
 
@@ -44,7 +45,8 @@ blockers dropped, [064zj](064zj-axes-are-free.md) recovers F.
 
 ## 2. A useful C,E test with m positive
 
-For this test we also allow u negative. Suppose
+Only the case u positive is needed after 064zzj. The negative
+case is kept here to document the original route. Suppose
 
     t > 0,    t > u,    a < 0,    1+ua > 0,
     z,w > 0,             0 < m ≤ P/z,        z ≥ U j.
@@ -251,7 +253,15 @@ This gives 1−u/j = 1+u/|j| < 7/3.
 
 By (1), n ≤ P/y. We must have y ≥ U |j| by (4).
 Since y ≥ H(1−uy)/R, this implies R ≥ √L and
-y ≥ √L−u ≥ 2T. For y ≥ 5/4 reverse signs and use
+y ≥ √L−u ≥ 2T. Reverse signs. The entire range is now
+[064zzj](064zzj-a-single-interval-for-the-second-return.md)
+with v = u, r = a, t = T, z = y, m = n in terms of the
+old positive parameters. The choice r > 0 follows from
+t < 0 in the original signs.
+
+### Original alternative for the bounded calculation
+
+For y ≥ 5/4 reverse signs and use
 §2 with u negative. In that orientation, 0 < −u z < 1.
 
 Let y < 5/4. Use **A,D**. In the D column the C row is

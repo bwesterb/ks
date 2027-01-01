@@ -124,9 +124,11 @@ done
 ~~~
 
 The box calculations give the following leaf counts.
-Type 14 now has a [hand alternative](064zy3-two-triples-suffice.md)
-to its 518-box check. The other three rows still enter the
-proof as written.
+Of these four checks only type 4 is still needed. The others
+have direct alternatives for
+[type 9](064zzj-a-single-interval-for-the-second-return.md),
+[type 14](064zy3-two-triples-suffice.md) and
+[type 17](064zzi-a-discriminant-for-one-arrow.md).
 
 | Type | Program | Boxes | Maximum depth |
 |---:|---|---:|---:|

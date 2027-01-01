@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ExtraPairThirty.Examples
+import ExtraPairThirty.Main
+import ExtraPairThirty.Statement
 import LargePairs.Examples
 import LargePairs.Hand
 import LargePairs.Main
@@ -16810,4 +16813,21 @@ section
 #print axioms LargePairs.Examples.profiles
 #print axioms LargePairs.Examples.left
 #print axioms LargePairs.Examples.peres
+end
+
+section
+#print axioms ExtraPairThirty.rays_sum
+#print axioms ExtraPairThirty.reserve
+#print axioms ExtraPairThirty.one_plane
+#print axioms ExtraPairThirty.sides_of
+#print axioms ExtraPairThirty.Sides.symm
+#print axioms ExtraPairThirty.twelveThirty
+#print axioms ExtraPairThirty.critical_end
+#print axioms ExtraPairThirty.part_lift
+#print axioms ExtraPairThirty.part_full
+#print axioms ExtraPairThirty.private_end
+#print axioms ExtraPairThirty.matching_free
+#print axioms ExtraPairThirty.no_perfect_matching
+#print axioms ExtraPairThirty.Examples.counts
+#print axioms ExtraPairThirty.Examples.records
 end

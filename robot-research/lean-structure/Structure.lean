@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightyAngles.Average
+import EightyAngles.Count
+import EightyAngles.Degrees
+import EightyAngles.Examples
+import EightyAngles.Identity
+import EightyAngles.Local
+import EightyAngles.Main
+import EightyAngles.Signs
+import EightyAngles.Statement
 import NineOff.Count
 import NineOff.Examples
 import NineOff.Main
@@ -14107,4 +14116,23 @@ section
 #print axioms NineOff.profiles
 #print axioms NineOff.Examples.order_needed
 #print axioms NineOff.Examples.avoid_list
+end
+
+section
+#print axioms EightyAngles.eighty_theorem
+#print axioms EightyAngles.identity_two_theorem
+#print axioms EightyAngles.degrees_theorem
+#print axioms EightyAngles.common_unique
+#print axioms EightyAngles.delta_le
+#print axioms EightyAngles.bound_lt
+#print axioms EightyAngles.cubic
+#print axioms EightyAngles.project
+#print axioms EightyAngles.sign
+#print axioms EightyAngles.phi_sq
+#print axioms EightyAngles.phi_sum
+#print axioms EightyAngles.phi_pair
+#print axioms EightyAngles.five
+#print axioms EightyAngles.count_false
+#print axioms EightyAngles.axes_ok
+#print axioms EightyAngles.at_most_79
 end

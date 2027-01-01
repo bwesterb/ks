@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightOffFrame.Examples
+import EightOffFrame.Hand
+import EightOffFrame.Main
+import EightOffFrame.Statement
 import CycleOfBlockers.Acute
 import CycleOfBlockers.Exclude
 import CycleOfBlockers.Interval
@@ -16720,4 +16724,40 @@ section
 #print axioms CycleOfBlockers.Cy.far
 #print axioms CycleOfBlockers.Cy.middle
 #print axioms CycleOfBlockers.type_twelve
+end
+
+section
+#print axioms EightOffFrame.rays
+#print axioms EightOffFrame.seven_avoid
+#print axioms EightOffFrame.nine
+#print axioms EightOffFrame.axes_base
+#print axioms EightOffFrame.axes_extra
+#print axioms EightOffFrame.touched
+#print axioms EightOffFrame.untouched_add
+#print axioms EightOffFrame.mate_of_tight
+#print axioms EightOffFrame.sides_of
+#print axioms EightOffFrame.side_absent
+#print axioms EightOffFrame.part_mem
+#print axioms EightOffFrame.part_card
+#print axioms EightOffFrame.part_one
+#print axioms EightOffFrame.forced
+#print axioms EightOffFrame.side_exists
+#print axioms EightOffFrame.off_base
+#print axioms EightOffFrame.off_pair
+#print axioms EightOffFrame.at_most_three
+#print axioms EightOffFrame.sum_three
+#print axioms EightOffFrame.table_twelve
+#print axioms EightOffFrame.table_thirteen
+#print axioms EightOffFrame.table_fourteen
+#print axioms EightOffFrame.eight_base
+#print axioms EightOffFrame.eight_pair
+#print axioms EightOffFrame.axis_adj
+#print axioms EightOffFrame.eight_critical
+#print axioms EightOffFrame.mem_avoid
+#print axioms EightOffFrame.avoid_part_le
+#print axioms EightOffFrame.eightOff
+#print axioms EightOffFrame.squares
+#print axioms EightOffFrame.pair_bound
+#print axioms EightOffFrame.Examples.order_needed
+#print axioms EightOffFrame.Examples.profiles
 end

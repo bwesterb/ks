@@ -178,6 +178,11 @@ def geometry_checks():
         assert normal.lo > Fr(".08") or normal.hi < -Fr(".08")  # 101y §6
     bases = [tuple(range(i, i+3)) for i in range(2, 17, 3)]
     edges = extra | {e for b in bases for e in combinations(b, 2)}
+    contacts = {j for i, j in extra if i < 2}
+    assert len(contacts) == 6
+    for j in set(range(2, 17)) - contacts:
+        q = dot(rays[0], rays[j])*dot(rays[1], rays[j])
+        assert q.lo > Fr(".15")  # 101za §1
     for i, j in combinations(range(17), 2):
         a = dot(rays[i], rays[j])
         assert max(abs(a.hi), abs(a.lo)) < Fr(".94")

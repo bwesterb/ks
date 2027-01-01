@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineOff.Count
+import NineOff.Examples
+import NineOff.Main
+import NineOff.Spread
+import NineOff.Statement
+import NineOff.Thirteen
 import FivePath.Control
 import FivePath.Count
 import FivePath.Data
@@ -14052,4 +14058,53 @@ section
 #print axioms FivePath.Control.rules_met
 #print axioms FivePath.Control.colouring_needed
 #print axioms FivePath.Control.shape_met
+end
+
+section
+#print axioms NineOff.mul_eq
+#print axioms NineOff.sq
+#print axioms NineOff.degree_ge
+#print axioms NineOff.count_set
+#print axioms NineOff.count_base
+#print axioms NineOff.count_extra
+#print axioms NineOff.count_one
+#print axioms NineOff.frame_of_pair
+#print axioms NineOff.eight_base
+#print axioms NineOff.eight_extra
+#print axioms NineOff.degree_extra
+#print axioms NineOff.extra_or_base
+#print axioms NineOff.ten
+#print axioms NineOff.full
+#print axioms NineOff.high_small
+#print axioms NineOff.one_le
+#print axioms NineOff.one_extra
+#print axioms NineOff.Extra.symm
+#print axioms NineOff.extra_sum
+#print axioms NineOff.extra_order
+#print axioms NineOff.extra_fifteen
+#print axioms NineOff.private_degree
+#print axioms NineOff.base_fifteen
+#print axioms NineOff.nine
+#print axioms NineOff.squares
+#print axioms NineOff.perpendicular
+#print axioms NineOff.nine_pair
+#print axioms NineOff.neighbours_two
+#print axioms NineOff.fourteen
+#print axioms NineOff.fifteen
+#print axioms NineOff.extra_nine
+#print axioms NineOff.nine_extra
+#print axioms NineOff.private_neighbours
+#print axioms NineOff.spread
+#print axioms NineOff.system
+#print axioms NineOff.mult_eq
+#print axioms NineOff.sum_mul
+#print axioms NineOff.thirteen
+#print axioms NineOff.three_of
+#print axioms NineOff.linked
+#print axioms NineOff.left_disjoint
+#print axioms NineOff.shared_mates
+#print axioms NineOff.at_most_two
+#print axioms NineOff.profiles
+#print axioms NineOff.Examples.order_needed
+#print axioms NineOff.Examples.avoid_list
 end

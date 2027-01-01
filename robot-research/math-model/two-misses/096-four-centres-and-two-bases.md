@@ -1,6 +1,6 @@
 # Four independent centres plus two arbitrary bases
 
-**Theorem.** Take a finite system of distinct real rays in
+**Theorem, by hand.** Take a finite system of distinct real rays in
 dimension three. Require one ray per listed orthogonal triple
 and forbid every perpendicular pair. In an uncolourable system,
 
@@ -12,12 +12,9 @@ centres, plus two arbitrary bases, admit a colouring. The
 centres need not stay selected. No bound on the order or
 number of bases is used. Throughout we count distinct bases.
 
-The only use of the computer-assisted
+The only use of the
 [six-selection theorem](../island-skeleton/064zzh-six-for-one-miss.md)
 is to require full blocking of both missed bases in §1.
-The argument from there is by hand. In fact, for the four-centre
-assertion one only needs the six-selection theorem in case
-some missed basis has an unblocked axis.
 
 ## 1. Two triples of single blockers
 

@@ -28,8 +28,8 @@ Types [0](064ze-one-common-interior.md),
 [5](064x-two-reciprocal-blockers.md),
 [6](064z-a-chain-of-three-witnesses.md) and
 [7](064za-two-witnesses-using-the-interiors.md) are excluded.
-The proofs are by hand except for a bounded rational check
-in type 4. In particular **t ≤ 1 and at least 13 different
+All these exclusions are by hand, using
+[064zzk](064zzk-two-tests-for-the-third-witness.md) for type 4. In particular **t ≤ 1 and at least 13 different
 rays occur**. Moreover **no projected right angle among
 A,B,C is possible**, even without requiring a listed basis
 for it. Such an angle and witnesses at the other two blockers
@@ -87,13 +87,15 @@ two arrows.
 [064zy](064zy-the-path-with-different-interiors.md) gives
 four two-star comparisons for type 14. The case T > 0 is
 excluded by [064zy1](064zy1-positive-parameter-on-the-path.md)
-and [064zy2](064zy2-three-tests-on-the-path.md).
+and [064zy3](064zy3-two-triples-suffice.md), using the
+B,C,D test in [064zy2](064zy2-three-tests-on-the-path.md).
 
 The remaining sign T < 0 is excluded by
 [064zzf](064zzf-negative-parameter-on-the-path.md).
 This finishes the table. See
 [064zzh](064zzh-six-for-one-miss.md) for the combined
-theorem, consequences and checks.
+theorem, consequences and hand proofs of all seven
+original computer checks.
 
 ## 1. Choosing witnesses
 

@@ -1,6 +1,6 @@
 # Six selections are needed to miss just one basis
 
-**Theorem, computer-assisted.** Take any finite set of distinct
+**Theorem, by hand.** Take any finite set of distinct
 real rays in dimension three. Impose all perpendicularities and
 any list of required orthogonal triples. If the system is
 uncolourable, every set of pairwise nonorthogonal rays meeting
@@ -14,8 +14,10 @@ change the values of the original centres.
 
 There is no bound on the number of rays or bases. This improves
 [064m](064m-five-for-one-miss.md) by one. The argument uses
-geometry in dimension three. The checks are local polynomial
-inequalities, independent of the order of the system.
+geometry in dimension three. No enumeration of systems,
+subdivision of parameter boxes or automated polynomial
+check is needed. The hand proof is long. The table in §1
+and the seven replacements below give its reading order.
 
 ## 1. Proof and dependency guide
 
@@ -70,6 +72,28 @@ CDE. The parameter T of 064zy has the sign of a nonzero
 inner product after orientation. So the two sign cases
 exhaust that row. This finishes the proof.
 
+### Hand proofs replacing the original calculations
+
+For the seven places below follow the main case proof up
+to its indicated inequality or test, then use the linked
+replacement. The early parts of the original case proofs
+remain necessary.
+
+| Type | Part of original argument | Replacement |
+|---:|---|---|
+| 4 | 064zk §7 after the A,B,E test and §8 | [064zzk](064zzk-two-tests-for-the-third-witness.md), then 064zk §9 |
+| 8 | 064zl §6 after the first two paragraphs, and §7 | [064zzm](064zzm-a-factor-for-the-first-return.md) |
+| 9 | 064zn §6, larger y | [064zzj](064zzj-a-single-interval-for-the-second-return.md) |
+| 9 | 064zn §§2,7, coefficient signs | [064zzl](064zzl-signs-for-the-second-return.md) |
+| 14 | Last positive case of 064zy1 | [064zy3](064zy3-two-triples-suffice.md) |
+| 17 | 064zm2 after inequality (3) in §3 | [064zzi](064zzi-a-discriminant-for-one-arrow.md) |
+| 18 | 064o §7 | [064zzo](064zzo-hand-inequalities-on-the-conic.md) |
+
+For a shorter application of the theorem see
+[096](../two-misses/096-four-centres-and-two-bases.md).
+It improves the next two selection sizes and gives the
+[shared-ray bound](../two-misses/096c-a-bound-on-shared-rays.md).
+
 ## 2. Numerical and deletion consequences
 
 Write T here for the number of listed bases, and r(x) for
@@ -81,11 +105,13 @@ system we have
     Σ r(x) ≤ T−3      for independent S of size at most three.
 
 Both sums run over S. The second inequality is 064m.
+The later 096 improves it to T−4.
 Thus five independent rays of multiplicities 3,3,2,2,2
 are impossible at thirteen bases, and 4,3,2,2,2 are
 impossible at fourteen.
 
-There is a useful equality condition one step earlier.
+The following intermediate equality condition is used to
+exclude equality for four in 096.
 If **four** independent rays sum to T−2, every other
 ray occurring in a basis is perpendicular to at least
 one of them. Otherwise adding that ray increases the sum.
@@ -108,10 +134,10 @@ It also does not claim that six is attainable. For comparison,
 the minimum in the [checked Conway–Kochen 31 example](064-one-failure-generators.md)
 is nine for a single missed geometric basis.
 
-## 3. Replaying the algebra checks
+## 3. Optional cross-checks
 
 Run in this directory with assertions enabled and SymPy
-available. The checks supplement the geometric reductions
+available. These alternative checks supplement the geometric reductions
 in the linked proofs. They do not enumerate candidate
 KS systems.
 
@@ -141,5 +167,5 @@ The other scripts check polynomial signs or identities in
 [064o](064o-three-points-on-one-conic.md),
 [064zl](064zl-a-return-to-the-first-interior.md) and
 [064zn](064zn-a-return-to-the-second-interior.md).
-The last of these has a [hand alternative](064zzl-signs-for-the-second-return.md).
 All seven were run again when assembling this note.
+None is required by the hand route in §1.

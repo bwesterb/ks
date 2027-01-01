@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FirstTypes.Interval
+import FirstTypes.One
+import FirstTypes.OneEnd
+import FirstTypes.Tests
+import FirstTypes.Zero
+import FirstTypes.ZeroEnd
+import FirstTypes.ZeroFar
 import FiveTools.Drop
 import FiveTools.Lift
 import FiveTools.Types
@@ -14819,4 +14826,54 @@ section
 #print axioms FiveTools.double_two
 #print axioms FiveTools.Five.sign
 #print axioms FiveTools.Five.drop_two
+end
+
+section
+#print axioms FirstTypes.ip3
+#print axioms FirstTypes.fill_bounds
+#print axioms FirstTypes.drop_bounds
+#print axioms FirstTypes.pj_adj
+#print axioms FirstTypes.third_star
+#print axioms FirstTypes.drop_three
+#print axioms FirstTypes.Cone.smul
+#print axioms FirstTypes.Cone.add
+#print axioms FirstTypes.Cone.perp
+#print axioms FirstTypes.Cone.pos
+#print axioms FirstTypes.sm
+#print axioms FirstTypes.axes
+#print axioms FirstTypes.One.swap
+#print axioms FirstTypes.One.ab
+#print axioms FirstTypes.One.ce
+#print axioms FirstTypes.bc_two
+#print axioms FirstTypes.One.both_pos
+#print axioms FirstTypes.smv
+#print axioms FirstTypes.pj3
+#print axioms FirstTypes.mem1
+#print axioms FirstTypes.mem2
+#print axioms FirstTypes.interval
+#print axioms FirstTypes.One.both_neg
+#print axioms FirstTypes.One.neg_small
+#print axioms FirstTypes.One.equal
+#print axioms FirstTypes.One.three
+#print axioms FirstTypes.One.two
+#print axioms FirstTypes.One.four
+#print axioms FirstTypes.One.mixed
+#print axioms FirstTypes.One.false
+#print axioms FirstTypes.type_one
+#print axioms FirstTypes.Zero.swap
+#print axioms FirstTypes.Zero.ne
+#print axioms FirstTypes.Zero.ab
+#print axioms FirstTypes.Zero.cd
+#print axioms FirstTypes.base_facts
+#print axioms FirstTypes.Zero.between
+#print axioms FirstTypes.Zero.right
+#print axioms FirstTypes.betw
+#print axioms FirstTypes.Zero.outer
+#print axioms FirstTypes.Zero.two
+#print axioms FirstTypes.Zero.left_of
+#print axioms FirstTypes.Zero.left
+#print axioms FirstTypes.far
+#print axioms FirstTypes.rescale
+#print axioms FirstTypes.Zero.three
+#print axioms FirstTypes.type_zero
 end

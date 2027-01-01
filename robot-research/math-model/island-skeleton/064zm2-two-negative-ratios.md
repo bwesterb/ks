@@ -8,7 +8,9 @@ Continue [064zm](064zm-one-arrow-on-a-conic.md), including
 In particular u < r since J = z−μu > 0 and z < μr.
 The ABD case is immediate below. The ACD case uses three
 sectors after two-star comparisons and a short rational
-subdivision in §4.
+subdivision in §4. For a hand proof use
+[064zzi](064zzi-a-discriminant-for-one-arrow.md) after the
+statement of (3) in §3.
 
 ## 1. Dropping A,D
 

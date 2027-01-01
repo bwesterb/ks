@@ -13,7 +13,7 @@ A⊥. This is type 17 of [064q](064q-witness-types.md).
 The name of the note refers to the arrow from A to B and
 the two right angles BDE and CDE with common endpoints D,E.
 
-**Partial theorem with a bounded rational check.** Suppose
+**Partial theorem.** Suppose
 the three blockers can be oriented with all mutual products
 positive. If in these orientations the projections of A,C
 onto B⊥ have negative product, or the projections of A,B
@@ -204,4 +204,6 @@ sectors when (2) holds.
 This leaves i,j < 0. See
 [064zm2](064zm2-two-negative-ratios.md) for the proof.
 It uses the last comparison of §2 after exchanging
-D,E and one bounded rational check.
+D,E. The hand proof uses
+[064zzi](064zzi-a-discriminant-for-one-arrow.md) in place of
+the final bounded rational check.

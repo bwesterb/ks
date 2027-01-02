@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ComponentsAtThree.Colour
+import ComponentsAtThree.Contacts
+import ComponentsAtThree.Main
+import ComponentsAtThree.Phases
 import ConnectedUnits.Junction
 import ConnectedUnits.Local
 import ConnectedUnits.Main
@@ -20154,4 +20158,31 @@ section
 #print axioms ConnectedUnits.at_least_31
 #print axioms ConnectedUnits.at_least_31'
 #print axioms ConnectedUnits.powers_of_five
+end
+
+section
+#print axioms ComponentsAtThree.cw_iff
+#print axioms ComponentsAtThree.no_half
+#print axioms ComponentsAtThree.two_cw
+#print axioms ComponentsAtThree.contact_pair
+#print axioms ComponentsAtThree.cw_path
+#print axioms ComponentsAtThree.odd_multiple
+#print axioms ComponentsAtThree.one_odd
+#print axioms ComponentsAtThree.odd_of_sq
+#print axioms ComponentsAtThree.one_odd'
+#print axioms ComponentsAtThree.exists_index
+#print axioms ComponentsAtThree.reach_frames
+#print axioms ComponentsAtThree.cw_acyclic
+#print axioms ComponentsAtThree.C_still
+#print axioms ComponentsAtThree.power_of_prime
+#print axioms ComponentsAtThree.double_re
+#print axioms ComponentsAtThree.phase_power
+#print axioms ComponentsAtThree.at_two
+#print axioms ComponentsAtThree.C_turn
+#print axioms ComponentsAtThree.dot_of_rel
+#print axioms ComponentsAtThree.link_symm
+#print axioms ComponentsAtThree.near_dots
+#print axioms ComponentsAtThree.component_coordinates
+#print axioms ComponentsAtThree.turns_at_two
+#print axioms ComponentsAtThree.coordinates
 end

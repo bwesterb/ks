@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and fifty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and fifty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -500,6 +500,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwoForests/` | **The bases of a smallest system with rational squared cosines and the fewest independent angles fall into rows and columns. Both are trees, a row and a column share at most one base, and the rings of five are exactly the rectangles with five turns along the sides** ([081h](../math-model/turn-fields/081h-two-forests.md), sections 2 and 3). Right angles outside a base count as bases here, with their third direction added. Named hypothesis: the table of section 1, on which turns bring in which primes |
 | `RankFourTable/` | **The theorem of `TwoForests/` without hypotheses: in every smallest system without a 0/1 colouring, with rational squared cosines and the fewest independent angles, the bases form rows and columns that are trees, meet in at most one base, and have the rings of five as rectangles** ([081h](../math-model/turn-fields/081h-two-forests.md)). Also the number of bases where a row and a column meet, and the lower bound on the number of rows and columns that follows from it |
 | `ConnectedUnits/` | **Take a smallest system with rational squared cosines and the fewest independent angles. If the directions of one particular type are connected by right angles, and each direction of a second type is at a right angle to one of them, the system has at least 31 directions** ([081i](../math-model/turn-fields/081i-connected-unit-rays.md)). Named hypothesis, only for the number 31: [110d](../math-model/arithmetic-cells/110d-any-single-prime.md), which rests on a search. Without hypotheses: the unknown number in the squared lengths is then five, and the coordinates need only powers of five as denominators. That only Conway and Kochen's system reaches 31 is not done |
+| `ComponentsAtThree/` | **Take a smallest system with rational squared cosines and the fewest independent angles, and let the directions of one particular type be connected by right angles. Then only the prime three occurs in the turns around the directions of squared length two, and each connected group of directions of squared lengths two and three, with all its neighbours, has coordinates with only powers of three as denominators** ([081j](../math-model/turn-fields/081j-components-at-three.md)). By hand, no hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

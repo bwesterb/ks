@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import GeneratingCap.Main
 import LimitedExceptional.Main
 import FewExceptional.Main
 import NotAPower.Main
@@ -19963,4 +19964,17 @@ section
 #print axioms LimitedExceptional.second_test
 #print axioms LimitedExceptional.generated
 #print axioms LimitedExceptional.prescribed
+end
+
+section
+#print axioms GeneratingCap.area_nonneg
+#print axioms GeneratingCap.area_mono
+#print axioms GeneratingCap.area_union
+#print axioms GeneratingCap.area_biUnion
+#print axioms GeneratingCap.cap_indep
+#print axioms GeneratingCap.self
+#print axioms GeneratingCap.good_of
+#print axioms GeneratingCap.good_area
+#print axioms GeneratingCap.rows
+#print axioms GeneratingCap.generates
 end

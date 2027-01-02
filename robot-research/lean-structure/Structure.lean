@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NoFourfoldRay.Main
+import NoFourfoldRay.Statement
 import GeneratingMinimum.Main
 import GeneratingMinimum.Statement
 import GeneratingMinimum.Two
@@ -18650,4 +18652,15 @@ section
 #print axioms GeneratingMinimum.shared_of
 #print axioms GeneratingMinimum.best_mk
 #print axioms GeneratingMinimum.theorem097k
+end
+
+section
+#print axioms NoFourfoldRay.uniq
+#print axioms NoFourfoldRay.side_of
+#print axioms NoFourfoldRay.two_extras
+#print axioms NoFourfoldRay.second_mate
+#print axioms NoFourfoldRay.other_base
+#print axioms NoFourfoldRay.side_counts
+#print axioms NoFourfoldRay.theorem092h
+#print axioms NoFourfoldRay.consequences
 end

@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourPathTypes.Leaves
+import FourPathTypes.Main
+import FourPathTypes.Mid
+import FourPathTypes.Sel
+import FourPathTypes.Three
+import FourPathTypes.Tri
 import FourSignPaths.Arms
 import FourSignPaths.Cases
 import FourSignPaths.Four
@@ -18371,4 +18377,33 @@ section
 #print axioms MissingSignPaths.Pl.four
 #print axioms FourSignPaths.exists_pl_of_loss
 #print axioms FourSignPaths.theorem107q
+end
+
+section
+#print axioms MissingSignPaths.U_mid
+#print axioms MissingSignPaths.U_opp
+#print axioms MissingSignPaths.U_strict
+#print axioms MissingSignPaths.Alt.mid
+#print axioms MissingSignPaths.parse
+#print axioms MissingSignPaths.Pl.leaves_eq
+#print axioms MissingSignPaths.Pl.leaves_sign
+#print axioms MissingSignPaths.Pl.leaves_small
+#print axioms MissingSignPaths.Pl.un_other
+#print axioms MissingSignPaths.Pl.un_blocker
+#print axioms MissingSignPaths.Pl.un_comp
+#print axioms MissingSignPaths.Pl.assemble
+#print axioms MissingSignPaths.Pl.good_one
+#print axioms MissingSignPaths.Pl.pair_sel
+#print axioms MissingSignPaths.Pl.old_mate
+#print axioms MissingSignPaths.Pl.old_choice
+#print axioms MissingSignPaths.Pl.un_unique
+#print axioms MissingSignPaths.Pl.no_22
+#print axioms MissingSignPaths.Pl.no_211
+#print axioms MissingSignPaths.Pl.common_normal
+#print axioms MissingSignPaths.Pl.no_111
+#print axioms MissingSignPaths.Pl.no_11
+#print axioms FourPathTypes.reps
+#print axioms FourPathTypes.typed_of_four
+#print axioms FourPathTypes.lists_of_four
+#print axioms FourPathTypes.theorem107s
 end

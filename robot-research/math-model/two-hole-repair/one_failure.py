@@ -44,7 +44,7 @@ def controls(work, cxx):
         print(n, len(items), *(sum(col) for col in zip(*items)), flush=True)
 
 
-def outside(m, geng, work):
+def outside(m, geng, work, *, relax_four=False):
     with Popen([geng, "-cqfd2", str(m)], stdout=PIPE) as graphs:
         result = run([work / "component"], stdin=graphs.stdout, stdout=PIPE,
                      stderr=PIPE, check=True)
@@ -68,7 +68,8 @@ def outside(m, geng, work):
             for groups in partitions(g, labels):
                 h = len(groups)
                 masks = list(failures(words, groups))
-                if any(not any(w >> i & 1 for w in masks) for i in range(h)):
+                required = 3 if relax_four and q == 4 else h
+                if any(not any(w >> i & 1 for w in masks) for i in range(required)):
                     continue
                 actual = [sum(labels[x.bit_length()-1] for x in bits(v)) for v in groups]
                 full = g.copy()
@@ -84,14 +85,14 @@ def outside(m, geng, work):
                 tables[q, h].append((sum(1 << j for j in masks), actual, edges))
                 print(q, h, len(masks), *masks, file=out)
                 print(q, h, len(masks), *masks, *actual, *edges, file=shapes)
-    if m <= 11:
+    if m <= 11 and not relax_four:
         assert not counts
     else:
         print(m, "partitions", sorted(counts.items()), flush=True)
     return tables
 
 
-def join(line, tables, counts):
+def join(line, tables, counts, *, limit=14):
     q, g, s, a, u = decode_inside(line)
     counts["candidates"] += 1
     if not consistent(with_frame(g, a), []):
@@ -117,7 +118,7 @@ def join(line, tables, counts):
                     for z in bits(mask):
                         joined[z] |= x
                 t = triangles(joined)
-                assert len(t) == len(triangles(g))+q+1 <= 14
+                assert len(t) == len(triangles(g))+q+1 <= limit
                 assert not extends(joined, t, 0)
                 found = True
                 counts["joins"] += 1

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and thirty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and thirty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -482,6 +482,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `PrimeRetraction/` | **Fix 2 or a prime from 11 upwards. All whole-number directions whose squared length is 1, 2, 3, 5 or 6 times an even power of that prime can be mapped onto the 37 directions with squared length 1, 2, 3, 5 or 6, which stay in place, so that every right angle stays a right angle** ([110c](../math-model/arithmetic-cells/110c-large-primes.md)). The map without hypotheses, and simpler than in the text: no tree of cells is needed. So a system of them without a 0/1 colouring has at least 31 directions; for that the check that at most 30 of the 37 always have a colouring is a named hypothesis |
 | `OverlapCertificate/` | **The two numerical bounds behind the averaging over pairs of rotating sectors, for every finite set of directions, without hypotheses** ([107zm](../math-model/two-hole-repair/107zm-fifteen-bases-off-a-choice.md), section 3). These were the named hypothesis of `FifteenOff/`. So its results now hold without it: in a system without a 0/1 colouring, any direction extends until at most one base is open, as long as at most fifteen bases do not contain it |
 | `FrameTree/` | **Fix a prime, or any other valuation, also with square roots in the coordinates. The bases, with the largest power of it in the denominators of the nine squared cosines as their distance, are points of a tree. Every direction is a connected part of it, and the directions that run along a whole branch are pairwise not at a right angle** ([111](../math-model/frame-tree/111-denominator-distances.md)). No hypotheses. That such a cut needs at least three directions is not done |
+| `DyadicBranches/` | **Take rational directions, or any for which the residue field at 2 has two elements. In the tree of `FrameTree/` at the prime 2, every point with a base has at most three branches. Without a 0/1 colouring, some such point has three branches with bases in them, each sharing directions with it. So at least four different points carry a base** ([111b](../math-model/frame-tree/111b-dyadic-branches.md)). By hand, no hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

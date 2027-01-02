@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DyadicBranches.Bits
+import DyadicBranches.Local
+import DyadicBranches.Main
 import FrameTree.Main
 import FrameTree.Metric
 import FrameTree.Rays
@@ -19495,4 +19498,53 @@ section
 #print axioms FrameTree.separator
 #print axioms FrameTree.gate
 #print axioms FrameTree.chordal
+end
+
+section
+#print axioms DyadicBranches.choose_down
+#print axioms DyadicBranches.bits
+#print axioms DyadicBranches.Small.ge
+#print axioms DyadicBranches.small_of_ge
+#print axioms DyadicBranches.Small.add
+#print axioms DyadicBranches.Small.neg
+#print axioms DyadicBranches.Small.sub
+#print axioms DyadicBranches.Small.mul
+#print axioms DyadicBranches.not_small_one
+#print axioms DyadicBranches.ge_one
+#print axioms DyadicBranches.Small.of_sq
+#print axioms DyadicBranches.One.ge
+#print axioms DyadicBranches.ge_of_sq
+#print axioms DyadicBranches.not_both
+#print axioms DyadicBranches.small_two
+#print axioms DyadicBranches.One.of_sq
+#print axioms DyadicBranches.three
+#print axioms DyadicBranches.parseval
+#print axioms DyadicBranches.label
+#print axioms DyadicBranches.labels_perp
+#print axioms DyadicBranches.at_half
+#print axioms DyadicBranches.dl_strict
+#print axioms DyadicBranches.along_exists
+#print axioms DyadicBranches.along_same
+#print axioms DyadicBranches.along_split
+#print axioms DyadicBranches.one_along
+#print axioms DyadicBranches.ip_neg_right
+#print axioms DyadicBranches.ip_neg_left
+#print axioms DyadicBranches.uses_genuine
+#print axioms DyadicBranches.uses_sq
+#print axioms DyadicBranches.one_label
+#print axioms DyadicBranches.labels_ne
+#print axioms DyadicBranches.at_zero
+#print axioms DyadicBranches.colour_of
+#print axioms DyadicBranches.dir_exists
+#print axioms DyadicBranches.degree_three
+#print axioms DyadicBranches.label_dir
+#print axioms DyadicBranches.between
+#print axioms DyadicBranches.all_one
+#print axioms DyadicBranches.exists_rep
+#print axioms DyadicBranches.three_branches
+#print axioms DyadicBranches.d_congr
+#print axioms DyadicBranches.link_alternative
+#print axioms DyadicBranches.exists_all_one
+#print axioms DyadicBranches.four_marked
+#print axioms DyadicBranches.exists_points
 end

@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourMarksRepair.Main
+import FourMarksRepair.Statement
 import MajorityOfCaps.Main
 import MajorityOfCaps.Statement
 import FifteenOff.Main
@@ -18831,4 +18833,12 @@ section
 #print axioms MajorityOfCaps.reach_large
 #print axioms MajorityOfCaps.traces
 #print axioms MajorityOfCaps.maximal
+end
+
+section
+#print axioms FourMarksRepair.repair_of_two
+#print axioms FourMarksRepair.many_four
+#print axioms FourMarksRepair.nineteen
+#print axioms FourMarksRepair.fourMarks
+#print axioms FourMarksRepair.extend'
 end

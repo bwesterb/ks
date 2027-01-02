@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and fifteen folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and sixteen folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -460,6 +460,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OrdinaryPairsExtend/` | **At 13 bases on 29 directions, each direction in one or two bases, in a system without a 0/1 colouring: every pair of shared directions that is not at a right angle and blocks at most five places extends to twelve of the thirteen bases** ([107zb](../math-model/two-hole-repair/107zb-which-ordinary-pairs-extend.md)). Named hypotheses: the searches behind `NineInPaths/`, `FiveRepeats/` and `ThreeRepeats/`, 102 further cases, that the one exception of [107za](../math-model/two-hole-repair/107za-yu-oh-and-a-pentagon.md) has a colouring, and the cited results 090d, 090f, 094b, 094e and 094h |
 | `FifteenOff/` | **Give any of the directions a 1. If at most fifteen bases do not contain it, you can always choose further directions, without a right angle among them, until at most one base is open** ([107zm](../math-model/two-hole-repair/107zm-fifteen-bases-off-a-choice.md)). For any number of directions. With sixteen such bases, if that fails, the pairs that can stay open alone contain separate pairs and odd rings covering at least fourteen of them. By hand, from one named hypothesis: the random choice with rare clashes, which the text proves by a table of numbers |
 | `MajorityOfCaps/` | **Start with caps of 45 degrees and repeatedly take all directions that lie in at least two of three regions you already have. This never contains two directions at a right angle, and on any finite set it gives exactly all choices without a right angle, so also every 0/1 colouring** ([109b](../math-model/one-pole/109b-majority-of-ordinary-caps.md), section 1). After k rounds any 2, 3, 4, 6, 9, 13, 19, 28, 42 directions can be prescribed for k = 0, ..., 8. By hand, without hypotheses |
+| `FourMarksRepair/` | **If a choice leaves nine bases open and blocks at most four places in them, you can always continue until at most one base is open** ([107zg](../math-model/two-hole-repair/107zg-four-marks-repair.md)). For any number of directions, and each may be in any number of bases. Named hypotheses: 86 cases of a search, two systems on eighteen directions from [107zf](../math-model/two-hole-repair/107zf-all-failures-through-eighteen.md), and the cited results 090d and 090f |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

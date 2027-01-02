@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OptimalMiss.Main
+import OptimalMiss.Statement
 import FiveRepeats.Main
 import FiveRepeats.Statement
 import NineInPaths.Main
@@ -18610,4 +18612,13 @@ section
 #print axioms FiveRepeats.theorem107x
 #print axioms FiveRepeats.nineteen
 #print axioms FiveRepeats.specifiedPair
+end
+
+section
+#print axioms OptimalMiss.met_eq
+#print axioms OptimalMiss.lowerBound
+#print axioms OptimalMiss.vac_card
+#print axioms OptimalMiss.best_of
+#print axioms OptimalMiss.fullMet
+#print axioms OptimalMiss.theorem097j
 end

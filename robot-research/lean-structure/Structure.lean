@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import GenerationFifteen.Main
+import GenerationFifteen.Statement
 import TwoPrescribed.Main
 import TwoPrescribed.Statement
 import NoFullBases.Main
@@ -19634,4 +19636,13 @@ section
 #print axioms TwoPrescribed.any_order
 #print axioms TwoPrescribed.thirteen_up
 #print axioms TwoPrescribed.all
+end
+
+section
+#print axioms GenerationFifteen.select
+#print axioms GenerationFifteen.inside_le
+#print axioms GenerationFifteen.selectable_in
+#print axioms GenerationFifteen.selectable_all
+#print axioms GenerationFifteen.generates
+#print axioms GenerationFifteen.many_generating
 end

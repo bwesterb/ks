@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeRepeats.Main
+import ThreeRepeats.Statement
 import RotatingSectors.Circle
 import RotatingSectors.Curve
 import RotatingSectors.Main
@@ -18738,4 +18740,25 @@ section
 #print axioms RotatingSectors.fourteen
 #print axioms RotatingSectors.prescribed
 #print axioms RotatingSectors.random
+end
+
+section
+#print axioms ThreeRepeats.theorem107z
+#print axioms ThreeRepeats.other
+#print axioms ThreeRepeats.pendants
+#print axioms ThreeRepeats.mem_nb
+#print axioms ThreeRepeats.three
+#print axioms ThreeRepeats.missed_mem
+#print axioms ThreeRepeats.missed_comm
+#print axioms ThreeRepeats.common_hit
+#print axioms ThreeRepeats.mate_missed
+#print axioms ThreeRepeats.numbers
+#print axioms ThreeRepeats.zetaLe
+#print axioms ThreeRepeats.rep_ord
+#print axioms ThreeRepeats.near
+#print axioms ThreeRepeats.pend_missed
+#print axioms ThreeRepeats.cond_pairs
+#print axioms ThreeRepeats.ord_mark
+#print axioms ThreeRepeats.conditions
+#print axioms ThreeRepeats.zetaFive
 end

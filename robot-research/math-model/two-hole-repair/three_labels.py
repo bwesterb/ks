@@ -33,7 +33,7 @@ def triples(A):
             if all(A[p] >> q & 1 for p,q in combinations(t,2))]
 
 
-def check(name,A,w,geom):
+def check(name,A,w,geom,*,allow=None):
     n = len(A)
     assert sum(w) == 22 and min(w) > 0
     tau = Counter(x for t in triples(A) for x in t)
@@ -58,6 +58,8 @@ def check(name,A,w,geom):
     C = list(seven(0,0,0))
     assert C
     N = dict(masks(0,0,0))
+    if allow is not None:
+        N = {m:seen for m,seen in N.items() if allow(m)}
     B = {m:sum(1 << j for j,s in enumerate(C) if s & m) for m in N}
     all_bad = (1 << len(C))-1
     heavy = [m for m in N if not m & N[m] & sat and (m & N[m]).bit_count() <= 4]
@@ -84,6 +86,7 @@ def check(name,A,w,geom):
             assert dot(normal(a,b),c) != (0,0)
             extra += 1
     print(name,len(C),len(heavy),len(light),len(free),extra)
+    return len(C),len(heavy),len(light),len(free),extra
 
 
 if __name__ == '__main__':

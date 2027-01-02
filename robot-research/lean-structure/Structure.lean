@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LayersOfWeight.Curve
+import LayersOfWeight.Layers
+import LayersOfWeight.Main
+import LayersOfWeight.Repair
 import WeightedCircle.Equal
 import WeightedCircle.Lists
 import WeightedCircle.Main
@@ -18940,4 +18944,49 @@ section
 #print axioms WeightedCircle.ft_concave
 #print axioms WeightedCircle.loss_equal
 #print axioms WeightedCircle.weighted_circle_equal
+end
+
+section
+#print axioms LayersOfWeight.ft_pi
+#print axioms LayersOfWeight.ft_zero
+#print axioms LayersOfWeight.ft_le_half
+#print axioms LayersOfWeight.ft_diff
+#print axioms LayersOfWeight.tangent
+#print axioms LayersOfWeight.support
+#print axioms LayersOfWeight.pp_convex
+#print axioms LayersOfWeight.pp_anti
+#print axioms LayersOfWeight.pp_cap
+#print axioms LayersOfWeight.root
+#print axioms LayersOfWeight.pp_eq
+#print axioms LayersOfWeight.pp_ge
+#print axioms LayersOfWeight.pp_le
+#print axioms LayersOfWeight.table
+#print axioms LayersOfWeight.ord_edges
+#print axioms LayersOfWeight.layers_total
+#print axioms LayersOfWeight.layers_pairs
+#print axioms LayersOfWeight.one_term
+#print axioms LayersOfWeight.first
+#print axioms LayersOfWeight.second
+#print axioms LayersOfWeight.layer_bound
+#print axioms LayersOfWeight.sixty_eight
+#print axioms LayersOfWeight.sub_rays
+#print axioms LayersOfWeight.edges_le
+#print axioms LayersOfWeight.edges_pairs
+#print axioms LayersOfWeight.six
+#print axioms LayersOfWeight.weight27
+#print axioms LayersOfWeight.sq_sum
+#print axioms LayersOfWeight.conv
+#print axioms LayersOfWeight.decr
+#print axioms LayersOfWeight.chord
+#print axioms LayersOfWeight.weight30
+#print axioms LayersOfWeight.weight31
+#print axioms LayersOfWeight.reduce
+#print axioms LayersOfWeight.count_times
+#print axioms LayersOfWeight.weight_hits
+#print axioms LayersOfWeight.free_total
+#print axioms LayersOfWeight.avoid
+#print axioms LayersOfWeight.repair_ten
+#print axioms LayersOfWeight.repair_eleven
+#print axioms LayersOfWeight.mem_miss
+#print axioms LayersOfWeight.extend
 end

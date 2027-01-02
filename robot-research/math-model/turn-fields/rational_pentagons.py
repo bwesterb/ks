@@ -1,4 +1,4 @@
-"""081e. Exact example counts for the two pentagon shapes."""
+"""081e and 081f. Exact example counts for the two pentagon shapes."""
 from collections import Counter
 from fractions import Fraction as F
 from itertools import combinations
@@ -45,6 +45,21 @@ def main():
         counts[sum(4*x in (1, 2, 3) for x in t)] += m
     assert counts == {0:14, 1:32, 2:12, 3:12}
     print(sorted(counts.items()))
+    kinds = {1:'A', 5:'B', 2:'C', 6:'D', 3:'W'}
+    words = Counter()
+    mix = (F(3, 4), F(1, 3), F(1, 10), F(1, 6), F(3, 5))
+    for w in pentagons(V):
+        types = ''.join(kinds[dot(V[x], V[x]) % 8] for x in w)
+        if 'W' not in types:
+            continue
+        name = canonical(types)
+        words[name] += 1
+        if name == canonical('WCABD'):
+            q, = [v[i:]+v[:i] for v in (w, w[::-1]) for i in range(5)
+                  if ''.join(kinds[dot(V[x], V[x]) % 8] for x in v[i:]+v[:i]) == 'WCABD']
+            assert row(V, q) == mix
+    assert words == {canonical('WCAAC'):12, canonical('CWCCW'):12, canonical('WCABD'):16}
+    print(sorted(words.items()))
 
 
 if __name__ == '__main__':

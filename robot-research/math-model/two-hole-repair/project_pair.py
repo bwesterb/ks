@@ -55,11 +55,11 @@ def selections(adj, bases, fixed):
             yield from selections(adj, [b for b in bases if i not in b], fixed | {i})
 
 
-def main():
+def check(inputs):
     stats = Counter()
     z = golden.Z
     assert z == six.Z
-    for index, V, P, s, N, dot in cases():
+    for index, V, P, s, N, dot in inputs:
         n = len(V)
         assert len(P) == 3
         U = V + [N(V[i], V[j]) for i,j in P]
@@ -101,9 +101,10 @@ def main():
                     count += 1
                 assert count > 0
                 stats[index, key] += count
-    for index in (3, 6, 18):
-        print(index, *(stats[index, k] for k in ('bad', 'valid', 'x', 'y')))
+    return stats
 
 
 if __name__ == '__main__':
-    main()
+    stats = check(cases())
+    for index in (3, 6, 18):
+        print(index, *(stats[index, k] for k in ('bad', 'valid', 'x', 'y')))

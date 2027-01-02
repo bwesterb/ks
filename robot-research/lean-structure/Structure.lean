@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import WeightTwentyThree.Graph
+import WeightTwentyThree.Main
 import ThreeMarks.Contacts
 import ThreeMarks.Main
 import OneDoubledRay.Apply
@@ -19135,4 +19137,31 @@ section
 #print axioms ThreeMarks.disjoint_case
 #print axioms ThreeMarks.three_marks
 #print axioms ThreeMarks.extend_three
+end
+
+section
+#print axioms WeightTwentyThree.every_sound
+#print axioms WeightTwentyThree.ok16
+#print axioms WeightTwentyThree.ok19
+#print axioms WeightTwentyThree.Ok.six
+#print axioms WeightTwentyThree.Ok.edge
+#print axioms WeightTwentyThree.Ok.lt
+#print axioms WeightTwentyThree.quad
+#print axioms WeightTwentyThree.few
+#print axioms WeightTwentyThree.twenty
+#print axioms WeightTwentyThree.twenty_up
+#print axioms WeightTwentyThree.mem_nbrs
+#print axioms WeightTwentyThree.Flat.degree
+#print axioms WeightTwentyThree.mem_rest
+#print axioms WeightTwentyThree.Flat.split
+#print axioms WeightTwentyThree.base_map
+#print axioms WeightTwentyThree.tau_sub
+#print axioms WeightTwentyThree.Flat.adjoin
+#print axioms WeightTwentyThree.base3
+#print axioms WeightTwentyThree.six_avoids
+#print axioms WeightTwentyThree.edge_covered
+#print axioms WeightTwentyThree.six_any
+#print axioms WeightTwentyThree.Flat.local
+#print axioms WeightTwentyThree.Flat.four
+#print axioms WeightTwentyThree.flat
 end

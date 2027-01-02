@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveExternalRays.Main
 import DisjointAtTwentyThree.Main
 import EightAtTwentyThree.Main
 import OneIsolatedTriple.Main
@@ -19205,4 +19206,13 @@ section
 #print axioms DisjointAtTwentyThree.exists_centre
 #print axioms DisjointAtTwentyThree.unit_run
 #print axioms DisjointAtTwentyThree.disjoint_bases
+end
+
+section
+#print axioms FiveExternalRays.edge_any
+#print axioms FiveExternalRays.label_free
+#print axioms FiveExternalRays.label_apart
+#print axioms FiveExternalRays.join
+#print axioms FiveExternalRays.two_labels
+#print axioms FiveExternalRays.twenty_six_sharp
 end

@@ -32,9 +32,15 @@ def transform_star(f, g):
     return (g[c], tuple(sorted(g[0] ^ g[i] for i in U)), tuple(sorted(g[i] for i in O)))
 
 
-def options(t, h, lo, hi):
-    b = 6-h
-    degrees = [u for u in product(range(lo, min(t-10, hi)+1), repeat=6) if sum(u) == t-1]
+def options(t, h, lo, hi, *, vacancy=None):
+    # 097l uses seven centres and specifies the number of ordinary
+    # rays on the missed basis. Otherwise keep the six-centre search.
+    size = 6 if vacancy is None else 7
+    if vacancy is not None:
+        assert (t, lo, hi) == (13, 1, 2) and vacancy in (0, 1, 2)
+    b = size-h
+    degrees = [u for u in product(range(lo, min(t-10, hi)+1), repeat=size) if sum(u) == t-1]
+    old_cap = t-11 if vacancy is None else 1
     for colours in combinations_with_replacement(range(4), h):
         tables = {g: tuple(sorted(g[c] for c in colours)) for g in P}
         if min(tables.values()) < colours:
@@ -47,11 +53,14 @@ def options(t, h, lo, hi):
                 continue
             p1 = [g for g in perms if tuple(sorted(trans(e, g) for e in X)) == X]
             for R, Q in product(degrees, product((0, 1), repeat=b)):
-                if any(sum(q for e, q in zip(X, Q) if lab[e] == i) > t-11
+                if any(sum(q for e, q in zip(X, Q) if lab[e] == i) > old_cap
                        for i in range(1, 4)):
                     continue
                 if any(not any(lab[e] == i and m > q for e, m, q in zip(X, R, Q))
                        for i in range(1, 4)):
+                    continue
+                if vacancy is not None and (sum(Q) != vacancy or
+                                            any(q and m != 2 for m, q in zip(R, Q))):
                     continue
                 K = tuple((e, q, m) for e, q, m in zip(X, Q, R))
                 acts = {g: tuple(sorted((trans(e, g), q, m) for e, q, m in K)) for g in p1}
@@ -66,6 +75,11 @@ def options(t, h, lo, hi):
                 for D in product(*(star_options(m, c) for m, c in zip(R[b:], colours))):
                     if tuple(sorted(D)) != D:
                         continue
+                    if vacancy is not None:
+                        totals = [sum(m-q for e, q, m in K if lab[e] == j)
+                                  + sum(j in U for c, U, O in D) for j in range(1, 4)]
+                        if max(totals) > 6-vacancy:
+                            continue
                     misses = set(tagged)
                     for c, U, O in D:
                         for i in U:

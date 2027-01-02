@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ProjectChoice.Main
+import ProjectChoice.Statement
 import FourMarksRepair.Main
 import FourMarksRepair.Statement
 import MajorityOfCaps.Main
@@ -18841,4 +18843,14 @@ section
 #print axioms FourMarksRepair.nineteen
 #print axioms FourMarksRepair.fourMarks
 #print axioms FourMarksRepair.extend'
+end
+
+section
+#print axioms ProjectChoice.cr_zero
+#print axioms ProjectChoice.onePlane
+#print axioms ProjectChoice.missed_mem
+#print axioms ProjectChoice.missed_nine
+#print axioms ProjectChoice.good_of_repair
+#print axioms ProjectChoice.eighteenAvailable
+#print axioms ProjectChoice.fourTwice
 end

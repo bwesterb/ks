@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourInteriors.Main
+import FourInteriors.Statement
 import ProjectChoice.Main
 import ProjectChoice.Statement
 import FourMarksRepair.Main
@@ -18853,4 +18855,8 @@ section
 #print axioms ProjectChoice.good_of_repair
 #print axioms ProjectChoice.eighteenAvailable
 #print axioms ProjectChoice.fourTwice
+end
+
+section
+#print axioms FourInteriors.theorem092i
 end

@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SharedPerpendiculars.Main
+import SharedPerpendiculars.Matching
+import SharedPerpendiculars.Statement
+import SharedPerpendiculars.Table
 import TwoInteriors.Main
 import TwoInteriors.One
 import TwoInteriors.Statement
@@ -18136,4 +18140,22 @@ section
 #print axioms TwoInteriors.Sit.without
 #print axioms TwoInteriors.twoInterior
 #print axioms TwoInteriors.soleBlocker
+end
+
+section
+#print axioms SharedPerpendiculars.one_nbr
+#print axioms SharedPerpendiculars.mem_left
+#print axioms SharedPerpendiculars.card_left
+#print axioms SharedPerpendiculars.exists_matching
+#print axioms SharedPerpendiculars.matching_le
+#print axioms SharedPerpendiculars.Table.table
+#print axioms SharedPerpendiculars.Table.fifteen
+#print axioms SharedPerpendiculars.exists_ranked
+#print axioms SharedPerpendiculars.noExtra
+#print axioms SharedPerpendiculars.isLineGraph
+#print axioms SharedPerpendiculars.edges_of
+#print axioms SharedPerpendiculars.fulls_eq
+#print axioms SharedPerpendiculars.count
+#print axioms SharedPerpendiculars.atMostFive
+#print axioms SharedPerpendiculars.unhit
 end

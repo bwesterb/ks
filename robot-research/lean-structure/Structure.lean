@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FewMarksPair.Abstract
+import FewMarksPair.Abstract3
+import FewMarksPair.Closure
+import FewMarksPair.Count
+import FewMarksPair.Main
+import FewMarksPair.Statement
 import FieldThroughThirty.Main
 import FieldThroughThirty.Statement
 import FourPathTypes.Leaves
@@ -18415,4 +18421,72 @@ section
 #print axioms FieldThroughThirty.field_of_generating
 #print axioms FieldThroughThirty.theorem107r
 #print axioms FieldThroughThirty.field_of_two_blockers
+end
+
+section
+#print axioms FewMarksPair.marks_comm
+#print axioms FewMarksPair.Compatible.symm
+#print axioms FewMarksPair.deg_sum
+#print axioms FewMarksPair.edges_sum
+#print axioms FewMarksPair.two_zero
+#print axioms FewMarksPair.sum_p
+#print axioms FewMarksPair.low_pairs
+#print axioms FewMarksPair.card_le_one'
+#print axioms FewMarksPair.card_le_two'
+#print axioms FewMarksPair.card_le_three'
+#print axioms FewMarksPair.dl_eq
+#print axioms FewMarksPair.arith_two
+#print axioms FewMarksPair.arith_low
+#print axioms FewMarksPair.arith_low'
+#print axioms FewMarksPair.section_two
+#print axioms FewMarksPair.Exc.symm
+#print axioms FewMarksPair.exc_row
+#print axioms FewMarksPair.arith_big
+#print axioms FewMarksPair.arith_u
+#print axioms FewMarksPair.arith_three
+#print axioms FewMarksPair.section_three
+#print axioms FewMarksPair.base_of
+#print axioms FewMarksPair.Family.close
+#print axioms FewMarksPair.al_in
+#print axioms FewMarksPair.Family.al_out
+#print axioms FewMarksPair.kk_eq
+#print axioms FewMarksPair.Family.nbr_sum
+#print axioms FewMarksPair.Family.marks_add
+#print axioms FewMarksPair.Family.marks_common
+#print axioms FewMarksPair.Family.marks_free
+#print axioms FewMarksPair.Family.ords_le
+#print axioms FewMarksPair.Family.order_eq
+#print axioms FewMarksPair.ords_eq
+#print axioms FewMarksPair.Family.sum_one
+#print axioms FewMarksPair.off_diag
+#print axioms FewMarksPair.Family.sum_two
+#print axioms FewMarksPair.Family.sum_three
+#print axioms FewMarksPair.two_cost
+#print axioms FewMarksPair.Family.identity'
+#print axioms FewMarksPair.sumO
+#print axioms FewMarksPair.sumO2
+#print axioms FewMarksPair.card_ord
+#print axioms FewMarksPair.deg_ord
+#print axioms FewMarksPair.sumI
+#print axioms FewMarksPair.cost_nonneg
+#print axioms FewMarksPair.Family.range_of_cost
+#print axioms FewMarksPair.Family.outside_le
+#print axioms FewMarksPair.dSum_nonneg
+#print axioms FewMarksPair.Family.sum_pp
+#print axioms FewMarksPair.Family.nine
+#print axioms FewMarksPair.Family.deg
+#print axioms FewMarksPair.Family.six
+#print axioms FewMarksPair.no_triangle
+#print axioms FewMarksPair.compat
+#print axioms FewMarksPair.identity
+#print axioms FewMarksPair.heavy_sum
+#print axioms FewMarksPair.inequality
+#print axioms FewMarksPair.Family.not_one
+#print axioms FewMarksPair.six_of_none
+#print axioms FewMarksPair.theorem107u
+#print axioms FewMarksPair.unique_of_rays
+#print axioms FewMarksPair.missing
+#print axioms FewMarksPair.missing_card
+#print axioms FewMarksPair.otherRows
+#print axioms FewMarksPair.looseRow
 end

@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoInteriors.Main
+import TwoInteriors.One
+import TwoInteriors.Statement
+import TwoInteriors.Zero
 import ThreeChains.Chain
 import ThreeChains.Count
 import ThreeChains.Ends
@@ -18086,4 +18090,50 @@ section
 #print axioms ThreeChains.recovered_26
 #print axioms ThreeChains.order_30
 #print axioms ThreeChains.order_31
+end
+
+section
+#print axioms TwoInteriors.covered
+#print axioms TwoInteriors.sum_mul
+#print axioms TwoInteriors.sum_all
+#print axioms TwoInteriors.ones_twos
+#print axioms TwoInteriors.mate_rule
+#print axioms TwoInteriors.old_rule
+#print axioms TwoInteriors.counts
+#print axioms TwoInteriors.inputZero
+#print axioms TwoInteriors.oneCritical
+#print axioms TwoInteriors.six_stay
+#print axioms TwoInteriors.of_part
+#print axioms TwoInteriors.oneInterior
+#print axioms TwoInteriors.sgn
+#print axioms TwoInteriors.isym
+#print axioms TwoInteriors.miss
+#print axioms TwoInteriors.frame_at
+#print axioms TwoInteriors.positive_of
+#print axioms TwoInteriors.Sit.le2
+#print axioms TwoInteriors.Sit.int
+#print axioms TwoInteriors.Sit.dis
+#print axioms TwoInteriors.Sit.neF
+#print axioms TwoInteriors.Sit.mate
+#print axioms TwoInteriors.Sit.mate_base
+#print axioms TwoInteriors.Sit.pairs
+#print axioms TwoInteriors.Sit.apart
+#print axioms TwoInteriors.Sit.side
+#print axioms TwoInteriors.Sit.fresh_indep
+#print axioms TwoInteriors.Sit.twice
+#print axioms TwoInteriors.Sit.link
+#print axioms TwoInteriors.Sit.signs
+#print axioms TwoInteriors.Sit.octant
+#print axioms TwoInteriors.Sit.sole
+#print axioms TwoInteriors.Sit.few
+#print axioms TwoInteriors.Sit.rows
+#print axioms TwoInteriors.Sit.mates
+#print axioms TwoInteriors.Sit.total
+#print axioms TwoInteriors.Sit.fresh_le
+#print axioms TwoInteriors.Sit.input
+#print axioms TwoInteriors.even_of_met
+#print axioms TwoInteriors.Sit.ordinary
+#print axioms TwoInteriors.Sit.without
+#print axioms TwoInteriors.twoInterior
+#print axioms TwoInteriors.soleBlocker
 end

@@ -1,4 +1,4 @@
-"""107ze. Search for failure of the five-mark matching condition at thirty."""
+"""107ze,107zn. Search for failure of the five-mark condition at thirty."""
 import argparse
 from collections import Counter
 from pathlib import Path
@@ -57,6 +57,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('work', type=Path)
     parser.add_argument('--build', type=Path, metavar='PREFIX')
+    parser.add_argument('--full-no-isolate', action='store_true',
+                        help='107zn, require a full basis and no isolated basis')
     parser.add_argument('--cap', type=int, default=6000000)
     args = parser.parse_args()
     root = args.work.resolve()
@@ -64,15 +66,20 @@ def main():
         build(root, args.build.resolve())
     done, conflicts = Counter(), Counter()
     for i, line, f, j in cases():
-        if f:
+        if args.full_no_isolate:
+            if not f or j:
+                continue
+        elif f:
             continue
         count, elapsed = run(root/'low', line, args.cap)
-        print(i, j, count, elapsed, flush=True)
-        done[j] += 1
-        conflicts[j] += count
-    assert sum(done.values()) == 30
-    for j in sorted(done):
-        print('isolated', j, 'lines', done[j], 'conflicts', conflicts[j])
+        group = f if args.full_no_isolate else j
+        print(i, group, count, elapsed, flush=True)
+        done[group] += 1
+        conflicts[group] += count
+    assert sum(done.values()) == (15 if args.full_no_isolate else 30)
+    for group in sorted(done):
+        print('full' if args.full_no_isolate else 'isolated',
+              group, 'lines', done[group], 'conflicts', conflicts[group])
 
 
 if __name__ == '__main__':

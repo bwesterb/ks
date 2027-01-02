@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourMarksNine.Main
+import FourMarksNine.Plane
+import FourMarksNine.Statement
 import FewMarksFlat.Main
 import FewMarksFlat.Statement
 import FewMarksThirty.Main
@@ -18533,4 +18536,46 @@ section
 #print axioms FewMarksFlat.Nu.eq
 #print axioms FewMarksFlat.theorem107v
 #print axioms FewMarksFlat.available_flat
+end
+
+section
+#print axioms FourMarksNine.expand
+#print axioms FourMarksNine.inner_expand
+#print axioms FourMarksNine.Marks.swap
+#print axioms FourMarksNine.Marks.ex
+#print axioms FourMarksNine.Marks.zero
+#print axioms FourMarksNine.Marks.core
+#print axioms FourMarksNine.Marks.two
+#print axioms FourMarksNine.Marks.section_two
+#print axioms FourMarksNine.gt_sq
+#print axioms FourMarksNine.gt_lt
+#print axioms FourMarksNine.inner_cyc
+#print axioms FourMarksNine.coord_cyc
+#print axioms FourMarksNine.eq_of_coords
+#print axioms FourMarksNine.third
+#print axioms FourMarksNine.circulant
+#print axioms FourMarksNine.marks_of_stars
+#print axioms FourMarksNine.Nine.three
+#print axioms FourMarksNine.sum_times
+#print axioms FourMarksNine.Nine.total
+#print axioms FourMarksNine.Nine.once_card
+#print axioms FourMarksNine.once_list
+#print axioms FourMarksNine.card_self
+#print axioms FourMarksNine.mark_mk
+#print axioms FourMarksNine.mark_av
+#print axioms FourMarksNine.mark_repair
+#print axioms FourMarksNine.mark_sz
+#print axioms FourMarksNine.Nine.cnt_sum
+#print axioms FourMarksNine.mark_cnt
+#print axioms FourMarksNine.uniq
+#print axioms FourMarksNine.not_third
+#print axioms FourMarksNine.has_once
+#print axioms FourMarksNine.four_marks
+#print axioms FourMarksNine.not_stars
+#print axioms FourMarksNine.theorem107w
+#print axioms FourMarksNine.not_pentagon
+#print axioms FourMarksNine.nine_missed
+#print axioms FourMarksNine.extend
+#print axioms FourMarksNine.pad
+#print axioms FourMarksNine.smallZeta
 end

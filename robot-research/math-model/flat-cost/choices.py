@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 LIMIT = 16384
 
 
-def build(root, prefix):
+def build(root, prefix, amend=None):
     c.build(root, prefix, False)
     main = root/'solver/kbH.cpp'
     m = root/'solver/mini.h'
@@ -54,6 +54,8 @@ def build(root, prefix):
                 }
             }
     '''+line)
+    if amend is not None:
+        amend(main)
     flags = ['-O3', '-march=native', '-std=c++20', '-I', prefix/'include',
              '-I', bench.HERE, '-I', root, '-I', HERE]
     lib = prefix/'lib'

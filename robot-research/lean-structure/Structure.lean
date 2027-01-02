@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NotAPower.Main
 import PrescribedRay.Main
 import PrescribedRay.Two
 import SixToEight.Main
@@ -19926,4 +19927,19 @@ section
 #print axioms PrescribedRay.Groups.near
 #print axioms PrescribedRay.Groups.angles
 #print axioms PrescribedRay.two_groups
+end
+
+section
+#print axioms NotAPower.shape
+#print axioms NotAPower.eighth
+#print axioms NotAPower.im_dvd
+#print axioms NotAPower.real_mod
+#print axioms NotAPower.lift
+#print axioms NotAPower.unit_four
+#print axioms NotAPower.norm_pow'
+#print axioms NotAPower.odd_sq
+#print axioms NotAPower.unit_root
+#print axioms NotAPower.root
+#print axioms NotAPower.not_power
+#print axioms NotAPower.not_square
 end

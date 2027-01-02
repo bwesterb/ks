@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FewMarksThirty.Main
+import FewMarksThirty.Shape
+import FewMarksThirty.Small
+import FewMarksThirty.Statement
 import FewMarksPair.Abstract
 import FewMarksPair.Abstract3
 import FewMarksPair.Closure
@@ -18489,4 +18493,26 @@ section
 #print axioms FewMarksPair.missing_card
 #print axioms FewMarksPair.otherRows
 #print axioms FewMarksPair.looseRow
+end
+
+section
+#print axioms FewMarksThirty.deg_two
+#print axioms FewMarksThirty.deg_pos
+#print axioms FewMarksThirty.deg_ge_two
+#print axioms FewMarksThirty.Four.symm
+#print axioms FewMarksThirty.core
+#print axioms FewMarksThirty.shape
+#print axioms FewMarksThirty.Covered.fulls0
+#print axioms FewMarksThirty.Covered.looses0
+#print axioms FewMarksThirty.Covered.extras0
+#print axioms FewMarksThirty.Covered.nineOrd
+#print axioms FewMarksThirty.Covered.deg_le
+#print axioms FewMarksThirty.Covered.sum_deg
+#print axioms FewMarksThirty.Covered.four
+#print axioms FewMarksThirty.pairAtThirty
+#print axioms FewMarksThirty.twelveMet
+#print axioms FewMarksThirty.critical
+#print axioms FewMarksThirty.no_ordinary
+#print axioms FewMarksThirty.sumB
+#print axioms FewMarksThirty.smallK
 end

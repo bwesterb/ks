@@ -1,8 +1,8 @@
     // Thirteen geometric bases, flat and no extra ordinary pairs.
-    assert(n==29 && s.m==13 && *std::max_element(s.deg,s.deg+n)==2);
+    assert((n==29 || n==30) && s.m==13 && *std::max_element(s.deg,s.deg+n)==2);
     mask hi=0;
     for(int i=0;i<n;i++)if(s.deg[i]==2)hi|=1u<<i;
-    assert(__builtin_popcount(hi)==10);
+    assert(__builtin_popcount(hi)==39-n);
     {
         const int limit=atoi(getenv("BOUNDARY"));
         assert(limit>=0 && limit<=8);

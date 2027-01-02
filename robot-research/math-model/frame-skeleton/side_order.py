@@ -1,4 +1,4 @@
-"""Replay 095b,c,d,g with Python 3 and a C++20 compiler supporting uint128."""
+"""Replay 095b,c,d,g,h with Python 3 and a C++20 compiler supporting uint128."""
 import argparse
 from collections import Counter
 from itertools import islice
@@ -15,7 +15,9 @@ sys.path.insert(0, str(OLD))
 from verify12 import plane_graph
 
 # No isolated vertices, then after intersection of permitted root subtrees.
-SIZES = {9: (3854756, 3833525), 10: (5017706, 4925123),
+SIZES = {0: (78, 78), 1: (524, 524), 2: (3876, 3876),
+         3: (17815, 17815), 4: (71319, 71319), 5: (223044, 223044),
+         9: (3854756, 3833525), 10: (5017706, 4925123),
          11: (5225605, 4972158), 12: (4123004, 3672156),
          13: (2239398, 1746533), 14: (630634, 355835)}
 
@@ -101,6 +103,19 @@ def stream(work, raw):
     return (work/'counts').read_text(),count,accepted
 
 
+def check_three(accepted):
+    sys.path.insert(0, str(HERE.parent/'base-types'))
+    import essential
+    assert len(accepted) == 2
+    for line in accepted:
+        name, labels, *masks = line.split()
+        assert sum((ord(c)-63).bit_count() for c in name[1:]) == 12
+        # Put the common octant of the three interior bases at zero.
+        assert labels == '010212013023123'
+        new = ''.join(str(int(c)^3) for c in labels)
+        assert essential.identify(' '.join([name, new, *masks]))
+
+
 def check_nine(accepted):
     # 095e and 095f already store the entire zero- and one-triple outputs.
     expected = []
@@ -120,12 +135,18 @@ def classify(work, sides):
         subprocess.run([work/'graphs', str(sides)], stdout=out, check=True)
     total, after = SIZES[sides]
     assert raw.stat().st_size == 20*total
-    if sides in (9, 10):
+    if sides <= 5 or sides in (9, 10):
         data,count,accepted = stream(work,raw)
         print(data,flush=True)
         assert f'after roots {after}\n' in data
         print(sides,total,after,count,len(accepted),flush=True)
-        if sides == 9:
+        if sides <= 5:
+            assert count == (0, 0, 34, 2257, 6514, 33190)[sides]
+            if sides == 3:
+                check_three(accepted)
+            else:
+                assert not accepted
+        elif sides == 9:
             assert count == 1538052
             check_nine(accepted)
         else:

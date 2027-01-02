@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and twenty-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and twenty-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -467,6 +467,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SqrtSixException/` | **The exception of `OrdinaryPairsExtend/` exists: eighteen directions, with coordinates using √6, in nine groups of directions at right angles to each other, of which no choice without a right angle meets more than seven** ([107za](../math-model/two-hole-repair/107za-yu-oh-and-a-pentagon.md), section 1 and the placement of section 2). All 153 pairs computed exactly, without hypotheses |
 | `WeightedCircle/` | **Give every direction a whole-number weight. There is always a choice without a right angle whose weight is at least the sum of (weight − loss), where the loss of a direction depends only on how the directions at a right angle to it lie on their circle** ([077f](../math-model/independence/077f-counting-bases-on-one-circle.md), theorem (1), inequality (2), sections 1 and 2). By averaging over all positions, by hand and without hypotheses |
 | `LayersOfWeight/` | **If a choice leaves ten bases open and blocks at most three places in them, you can always continue until at most one base is open** ([107zh](../math-model/two-hole-repair/107zh-averaging-in-layers.md)). The same with eleven open bases if at most two places are blocked, or three with at most 28 directions still available, which covers every system of at most 30 directions. Also: at most 68 right angles on 28 directions, a choice of weight nine at total weight 27, and of weight ten at total weight 30 on at most 28 directions. By hand, without hypotheses, from `WeightedCircle/` |
+| `EdgeAdditions/` | **A sharper version of the bound in `WeightedCircle/`: next to the directions that win on their own circle, a few more can be added at the same time without creating a right angle, and for suitable pairs this gains at least 46 millionths each** ([077](../math-model/independence/077-ten-on-thirty.md), sections 2 and 3, the comparison estimate). The text has 57 millionths, which its own theorem needs; 46 is enough for [107zo](../math-model/two-hole-repair/107zo-one-doubled-ray.md). By hand and with a table checked by Lean, without hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

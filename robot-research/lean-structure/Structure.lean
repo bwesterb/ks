@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EdgeAdditions.Bound
+import EdgeAdditions.Corner
+import EdgeAdditions.Estimate
+import EdgeAdditions.Local
+import EdgeAdditions.Main
+import EdgeAdditions.Ring
+import EdgeAdditions.Share
 import LayersOfWeight.Curve
 import LayersOfWeight.Layers
 import LayersOfWeight.Main
@@ -18989,4 +18996,64 @@ section
 #print axioms LayersOfWeight.repair_eleven
 #print axioms LayersOfWeight.mem_miss
 #print axioms LayersOfWeight.extend
+end
+
+section
+#print axioms EdgeAdditions.at_pi
+#print axioms EdgeAdditions.at_nat
+#print axioms EdgeAdditions.Ring.pos
+#print axioms EdgeAdditions.Ring.shift
+#print axioms EdgeAdditions.ring_of_list
+#print axioms EdgeAdditions.Ring.unique
+#print axioms EdgeAdditions.at_add
+#print axioms EdgeAdditions.Ring.after
+#print axioms EdgeAdditions.frame_neg
+#print axioms EdgeAdditions.Ring.corner
+#print axioms EdgeAdditions.in_of_corner
+#print axioms EdgeAdditions.polar
+#print axioms EdgeAdditions.tan_half_mul_sin
+#print axioms EdgeAdditions.planar
+#print axioms EdgeAdditions.strength_of
+#print axioms EdgeAdditions.unit_cs
+#print axioms EdgeAdditions.region_facts
+#print axioms EdgeAdditions.normals
+#print axioms EdgeAdditions.region_iff
+#print axioms EdgeAdditions.measurable_region
+#print axioms EdgeAdditions.measurable_tri
+#print axioms EdgeAdditions.volume_tri
+#print axioms EdgeAdditions.share
+#print axioms EdgeAdditions.orth_of_corner
+#print axioms EdgeAdditions.facts
+#print axioms EdgeAdditions.compatible
+#print axioms EdgeAdditions.determined
+#print axioms EdgeAdditions.at_pole
+#print axioms EdgeAdditions.winners_and_additions
+#print axioms EdgeAdditions.slope_le
+#print axioms EdgeAdditions.gg_anti
+#print axioms EdgeAdditions.charge_nonneg
+#print axioms EdgeAdditions.charge_anti
+#print axioms EdgeAdditions.gg_drop
+#print axioms EdgeAdditions.charge_sq
+#print axioms EdgeAdditions.sin_lo
+#print axioms EdgeAdditions.sin_hi
+#print axioms EdgeAdditions.cos_hi
+#print axioms EdgeAdditions.cos_lo'
+#print axioms EdgeAdditions.tabCheck_true
+#print axioms EdgeAdditions.tan_tab
+#print axioms EdgeAdditions.bend_num
+#print axioms EdgeAdditions.coef
+#print axioms EdgeAdditions.q18
+#print axioms EdgeAdditions.q30
+#print axioms EdgeAdditions.q36
+#print axioms EdgeAdditions.q45
+#print axioms EdgeAdditions.cellCheck_true
+#print axioms EdgeAdditions.cot_half
+#print axioms EdgeAdditions.csc_half
+#print axioms EdgeAdditions.cot_anti
+#print axioms EdgeAdditions.csc_anti
+#print axioms EdgeAdditions.ca_le
+#print axioms EdgeAdditions.cb_le
+#print axioms EdgeAdditions.local_bound
+#print axioms EdgeAdditions.gap_mem
+#print axioms EdgeAdditions.comparison_estimate
 end

@@ -14,7 +14,7 @@ seeds = dict(A=(18,13,15,12), B=(14,12,13,0), C=(5,10,12,14),
              D=(14,15,3,5), E=(0,9,8,6), F=(18,17,14,1), G=(13,1,3,16))
 
 
-def ideal(A,s):
+def equations(A,s):
     assert [(i,j) for i,j in combinations(range(4),2) if s[i] in A[s[j]]] == [(0,1),(0,2)]
     P = initial(s,False)
     E = []
@@ -26,7 +26,12 @@ def ideal(A,s):
             p = dot(P[v],P[k],x,y)
             if p:
                 E.append(factors(p))
-    assert len(P) == 19
+    assert len(P) == len(A)
+    return P,E
+
+
+def ideal(A,s):
+    P,E = equations(A,s)
     J = sp.groebner(E+[T*X*Y*(Y+Z)-1],T,X,Y,Z,domain=sp.QQ)
     a,b,h = [j for j in J if not j.has(T)]
     xx,yy = sp.expand(X-a),sp.expand(Y-b)

@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import MajorityOfCaps.Main
+import MajorityOfCaps.Statement
 import FifteenOff.Main
 import FifteenOff.Statement
 import FifteenOff.Weights
@@ -18813,4 +18815,20 @@ section
 #print axioms FifteenOff.Pair2.mem
 #print axioms FifteenOff.prices2
 #print axioms FifteenOff.sixteen
+end
+
+section
+#print axioms MajorityOfCaps.reach_values
+#print axioms MajorityOfCaps.cap_safe
+#print axioms MajorityOfCaps.safe
+#print axioms MajorityOfCaps.mem_cap_smul
+#print axioms MajorityOfCaps.units
+#print axioms MajorityOfCaps.one_one
+#print axioms MajorityOfCaps.zero_zero
+#print axioms MajorityOfCaps.one_zero
+#print axioms MajorityOfCaps.two
+#print axioms MajorityOfCaps.prescriptions
+#print axioms MajorityOfCaps.reach_large
+#print axioms MajorityOfCaps.traces
+#print axioms MajorityOfCaps.maximal
 end

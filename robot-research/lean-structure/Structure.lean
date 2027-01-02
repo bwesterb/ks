@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FewExceptional.Main
 import NotAPower.Main
 import PrescribedRay.Main
 import PrescribedRay.Two
@@ -19942,4 +19943,13 @@ section
 #print axioms NotAPower.root
 #print axioms NotAPower.not_power
 #print axioms NotAPower.not_square
+end
+
+section
+#print axioms FewExceptional.disjoint_exc
+#print axioms FewExceptional.card_rays
+#print axioms FewExceptional.six_each
+#print axioms FewExceptional.left_pairs
+#print axioms FewExceptional.left_bases
+#print axioms FewExceptional.few
 end

@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and forty-nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and fifty folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -494,6 +494,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SixToEight/` | **Take at most 30 directions without a 0/1 colouring, and any three axes with exactly fifteen directions outside the coordinate planes. Then six to eight pairs of those fifteen are at a right angle in a plane with one of the axes, and at least two bases lie entirely among the fifteen** ([095g](../math-model/frame-skeleton/095g-nine-sides.md), [095h](../math-model/frame-skeleton/095h-five-sides.md)). The complete searches behind it and [047f](../math-model/interior/047f-fourteen-interiors.md) are named hypotheses |
 | `PrescribedRay/` | **In a smallest system of at most 30 directions and at most thirteen bases, every direction is in a choice without a right angle that misses exactly one base and determines all the other directions. With fourteen bases this holds for every direction in two or more bases, with fifteen for every one in three or more** ([107zzi](../math-model/two-hole-repair/107zzi-generation-through-a-prescribed-ray.md), the part without its searches). Named hypotheses: [107zzf](../math-model/two-hole-repair/107zzf-generation-at-fifteen.md) and [093](../math-model/forced-one/093-two-wings-at-twenty-four.md) |
 | `NotAPower/` | **If 2N = 9^m + u², with m at least 1, u odd and not divisible by three, and 3u² < 9^m, then N is not a square, a cube or any higher power** ([110g](../math-model/arithmetic-cells/110g-three-kinds-of-pentagon.md), section 2, with one more step from section 3). By hand, no hypotheses. This is a step in the theorem of 110g on three kinds of rings of five; that theorem itself is not done |
+| `FewExceptional/` | **Call a base exceptional if its three directions are in no other base and each have just one right angle outside it. A smallest system of at most 30 directions has at most five of those, at most three with twelve bases, and at most four with thirteen or with fifteen or more** ([064fa](../math-model/island-skeleton/064fa-generating-caps.md), section 1). Named hypotheses: [093](../math-model/forced-one/093-two-wings-at-twenty-four.md), [087g](../math-model/path-frames/087g-thirteen-bases-through-twenty-nine.md), and a few values from tables of the possible numbers of right angles. [107zzl](../math-model/two-hole-repair/107zzl-two-exceptional-bases.md) has stronger bounds, with a search |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

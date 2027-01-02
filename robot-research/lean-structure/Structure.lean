@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import MissingSignPaths.Count
+import MissingSignPaths.Graph
+import MissingSignPaths.Main
+import MissingSignPaths.Numbers
+import MissingSignPaths.Pairs
+import MissingSignPaths.Statement
+import MissingSignPaths.Three
+import MissingSignPaths.Types
 import FourGapGraphs.Block
 import FourGapGraphs.Bridge
 import FourGapGraphs.Graph
@@ -18211,4 +18219,106 @@ section
 #print axioms FourGapGraphs.exact
 #print axioms FourGapGraphs.hole
 #print axioms FourGapGraphs.twice
+end
+
+section
+#print axioms MissingSignPaths.U_pos
+#print axioms MissingSignPaths.U_rec
+#print axioms MissingSignPaths.U_lin
+#print axioms MissingSignPaths.U_dif
+#print axioms MissingSignPaths.U_far
+#print axioms MissingSignPaths.U_big
+#print axioms MissingSignPaths.Alt.pos
+#print axioms MissingSignPaths.Alt.abs
+#print axioms MissingSignPaths.Alt.slot
+#print axioms MissingSignPaths.Alt.sign
+#print axioms MissingSignPaths.Alt.no_chord
+#print axioms MissingSignPaths.fl_sq
+#print axioms MissingSignPaths.fl_self
+#print axioms MissingSignPaths.fl_ne
+#print axioms MissingSignPaths.exists_pl
+#print axioms MissingSignPaths.normal
+#print axioms MissingSignPaths.Ty.factor
+#print axioms MissingSignPaths.Ty.unique
+#print axioms MissingSignPaths.Ty.clash
+#print axioms MissingSignPaths.Ty.common
+#print axioms MissingSignPaths.Pl.thin
+#print axioms MissingSignPaths.Pl.side
+#print axioms MissingSignPaths.Pl.adjF
+#print axioms MissingSignPaths.Pl.int_ne
+#print axioms MissingSignPaths.Pl.axis_ty
+#print axioms MissingSignPaths.Pl.interior
+#print axioms MissingSignPaths.Pl.plane_ty
+#print axioms MissingSignPaths.Pl.no_missing
+#print axioms MissingSignPaths.Pl.no_mixed
+#print axioms MissingSignPaths.Pl.two_planes
+#print axioms MissingSignPaths.Pl.side_ty
+#print axioms MissingSignPaths.Pl.common
+#print axioms MissingSignPaths.Lab.symm
+#print axioms MissingSignPaths.Lab.adj
+#print axioms MissingSignPaths.Pl.lab_unique
+#print axioms MissingSignPaths.Pl.lab_ty
+#print axioms MissingSignPaths.Pl.lab_two
+#print axioms MissingSignPaths.Pl.two_nbrs
+#print axioms MissingSignPaths.Pl.degree_le
+#print axioms MissingSignPaths.Pl.reach_ty
+#print axioms MissingSignPaths.Pl.side_alg
+#print axioms MissingSignPaths.Pl.path_alt
+#print axioms MissingSignPaths.Pl.exists_planes
+#print axioms MissingSignPaths.Pl.adj_coord
+#print axioms MissingSignPaths.Pl.induced
+#print axioms MissingSignPaths.Pl.acyclic
+#print axioms MissingSignPaths.Pl.paths
+#print axioms MissingSignPaths.mem_bases
+#print axioms MissingSignPaths.base_of_mem
+#print axioms MissingSignPaths.Pl.injF
+#print axioms MissingSignPaths.Pl.bases_eq
+#print axioms MissingSignPaths.Pl.frame_mem
+#print axioms MissingSignPaths.Pl.met
+#print axioms MissingSignPaths.Pl.old_rule
+#print axioms MissingSignPaths.Pl.mate_rule
+#print axioms MissingSignPaths.Pl.side_rule
+#print axioms MissingSignPaths.Pl.card_mates
+#print axioms MissingSignPaths.Pl.card_sides
+#print axioms MissingSignPaths.Pl.count
+#print axioms MissingSignPaths.deg_of_critical
+#print axioms MissingSignPaths.Pl.mate_unique
+#print axioms MissingSignPaths.Pl.touch
+#print axioms MissingSignPaths.ra_ne
+#print axioms MissingSignPaths.Pl.slot
+#print axioms MissingSignPaths.Pl.slot_eq
+#print axioms MissingSignPaths.Pl.contact
+#print axioms MissingSignPaths.Pl.contact_ty
+#print axioms MissingSignPaths.Pl.plane_perp
+#print axioms MissingSignPaths.Pl.contact_perp
+#print axioms MissingSignPaths.Pl.touch_once
+#print axioms MissingSignPaths.Pl.pair_once
+#print axioms MissingSignPaths.sg_iff
+#print axioms MissingSignPaths.Pl.sg_side'
+#print axioms MissingSignPaths.Pl.sg_side
+#print axioms MissingSignPaths.Pl.perp_sign
+#print axioms MissingSignPaths.Pl.pair_choice
+#print axioms MissingSignPaths.Pl.un_plane
+#print axioms MissingSignPaths.Pl.un_typed
+#print axioms MissingSignPaths.Pl.un_one
+#print axioms MissingSignPaths.Pl.select
+#print axioms MissingSignPaths.Old.ax
+#print axioms MissingSignPaths.Pl.has_side
+#print axioms MissingSignPaths.Pl.un_reach
+#print axioms MissingSignPaths.Pl.label_typed
+#print axioms MissingSignPaths.Pl.two_types
+#print axioms MissingSignPaths.Pl.ty_unique
+#print axioms MissingSignPaths.Pl.no_reach
+#print axioms MissingSignPaths.reach_of_card
+#print axioms MissingSignPaths.reach4
+#print axioms MissingSignPaths.reach3
+#print axioms MissingSignPaths.Pl.two_of_three
+#print axioms MissingSignPaths.Pl.four_of_one
+#print axioms MissingSignPaths.Pl.three
+#print axioms MissingSignPaths.exists_two
+#print axioms MissingSignPaths.covered
+#print axioms MissingSignPaths.kept_of_seven
+#print axioms MissingSignPaths.paths_of
+#print axioms MissingSignPaths.two_bases_of_old
+#print axioms MissingSignPaths.theorem107p
 end

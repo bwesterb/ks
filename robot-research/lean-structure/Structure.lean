@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DisjointAtTwentyThree.Main
 import EightAtTwentyThree.Main
 import OneIsolatedTriple.Main
 import WeightTwentyThree.Graph
@@ -19191,4 +19192,17 @@ section
 #print axioms EightAtTwentyThree.weight_22
 #print axioms EightAtTwentyThree.prescribe
 #print axioms EightAtTwentyThree.prescribe_external
+end
+
+section
+#print axioms DisjointAtTwentyThree.sym
+#print axioms DisjointAtTwentyThree.base_mem
+#print axioms DisjointAtTwentyThree.no_base
+#print axioms DisjointAtTwentyThree.square
+#print axioms DisjointAtTwentyThree.Unit23.triangle
+#print axioms DisjointAtTwentyThree.Unit23.uncovered
+#print axioms DisjointAtTwentyThree.two_edges
+#print axioms DisjointAtTwentyThree.exists_centre
+#print axioms DisjointAtTwentyThree.unit_run
+#print axioms DisjointAtTwentyThree.disjoint_bases
 end

@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import GeneratingMinimum.Main
+import GeneratingMinimum.Statement
+import GeneratingMinimum.Two
 import OptimalMiss.Main
 import OptimalMiss.Statement
 import FiveRepeats.Main
@@ -18621,4 +18624,30 @@ section
 #print axioms OptimalMiss.best_of
 #print axioms OptimalMiss.fullMet
 #print axioms OptimalMiss.theorem097j
+end
+
+section
+#print axioms GeneratingMinimum.no_ks
+#print axioms GeneratingMinimum.Exc.injF
+#print axioms GeneratingMinimum.Exc.mem
+#print axioms GeneratingMinimum.mem_rg
+#print axioms GeneratingMinimum.Exc.only
+#print axioms GeneratingMinimum.Exc.disj
+#print axioms GeneratingMinimum.Exc.cardF
+#print axioms GeneratingMinimum.put_back
+#print axioms GeneratingMinimum.rest_card
+#print axioms GeneratingMinimum.adj_rest
+#print axioms GeneratingMinimum.rest_rays
+#print axioms GeneratingMinimum.lift
+#print axioms GeneratingMinimum.with_zero
+#print axioms GeneratingMinimum.alone091
+#print axioms GeneratingMinimum.with_one
+#print axioms GeneratingMinimum.noContact
+#print axioms GeneratingMinimum.six_bases
+#print axioms GeneratingMinimum.oneException
+#print axioms GeneratingMinimum.misses
+#print axioms GeneratingMinimum.exc_of
+#print axioms GeneratingMinimum.shared_of
+#print axioms GeneratingMinimum.best_mk
+#print axioms GeneratingMinimum.theorem097k
 end

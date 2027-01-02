@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and thirty-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and thirty-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -480,6 +480,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwentyAvailable/` | **In a system without a 0/1 colouring, take two directions that are not at a right angle, leave nine bases open and block at most five places. If one available direction is in three or more of the nine bases, or at least three are in two of them, the pair extends until at most one base is open** ([107zzb](../math-model/two-hole-repair/107zzb-minimum-degree-through-twenty-two.md)). Named hypotheses: the run that excludes a direction in three bases, those of `NineteenAvailable/`, and two more for the statement on the number of neighbours |
 | `DegreeAtTwentyTwo/` | **Take nineteen directions, three counted double, each in at most as many bases as it counts. If no choice without a right angle has weight eight, then every direction is at a right angle to at least three others, with one possible exception, which is described completely** ([107zs](../math-model/two-hole-repair/107zs-degree-two-at-twenty-two.md)). Section 2 is shorter here than in the text. Named hypotheses: the searches of section 3, [073e](../math-model/three-colours/073e-nineteen-weighted-rays.md) and [073d](../math-model/three-colours/073d-six-among-sixteen.md) |
 | `PrimeRetraction/` | **Fix 2 or a prime from 11 upwards. All whole-number directions whose squared length is 1, 2, 3, 5 or 6 times an even power of that prime can be mapped onto the 37 directions with squared length 1, 2, 3, 5 or 6, which stay in place, so that every right angle stays a right angle** ([110c](../math-model/arithmetic-cells/110c-large-primes.md)). The map without hypotheses, and simpler than in the text: no tree of cells is needed. So a system of them without a 0/1 colouring has at least 31 directions; for that the check that at most 30 of the 37 always have a colouring is a named hypothesis |
+| `OverlapCertificate/` | **The two numerical bounds behind the averaging over pairs of rotating sectors, for every finite set of directions, without hypotheses** ([107zm](../math-model/two-hole-repair/107zm-fifteen-bases-off-a-choice.md), section 3). These were the named hypothesis of `FifteenOff/`. So its results now hold without it: in a system without a 0/1 colouring, any direction extends until at most one base is open, as long as at most fifteen bases do not contain it |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

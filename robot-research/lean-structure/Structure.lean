@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OverlapCertificate.Angle
+import OverlapCertificate.Chance
+import OverlapCertificate.Check
+import OverlapCertificate.Data
+import OverlapCertificate.Main
+import OverlapCertificate.Results
+import OverlapCertificate.Sector
 import PrimeRetraction.Frame
 import PrimeRetraction.Main
 import PrimeRetraction.Mink
@@ -19315,4 +19322,69 @@ section
 #print axioms PrimeRetraction.retraction
 #print axioms PrimeRetraction.retraction_two
 #print axioms PrimeRetraction.thirty
+end
+
+section
+#print axioms OverlapCertificate.loss_nonneg
+#print axioms OverlapCertificate.norm_le_iff
+#print axioms OverlapCertificate.overlap_zero
+#print axioms OverlapCertificate.overlap
+#print axioms OverlapCertificate.atom_meas
+#print axioms OverlapCertificate.atom_sum
+#print axioms OverlapCertificate.mixture
+#print axioms OverlapCertificate.sumTo_eq
+#print axioms OverlapCertificate.allTo_spec
+#print axioms OverlapCertificate.pairs_ok
+#print axioms OverlapCertificate.rows_ok
+#print axioms OverlapCertificate.mass_sum
+#print axioms OverlapCertificate.right_ok
+#print axioms OverlapCertificate.left_ok
+#print axioms OverlapCertificate.tang_ok
+#print axioms OverlapCertificate.arctan_series
+#print axioms OverlapCertificate.growth
+#print axioms OverlapCertificate.arcsin_tangent
+#print axioms OverlapCertificate.div_cast_le
+#print axioms OverlapCertificate.exp_low
+#print axioms OverlapCertificate.exp_high
+#print axioms OverlapCertificate.angle_of_cos
+#print axioms OverlapCertificate.table
+#print axioms OverlapCertificate.ble_iff
+#print axioms OverlapCertificate.z_deriv
+#print axioms OverlapCertificate.z_deriv2
+#print axioms OverlapCertificate.z_pos
+#print axioms OverlapCertificate.z_lt
+#print axioms OverlapCertificate.z_half
+#print axioms OverlapCertificate.z_mono
+#print axioms OverlapCertificate.chord_left
+#print axioms OverlapCertificate.chord_right
+#print axioms OverlapCertificate.row
+#print axioms OverlapCertificate.quot_mem
+#print axioms OverlapCertificate.lv_mem
+#print axioms OverlapCertificate.rv_mem
+#print axioms OverlapCertificate.frac_mem
+#print axioms OverlapCertificate.node_lv
+#print axioms OverlapCertificate.node_rv
+#print axioms OverlapCertificate.exp_steps
+#print axioms OverlapCertificate.at_right
+#print axioms OverlapCertificate.at_left
+#print axioms OverlapCertificate.wgt_sum
+#print axioms OverlapCertificate.wgt_nonneg
+#print axioms OverlapCertificate.marginal
+#print axioms OverlapCertificate.corner_nonneg
+#print axioms OverlapCertificate.corner_comm
+#print axioms OverlapCertificate.term_b
+#print axioms OverlapCertificate.term_a
+#print axioms OverlapCertificate.term_ge
+#print axioms OverlapCertificate.corner_sum
+#print axioms OverlapCertificate.corners
+#print axioms OverlapCertificate.loss_convex
+#print axioms OverlapCertificate.row_le
+#print axioms OverlapCertificate.pair_le
+#print axioms OverlapCertificate.overlap_certificate
+#print axioms OverlapCertificate.first
+#print axioms OverlapCertificate.second
+#print axioms OverlapCertificate.prescribed15
+#print axioms OverlapCertificate.distribution
+#print axioms OverlapCertificate.sixteen
+#print axioms OverlapCertificate.three_marks
 end

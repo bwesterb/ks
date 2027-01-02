@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FlatThirteen.Main
+import FlatThirteen.Statement
 import ManyMisses.Exceptional
 import ManyMisses.Generating
 import ManyMisses.Main
@@ -19571,4 +19573,29 @@ section
 #print axioms ManyMisses.many_misses
 #print axioms ManyMisses.cutting_bases
 #print axioms ManyMisses.many_generating
+end
+
+section
+#print axioms FlatThirteen.sq
+#print axioms FlatThirteen.ad
+#print axioms FlatThirteen.third
+#print axioms FlatThirteen.in_base
+#print axioms FlatThirteen.base_mk
+#print axioms FlatThirteen.blocked
+#print axioms FlatThirteen.axis_unique
+#print axioms FlatThirteen.matching_of
+#print axioms FlatThirteen.old
+#print axioms FlatThirteen.sole
+#print axioms FlatThirteen.seven_of
+#print axioms FlatThirteen.exchange
+#print axioms FlatThirteen.blockers
+#print axioms FlatThirteen.h_le
+#print axioms FlatThirteen.one_each
+#print axioms FlatThirteen.q_le
+#print axioms FlatThirteen.reach
+#print axioms FlatThirteen.k_eq
+#print axioms FlatThirteen.priorities
+#print axioms FlatThirteen.exists_seven
+#print axioms FlatThirteen.noFlat
+#print axioms FlatThirteen.oneOrTwo
 end

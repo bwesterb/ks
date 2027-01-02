@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FiveRepeats.Main
+import FiveRepeats.Statement
 import NineInPaths.Main
 import NineInPaths.Reduce
 import NineInPaths.Statement
@@ -18600,4 +18602,12 @@ section
 #print axioms NineInPaths.bases_of
 #print axioms NineInPaths.zeta_four
 #print axioms NineInPaths.hardPatterns
+end
+
+section
+#print axioms FiveRepeats.inter_le
+#print axioms FiveRepeats.two_centres
+#print axioms FiveRepeats.theorem107x
+#print axioms FiveRepeats.nineteen
+#print axioms FiveRepeats.specifiedPair
 end

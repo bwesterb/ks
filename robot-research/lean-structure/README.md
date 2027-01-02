@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -450,6 +450,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FewMarksFlat/` | **At 13 bases on 29 directions, each direction in one or two bases, in a system without a 0/1 colouring: some pair of shared directions blocks at most five places in the nine bases it misses** ([107v](../math-model/two-hole-repair/107v-five-marks-at-twenty-nine.md)). Named hypotheses: nine rows of a search, including how it is set up; that the arrangements left by 094h are of six kinds; and the cited results 087g, 057zh, 093 and 094h |
 | `FourMarksNine/` | **Nine bases are still open. With at most four blocked places, you can always get down to one open base unless at least 18 directions are left to choose** ([107w](../math-model/two-hole-repair/107w-two-stars.md)). With five blocked places caused by two directions and 16 left to choose, only the two pentagon shapes can fail. For the remaining arrangements with 13 bases on 29 directions: a pair of shared directions that blocks at most five places and is at a right angle to at most two other shared directions extends to twelve bases. Named hypotheses: the classification 090f, and 094e for the last part |
 | `NineInPaths/` | **Nine bases are open with at most five blocked places. If every direction left to choose is in one or two of them, at least four are in two, and no base has three of those, you can always get down to one open base** ([090g](../math-model/matching-cuts/090g-nine-bases-in-paths-and-cycles.md)). Named hypotheses: the same for eight bases (090d), and six rows of a search |
+| `FiveRepeats/` | **Nine bases are open with at most five blocked places. If every direction left to choose is in one or two of them and exactly five are in two, you can always get down to one open base** ([107x](../math-model/two-hole-repair/107x-five-duplicated-rays.md)). For the remaining arrangements with 13 bases on 29 directions: every pair of shared directions that blocks at most five places and is at a right angle to at most three other shared directions extends to twelve bases. Named hypotheses: 090d, one row of 090g and six rows of a search; 090f and 094e for the consequences |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

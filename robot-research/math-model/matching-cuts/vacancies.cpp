@@ -1,4 +1,4 @@
-// 090d. One instance per line from vacancies.py, in its printed order.
+// 090d and 090g. One instance per line from vacancies.py or nine_paths.py.
 // Requires CaDiCaL. Only use ordinary clauses, no assumptions.
 #include <algorithm>
 #include <array>
@@ -37,8 +37,7 @@ struct Search {
             for(Mask u=chosen;u;u&=u-1) {
                 for(Mask v=u&(u-1);v;v&=v-1) {
                     int e=edge[first(u)][first(v)];
-                    assert(e);
-                    sat.add(e);
+                    if(e) sat.add(e);
                 }
             }
             sat.add(0);
@@ -72,7 +71,35 @@ struct Search {
         }
     }
 
+    // If v is taken it costs marks w(u) for neighbours u, except those
+    // inside bases hit by v. Failure at nine requires more than five
+    // marks left by 090d. Use minimal rows to require that weight.
+    void require(int v, int start, int left, Mask omit) {
+        bool end=true;
+        for(int i=start;i<n;i++) if(edge[v][i]&&popcount(support[i])<=left) {
+            require(v,i+1,left-popcount(support[i]),omit|bit(i));
+            end=false;
+        }
+        if(!end)return;
+        for(int i=0;i<start;i++) if(!(omit&bit(i))&&edge[v][i]
+                   &&popcount(support[i])<=left)return;
+        for(int i=0;i<n;i++)if(!(omit&bit(i))&&edge[v][i])sat.add(edge[v][i]);
+        sat.add(0);
+    }
+    void bound() {
+        for(int v=0;v<n;v++){
+            if(has_single_bit(support[v]) && popcount(core[v])==2){
+                for(int j=0;j<n;j++)if(edge[v][j])sat.add(edge[v][j]);
+                sat.add(0);
+            }
+            int left=2*popcount(support[v]);
+            for(Mask u=core[v];u;u&=u-1)left-=popcount(support[first(u)]);
+            if(left>=0)require(v,0,left,0);
+        }
+    }
+
     void forbid(initializer_list<pair<int,int>> cycle) {
+        for(auto [x,y]:cycle)if(!edge[x][y]&&!(core[x]&bit(y)))return;
         for(auto [x,y]:cycle) if(int v=edge[x][y]) sat.add(-v);
         sat.add(0);
     }
@@ -80,7 +107,7 @@ struct Search {
     void read(const string& sizes) {
         t=int(sizes.size());
         cin>>n;
-        assert(t==8 && n>=14 && n<=19);
+        assert((t==8 && n>=14 && n<=19) || (t==9 && n>=13 && n<=18));
         for(int i=0;i<n;i++) {
             cin>>support[i];
             assert(cin && support[i] && support[i]<bit(t));
@@ -91,8 +118,14 @@ struct Search {
             }
         }
         sat.set("quiet",1);
+        // In the nine-basis run, skip contacts closing a triangle or a square.
+        // On eight bases use the original variable order from 090d.
+        Graph close=core;
+        for(int i=0;i<n;i++)
+            for(Mask p=core[i];p;p&=p-1)close[i]|=core[first(p)];
         for(int i=0;i<n;i++) for(int j=i+1;j<n;j++)
             if(!(core[i]&bit(j))) {
+                if(t==9 && (close[i]&(bit(j)|core[j])))continue;
                 edge[i][j]=edge[j][i]=++variables;
                 pairs.push_back({i,j});
             }
@@ -119,6 +152,7 @@ struct Search {
                     exchange(a,b);
             }
         }
+        if(t==9)bound();
         selections(0,0,0);
     }
 

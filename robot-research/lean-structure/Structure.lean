@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineteenAvailable.Main
 import FiveExternalRays.Main
 import DisjointAtTwentyThree.Main
 import EightAtTwentyThree.Main
@@ -19215,4 +19216,10 @@ section
 #print axioms FiveExternalRays.join
 #print axioms FiveExternalRays.two_labels
 #print axioms FiveExternalRays.twenty_six_sharp
+end
+
+section
+#print axioms NineteenAvailable.nineteen_available
+#print axioms NineteenAvailable.times_two
+#print axioms NineteenAvailable.two_ordinary
 end

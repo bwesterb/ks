@@ -44,7 +44,7 @@ def controls(work, cxx):
         print(n, len(items), *(sum(col) for col in zip(*items)), flush=True)
 
 
-def outside(m, geng, work, *, relax_four=False):
+def outside(m, geng, work, *, relax_four=False, unrestricted=False):
     with Popen([geng, "-cqfd2", str(m)], stdout=PIPE) as graphs:
         result = run([work / "component"], stdin=graphs.stdout, stdout=PIPE,
                      stderr=PIPE, check=True)
@@ -68,7 +68,10 @@ def outside(m, geng, work, *, relax_four=False):
             for groups in partitions(g, labels):
                 h = len(groups)
                 masks = list(failures(words, groups))
-                required = 3 if relax_four and q == 4 else h
+                if unrestricted:
+                    required = 0 if m <= 12 else h
+                else:
+                    required = 3 if relax_four and q == 4 else h
                 if any(not any(w >> i & 1 for w in masks) for i in range(required)):
                     continue
                 actual = [sum(labels[x.bit_length()-1] for x in bits(v)) for v in groups]
@@ -85,7 +88,7 @@ def outside(m, geng, work, *, relax_four=False):
                 tables[q, h].append((sum(1 << j for j in masks), actual, edges))
                 print(q, h, len(masks), *masks, file=out)
                 print(q, h, len(masks), *masks, *actual, *edges, file=shapes)
-    if m <= 11 and not relax_four:
+    if m <= 11 and not (relax_four or unrestricted):
         assert not counts
     else:
         print(m, "partitions", sorted(counts.items()), flush=True)

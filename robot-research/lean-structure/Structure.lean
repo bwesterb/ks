@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ConnectedUnits.Junction
+import ConnectedUnits.Local
+import ConnectedUnits.Main
+import ConnectedUnits.Rep
+import ConnectedUnits.Square
 import RankFourTable.Main
 import RankFourTable.Phase
 import RankFourTable.Witness
@@ -20100,4 +20105,53 @@ section
 #print axioms RankFourTable.table
 #print axioms RankFourTable.two_forests
 #print axioms RankFourTable.count
+end
+
+section
+#print axioms ConnectedUnits.exists_rep
+#print axioms ConnectedUnits.two_others
+#print axioms ConnectedUnits.junction
+#print axioms ConnectedUnits.int_of_four
+#print axioms ConnectedUnits.Large.not_rel
+#print axioms ConnectedUnits.start_rel
+#print axioms ConnectedUnits.Large.start
+#print axioms ConnectedUnits.Large.junction
+#print axioms ConnectedUnits.Start.along
+#print axioms ConnectedUnits.Start.alternate
+#print axioms ConnectedUnits.rel_cos
+#print axioms ConnectedUnits.cos_of_rel
+#print axioms ConnectedUnits.frame_with
+#print axioms ConnectedUnits.rel_of_turns
+#print axioms ConnectedUnits.not_rel_of_turns
+#print axioms ConnectedUnits.Link.reach
+#print axioms ConnectedUnits.Rep.turns
+#print axioms ConnectedUnits.diag_scalars
+#print axioms ConnectedUnits.diagonal
+#print axioms ConnectedUnits.contacts
+#print axioms ConnectedUnits.Rep.symm'
+#print axioms ConnectedUnits.Rep.same_side
+#print axioms ConnectedUnits.labels_along
+#print axioms ConnectedUnits.Rep.cos_A
+#print axioms ConnectedUnits.Rep.aab
+#print axioms ConnectedUnits.first_pivot
+#print axioms ConnectedUnits.A_steps
+#print axioms ConnectedUnits.B_steps
+#print axioms ConnectedUnits.from_w
+#print axioms ConnectedUnits.Rep.cos_mem
+#print axioms ConnectedUnits.at_frac
+#print axioms ConnectedUnits.no_move
+#print axioms ConnectedUnits.no_labelling
+#print axioms ConnectedUnits.labelling_without
+#print axioms ConnectedUnits.all_linked
+#print axioms ConnectedUnits.Rep.base_D
+#print axioms ConnectedUnits.Rep.base_W
+#print axioms ConnectedUnits.Rep.component
+#print axioms ConnectedUnits.local_dots
+#print axioms ConnectedUnits.family15
+#print axioms ConnectedUnits.Rep.clear
+#print axioms ConnectedUnits.Rep.main
+#print axioms ConnectedUnits.Rep.label_iff
+#print axioms ConnectedUnits.at_least_31
+#print axioms ConnectedUnits.at_least_31'
+#print axioms ConnectedUnits.powers_of_five
 end

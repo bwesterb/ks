@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoPrimePentagons.Block
+import TwoPrimePentagons.Descent
+import TwoPrimePentagons.Geometry
+import TwoPrimePentagons.Labels
+import TwoPrimePentagons.Lift
+import TwoPrimePentagons.Main
+import TwoPrimePentagons.Occur
+import TwoPrimePentagons.Rows
+import TwoPrimePentagons.Table
 import CapThrough.Angle
 import CapThrough.Inner
 import CapThrough.Main
@@ -19796,4 +19805,78 @@ section
 #print axioms CapThrough.random_cap
 #print axioms CapThrough.one_hit
 #print axioms CapThrough.thirteen
+end
+
+section
+#print axioms TwoPrimePentagons.descent
+#print axioms TwoPrimePentagons.T_zero
+#print axioms TwoPrimePentagons.T_one
+#print axioms TwoPrimePentagons.T_add
+#print axioms TwoPrimePentagons.T_mul
+#print axioms TwoPrimePentagons.T_three
+#print axioms TwoPrimePentagons.T_five
+#print axioms TwoPrimePentagons.norm_add_lt
+#print axioms TwoPrimePentagons.quad
+#print axioms TwoPrimePentagons.norm_nat_le
+#print axioms TwoPrimePentagons.lift
+#print axioms TwoPrimePentagons.bound
+#print axioms TwoPrimePentagons.p3
+#print axioms TwoPrimePentagons.p5
+#print axioms TwoPrimePentagons.o_norm
+#print axioms TwoPrimePentagons.o_val
+#print axioms TwoPrimePentagons.o_nonneg
+#print axioms TwoPrimePentagons.ord_nat
+#print axioms TwoPrimePentagons.pw_T
+#print axioms TwoPrimePentagons.int_of_sq
+#print axioms TwoPrimePentagons.quarter_of_int
+#print axioms TwoPrimePentagons.prime_power
+#print axioms TwoPrimePentagons.shape
+#print axioms TwoPrimePentagons.orders
+#print axioms TwoPrimePentagons.lifted
+#print axioms TwoPrimePentagons.o_zero
+#print axioms TwoPrimePentagons.quarter_orders
+#print axioms TwoPrimePentagons.other_of
+#print axioms TwoPrimePentagons.modA
+#print axioms TwoPrimePentagons.modD
+#print axioms TwoPrimePentagons.modB
+#print axioms TwoPrimePentagons.modC
+#print axioms TwoPrimePentagons.cubeC
+#print axioms TwoPrimePentagons.awayC
+#print axioms TwoPrimePentagons.th3
+#print axioms TwoPrimePentagons.o_three
+#print axioms TwoPrimePentagons.rowA
+#print axioms TwoPrimePentagons.rowD
+#print axioms TwoPrimePentagons.rowB
+#print axioms TwoPrimePentagons.rowC
+#print axioms TwoPrimePentagons.dcomm
+#print axioms TwoPrimePentagons.dq_zero
+#print axioms TwoPrimePentagons.dq_nonneg
+#print axioms TwoPrimePentagons.cr_sq
+#print axioms TwoPrimePentagons.cr_ne
+#print axioms TwoPrimePentagons.square_class
+#print axioms TwoPrimePentagons.no_four
+#print axioms TwoPrimePentagons.recurrence
+#print axioms TwoPrimePentagons.sing_dot
+#print axioms TwoPrimePentagons.cos_at
+#print axioms TwoPrimePentagons.check_true
+#print axioms TwoPrimePentagons.finite
+#print axioms TwoPrimePentagons.rows_good
+#print axioms TwoPrimePentagons.Pentagon.shift
+#print axioms TwoPrimePentagons.tt_shift
+#print axioms TwoPrimePentagons.Pentagon.pos
+#print axioms TwoPrimePentagons.Pentagon.prev
+#print axioms TwoPrimePentagons.Pentagon.range
+#print axioms TwoPrimePentagons.Pentagon.recur
+#print axioms TwoPrimePentagons.sqf
+#print axioms TwoPrimePentagons.Pentagon.at4
+#print axioms TwoPrimePentagons.Pentagon.square
+#print axioms TwoPrimePentagons.Pentagon.kind
+#print axioms TwoPrimePentagons.exponents
+#print axioms TwoPrimePentagons.quarter_label
+#print axioms TwoPrimePentagons.value_mem
+#print axioms TwoPrimePentagons.Pentagon.mem
+#print axioms TwoPrimePentagons.twelve
+#print axioms TwoPrimePentagons.fits
+#print axioms TwoPrimePentagons.same_length
+#print axioms TwoPrimePentagons.occurs
 end

@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SqrtSixException.Main
+import SqrtSixException.Statement
 import PairsAtThirty.Main
 import PairsAtThirty.Statement
 import FourInteriors.Main
@@ -18867,4 +18869,27 @@ section
 #print axioms PairsAtThirty.nineOrdinary
 #print axioms PairsAtThirty.family
 #print axioms PairsAtThirty.criterion
+end
+
+section
+#print axioms SqrtSixException.t_sq
+#print axioms SqrtSixException.val_mu
+#print axioms SqrtSixException.val_add
+#print axioms SqrtSixException.val_sub
+#print axioms SqrtSixException.t_irr
+#print axioms SqrtSixException.val_zero
+#print axioms SqrtSixException.inner_X
+#print axioms SqrtSixException.dots
+#print axioms SqrtSixException.minors
+#print axioms SqrtSixException.nonzero
+#print axioms SqrtSixException.rays
+#print axioms SqrtSixException.adj
+#print axioms SqrtSixException.nb_spec
+#print axioms SqrtSixException.and_ne
+#print axioms SqrtSixException.lb_spec
+#print axioms SqrtSixException.lb_bit
+#print axioms SqrtSixException.met_le
+#print axioms SqrtSixException.best_le
+#print axioms SqrtSixException.seven
+#print axioms SqrtSixException.example18
 end

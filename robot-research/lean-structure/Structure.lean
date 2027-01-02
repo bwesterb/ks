@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import LimitedExceptional.Main
 import FewExceptional.Main
 import NotAPower.Main
 import PrescribedRay.Main
@@ -19952,4 +19953,14 @@ section
 #print axioms FewExceptional.left_pairs
 #print axioms FewExceptional.left_bases
 #print axioms FewExceptional.few
+end
+
+section
+#print axioms LimitedExceptional.omitted
+#print axioms LimitedExceptional.row_group
+#print axioms LimitedExceptional.to_row
+#print axioms LimitedExceptional.group_occurs
+#print axioms LimitedExceptional.second_test
+#print axioms LimitedExceptional.generated
+#print axioms LimitedExceptional.prescribed
 end

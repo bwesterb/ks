@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeMarks.Contacts
+import ThreeMarks.Main
 import OneDoubledRay.Apply
 import OneDoubledRay.Count
 import OneDoubledRay.Halves
@@ -19121,4 +19123,16 @@ section
 #print axioms OneDoubledRay.avail_le
 #print axioms OneDoubledRay.extend_from
 #print axioms OneDoubledRay.extend_31
+end
+
+section
+#print axioms ThreeMarks.ne_of_orth
+#print axioms ThreeMarks.once
+#print axioms ThreeMarks.across_le
+#print axioms ThreeMarks.unit_line
+#print axioms ThreeMarks.numbers
+#print axioms ThreeMarks.plane_case
+#print axioms ThreeMarks.disjoint_case
+#print axioms ThreeMarks.three_marks
+#print axioms ThreeMarks.extend_three
 end

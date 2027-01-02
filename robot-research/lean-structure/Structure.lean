@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DegreeAtTwentyTwo.Main
 import TwentyAvailable.Main
 import ThreeUnitLabels.Main
 import NineteenAvailable.Main
@@ -19250,4 +19251,18 @@ section
 #print axioms TwentyAvailable.same_times
 #print axioms TwentyAvailable.two_choices
 #print axioms TwentyAvailable.threefold
+end
+
+section
+#print axioms DegreeAtTwentyTwo.low_le
+#print axioms DegreeAtTwentyTwo.low_total
+#print axioms DegreeAtTwentyTwo.restore
+#print axioms DegreeAtTwentyTwo.sixteen_support
+#print axioms DegreeAtTwentyTwo.five_of
+#print axioms DegreeAtTwentyTwo.System.sym
+#print axioms DegreeAtTwentyTwo.System.three_two
+#print axioms DegreeAtTwentyTwo.System.axes
+#print axioms DegreeAtTwentyTwo.System.seventeen
+#print axioms DegreeAtTwentyTwo.degree
+#print axioms DegreeAtTwentyTwo.consequence
 end

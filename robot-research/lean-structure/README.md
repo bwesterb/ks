@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and twenty folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and twenty-one folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -465,6 +465,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FourInteriors/` | **At 14 bases on 29 directions, in a system without a 0/1 colouring from which no direction can be left out: for every base whose three directions are together in seven bases (each direction counted separately), at least four other bases contain nothing at a right angle to any of the three** ([092i](../math-model/eight-off/092i-four-interior-bases.md)). Named hypotheses: two rows of a search, the nine of 092g, and the cited results, among them 092e, 092h, 093 and 030i |
 | `PairsAtThirty/` | **At 13 bases on 30 directions, each direction in one or two bases, in a system without a 0/1 colouring: every pair of shared directions that is not at a right angle, blocks at most five places and is at a right angle to at most three other shared directions extends to twelve of the thirteen bases** ([107zd](../math-model/two-hole-repair/107zd-projecting-a-choice.md) section 4, [107zn](../math-model/two-hole-repair/107zn-matching-with-full-bases.md)). Named hypothesis: 107zd |
 | `SqrtSixException/` | **The exception of `OrdinaryPairsExtend/` exists: eighteen directions, with coordinates using √6, in nine groups of directions at right angles to each other, of which no choice without a right angle meets more than seven** ([107za](../math-model/two-hole-repair/107za-yu-oh-and-a-pentagon.md), section 1 and the placement of section 2). All 153 pairs computed exactly, without hypotheses |
+| `WeightedCircle/` | **Give every direction a whole-number weight. There is always a choice without a right angle whose weight is at least the sum of (weight − loss), where the loss of a direction depends only on how the directions at a right angle to it lie on their circle** ([077f](../math-model/independence/077f-counting-bases-on-one-circle.md), theorem (1), inequality (2), sections 1 and 2). By averaging over all positions, by hand and without hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

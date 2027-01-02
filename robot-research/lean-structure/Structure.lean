@@ -63,6 +63,13 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import WeightedCircle.Equal
+import WeightedCircle.Lists
+import WeightedCircle.Main
+import WeightedCircle.Order
+import WeightedCircle.Share
+import WeightedCircle.Statement
+import WeightedCircle.Window
 import SqrtSixException.Main
 import SqrtSixException.Statement
 import PairsAtThirty.Main
@@ -18892,4 +18899,45 @@ section
 #print axioms SqrtSixException.best_le
 #print axioms SqrtSixException.seven
 #print axioms SqrtSixException.example18
+end
+
+section
+#print axioms WeightedCircle.initial
+#print axioms WeightedCircle.two_ends
+#print axioms WeightedCircle.gg_near
+#print axioms WeightedCircle.windows
+#print axioms WeightedCircle.measurable_count
+#print axioms WeightedCircle.measurable_clip
+#print axioms WeightedCircle.clip_nonneg
+#print axioms WeightedCircle.clip_le
+#print axioms WeightedCircle.measurable_W
+#print axioms WeightedCircle.int_clip
+#print axioms WeightedCircle.W_nonneg
+#print axioms WeightedCircle.W_le
+#print axioms WeightedCircle.int_W
+#print axioms WeightedCircle.W_periodic
+#print axioms WeightedCircle.below
+#print axioms WeightedCircle.ends_cont
+#print axioms WeightedCircle.W_windows
+#print axioms WeightedCircle.shift_sum
+#print axioms WeightedCircle.ends_turn
+#print axioms WeightedCircle.one_window
+#print axioms WeightedCircle.int_turn
+#print axioms WeightedCircle.beats_neg
+#print axioms WeightedCircle.beats_le
+#print axioms WeightedCircle.split_clip
+#print axioms WeightedCircle.sh_clip
+#print axioms WeightedCircle.order_inequality
+#print axioms WeightedCircle.line_angle
+#print axioms WeightedCircle.exists_list
+#print axioms WeightedCircle.measurable_beats
+#print axioms WeightedCircle.clip_any
+#print axioms WeightedCircle.loss_few
+#print axioms WeightedCircle.beats_eq
+#print axioms WeightedCircle.exists_pole
+#print axioms WeightedCircle.weighted_circle
+#print axioms WeightedCircle.uncolourable_cost
+#print axioms WeightedCircle.ft_concave
+#print axioms WeightedCircle.loss_equal
+#print axioms WeightedCircle.weighted_circle_equal
 end

@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoForests.Count
+import TwoForests.Forests
+import TwoForests.Heights
+import TwoForests.Pentagons
+import TwoForests.Real
+import TwoForests.Setting
 import GeneratingCap.Main
 import LimitedExceptional.Main
 import FewExceptional.Main
@@ -19977,4 +19983,94 @@ section
 #print axioms GeneratingCap.good_area
 #print axioms GeneratingCap.rows
 #print axioms GeneratingCap.generates
+end
+
+section
+#print axioms TwoForests.le_height
+#print axioms TwoForests.height_le
+#print axioms TwoForests.exists_height
+#print axioms TwoForests.int_iff
+#print axioms TwoForests.one_le
+#print axioms TwoForests.height_mul
+#print axioms TwoForests.height_transpose
+#print axioms TwoForests.eq_one
+#print axioms TwoForests.height_left
+#print axioms TwoForests.height_right
+#print axioms TwoForests.entry_height
+#print axioms TwoForests.Big.height
+#print axioms TwoForests.same_val
+#print axioms TwoForests.row_one
+#print axioms TwoForests.orth_mul
+#print axioms TwoForests.big_start
+#print axioms TwoForests.across
+#print axioms TwoForests.Lab.row_iff
+#print axioms TwoForests.dist_rel
+#print axioms TwoForests.rel_iff
+#print axioms TwoForests.one_le_dist
+#print axioms TwoForests.one_lt_dist
+#print axioms TwoForests.dist_tri
+#print axioms TwoForests.dist_comm
+#print axioms TwoForests.dist_right
+#print axioms TwoForests.dist_left
+#print axioms TwoForests.dist_opposite
+#print axioms TwoForests.Way.last
+#print axioms TwoForests.Way.first
+#print axioms TwoForests.Way.pos
+#print axioms TwoForests.Way.le
+#print axioms TwoForests.Setting.row_three
+#print axioms TwoForests.Setting.col_q
+#print axioms TwoForests.Setting.col_add
+#print axioms TwoForests.Setting.state
+#print axioms TwoForests.Setting.row_add
+#print axioms TwoForests.Setting.row_open
+#print axioms TwoForests.thin
+#print axioms TwoForests.rigid_of
+#print axioms TwoForests.acyclic_of
+#print axioms TwoForests.chain_of
+#print axioms TwoForests.adj_side
+#print axioms TwoForests.reach_pivot
+#print axioms TwoForests.block_eq
+#print axioms TwoForests.blockOf_eq
+#print axioms TwoForests.Sides.acyclic
+#print axioms TwoForests.Sides.cell
+#print axioms TwoForests.side_true
+#print axioms TwoForests.side_false
+#print axioms TwoForests.way_of_chain
+#print axioms TwoForests.Setting.sides
+#print axioms TwoForests.Setting.rel_block
+#print axioms TwoForests.Setting.opposite
+#print axioms TwoForests.isolated_ray
+#print axioms TwoForests.isolated_frame
+#print axioms TwoForests.trees_eq
+#print axioms TwoForests.Sides.count
+#print axioms TwoForests.Sides.le_mul
+#print axioms TwoForests.Near.symm
+#print axioms TwoForests.Sides.no_four
+#print axioms TwoForests.Sides.no_three
+#print axioms TwoForests.Sides.one_or_two
+#print axioms TwoForests.Sides.two_unique
+#print axioms TwoForests.Around.corners
+#print axioms TwoForests.Around.mixed
+#print axioms TwoForests.Around.distinct
+#print axioms TwoForests.Around.reverse
+#print axioms TwoForests.Around.pentagon
+#print axioms TwoForests.Sides.five_pivots
+#print axioms TwoForests.distance_two
+#print axioms TwoForests.patterns_fin
+#print axioms TwoForests.patterns
+#print axioms TwoForests.apart
+#print axioms TwoForests.Sides.around
+#print axioms TwoForests.Around.blocksOf
+#print axioms TwoForests.pair_cases
+#print axioms TwoForests.Sides.ring_unique
+#print axioms TwoForests.Sides.bijection
+#print axioms TwoForests.turn_of_frames
+#print axioms TwoForests.Turns.setting
+#print axioms TwoForests.noSquares
+#print axioms TwoForests.near_iff
+#print axioms TwoForests.Turns.sides
+#print axioms TwoForests.Turns.forests
+#print axioms TwoForests.Turns.count
+#print axioms TwoForests.Turns.bijection
+#print axioms TwoForests.Turns.lengths
 end

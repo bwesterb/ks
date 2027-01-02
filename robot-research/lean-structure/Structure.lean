@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeUnitLabels.Main
 import NineteenAvailable.Main
 import FiveExternalRays.Main
 import DisjointAtTwentyThree.Main
@@ -19222,4 +19223,20 @@ section
 #print axioms NineteenAvailable.nineteen_available
 #print axioms NineteenAvailable.times_two
 #print axioms NineteenAvailable.two_ordinary
+end
+
+section
+#print axioms ThreeUnitLabels.insert_indep
+#print axioms ThreeUnitLabels.lower
+#print axioms ThreeUnitLabels.times_pos
+#print axioms ThreeUnitLabels.free_avail
+#print axioms ThreeUnitLabels.no_more
+#print axioms ThreeUnitLabels.sum_free
+#print axioms ThreeUnitLabels.weight_eq
+#print axioms ThreeUnitLabels.first_step
+#print axioms ThreeUnitLabels.self_label
+#print axioms ThreeUnitLabels.after
+#print axioms ThreeUnitLabels.two_triples
+#print axioms ThreeUnitLabels.neighbours
+#print axioms ThreeUnitLabels.through_22
 end

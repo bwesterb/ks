@@ -231,7 +231,7 @@ struct Dual {
 int main(int argc,char**argv){
     assert(argc==4);
     t=stoi(argv[1]);e=stoi(argv[2]);k=t-e;mu=stoi(argv[3]);
-    assert((e==3&&((t==15&&(mu==1||mu==2))||(t==14&&mu==1)))
+    assert(((e==3||e==4)&&((t==15&&(mu==1||mu==2))||(t==14&&mu==1)))
            ||(e==2&&t==15&&mu==1));
     int start=15;
     while(M[start]<3*k)++start;

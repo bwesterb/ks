@@ -24,7 +24,7 @@ def build(work, cxx):
 def main():
     parser = ArgumentParser()
     parser.add_argument("--compiler", default="g++")
-    parser.add_argument("--groups", type=int, choices=[2, 3], default=3,
+    parser.add_argument("--groups", type=int, choices=[2, 3, 4], default=3,
                         help="number of active exceptional bases")
     args = parser.parse_args()
     base = Path.home() / "tmp"
@@ -33,7 +33,8 @@ def main():
     with TemporaryDirectory(dir=base) as tmp:
         work = Path(tmp)
         build(work, args.compiler)
-        for t, e, r in [(14, 3, 1), (15, 3, 2), (15, 3, 1), (15, 2, 1)]:
+        for t, e, r in [(14, 4, 1), (15, 4, 2), (15, 4, 1),
+                        (14, 3, 1), (15, 3, 2), (15, 3, 1), (15, 2, 1)]:
             if args.groups == e:
                 run([work / "cover", str(t), str(e), str(r)], check=True)
 

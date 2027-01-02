@@ -57,16 +57,20 @@ contacts form a basis, determining the same basis at all three
 vertices of the triangle. A four-cycle would give a four-cycle
 of perpendicular rays.
 
-If e ≥ 4, then K ≤ 16−2e ≤ 8 with at least 3e−1 ≥ 11 edges.
-But the sum of squared degrees is at most K(K−1), counting
-adjacent pairs and two-step paths. Cauchy–Schwarz gives a
-contradiction. The only possible parameters are now
+The sum of squared degrees is at most K(K−1), counting
+adjacent pairs and two-step paths. Thus by Cauchy–Schwarz
+
+    4(3e−1)² ≤ K²(K−1).
+
+If e ≥ 5, then K ≤ 14−e ≤ 9, impossible. At e = 4 we
+need K ≥ 9, so T−r ≥ 13. At e = 2 or 3 use e ≥ 16−T+r
+directly. The only possible parameters are now
 
 | T | r | e |
 |---:|---:|---:|
-| 14 | 1 | 3 |
-| 15 | 2 | 3 |
-| 15 | 1 | 3 or 2 |
+| 14 | 1 | 4 or 3 |
+| 15 | 2 | 4 or 3 |
+| 15 | 1 | 4, 3 or 2 |
 
 ## 2. Two kinds of choices on the smaller family
 
@@ -85,7 +89,7 @@ The latter would mean that basis was active. Conversely each
 contact group must occur in a full selection on Y containing x,
 by restricting a witness for its activity.
 
-## 3. Excluding three groups
+## 3. Excluding three and four groups
 
 Generate the incidence graph on the k bases of Y, adding one
 shared ray at a time in decreasing order of multiplicity, ties
@@ -105,7 +109,7 @@ No vertex lies in more than three cliques or has degree above
 T−10 by [092](../eight-off/092-nine-off-a-frame-at-fifteen.md)
 and [092e](../eight-off/092e-nine-at-fourteen.md). Fill the
 remaining slots by private rays. Starting with 3k slots, a
-clique of size j saves j−1 rays. Use n ≤ 21 and 3k ≤ M(n)
+clique of size j saves j−1 rays. Use n ≤ 30−3e and 3k ≤ M(n)
 by [104f](../projective-incidences/104f-perpendicular-pairs-through-eighteen.md)
 and [104g](../projective-incidences/104g-perpendicular-pairs-through-twenty-three.md).
 
@@ -122,21 +126,29 @@ excluding earlier siblings. A new edge must create no triangle
 or square, preserve potential real signs, and have multiplicity
 sum at most T−9 by
 [092f](../eight-off/092f-extra-pairs-through-thirty.md).
-At most M(n)−3k further edges are possible. Use at most three
+At most M(n)−3k further edges are possible. Use at most e
 groups, pairwise disjoint, and forbid edges within them.
 A row without options ends that branch.
 
-| T | r | Bare graphs | Pass signs | Rays x tried | Rows | Nodes | All rows obstructed |
-|---:|---:|---:|---:|---:|---:|---:|---:|
-| 14 | 1 | 5,599 | 5,297 | 52,496 | 12,049,514 | 4,625,304 | 0 |
-| 15 | 2 | 9,498 | 6,822 | 73,435 | 7,287,306 | 399,427 | 0 |
-| 15 | 1 | 9,498 | 6,822 | 55,229 | 8,343,836 | 799,549 | 0 |
+| T | r | e | Bare graphs | Pass signs | Rays x tried | Rows | Nodes | All rows obstructed |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 14 | 1 | 4 | 214 | 175 | 658 | 2,036 | 185 | 0 |
+| 15 | 2 | 4 | 35 | 3 | 43 | 0 | 0 | 0 |
+| 15 | 1 | 4 | 35 | 3 | 10 | 399 | 62 | 0 |
+| 14 | 1 | 3 | 5,599 | 5,297 | 52,496 | 12,049,514 | 4,625,304 | 0 |
+| 15 | 2 | 3 | 9,498 | 6,822 | 73,435 | 7,287,306 | 399,427 | 0 |
+| 15 | 1 | 3 | 9,498 | 6,822 | 55,229 | 8,343,836 | 799,549 | 0 |
 
 For this table run the [driver](contact_cover.py) with assertions
 enabled, Python 3 and a C++20 compiler. The [search](contact_cover.cpp)
 takes about a minute. Node counts can depend on sorting ties.
 
+    nice -n18 python3 -B contact_cover.py --groups 4
     nice -n18 python3 -B contact_cover.py --groups 3
+
+Correction. The first version reversed the inequality on K
+in the four-group case. The first three rows above supply
+the missing check and the conclusion is unchanged.
 
 ## 4. The remaining two groups at fifteen bases
 

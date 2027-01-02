@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FifteenOff.Main
+import FifteenOff.Statement
+import FifteenOff.Weights
 import OrdinaryPairsExtend.Main
 import OrdinaryPairsExtend.Statement
 import DoubleMisses.Graph
@@ -18789,4 +18792,25 @@ section
 #print axioms OrdinaryPairsExtend.fourRepeats
 #print axioms OrdinaryPairsExtend.everyPair
 #print axioms OrdinaryPairsExtend.everyPair'
+end
+
+section
+#print axioms FifteenOff.J_nonneg
+#print axioms FifteenOff.prune
+#print axioms FifteenOff.ord_le
+#print axioms FifteenOff.ord50
+#print axioms FifteenOff.ord30
+#print axioms FifteenOff.levels
+#print axioms FifteenOff.first
+#print axioms FifteenOff.third
+#print axioms FifteenOff.second
+#print axioms FifteenOff.with_u
+#print axioms FifteenOff.slots
+#print axioms FifteenOff.prescribed15
+#print axioms FifteenOff.duality
+#print axioms FifteenOff.distribution
+#print axioms FifteenOff.Pair2.symm
+#print axioms FifteenOff.Pair2.mem
+#print axioms FifteenOff.prices2
+#print axioms FifteenOff.sixteen
 end

@@ -80,6 +80,16 @@ class Family:
             w = list(map(int, line.split()))
             assert len(w) == 6
             self.V.append(tuple(zip(w[::2], w[1::2])))
+        self.geometry()
+
+    @classmethod
+    def integers(cls, triples):
+        f = cls.__new__(cls)
+        f.V = [tuple((a, 0) for a in v) for v in triples]
+        f.geometry()
+        return f
+
+    def geometry(self):
         self.X = set(range(len(self.V)))
         self.G = [[dot(x, y) for y in self.V] for x in self.V]
         assert all(self.G[i][i][1] == 0 for i in self.X)

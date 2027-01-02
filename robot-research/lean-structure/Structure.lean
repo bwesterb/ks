@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PrescribedRay.Main
+import PrescribedRay.Two
 import SixToEight.Main
 import TwoPrimePentagons.Block
 import TwoPrimePentagons.Descent
@@ -19897,4 +19899,31 @@ section
 #print axioms SixToEight.frame_of
 #print axioms SixToEight.planar
 #print axioms SixToEight.at_base
+end
+
+section
+#print axioms PrescribedRay.ball
+#print axioms PrescribedRay.girth_five
+#print axioms PrescribedRay.Active.missable
+#print axioms PrescribedRay.missed
+#print axioms PrescribedRay.Active.notMem
+#print axioms PrescribedRay.mem_bases_of
+#print axioms PrescribedRay.exceptional
+#print axioms PrescribedRay.count
+#print axioms PrescribedRay.groups
+#print axioms PrescribedRay.Groups.contact_off
+#print axioms PrescribedRay.Groups.inj
+#print axioms PrescribedRay.Groups.shared
+#print axioms PrescribedRay.Groups.edges
+#print axioms PrescribedRay.Groups.restore
+#print axioms PrescribedRay.Groups.full
+#print axioms PrescribedRay.Groups.but_one
+#print axioms PrescribedRay.Groups.occurs
+#print axioms PrescribedRay.numbers
+#print axioms PrescribedRay.table
+#print axioms PrescribedRay.prescribed
+#print axioms PrescribedRay.weigh
+#print axioms PrescribedRay.Groups.near
+#print axioms PrescribedRay.Groups.angles
+#print axioms PrescribedRay.two_groups
 end

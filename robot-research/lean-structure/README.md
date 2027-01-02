@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and forty-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and forty-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -492,6 +492,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `CapThrough/` | **Pick any direction and at most thirteen bases without it. Then a single point has that direction within 45 degrees, and all but at most one of those bases have a direction within 45 degrees of it** ([107zzh](../math-model/two-hole-repair/107zzh-a-cap-through-the-prescribed-ray.md)). By hand, no hypotheses. Bases may also count more than once, as long as the total is at most thirteen |
 | `TwoPrimePentagons/` | **Take directions with a representative of squared length 1, 2, 3, 5 or 6 and no other primes than 3 and 5 in the denominators. Every ring of five of them, each at a right angle to the next, has one of twelve lists of lengths and angles, and each list occurs** ([110f](../math-model/arithmetic-cells/110f-twelve-pentagons.md)). By hand with one small check, no hypotheses. That such a list fixes the ring up to rotation and reflection is not done |
 | `SixToEight/` | **Take at most 30 directions without a 0/1 colouring, and any three axes with exactly fifteen directions outside the coordinate planes. Then six to eight pairs of those fifteen are at a right angle in a plane with one of the axes, and at least two bases lie entirely among the fifteen** ([095g](../math-model/frame-skeleton/095g-nine-sides.md), [095h](../math-model/frame-skeleton/095h-five-sides.md)). The complete searches behind it and [047f](../math-model/interior/047f-fourteen-interiors.md) are named hypotheses |
+| `PrescribedRay/` | **In a smallest system of at most 30 directions and at most thirteen bases, every direction is in a choice without a right angle that misses exactly one base and determines all the other directions. With fourteen bases this holds for every direction in two or more bases, with fifteen for every one in three or more** ([107zzi](../math-model/two-hole-repair/107zzi-generation-through-a-prescribed-ray.md), the part without its searches). Named hypotheses: [107zzf](../math-model/two-hole-repair/107zzf-generation-at-fifteen.md) and [093](../math-model/forced-one/093-two-wings-at-twenty-four.md) |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

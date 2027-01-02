@@ -55,7 +55,7 @@ def selections(adj, bases, fixed):
             yield from selections(adj, [b for b in bases if i not in b], fixed | {i})
 
 
-def check(inputs):
+def check(inputs, *, require_all=True):
     stats = Counter()
     z = golden.Z
     assert z == six.Z
@@ -97,7 +97,10 @@ def check(inputs):
                     assert all(len(S.intersection(B)) == 1 for B in bases)
                     assert all(S.isdisjoint(adj[i]) for i in S)
                     rays = [N(D[pole], D[i]) for i in S]
-                    assert all(dot(u, v) != z for u,v in combinations(rays, 2))
+                    if not all(dot(u, v) != z for u,v in combinations(rays, 2)):
+                        assert not require_all
+                        stats[index, 'miss-'+key] += 1
+                        continue
                     count += 1
                 assert count > 0
                 stats[index, key] += count

@@ -15,10 +15,11 @@ def lower_exp(x):
     return sum((x**j/factorial(j) for j in range(64)), start=Q(0))
 
 
-def tangent(i):
-    # Midpoint of [-(i+1)H, -iH]. Bound both endpoint values of
+def tangent(i, step):
+    # Midpoint of [-(i+1)step, -i*step]. Bound both endpoint values of
     # the tangent to Q(t) = 1/2 + asin(exp t)/pi from below.
-    v = -(2*i+1)*H/2
+    v = -(2*i+1)*step/2
+    assert -9 <= v < 0
     low = lower_exp(v)
     high = low + v**64/factorial(64)
     x = int(S*low)
@@ -33,16 +34,16 @@ def tangent(i):
     # S*exp(v)/sqrt(1-exp(2v)), in both directions.
     lo = isqrt(S*S*x*x // (S*S-x*x))
     hi = 1+isqrt(S*S*y*y // (S*S-y*y))
-    assert a-H*hi/2 > 0
-    return tuple(Q(1,2)+z*113/(355*S) for z in (a-H*hi/2,a+H*lo/2))
+    assert a-step*hi/2 > 0
+    return tuple(Q(1,2)+z*113/(355*S) for z in (a-step*hi/2,a+step*lo/2))
 
 
-def knots():
-    # Q(-iH) is bounded by the value obtained from either incident
+def knots(n=N, step=H):
+    # Q(-i*step) is bounded by the value obtained from either incident
     # midpoint tangent. Taking the lesser makes interpolation safe.
-    q = [Q(1)]*(2*N+1)
-    for i in range(2*N):
-        left,right = tangent(i)
+    q = [Q(1)]*(2*n+1)
+    for i in range(2*n):
+        left,right = tangent(i, step)
         q[i+1] = min(q[i+1],left)
         q[i] = min(q[i],right)
     return [int(S*v) for v in q]

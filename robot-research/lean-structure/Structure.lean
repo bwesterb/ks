@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RankFourTable.Main
+import RankFourTable.Phase
+import RankFourTable.Witness
 import TwoForests.Count
 import TwoForests.Forests
 import TwoForests.Heights
@@ -20073,4 +20076,28 @@ section
 #print axioms TwoForests.Turns.count
 #print axioms TwoForests.Turns.bijection
 #print axioms TwoForests.Turns.lengths
+end
+
+section
+#print axioms RankFourTable.exists_over
+#print axioms RankFourTable.val_p
+#print axioms RankFourTable.val_int
+#print axioms RankFourTable.rat_mem
+#print axioms RankFourTable.double_iff
+#print axioms RankFourTable.power_iff
+#print axioms RankFourTable.dependent_iff
+#print axioms RankFourTable.rank_iff
+#print axioms RankFourTable.at_val
+#print axioms RankFourTable.at_of_exact
+#print axioms RankFourTable.pole
+#print axioms RankFourTable.exists_C
+#print axioms RankFourTable.B_has_A
+#print axioms RankFourTable.ns2
+#print axioms RankFourTable.two_mod_three
+#print axioms RankFourTable.ns3
+#print axioms RankFourTable.exists_five
+#print axioms RankFourTable.type_rules
+#print axioms RankFourTable.table
+#print axioms RankFourTable.two_forests
+#print axioms RankFourTable.count
 end

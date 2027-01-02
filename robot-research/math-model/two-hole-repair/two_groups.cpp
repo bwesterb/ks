@@ -234,10 +234,10 @@ int n,k,t;
 set<Graph> stages[19];
 #include "dual.hpp"
 
-void extend(const Graph& g){
-    if(k>=18)return;
+void extend(const Graph& g,int stop,int slack){
+    if(k>=stop)return;
     Graph far{};
-    int m=min({24,k+10,n+3});
+    int m=min({24,k+1+slack,n+3});
     for(int i=0;i<m;i++){
         Mask z=bit(i);
         for(int d=0;d<3;d++)z|=neighbours(g,z);
@@ -257,10 +257,15 @@ void extend(const Graph& g){
     }
 }
 
-int main(){
-    k=12;t=20;
-    Dual().run(18,21);
-    for(k=12;k<=18;k++){
+int main(int argc,char** argv){
+    assert(argc<=2);
+    string mode=argc==1?"standard":argv[1];
+    bool roots=mode=="roots",sixteen=roots||mode=="sixteen";
+    assert(sixteen||mode=="standard");
+    int stop=sixteen?14:18,slack=sixteen?10:9;
+    k=12;t=sixteen?16:20;
+    Dual().run(18,12+slack);
+    for(k=12;k<=stop;k++){
         stats={};
         long long signed_count=0;
         for(auto& g:stages[k]){
@@ -268,8 +273,16 @@ int main(){
             assert(n<=24&&3*k<=M[n]);
             if(!Linear().reduce(g,n))continue;
             ++signed_count;
-            extend(g);
-            if(k>=15)Fixed().run(g,k,n);
+            extend(g,stop,slack);
+            if(roots&&k==14){
+                cout<<n<<" "<<k;
+                for(int i=0;i<n;++i)cout<<" "<<g[i];
+                cout<<"\n";
+            }else if(k>=(sixteen?14:15)){
+                Fixed().run(g,k,n);
+                if(signed_count%5000==0)
+                    cerr<<"progress "<<signed_count<<" "<<stats.nodes<<" "<<stats.terminal<<endl;
+            }
         }
         auto [a,b,c,d,p,f,h,i,j]=stats;
         cerr<<k<<" "<<stages[k].size()<<" "<<signed_count<<" "<<a<<" "<<b<<" "<<c<<" "<<d

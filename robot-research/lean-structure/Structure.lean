@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import TwoPrescribed.Main
+import TwoPrescribed.Statement
 import NoFullBases.Main
 import NoFullBases.Statement
 import NoFullBases.Table
@@ -19611,4 +19613,25 @@ section
 #print axioms NoFullBases.noFullBase
 #print axioms NoFullBases.threeOdd
 #print axioms NoFullBases.fifteen
+end
+
+section
+#print axioms TwoPrescribed.mem_Av
+#print axioms TwoPrescribed.av_ne
+#print axioms TwoPrescribed.failure
+#print axioms TwoPrescribed.mates_card
+#print axioms TwoPrescribed.mates_adj
+#print axioms TwoPrescribed.split
+#print axioms TwoPrescribed.room
+#print axioms TwoPrescribed.common_le
+#print axioms TwoPrescribed.count
+#print axioms TwoPrescribed.Choice.symm
+#print axioms TwoPrescribed.good_symm
+#print axioms TwoPrescribed.all_but_one
+#print axioms TwoPrescribed.prescribe
+#print axioms TwoPrescribed.one_covered
+#print axioms TwoPrescribed.critical_of
+#print axioms TwoPrescribed.any_order
+#print axioms TwoPrescribed.thirteen_up
+#print axioms TwoPrescribed.all
 end

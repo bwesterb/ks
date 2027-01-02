@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NineInPaths.Main
+import NineInPaths.Reduce
+import NineInPaths.Statement
 import FourMarksNine.Main
 import FourMarksNine.Plane
 import FourMarksNine.Statement
@@ -18578,4 +18581,23 @@ section
 #print axioms FourMarksNine.extend
 #print axioms FourMarksNine.pad
 #print axioms FourMarksNine.smallZeta
+end
+
+section
+#print axioms NineInPaths.exists_normal
+#print axioms NineInPaths.eight_direction
+#print axioms NineInPaths.nm_erase
+#print axioms NineInPaths.union_erase
+#print axioms NineInPaths.repair_of_empty
+#print axioms NineInPaths.many_of_fail
+#print axioms NineInPaths.outside_of_fail
+#print axioms NineInPaths.total_twice
+#print axioms NineInPaths.rep_mark
+#print axioms NineInPaths.reduce
+#print axioms NineInPaths.rep_le
+#print axioms NineInPaths.theorem090g
+#print axioms NineInPaths.pair_lists
+#print axioms NineInPaths.bases_of
+#print axioms NineInPaths.zeta_four
+#print axioms NineInPaths.hardPatterns
 end

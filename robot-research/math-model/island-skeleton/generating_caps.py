@@ -1,4 +1,5 @@
-"""Bounds for one or two generating caps in 064fa. Only rational operations."""
+"""Bounds for one or two generating caps in 064fa and 064fb. Only rational operations."""
+import argparse
 from fractions import Fraction as Q
 
 # Lower bounds in 039b at b <= 30, in millionths. At T = 16 the result
@@ -19,11 +20,13 @@ def many(mass, limit):
     return 1 + mass // limit
 
 
-def counts():
+def counts(seventeen=False):
     assert 2 - 12*GAP - C/2 > 3*3*F
     for t, h in ((10, 4), (11, 3), (12, 1)):
         assert (Q(2*t, 13) - 1)**2 < (1 - h*F/(1-C))**3
-    for t, (area, exceptions) in enumerate(zip(AREA, EXCEPTIONS), 12):
+    areas = AREA+[41900] if seventeen else AREA
+    bounds = [3, 3, 3, 2, 2, 2] if seventeen else EXCEPTIONS
+    for t, (area, exceptions) in enumerate(zip(areas, bounds, strict=True), 12):
         a = Q(area, 10**6)
         b = exceptions * F
         g = a - b
@@ -46,4 +49,6 @@ def counts():
 
 
 if __name__ == '__main__':
-    counts()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--seventeen', action='store_true', help='use 039i, 107zzk and 107zzl as in 064fb')
+    counts(parser.parse_args().seventeen)

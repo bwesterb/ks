@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourSignPaths.Arms
+import FourSignPaths.Cases
+import FourSignPaths.Four
+import FourSignPaths.Kept
+import FourSignPaths.Main
+import FourSignPaths.Repeat
 import MissingSignPaths.Count
 import MissingSignPaths.Graph
 import MissingSignPaths.Main
@@ -18321,4 +18327,48 @@ section
 #print axioms MissingSignPaths.paths_of
 #print axioms MissingSignPaths.two_bases_of_old
 #print axioms MissingSignPaths.theorem107p
+end
+
+section
+#print axioms FourSignPaths.planes_same
+#print axioms FourSignPaths.opp
+#print axioms FourSignPaths.kept_of_planes
+#print axioms MissingSignPaths.U_back
+#print axioms MissingSignPaths.U_rep
+#print axioms MissingSignPaths.U_log
+#print axioms MissingSignPaths.U_ratio
+#print axioms MissingSignPaths.Alt.sgnX
+#print axioms MissingSignPaths.Alt.sgnY
+#print axioms MissingSignPaths.Alt.rep
+#print axioms MissingSignPaths.Alt.low
+#print axioms MissingSignPaths.Alt.out
+#print axioms MissingSignPaths.Alt.out'
+#print axioms MissingSignPaths.Pl.extend
+#print axioms MissingSignPaths.Out.reach
+#print axioms MissingSignPaths.Pl.out_indep
+#print axioms MissingSignPaths.Pl.out_cover
+#print axioms MissingSignPaths.Pl.out_slot
+#print axioms MissingSignPaths.Pl.out_D
+#print axioms MissingSignPaths.Pl.contact_same
+#print axioms MissingSignPaths.Pl.normal_eq
+#print axioms MissingSignPaths.Pl.recip
+#print axioms MissingSignPaths.Pl.single
+#print axioms MissingSignPaths.Pl.blocker_eq
+#print axioms MissingSignPaths.Pl.arm
+#print axioms MissingSignPaths.Pl.cover
+#print axioms MissingSignPaths.Pl.rep
+#print axioms MissingSignPaths.Pl.plane_diff
+#print axioms MissingSignPaths.Pl.ax_plane
+#print axioms MissingSignPaths.Pl.ax_int
+#print axioms MissingSignPaths.Pl.center
+#print axioms MissingSignPaths.Pl.arrows
+#print axioms MissingSignPaths.Pl.const
+#print axioms MissingSignPaths.Pl.low
+#print axioms MissingSignPaths.Pl.no_each
+#print axioms MissingSignPaths.Pl.alt_indep
+#print axioms MissingSignPaths.Pl.no_two
+#print axioms MissingSignPaths.Pl.un_has
+#print axioms MissingSignPaths.Pl.four
+#print axioms FourSignPaths.exists_pl_of_loss
+#print axioms FourSignPaths.theorem107q
 end

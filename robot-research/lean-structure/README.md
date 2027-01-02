@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-seven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-eight folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -442,6 +442,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SharedPerpendiculars/` | **At 13 bases on 29 directions, each direction in one or two bases, in a system without a 0/1 colouring: two shared directions are at a right angle only inside a common base** ([094h](../math-model/loose-thirteen/094h-all-ordinary-pairs.md)). This is `NoSharedExtra/` without the condition on bases with all three directions shared. Also, without hypotheses: how many bases a largest choice of shared directions leaves unmet. Named hypotheses: seven searches, and the cited results, among them 087g, 094, 094b, 094e, 094f, 094g and 097h |
 | `FourGapGraphs/` | **If the directions that could replace a left-out one formed four separate paths, at most 13 bases would leave only the starting graphs listed in [107h](../math-model/two-hole-repair/107h-three-runs-through-thirteen.md)**: sections 1 to 3 of that text, by hand and without hypotheses. The search over those graphs stays a hypothesis of `ThreePartnerPaths/` |
 | `MissingSignPaths/` | **When a choice determines the number field only up to one square root, and every chosen direction is at a right angle to one of the missed base, the other directions form separate paths**: with N directions, T bases and s chosen directions there are exactly N − 2 − s − T of them, at least three, so s + T is at most N − 5 ([107p](../math-model/two-hole-repair/107p-a-missing-sign-forces-paths.md)). For a choice of at least seven that fixes the system; no bound on N and no hypotheses |
+| `FourSignPaths/` | **The same as `MissingSignPaths/`, now with at least four paths instead of three, and for a choice of any size**: so chosen directions and bases together number at most N − 6 ([107q](../math-model/two-hole-repair/107q-four-paths-for-a-missing-sign.md)). By hand, for any number N of directions, without hypotheses |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

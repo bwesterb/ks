@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and forty-four folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and forty-five folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -489,6 +489,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `TwoPrescribed/` | **In a system of at most 30 directions without a 0/1 colouring, take two directions that are not at a right angle, leave nine bases open and block at most five places. The pair always extends until at most one base is open** ([107zzc](../math-model/two-hole-repair/107zzc-two-choices-at-thirteen.md), [107zzd](../math-model/two-hole-repair/107zzd-two-choices-at-twelve.md)). Named hypotheses: those of `TwentyAvailable/`, the two searches, and seven earlier results for the case of twelve bases |
 | `GenerationFifteen/` | **In a smallest system of at most 30 directions and at most fifteen bases, take a choice without a right angle that misses exactly one base. Adding the direction at a right angle to two you already have, again and again, gives the whole system, unless the three directions of the missed base each have just one right angle outside it** ([107zzf](../math-model/two-hole-repair/107zzf-generation-at-fifteen.md)). Extends `GeneratingClasses/` from fourteen bases to fifteen. Named hypotheses: the searches and the earlier results behind it, among them [107i](../math-model/two-hole-repair/107i-two-generating-classes.md) and [091m](../math-model/cubic-zero/091m-forced-zero-through-twenty-three.md) |
 | `PrimeClearing/` | **Take finitely many rational directions, each with a representative of fixed squared length. One rotation removes every prime from the denominators that does not occur in a dot product of those representatives; the others can not be removed** ([110e](../math-model/arithmetic-cells/110e-intrinsic-primes.md), sections 1 to 3). Without hypotheses. Also: with lengths 1, 2, 3, 5 and 6 and at most one prime that stays, a system without a 0/1 colouring has at least 31 directions; for that the single-prime theorem [110d](../math-model/arithmetic-cells/110d-any-single-prime.md) is a named hypothesis |
+| `CapThrough/` | **Pick any direction and at most thirteen bases without it. Then a single point has that direction within 45 degrees, and all but at most one of those bases have a direction within 45 degrees of it** ([107zzh](../math-model/two-hole-repair/107zzh-a-cap-through-the-prescribed-ray.md)). By hand, no hypotheses. Bases may also count more than once, as long as the total is at most thirteen |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

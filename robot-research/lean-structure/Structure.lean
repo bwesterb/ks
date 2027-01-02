@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import CapThrough.Angle
+import CapThrough.Inner
+import CapThrough.Main
+import CapThrough.Mass
+import CapThrough.Poly
 import PrimeClearing.Main
 import PrimeClearing.Rational
 import PrimeClearing.Row
@@ -19742,4 +19747,53 @@ section
 #print axioms PrimeClearing.uncol_turn
 #print axioms PrimeClearing.denominator_three
 #print axioms PrimeClearing.denominator_five
+end
+
+section
+#print axioms CapThrough.R_deriv
+#print axioms CapThrough.R_nonneg
+#print axioms CapThrough.H_pos
+#print axioms CapThrough.quarter0
+#print axioms CapThrough.quarter1
+#print axioms CapThrough.quarter2
+#print axioms CapThrough.quarter3
+#print axioms CapThrough.D_pos
+#print axioms CapThrough.sqrt2
+#print axioms CapThrough.J_pos
+#print axioms CapThrough.J_sq
+#print axioms CapThrough.compare
+#print axioms CapThrough.moments
+#print axioms CapThrough.low_le
+#print axioms CapThrough.integral_low
+#print axioms CapThrough.c_sq
+#print axioms CapThrough.c_pos
+#print axioms CapThrough.c_lt
+#print axioms CapThrough.sin_pos'
+#print axioms CapThrough.w_pos
+#print axioms CapThrough.one_sub_m
+#print axioms CapThrough.m_deriv
+#print axioms CapThrough.angle
+#print axioms CapThrough.half
+#print axioms CapThrough.slice
+#print axioms CapThrough.B_ge
+#print axioms CapThrough.B_deriv
+#print axioms CapThrough.mass
+#print axioms CapThrough.mass_f
+#print axioms CapThrough.meas_f
+#print axioms CapThrough.ν_apply
+#print axioms CapThrough.ν_univ
+#print axioms CapThrough.ν_good
+#print axioms CapThrough.inner_pole
+#print axioms CapThrough.ii
+#print axioms CapThrough.pole_zero
+#print axioms CapThrough.norm_eq
+#print axioms CapThrough.pole_norm
+#print axioms CapThrough.pole_meas
+#print axioms CapThrough.cap_meas
+#print axioms CapThrough.arc
+#print axioms CapThrough.cap_mass
+#print axioms CapThrough.exists_basis
+#print axioms CapThrough.random_cap
+#print axioms CapThrough.one_hit
+#print axioms CapThrough.thirteen
 end

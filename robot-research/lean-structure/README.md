@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and eleven folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and twelve folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -456,6 +456,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `NoFourfoldRay/` | **At 14 bases on 29 directions, in a system without a 0/1 colouring from which no direction can be left out, no direction is in four bases or more** ([092h](../math-model/eight-off/092h-no-fourfold-at-fourteen.md)). So three is the most, and at most six directions are in three. Named hypotheses: three rows of a search, the nine of 092g, and the cited results, among them 092e, 057zk, 093 and 030i |
 | `RotatingSectors/` | **Give any direction a 1. If at most fourteen bases do not contain it, you can always choose further directions, without a right angle among them, until at most one base is open** ([107zk](../math-model/two-hole-repair/107zk-rotating-sectors.md)). By averaging over all turns of a slice around that direction. For any number of directions, with or without a 0/1 colouring, by hand and without hypotheses. Also contains the result for thirteen bases of [107zi](../math-model/two-hole-repair/107zi-a-spectral-bound.md), and a test for when several choices extend |
 | `ThreeRepeats/` | **Nine bases are open with five blocked places. If every direction left to choose is in one or two of them, exactly three are in two, and three conditions on the small bases hold, you can always get down to one open base** ([107z](../math-model/two-hole-repair/107z-three-repeated-rays.md)). For the remaining arrangements with 13 bases on 29 directions: every pair of shared directions that blocks at most five places and is at a right angle to exactly five other shared directions extends to twelve bases, and it is never at a right angle to more than five ([107v](../math-model/two-hole-repair/107v-five-marks-at-twenty-nine.md)). Named hypotheses: two parts of a search, 090d, 094b, 094e and 094h |
+| `DoubleMisses/` | **Give a direction a 1 and take exactly fifteen bases without it. If every choice of directions that fit together in the sense of [107zl](../math-model/two-hole-repair/107zl-which-pairs-can-fail-together.md) leaves at least two of them open, the pairs that can stay open alone contain separate pairs and odd rings covering all fifteen, with at least one odd ring** (section 1). With sixteen or seventeen bases they cover at least thirteen or eleven. By hand, from one named hypothesis: the random choice that reaches every direction often enough, which the text proves by a table of numbers |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

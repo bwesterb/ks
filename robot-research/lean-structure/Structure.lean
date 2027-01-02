@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import DoubleMisses.Graph
+import DoubleMisses.Main
+import DoubleMisses.Statement
 import ThreeRepeats.Main
 import ThreeRepeats.Statement
 import RotatingSectors.Circle
@@ -18761,4 +18764,18 @@ section
 #print axioms ThreeRepeats.ord_mark
 #print axioms ThreeRepeats.conditions
 #print axioms ThreeRepeats.zetaFive
+end
+
+section
+#print axioms DoubleMisses.parity
+#print axioms DoubleMisses.split
+#print axioms DoubleMisses.paths
+#print axioms DoubleMisses.cover_of_hall
+#print axioms DoubleMisses.mem_miss
+#print axioms DoubleMisses.prices
+#print axioms DoubleMisses.Pair.symm
+#print axioms DoubleMisses.Pair.mem
+#print axioms DoubleMisses.cover
+#print axioms DoubleMisses.fifteen
+#print axioms DoubleMisses.single
 end

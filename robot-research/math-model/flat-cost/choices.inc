@@ -66,6 +66,24 @@
             clauses.push_back(lits);
         };
         int mode=atoi(getenv("C7"));
+        if(mode==16){
+            // Four ordinary choices together with four private choices.
+            for(mask m=hi;m;m=(m-1)&hi)if(__builtin_popcount(m)==4){
+                mask w[5];int nf=0;
+                for(int j=0;j<13;j++){
+                    if(m&s.b[j])continue;
+                    if(nf==5){nf++;break;}
+                    w[nf++]=s.b[j]&~hi;
+                }
+                if(nf!=5)continue;
+                for(int j=0;j<5;j++)
+                    for(mask a=w[(j+1)%5];a;a&=a-1)
+                    for(mask b=w[(j+2)%5];b;b&=b-1)
+                    for(mask c=w[(j+3)%5];c;c&=c-1)
+                    for(mask d=w[(j+4)%5];d;d&=d-1)
+                        add(m|(a&-a)|(b&-b)|(c&-c)|(d&-d));
+            }
+        }
         for(mask m=hi;m;m=(m-1)&hi)if(__builtin_popcount(m)==5){
             mask w[3];int nf=0;
             for(int j=0;j<13;j++){

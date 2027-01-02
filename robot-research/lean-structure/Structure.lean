@@ -63,6 +63,12 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneDoubledRay.Apply
+import OneDoubledRay.Count
+import OneDoubledRay.Halves
+import OneDoubledRay.Main
+import OneDoubledRay.Nums
+import OneDoubledRay.Pairs
 import EdgeAdditions.Bound
 import EdgeAdditions.Corner
 import EdgeAdditions.Estimate
@@ -19056,4 +19062,63 @@ section
 #print axioms EdgeAdditions.local_bound
 #print axioms EdgeAdditions.gap_mem
 #print axioms EdgeAdditions.comparison_estimate
+end
+
+section
+#print axioms OneDoubledRay.p4
+#print axioms OneDoubledRay.p6
+#print axioms OneDoubledRay.p5
+#print axioms OneDoubledRay.p3
+#print axioms OneDoubledRay.p7
+#print axioms OneDoubledRay.p72
+#print axioms OneDoubledRay.p92
+#print axioms OneDoubledRay.p112
+#print axioms OneDoubledRay.gain_four
+#print axioms OneDoubledRay.gain_six
+#print axioms OneDoubledRay.gain_conv
+#print axioms OneDoubledRay.gain_left
+#print axioms OneDoubledRay.gain_right
+#print axioms OneDoubledRay.gain_three
+#print axioms OneDoubledRay.gain_seven
+#print axioms OneDoubledRay.gain_half7
+#print axioms OneDoubledRay.gain_le_three
+#print axioms OneDoubledRay.gain_le_half7
+#print axioms OneDoubledRay.gain_ge_seven
+#print axioms OneDoubledRay.gain_half
+#print axioms OneDoubledRay.deficit
+#print axioms OneDoubledRay.slope
+#print axioms OneDoubledRay.gg_sq
+#print axioms OneDoubledRay.ft_seven
+#print axioms OneDoubledRay.short_gap
+#print axioms OneDoubledRay.exists_split
+#print axioms OneDoubledRay.half_ge
+#print axioms OneDoubledRay.half_eq
+#print axioms OneDoubledRay.line_mid
+#print axioms OneDoubledRay.gain_part
+#print axioms OneDoubledRay.Split.score
+#print axioms OneDoubledRay.deg_nbrs
+#print axioms OneDoubledRay.common
+#print axioms OneDoubledRay.wt_total
+#print axioms OneDoubledRay.deg_total
+#print axioms OneDoubledRay.deg_eight
+#print axioms OneDoubledRay.eighteen
+#print axioms OneDoubledRay.four
+#print axioms OneDoubledRay.sum_diff
+#print axioms OneDoubledRay.sum_sides
+#print axioms OneDoubledRay.ch_nonneg
+#print axioms OneDoubledRay.charges
+#print axioms OneDoubledRay.mixed
+#print axioms OneDoubledRay.gain_five
+#print axioms OneDoubledRay.gain_nat
+#print axioms OneDoubledRay.len_deg
+#print axioms OneDoubledRay.excess_ge
+#print axioms OneDoubledRay.total
+#print axioms OneDoubledRay.gaps_all
+#print axioms OneDoubledRay.side_end
+#print axioms OneDoubledRay.one_doubled
+#print axioms OneDoubledRay.weight_avail
+#print axioms OneDoubledRay.repair_29
+#print axioms OneDoubledRay.avail_le
+#print axioms OneDoubledRay.extend_from
+#print axioms OneDoubledRay.extend_31
 end

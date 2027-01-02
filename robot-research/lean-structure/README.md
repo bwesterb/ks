@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -437,6 +437,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `SevenChoices/` | **In the arrangements of `NoSharedExtra/` (13 bases on 29 directions, each direction in one or two, no base with all three shared), a system without a 0/1 colouring has five shared and two private directions without a right angle among them that meet twelve of the bases** ([097i](../math-model/six-choices/097i-seven-independent-choices.md)). Named hypotheses: one search over the fifteen arrangements, 087g, and 094g with its consequence on odd components |
 | `InteriorChoice/` | **At 13 bases on 29 directions in a smallest system, each direction in one or two: of any seven directions without a right angle among them that meet all bases but one, at least one is at a right angle to none of the three directions of the missed base** ([107j](../math-model/two-hole-repair/107j-seven-at-thirteen.md)). Named hypothesis: one search |
 | `FieldRecovered/` | **When does a choice of directions determine the number field of a whole smallest system?** Through 31 directions, for a choice without a right angle that meets all bases but one, fixes the system through cross products, and contains a direction at a right angle to none of the missed base: the squared cosines within the choice give the whole field, except possibly for one explicitly described form with eight to ten directions ([107k](../math-model/two-hole-repair/107k-an-interior-and-the-field.md)). No hypotheses for the theorem; the consequence for seven directions at 13 bases uses the search of `InteriorChoice/` |
+| `ThreeChains/` | **The one form left open by `FieldRecovered/` needs many directions**: with T bases, and h members of the choice at a right angle to none of the missed base, it takes at least T + h + 15 and at least 23 + 2h directions, with h from two to four ([107l](../math-model/two-hole-repair/107l-counting-three-chains.md)). So through 29 directions the choice gives the whole field as soon as h is positive; this last step uses 087g. No hypotheses for the two bounds |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

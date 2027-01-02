@@ -63,6 +63,14 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ThreeChains.Chain
+import ThreeChains.Count
+import ThreeChains.Ends
+import ThreeChains.Main
+import ThreeChains.Real
+import ThreeChains.Sides
+import ThreeChains.Slopes
+import ThreeChains.Statement
 import FieldRecovered.Chain
 import FieldRecovered.Diag
 import FieldRecovered.Kept
@@ -18006,4 +18014,76 @@ section
 #print axioms FieldRecovered.recovered_of_one
 #print axioms FieldRecovered.recovered_of_three
 #print axioms FieldRecovered.thirteen
+end
+
+section
+#print axioms ThreeChains.Half.ext
+#print axioms ThreeChains.common
+#print axioms ThreeChains.partner
+#print axioms ThreeChains.exists_full
+#print axioms ThreeChains.exists_short
+#print axioms ThreeChains.pow_lt
+#print axioms ThreeChains.pow_le
+#print axioms ThreeChains.rpos
+#print axioms ThreeChains.odd1
+#print axioms ThreeChains.even1
+#print axioms ThreeChains.even1_le
+#print axioms ThreeChains.odd1_neg
+#print axioms ThreeChains.odd2
+#print axioms ThreeChains.even2_le
+#print axioms ThreeChains.even2_neg
+#print axioms ThreeChains.odd2_gt
+#print axioms ThreeChains.no_step
+#print axioms ThreeChains.pr_eq
+#print axioms ThreeChains.Sit.cyc
+#print axioms ThreeChains.Sit.ne1
+#print axioms ThreeChains.Sit.ne2
+#print axioms ThreeChains.Sit.pne
+#print axioms ThreeChains.Sit.pr1
+#print axioms ThreeChains.Sit.slopeb
+#print axioms ThreeChains.Sit.big
+#print axioms ThreeChains.Sit.cen
+#print axioms ThreeChains.Cen.leaf
+#print axioms ThreeChains.Cen.perp
+#print axioms ThreeChains.Cen.leaves
+#print axioms ThreeChains.Cen.ratio
+#print axioms ThreeChains.Cen.chain
+#print axioms ThreeChains.den_eq
+#print axioms ThreeChains.den_pos
+#print axioms ThreeChains.bool_or
+#print axioms ThreeChains.Sit.cenA
+#print axioms ThreeChains.Sit.cenB
+#print axioms ThreeChains.Sit.kinds
+#print axioms ThreeChains.Sit.tr1
+#print axioms ThreeChains.Sit.tr2
+#print axioms ThreeChains.Sit.sq_ne
+#print axioms ThreeChains.Sit.int_changes
+#print axioms ThreeChains.ends_of
+#print axioms ThreeChains.Sit.R0
+#print axioms ThreeChains.Sit.same_or
+#print axioms ThreeChains.endsA
+#print axioms ThreeChains.endsB
+#print axioms ThreeChains.endsC
+#print axioms ThreeChains.Sit.form
+#print axioms ThreeChains.two_steps
+#print axioms ThreeChains.den_add
+#print axioms ThreeChains.even_of_same
+#print axioms ThreeChains.Cen.other
+#print axioms ThreeChains.res_of
+#print axioms ThreeChains.Sit.c12
+#print axioms ThreeChains.Ends.one_iff
+#print axioms ThreeChains.resA
+#print axioms ThreeChains.resB
+#print axioms ThreeChains.resC
+#print axioms ThreeChains.three_chains
+#print axioms ThreeChains.axes_of_frame
+#print axioms ThreeChains.noDouble
+#print axioms ThreeChains.count
+#print axioms ThreeChains.many
+#print axioms ThreeChains.exists_sit
+#print axioms ThreeChains.theorem107l
+#print axioms ThreeChains.recovered_29
+#print axioms ThreeChains.recovered_26
+#print axioms ThreeChains.order_30
+#print axioms ThreeChains.order_31
 end

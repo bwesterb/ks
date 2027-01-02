@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourGapGraphs.Block
+import FourGapGraphs.Bridge
+import FourGapGraphs.Graph
+import FourGapGraphs.Main
+import FourGapGraphs.Mat
 import SharedPerpendiculars.Main
 import SharedPerpendiculars.Matching
 import SharedPerpendiculars.Statement
@@ -18158,4 +18163,52 @@ section
 #print axioms SharedPerpendiculars.count
 #print axioms SharedPerpendiculars.atMostFive
 #print axioms SharedPerpendiculars.unhit
+end
+
+section
+#print axioms FourGapGraphs.ok6
+#print axioms FourGapGraphs.ok8
+#print axioms FourGapGraphs.okt
+#print axioms FourGapGraphs.rows3
+#print axioms FourGapGraphs.rows4
+#print axioms FourGapGraphs.two_of
+#print axioms FourGapGraphs.of_ok
+#print axioms FourGapGraphs.num_bit
+#print axioms FourGapGraphs.three
+#print axioms FourGapGraphs.four
+#print axioms FourGapGraphs.cyc_iff3
+#print axioms FourGapGraphs.cyc_iff4
+#print axioms FourGapGraphs.theta_iff
+#print axioms FourGapGraphs.pairs_le
+#print axioms FourGapGraphs.small
+#print axioms FourGapGraphs.block
+#print axioms FourGapGraphs.gap_spec
+#print axioms FourGapGraphs.ne_places
+#print axioms FourGapGraphs.sep
+#print axioms FourGapGraphs.mark_nxt
+#print axioms FourGapGraphs.ne_nxt
+#print axioms FourGapGraphs.loc_mark
+#print axioms FourGapGraphs.loc_ins
+#print axioms FourGapGraphs.ins_not
+#print axioms FourGapGraphs.apart
+#print axioms FourGapGraphs.Same.symm
+#print axioms FourGapGraphs.left_mem
+#print axioms FourGapGraphs.right_mem
+#print axioms FourGapGraphs.ins_mem
+#print axioms FourGapGraphs.consecutive
+#print axioms FourGapGraphs.bridge
+#print axioms FourGapGraphs.another
+#print axioms FourGapGraphs.blk_of_path
+#print axioms FourGapGraphs.blk_two
+#print axioms FourGapGraphs.sum_next
+#print axioms FourGapGraphs.starting
+#print axioms FourGapGraphs.far
+#print axioms FourGapGraphs.no_share
+#print axioms FourGapGraphs.no_selection
+#print axioms FourGapGraphs.excess
+#print axioms FourGapGraphs.of_failure
+#print axioms FourGapGraphs.marks_four
+#print axioms FourGapGraphs.exact
+#print axioms FourGapGraphs.hole
+#print axioms FourGapGraphs.twice
 end

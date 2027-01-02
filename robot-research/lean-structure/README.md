@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-five folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-six folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -440,6 +440,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `ThreeChains/` | **The one form left open by `FieldRecovered/` needs many directions**: with T bases, and h members of the choice at a right angle to none of the missed base, it takes at least T + h + 15 and at least 23 + 2h directions, with h from two to four ([107l](../math-model/two-hole-repair/107l-counting-three-chains.md)). So through 29 directions the choice gives the whole field as soon as h is positive; this last step uses 087g. No hypotheses for the two bounds |
 | `TwoInteriors/` | **At 13 bases on 29 directions, each direction in one or two bases, in a system without a 0/1 colouring: of any seven directions without a right angle among them that meet all bases but one, at least two are at a right angle to none of the three directions of the missed base** ([107m](../math-model/two-hole-repair/107m-two-interiors-at-thirteen.md)); at least one through 30 directions, for any number of bases. Named hypotheses: six searches, and the cited results, among them 064zzh, 097b, 087g, 094b, 094e, 094f and 094g |
 | `SharedPerpendiculars/` | **At 13 bases on 29 directions, each direction in one or two bases, in a system without a 0/1 colouring: two shared directions are at a right angle only inside a common base** ([094h](../math-model/loose-thirteen/094h-all-ordinary-pairs.md)). This is `NoSharedExtra/` without the condition on bases with all three directions shared. Also, without hypotheses: how many bases a largest choice of shared directions leaves unmet. Named hypotheses: seven searches, and the cited results, among them 087g, 094, 094b, 094e, 094f, 094g and 097h |
+| `FourGapGraphs/` | **If the directions that could replace a left-out one formed four separate paths, at most 13 bases would leave only the starting graphs listed in [107h](../math-model/two-hole-repair/107h-three-runs-through-thirteen.md)**: sections 1 to 3 of that text, by hand and without hypotheses. The search over those graphs stays a hypothesis of `ThreePartnerPaths/` |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

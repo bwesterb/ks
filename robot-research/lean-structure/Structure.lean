@@ -63,6 +63,9 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import NoFullBases.Main
+import NoFullBases.Statement
+import NoFullBases.Table
 import FlatThirteen.Main
 import FlatThirteen.Statement
 import ManyMisses.Exceptional
@@ -19598,4 +19601,14 @@ section
 #print axioms FlatThirteen.exists_seven
 #print axioms FlatThirteen.noFlat
 #print axioms FlatThirteen.oneOrTwo
+end
+
+section
+#print axioms NoFullBases.numbers
+#print axioms NoFullBases.rows_ok
+#print axioms NoFullBases.sum_k0
+#print axioms NoFullBases.two_profiles
+#print axioms NoFullBases.noFullBase
+#print axioms NoFullBases.threeOdd
+#print axioms NoFullBases.fifteen
 end

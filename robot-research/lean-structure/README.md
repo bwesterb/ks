@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last three hundred and ninety-nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -444,6 +444,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `MissingSignPaths/` | **When a choice determines the number field only up to one square root, and every chosen direction is at a right angle to one of the missed base, the other directions form separate paths**: with N directions, T bases and s chosen directions there are exactly N − 2 − s − T of them, at least three, so s + T is at most N − 5 ([107p](../math-model/two-hole-repair/107p-a-missing-sign-forces-paths.md)). For a choice of at least seven that fixes the system; no bound on N and no hypotheses |
 | `FourSignPaths/` | **The same as `MissingSignPaths/`, now with at least four paths instead of three, and for a choice of any size**: so chosen directions and bases together number at most N − 6 ([107q](../math-model/two-hole-repair/107q-four-paths-for-a-missing-sign.md)). By hand, for any number N of directions, without hypotheses |
 | `FourPathTypes/` | **When a missing sign leaves exactly four paths (`FourSignPaths/`), every direction that is at a right angle to none of the three directions of the missed base belongs to one pair of that base's three planes, and only two ways to divide the four paths over those pairs remain** ([107s](../math-model/two-hole-repair/107s-four-paths-force-types.md)). By hand, for any number of directions, without hypotheses |
+| `FieldThroughThirty/` | **Up to 30 directions, take independent directions that meet every base but one: if they fix the whole system, its number field is already given by the squared cosines between them** ([107r](../math-model/two-hole-repair/107r-the-field-of-any-generating-choice.md)). The signs around every triangle of chosen directions cost no extra square root either. For a system in which no direction can be left out. Named hypotheses: one search in seven rows, including how it is set up, and the cited results, among them 064g, 107n, 097b, 095e and 056x |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

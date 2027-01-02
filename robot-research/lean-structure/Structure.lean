@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FieldThroughThirty.Main
+import FieldThroughThirty.Statement
 import FourPathTypes.Leaves
 import FourPathTypes.Main
 import FourPathTypes.Mid
@@ -18406,4 +18408,11 @@ section
 #print axioms FourPathTypes.typed_of_four
 #print axioms FourPathTypes.lists_of_four
 #print axioms FourPathTypes.theorem107s
+end
+
+section
+#print axioms FieldThroughThirty.input_of_loss
+#print axioms FieldThroughThirty.field_of_generating
+#print axioms FieldThroughThirty.theorem107r
+#print axioms FieldThroughThirty.field_of_two_blockers
 end

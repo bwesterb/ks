@@ -265,6 +265,8 @@ See [076, forty pointed problems](handoff/076-forty-pointed-problems.md) for a h
 
 ## Choosing one ray for a group of bases
 
+* [109, a single pole](one-pole/109-every-colouring-from-one-pole.md) produces **every 010 colouring by moving one pole along a fixed short arc**, using sufficiently many alternating latitude bands. It gives the obstruction to automatic pair safety and a lower bound on the number of bands.
+
 * [041, matching shared rays](matching/041-shared-rays.md) proves that **on at most 31 rays an uncolourable list must have a shared ray of degree at least five**. If all shared rays have degree four, a matching reduces each of certain odd components to a single choice. This works with arbitrary degrees on private rays.
 * [041b, one exceptional ray](matching/041b-one-exceptional-ray.md) proves that a flat family on at most 30 rays with a bipartite graph of bases needs **two shared rays of degree at least five**. A matching for each of the two values at an exceptional ray, together with a difference of frame sums, gives a stronger result for inclusion-minimal lists.
 * [041c, simultaneous omissions](matching/041c-simultaneous-omissions.md) leaves just one 30-ray shape in the independent-exposed case of 041b. It also proves a choice lemma for four disjoint bases and two possible prescribed rays with squared projections adding to at least one.

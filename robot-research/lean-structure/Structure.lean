@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import SixToEight.Main
 import TwoPrimePentagons.Block
 import TwoPrimePentagons.Descent
 import TwoPrimePentagons.Geometry
@@ -19879,4 +19880,21 @@ section
 #print axioms TwoPrimePentagons.fits
 #print axioms TwoPrimePentagons.same_length
 #print axioms TwoPrimePentagons.occurs
+end
+
+section
+#print axioms SixToEight.mem_inner
+#print axioms SixToEight.components
+#print axioms SixToEight.acyclic
+#print axioms SixToEight.critical_eight
+#print axioms SixToEight.retained
+#print axioms SixToEight.six_to_eight
+#print axioms SixToEight.normal
+#print axioms SixToEight.thin
+#print axioms SixToEight.side_third
+#print axioms SixToEight.side_orth
+#print axioms SixToEight.pairs
+#print axioms SixToEight.frame_of
+#print axioms SixToEight.planar
+#print axioms SixToEight.at_base
 end

@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FourBodyDiagonals.Lines
+import FourBodyDiagonals.Main
+import FourBodyDiagonals.Signs
+import FourBodyDiagonals.Tests
+import FourBodyDiagonals.Three
 import ComponentsAtThree.Colour
 import ComponentsAtThree.Contacts
 import ComponentsAtThree.Main
@@ -20185,4 +20190,55 @@ section
 #print axioms ComponentsAtThree.component_coordinates
 #print axioms ComponentsAtThree.turns_at_two
 #print axioms ComponentsAtThree.coordinates
+end
+
+section
+#print axioms FourBodyDiagonals.pairs4
+#print axioms FourBodyDiagonals.even4
+#print axioms FourBodyDiagonals.triple4
+#print axioms FourBodyDiagonals.kinds8
+#print axioms FourBodyDiagonals.lo_cast
+#print axioms FourBodyDiagonals.od_cast
+#print axioms FourBodyDiagonals.exists_signs
+#print axioms FourBodyDiagonals.rep_turned
+#print axioms FourBodyDiagonals.bbb
+#print axioms FourBodyDiagonals.ccc
+#print axioms FourBodyDiagonals.bases_ok
+#print axioms FourBodyDiagonals.pairs_ok
+#print axioms FourBodyDiagonals.column
+#print axioms FourBodyDiagonals.col_once
+#print axioms FourBodyDiagonals.three_idx
+#print axioms FourBodyDiagonals.first_test
+#print axioms FourBodyDiagonals.second_test
+#print axioms FourBodyDiagonals.row_symm
+#print axioms FourBodyDiagonals.row_step
+#print axioms FourBodyDiagonals.both_signs
+#print axioms FourBodyDiagonals.cov3
+#print axioms FourBodyDiagonals.rest3
+#print axioms FourBodyDiagonals.two3
+#print axioms FourBodyDiagonals.split3
+#print axioms FourBodyDiagonals.third_ne
+#print axioms FourBodyDiagonals.xor_agree
+#print axioms FourBodyDiagonals.exists_three
+#print axioms FourBodyDiagonals.Three.rowW
+#print axioms FourBodyDiagonals.c_sgn
+#print axioms FourBodyDiagonals.acc_or_two
+#print axioms FourBodyDiagonals.blocked
+#print axioms FourBodyDiagonals.signs_exist
+#print axioms FourBodyDiagonals.shared
+#print axioms FourBodyDiagonals.one_component
+#print axioms FourBodyDiagonals.primitive
+#print axioms FourBodyDiagonals.expand
+#print axioms FourBodyDiagonals.normal_eq
+#print axioms FourBodyDiagonals.dot_mult
+#print axioms FourBodyDiagonals.iso_dw
+#print axioms FourBodyDiagonals.iso_c
+#print axioms FourBodyDiagonals.no_line
+#print axioms FourBodyDiagonals.prop_trans
+#print axioms FourBodyDiagonals.lines_agree
+#print axioms FourBodyDiagonals.unit_five
+#print axioms FourBodyDiagonals.five_dot
+#print axioms FourBodyDiagonals.not_three
+#print axioms FourBodyDiagonals.four_body_diagonals
+#print axioms FourBodyDiagonals.two_outside
 end

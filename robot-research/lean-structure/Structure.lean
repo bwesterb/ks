@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PrimeRetraction.Frame
+import PrimeRetraction.Main
+import PrimeRetraction.Mink
+import PrimeRetraction.Step
 import DegreeAtTwentyTwo.Main
 import TwentyAvailable.Main
 import ThreeUnitLabels.Main
@@ -19265,4 +19269,50 @@ section
 #print axioms DegreeAtTwentyTwo.System.seventeen
 #print axioms DegreeAtTwentyTwo.degree
 #print axioms DegreeAtTwentyTwo.consequence
+end
+
+section
+#print axioms PrimeRetraction.ball2_eq
+#print axioms PrimeRetraction.volume_ball2
+#print axioms PrimeRetraction.ball2_convex
+#print axioms PrimeRetraction.short
+#print axioms PrimeRetraction.dot_comm
+#print axioms PrimeRetraction.ext3
+#print axioms PrimeRetraction.integral
+#print axioms PrimeRetraction.exists_mul
+#print axioms PrimeRetraction.base
+#print axioms PrimeRetraction.comb
+#print axioms PrimeRetraction.two_units
+#print axioms PrimeRetraction.dot_sum
+#print axioms PrimeRetraction.dot_perm
+#print axioms PrimeRetraction.cell_perm
+#print axioms PrimeRetraction.frame
+#print axioms PrimeRetraction.mem_box
+#print axioms PrimeRetraction.pairs_ok
+#print axioms PrimeRetraction.orbit_ok
+#print axioms PrimeRetraction.vec_eta
+#print axioms PrimeRetraction.pairs
+#print axioms PrimeRetraction.orbit
+#print axioms PrimeRetraction.smul_apply'
+#print axioms PrimeRetraction.coords
+#print axioms PrimeRetraction.parallel
+#print axioms PrimeRetraction.mem_smul
+#print axioms PrimeRetraction.half_turn
+#print axioms PrimeRetraction.exists_step
+#print axioms PrimeRetraction.turn_step
+#print axioms PrimeRetraction.self_mem
+#print axioms PrimeRetraction.same_cell
+#print axioms PrimeRetraction.level_dvd
+#print axioms PrimeRetraction.div_dot
+#print axioms PrimeRetraction.div_level
+#print axioms PrimeRetraction.turn_level
+#print axioms PrimeRetraction.red_short
+#print axioms PrimeRetraction.red_orth
+#print axioms PrimeRetraction.red_neg
+#print axioms PrimeRetraction.level_spec
+#print axioms PrimeRetraction.level_zero
+#print axioms PrimeRetraction.retraction_of_steps
+#print axioms PrimeRetraction.retraction
+#print axioms PrimeRetraction.retraction_two
+#print axioms PrimeRetraction.thirty
 end

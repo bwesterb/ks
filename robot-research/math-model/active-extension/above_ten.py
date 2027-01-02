@@ -1,6 +1,7 @@
 """Nineteen active rays at eleven and more contexts, with arbitrary horizontal additions."""
 import argparse
 from collections import Counter
+import lzma
 import os
 from pathlib import Path
 import re
@@ -57,7 +58,11 @@ def build(work, kind):
 
 
 def load(work, path, kind, k):
-    lines = path.read_text().splitlines()
+    if path.suffix=='.xz':
+        with lzma.open(path,'rt') as f:
+            lines = f.read().splitlines()
+    else:
+        lines = path.read_text().splitlines()
     result = work/'raw'
     assert lines[-1].startswith('frames ')
     result.write_text('\n'.join(lines[:-1])+'\n')
@@ -73,6 +78,29 @@ def load(work, path, kind, k):
     return observed,list(unique.values())
 
 
+def strengthen(g,exe):
+    """030j. Test individual events, then branch on the minimal conflict rows."""
+    trial = nineteen_active.Trial(g,exe,ten.NoPriorRestrictions())
+    total = 0
+    for depth in (1,4,12,24):
+        trial.possible_pairs(depth)
+        rows = trial.rows()
+        if not rows:
+            return 'pairs',total
+        opts = set().union(*rows)
+        built = {x:h for x in opts if (h := trial.make([x])) is not None}
+        trial.proved.update(opts - trial.test(built,depth))
+        rows = trial.rows()
+        rows = sorted((r for r in rows if not any(w < r for w in rows)),
+                      key=lambda r:(len(r),sorted(map(repr,r))))
+        trial.nodes = 0
+        solved = not rows or trial.close(rows)
+        total += trial.nodes
+        if solved:
+            return 'filtered',total
+    return 'open',total
+
+
 def extend(g,exe):
     trial = nineteen_active.Trial(g,exe,ten.NoPriorRestrictions())
     if trial.run('base'):
@@ -84,7 +112,8 @@ def extend(g,exe):
     elif not sixteen.survivors(exe,[g],64):
         result = 'intervals'
     else:
-        result = 'open'
+        result,extra = strengthen(g,exe)
+        return result, trial.nodes+extra
     return result, trial.nodes
 
 

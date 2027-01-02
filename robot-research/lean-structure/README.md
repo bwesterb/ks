@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and nine folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and ten folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -454,6 +454,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `OptimalMiss/` | **At 13 bases on 29 directions, each direction in one or two bases, in a system without a 0/1 colouring: directions without a right angle among them can meet twelve of the thirteen bases, and the fewest you need is seven or eight** ([097j](../math-model/six-choices/097j-optimal-one-miss.md)). With n the most shared directions you can choose without two in a common base, it is exactly 12 − n. Named hypotheses: five rows of a search, 087g, 097i, 094h and the kinds of arrangements it leaves. The lower bound has no hypotheses |
 | `GeneratingMinimum/` | **In the setting of `OptimalMiss/`, some such choice of the smallest size also fixes the whole system: all 29 directions follow from seven or eight by repeatedly adding the direction at a right angle to two you already have** ([097k](../math-model/six-choices/097k-minimum-generators.md)). Named hypotheses: six rows of a search, and the cited results 087g, 093, 091m, 094h, 097j and 107i |
 | `NoFourfoldRay/` | **At 14 bases on 29 directions, in a system without a 0/1 colouring from which no direction can be left out, no direction is in four bases or more** ([092h](../math-model/eight-off/092h-no-fourfold-at-fourteen.md)). So three is the most, and at most six directions are in three. Named hypotheses: three rows of a search, the nine of 092g, and the cited results, among them 092e, 057zk, 093 and 030i |
+| `RotatingSectors/` | **Give any direction a 1. If at most fourteen bases do not contain it, you can always choose further directions, without a right angle among them, until at most one base is open** ([107zk](../math-model/two-hole-repair/107zk-rotating-sectors.md)). By averaging over all turns of a slice around that direction. For any number of directions, with or without a 0/1 colouring, by hand and without hypotheses. Also contains the result for thirteen bases of [107zi](../math-model/two-hole-repair/107zi-a-spectral-bound.md), and a test for when several choices extend |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

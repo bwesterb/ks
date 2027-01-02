@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import RotatingSectors.Circle
+import RotatingSectors.Curve
+import RotatingSectors.Main
+import RotatingSectors.Numbers
+import RotatingSectors.Statement
 import NoFourfoldRay.Main
 import NoFourfoldRay.Statement
 import GeneratingMinimum.Main
@@ -18663,4 +18668,74 @@ section
 #print axioms NoFourfoldRay.side_counts
 #print axioms NoFourfoldRay.theorem092h
 #print axioms NoFourfoldRay.consequences
+end
+
+section
+#print axioms RotatingSectors.den_pos
+#print axioms RotatingSectors.exp2
+#print axioms RotatingSectors.g_deriv
+#print axioms RotatingSectors.g1_deriv
+#print axioms RotatingSectors.g_cont
+#print axioms RotatingSectors.g1_cont
+#print axioms RotatingSectors.g2_cont
+#print axioms RotatingSectors.g_pos
+#print axioms RotatingSectors.g1_neg
+#print axioms RotatingSectors.g2_nonneg
+#print axioms RotatingSectors.g_zero
+#print axioms RotatingSectors.g_anti
+#print axioms RotatingSectors.g_neg
+#print axioms RotatingSectors.cos_pos'
+#print axioms RotatingSectors.logcos_deriv
+#print axioms RotatingSectors.tangent
+#print axioms RotatingSectors.tan_nonneg'
+#print axioms RotatingSectors.two_sig_le
+#print axioms RotatingSectors.sig_zero
+#print axioms RotatingSectors.sig_ge
+#print axioms RotatingSectors.sig_nonneg
+#print axioms RotatingSectors.sig_deriv
+#print axioms RotatingSectors.pp_deriv
+#print axioms RotatingSectors.sig_mono
+#print axioms RotatingSectors.kk_cont
+#print axioms RotatingSectors.int_lin
+#print axioms RotatingSectors.int_two
+#print axioms RotatingSectors.int_kk
+#print axioms RotatingSectors.contOn
+#print axioms RotatingSectors.mm_cont
+#print axioms RotatingSectors.mm_nonneg
+#print axioms RotatingSectors.change
+#print axioms RotatingSectors.jj_cont
+#print axioms RotatingSectors.total
+#print axioms RotatingSectors.good
+#print axioms RotatingSectors.up_sum
+#print axioms RotatingSectors.th_facts
+#print axioms RotatingSectors.tay_le
+#print axioms RotatingSectors.two_g
+#print axioms RotatingSectors.jj_step
+#print axioms RotatingSectors.jj_sum
+#print axioms RotatingSectors.mass_le
+#print axioms RotatingSectors.frac_nonneg
+#print axioms RotatingSectors.frac_le_one
+#print axioms RotatingSectors.kk_le
+#print axioms RotatingSectors.far
+#print axioms RotatingSectors.cos_dist
+#print axioms RotatingSectors.average
+#print axioms RotatingSectors.exists_normal
+#print axioms RotatingSectors.frame
+#print axioms RotatingSectors.fr_mem
+#print axioms RotatingSectors.low_le
+#print axioms RotatingSectors.low_cont
+#print axioms RotatingSectors.apart
+#print axioms RotatingSectors.low_int
+#print axioms RotatingSectors.err_tendsto
+#print axioms RotatingSectors.sig_large
+#print axioms RotatingSectors.coords
+#print axioms RotatingSectors.exists_coord
+#print axioms RotatingSectors.proj_norm
+#print axioms RotatingSectors.theorem107zk
+#print axioms RotatingSectors.proj_base
+#print axioms RotatingSectors.count_le
+#print axioms RotatingSectors.test
+#print axioms RotatingSectors.fourteen
+#print axioms RotatingSectors.prescribed
+#print axioms RotatingSectors.random
 end

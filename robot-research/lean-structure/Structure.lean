@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OneIsolatedTriple.Main
 import WeightTwentyThree.Graph
 import WeightTwentyThree.Main
 import ThreeMarks.Contacts
@@ -19164,4 +19165,10 @@ section
 #print axioms WeightTwentyThree.Flat.local
 #print axioms WeightTwentyThree.Flat.four
 #print axioms WeightTwentyThree.flat
+end
+
+section
+#print axioms OneIsolatedTriple.threeTwice
+#print axioms OneIsolatedTriple.times_two
+#print axioms OneIsolatedTriple.two_ordinary
 end

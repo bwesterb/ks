@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PairsAtThirty.Main
+import PairsAtThirty.Statement
 import FourInteriors.Main
 import FourInteriors.Statement
 import ProjectChoice.Main
@@ -18859,4 +18861,10 @@ end
 
 section
 #print axioms FourInteriors.theorem092i
+end
+
+section
+#print axioms PairsAtThirty.nineOrdinary
+#print axioms PairsAtThirty.family
+#print axioms PairsAtThirty.criterion
 end

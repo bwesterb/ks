@@ -63,6 +63,10 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import ManyMisses.Exceptional
+import ManyMisses.Generating
+import ManyMisses.Main
+import ManyMisses.Protect
 import DyadicBranches.Bits
 import DyadicBranches.Local
 import DyadicBranches.Main
@@ -19547,4 +19551,24 @@ section
 #print axioms DyadicBranches.exists_all_one
 #print axioms DyadicBranches.four_marked
 #print axioms DyadicBranches.exists_points
+end
+
+section
+#print axioms ManyMisses.isB_of
+#print axioms ManyMisses.not_adj
+#print axioms ManyMisses.protect
+#print axioms ManyMisses.base_mk
+#print axioms ManyMisses.exc_data
+#print axioms ManyMisses.rest_le
+#print axioms ManyMisses.with_zero
+#print axioms ManyMisses.no_contact
+#print axioms ManyMisses.no_common
+#print axioms ManyMisses.contacts_in
+#print axioms ManyMisses.private_contact
+#print axioms ManyMisses.exists_normal
+#print axioms ManyMisses.two_bases
+#print axioms ManyMisses.no_double
+#print axioms ManyMisses.many_misses
+#print axioms ManyMisses.cutting_bases
+#print axioms ManyMisses.many_generating
 end

@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import OrdinaryPairsExtend.Main
+import OrdinaryPairsExtend.Statement
 import DoubleMisses.Graph
 import DoubleMisses.Main
 import DoubleMisses.Statement
@@ -18778,4 +18780,13 @@ section
 #print axioms DoubleMisses.cover
 #print axioms DoubleMisses.fifteen
 #print axioms DoubleMisses.single
+end
+
+section
+#print axioms OrdinaryPairsExtend.full_of_rep
+#print axioms OrdinaryPairsExtend.exists_once
+#print axioms OrdinaryPairsExtend.padded
+#print axioms OrdinaryPairsExtend.fourRepeats
+#print axioms OrdinaryPairsExtend.everyPair
+#print axioms OrdinaryPairsExtend.everyPair'
 end

@@ -209,7 +209,7 @@ This contradicts (2), since tⱼ is a rational square and
 
 Instead let positions 2,4 form the N block, with exponent n
 at both. Both are A or D. At 0,1,3 we have B or C. If r
-and s are the orders at three of 1−t₂ and 1−t₄, these are
+and s are the orders at three of 1−t₄ and 1−t₂, these are
 positive and the trace exponents at 0,1,3 are r,s,r+s
 respectively by (3). The numerator of 1−t₃ is divisible
 by Nⁿ.

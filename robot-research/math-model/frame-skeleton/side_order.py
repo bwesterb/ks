@@ -1,6 +1,8 @@
-"""Replay 095b,c,d with Python 3 and a C++20 compiler supporting uint128."""
+"""Replay 095b,c,d,g with Python 3 and a C++20 compiler supporting uint128."""
 import argparse
+from collections import Counter
 from itertools import islice
+import lzma
 import os
 from pathlib import Path
 import subprocess
@@ -13,7 +15,7 @@ sys.path.insert(0, str(OLD))
 from verify12 import plane_graph
 
 # No isolated vertices, then after intersection of permitted root subtrees.
-SIZES = {10: (5017706, 4925123),
+SIZES = {9: (3854756, 3833525), 10: (5017706, 4925123),
          11: (5225605, 4972158), 12: (4123004, 3672156),
          13: (2239398, 1746533), 14: (630634, 355835)}
 
@@ -99,20 +101,37 @@ def stream(work, raw):
     return (work/'counts').read_text(),count,accepted
 
 
+def check_nine(accepted):
+    # 095e and 095f already store the entire zero- and one-triple outputs.
+    expected = []
+    for file, edges, count in [(OLD/'no_triple.xz', 9, 152),
+                               (HERE/'one_interior.xz', 12, 877)]:
+        with lzma.open(file, 'rt', encoding='ascii') as f:
+            rows = [s.rstrip('\n') for s in f
+                    if sum((ord(c)-63).bit_count() for c in s[1:19]) == edges]
+        assert len(rows) == count
+        expected.extend(rows)
+    assert Counter(expected) == Counter(accepted)
+
+
 def classify(work, sides):
     raw = work/'graphs.g6'
     with raw.open('wb') as out:
         subprocess.run([work/'graphs', str(sides)], stdout=out, check=True)
     total, after = SIZES[sides]
     assert raw.stat().st_size == 20*total
-    if sides == 10:
-        import ten_sides
+    if sides in (9, 10):
         data,count,accepted = stream(work,raw)
         print(data,flush=True)
         assert f'after roots {after}\n' in data
         print(sides,total,after,count,len(accepted),flush=True)
-        assert count == 906741
-        ten_sides.verify(accepted)
+        if sides == 9:
+            assert count == 1538052
+            check_nine(accepted)
+        else:
+            import ten_sides
+            assert count == 906741
+            ten_sides.verify(accepted)
         return
     with raw.open('rb') as f, (work/'rows').open('wb') as out:
         data = subprocess.run([work/'order'], stdin=f, stdout=out,

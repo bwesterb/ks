@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FrameTree.Main
+import FrameTree.Metric
+import FrameTree.Rays
+import FrameTree.Subtree
+import FrameTree.Tips
 import OverlapCertificate.Angle
 import OverlapCertificate.Chance
 import OverlapCertificate.Check
@@ -19387,4 +19392,107 @@ section
 #print axioms OverlapCertificate.distribution
 #print axioms OverlapCertificate.sixteen
 #print axioms OverlapCertificate.three_marks
+end
+
+section
+#print axioms FrameTree.IsVal.one
+#print axioms FrameTree.IsVal.neg_one
+#print axioms FrameTree.IsVal.neg
+#print axioms FrameTree.IsVal.inv
+#print axioms FrameTree.IsVal.div
+#print axioms FrameTree.IsVal.sq
+#print axioms FrameTree.Ge.mono
+#print axioms FrameTree.ge_iff
+#print axioms FrameTree.ge_self
+#print axioms FrameTree.Ge.mul
+#print axioms FrameTree.Ge.add
+#print axioms FrameTree.Ge.neg
+#print axioms FrameTree.Ge.sub
+#print axioms FrameTree.IsVal.add_eq
+#print axioms FrameTree.exists_prim
+#print axioms FrameTree.det_trans
+#print axioms FrameTree.det_comm
+#print axioms FrameTree.det_self
+#print axioms FrameTree.det_ge
+#print axioms FrameTree.le_toEnd
+#print axioms FrameTree.le_meet
+#print axioms FrameTree.le_ht
+#print axioms FrameTree.ge_comm
+#print axioms FrameTree.meet_comm
+#print axioms FrameTree.ht_comm
+#print axioms FrameTree.meet_self
+#print axioms FrameTree.meet_nonneg
+#print axioms FrameTree.meet_le
+#print axioms FrameTree.toEnd_le
+#print axioms FrameTree.um_ppp
+#print axioms FrameTree.um_ppe
+#print axioms FrameTree.um_pep
+#print axioms FrameTree.um_pee
+#print axioms FrameTree.um_epe
+#print axioms FrameTree.um_eee
+#print axioms FrameTree.four
+#print axioms FrameTree.four_pppp
+#print axioms FrameTree.four_ppee
+#print axioms FrameTree.four_pppe
+#print axioms FrameTree.four_eeee
+#print axioms FrameTree.d_nonneg
+#print axioms FrameTree.d_self
+#print axioms FrameTree.d_comm
+#print axioms FrameTree.d_tri
+#print axioms FrameTree.d_four
+#print axioms FrameTree.geodesic
+#print axioms FrameTree.median
+#print axioms FrameTree.end_le
+#print axioms FrameTree.dl_nonneg
+#print axioms FrameTree.dl_lip
+#print axioms FrameTree.toEnd_mk
+#print axioms FrameTree.toEnd_mk_self
+#print axioms FrameTree.ht_nonneg
+#print axioms FrameTree.dl_proj
+#print axioms FrameTree.dl_convex
+#print axioms FrameTree.gapL_nonneg
+#print axioms FrameTree.gapL_le
+#print axioms FrameTree.gapL_attained
+#print axioms FrameTree.between_paths
+#print axioms FrameTree.from_gap
+#print axioms FrameTree.half
+#print axioms FrameTree.overlap_bound
+#print axioms FrameTree.ip_comm
+#print axioms FrameTree.two_nonneg
+#print axioms FrameTree.exists_ends
+#print axioms FrameTree.ent2
+#print axioms FrameTree.entm
+#print axioms FrameTree.entp
+#print axioms FrameTree.ends_ne
+#print axioms FrameTree.cross
+#print axioms FrameTree.gap_nonneg
+#print axioms FrameTree.gap_eq_zero
+#print axioms FrameTree.same_end
+#print axioms FrameTree.dl_eq
+#print axioms FrameTree.mem_S
+#print axioms FrameTree.S_neg
+#print axioms FrameTree.S_convex
+#print axioms FrameTree.two_rays
+#print axioms FrameTree.dist_rays
+#print axioms FrameTree.overlap_rays
+#print axioms FrameTree.perp_one
+#print axioms FrameTree.genuine_of_real
+#print axioms FrameTree.tree
+#print axioms FrameTree.helly
+#print axioms FrameTree.frame_point
+#print axioms FrameTree.S_zero
+#print axioms FrameTree.at_one
+#print axioms FrameTree.ordered
+#print axioms FrameTree.along_one
+#print axioms FrameTree.far
+#print axioms FrameTree.gap_le
+#print axioms FrameTree.frame_block
+#print axioms FrameTree.frame_dist
+#print axioms FrameTree.four_point
+#print axioms FrameTree.uses_mem
+#print axioms FrameTree.integral_at_frame
+#print axioms FrameTree.share_one
+#print axioms FrameTree.separator
+#print axioms FrameTree.gate
+#print axioms FrameTree.chordal
 end

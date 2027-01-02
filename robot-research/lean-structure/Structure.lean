@@ -63,6 +63,8 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FewMarksFlat.Main
+import FewMarksFlat.Statement
 import FewMarksThirty.Main
 import FewMarksThirty.Shape
 import FewMarksThirty.Small
@@ -18515,4 +18517,20 @@ section
 #print axioms FewMarksThirty.no_ordinary
 #print axioms FewMarksThirty.sumB
 #print axioms FewMarksThirty.smallK
+end
+
+section
+#print axioms FewMarksFlat.family
+#print axioms FewMarksFlat.available
+#print axioms FewMarksFlat.contact_sum
+#print axioms FewMarksFlat.miss_extra
+#print axioms FewMarksFlat.miss_mate
+#print axioms FewMarksFlat.twice_le
+#print axioms FewMarksFlat.kk_load
+#print axioms FewMarksFlat.hmates_le
+#print axioms FewMarksFlat.input
+#print axioms FewMarksFlat.zeta_le
+#print axioms FewMarksFlat.Nu.eq
+#print axioms FewMarksFlat.theorem107v
+#print axioms FewMarksFlat.available_flat
 end

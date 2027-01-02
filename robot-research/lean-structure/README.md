@@ -7,7 +7,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 [round 34](../notebook/34-more-proofs-in-lean.md),
 [round 35](../notebook/35-taking-over.md),
 [round 36](../notebook/36-the-cap-rule.md), [round 37](../notebook/37-squeezing.md) and
-[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and two folders of the table are theorems of a second AI model
+[round 38](../notebook/38-all-angles-at-once.md).  The last four hundred and three folders of the table are theorems of a second AI model
 ([math-model](../math-model/README.md), [round 41](../notebook/41-thirteen-structures-left.md)).
 
 ![Six drawings, one for each of the first six folders](../writeup/img/six-theorems.svg)
@@ -447,6 +447,7 @@ proved by hand in [rounds 20 to 38](../IDEAS.md#the-notebook).  What was learned
 | `FieldThroughThirty/` | **Up to 30 directions, take independent directions that meet every base but one: if they fix the whole system, its number field is already given by the squared cosines between them** ([107r](../math-model/two-hole-repair/107r-the-field-of-any-generating-choice.md)). The signs around every triangle of chosen directions cost no extra square root either. For a system in which no direction can be left out. Named hypotheses: one search in seven rows, including how it is set up, and the cited results, among them 064g, 107n, 097b, 095e and 056x |
 | `FewMarksPair/` | **With 13 bases on 29 or 30 directions, each direction in one or two bases: if every base shares one or two directions and shared directions are only at a right angle inside a common base, at least two pairs of shared directions block at most five places in the nine bases they miss** ([107u](../math-model/two-hole-repair/107u-matching-two-ordinary-rays.md)). With exactly one exception to those conditions, either there is such a pair or only a few directions have an unusual number of shared neighbours. By hand, without hypotheses; one addition uses 059c |
 | `FewMarksThirty/` | **With 13 bases on 30 directions, each direction in one or two bases: if every base shares one or two directions and shared directions are only at a right angle inside a common base, some pair of shared directions blocks at most five places in the nine bases it misses and leaves at least four repeated directions** ([107y](../math-model/two-hole-repair/107y-no-isolated-basis.md)). By hand, without hypotheses. That such a pair extends to twelve of the thirteen bases uses 090g as a named hypothesis |
+| `FewMarksFlat/` | **At 13 bases on 29 directions, each direction in one or two bases, in a system without a 0/1 colouring: some pair of shared directions blocks at most five places in the nine bases it misses** ([107v](../math-model/two-hole-repair/107v-five-marks-at-twenty-nine.md)). Named hypotheses: nine rows of a search, including how it is set up; that the arrangements left by 094h are of six kinds; and the cited results 087g, 057zh, 093 and 094h |
 
 Read the `Statement.lean` files for the definitions and `Structure.lean` for a list
 of main theorems with the axioms they use; the `Examples.lean` files have controls.

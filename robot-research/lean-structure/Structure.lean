@@ -63,6 +63,11 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import PrimeClearing.Main
+import PrimeClearing.Rational
+import PrimeClearing.Row
+import PrimeClearing.Star
+import PrimeClearing.Two
 import GenerationFifteen.Main
 import GenerationFifteen.Statement
 import TwoPrescribed.Main
@@ -19645,4 +19650,96 @@ section
 #print axioms GenerationFifteen.selectable_all
 #print axioms GenerationFifteen.generates
 #print axioms GenerationFifteen.many_generating
+end
+
+section
+#print axioms PrimeClearing.dot_dp
+#print axioms PrimeClearing.minors
+#print axioms PrimeClearing.triple
+#print axioms PrimeClearing.same_line
+#print axioms PrimeClearing.frame3
+#print axioms PrimeClearing.step
+#print axioms PrimeClearing.sc
+#print axioms PrimeClearing.dot_smul
+#print axioms PrimeClearing.dot_mul
+#print axioms PrimeClearing.star
+#print axioms PrimeClearing.at_iff
+#print axioms PrimeClearing.at_mul
+#print axioms PrimeClearing.at_add
+#print axioms PrimeClearing.at_neg
+#print axioms PrimeClearing.at_sub
+#print axioms PrimeClearing.at_int
+#print axioms PrimeClearing.at_nat
+#print axioms PrimeClearing.at_pow
+#print axioms PrimeClearing.at_sq
+#print axioms PrimeClearing.at_cancel
+#print axioms PrimeClearing.at_div_pow
+#print axioms PrimeClearing.dvd_of_at
+#print axioms PrimeClearing.at_dq
+#print axioms PrimeClearing.exists_level
+#print axioms PrimeClearing.lev_spec
+#print axioms PrimeClearing.lev_le
+#print axioms PrimeClearing.lev_zero
+#print axioms PrimeClearing.integral_model
+#print axioms PrimeClearing.clear_one
+#print axioms PrimeClearing.turn_one
+#print axioms PrimeClearing.mulVec_apply
+#print axioms PrimeClearing.dq_turn
+#print axioms PrimeClearing.at_turn
+#print axioms PrimeClearing.clear_all
+#print axioms PrimeClearing.proposition
+#print axioms PrimeClearing.bad_subset_iff
+#print axioms PrimeClearing.deficit
+#print axioms PrimeClearing.isotropic_square
+#print axioms PrimeClearing.square_cancel
+#print axioms PrimeClearing.pair_model
+#print axioms PrimeClearing.nonsplit_row
+#print axioms PrimeClearing.level_of_row
+#print axioms PrimeClearing.along
+#print axioms PrimeClearing.singular_row
+#print axioms PrimeClearing.no_nonsplit_singular
+#print axioms PrimeClearing.singular_pair
+#print axioms PrimeClearing.descend_star
+#print axioms PrimeClearing.clear_vector
+#print axioms PrimeClearing.dq_comm
+#print axioms PrimeClearing.three
+#print axioms PrimeClearing.five
+#print axioms PrimeClearing.nonsplit_iff
+#print axioms PrimeClearing.ns31
+#print axioms PrimeClearing.ns52
+#print axioms PrimeClearing.ns53
+#print axioms PrimeClearing.int_square
+#print axioms PrimeClearing.base_square
+#print axioms PrimeClearing.small
+#print axioms PrimeClearing.types
+#print axioms PrimeClearing.zero_of_dq
+#print axioms PrimeClearing.pair_zero
+#print axioms PrimeClearing.excl
+#print axioms PrimeClearing.nbr_A
+#print axioms PrimeClearing.nbr_W
+#print axioms PrimeClearing.base_type
+#print axioms PrimeClearing.pass
+#print axioms PrimeClearing.pass_conn
+#print axioms PrimeClearing.ok3
+#print axioms PrimeClearing.ok5
+#print axioms PrimeClearing.mates
+#print axioms PrimeClearing.at_all_int
+#print axioms PrimeClearing.self_at
+#print axioms PrimeClearing.Family15.turned
+#print axioms PrimeClearing.star_integral
+#print axioms PrimeClearing.sum_sq_one
+#print axioms PrimeClearing.no_unit_star
+#print axioms PrimeClearing.two_C
+#print axioms PrimeClearing.at_three
+#print axioms PrimeClearing.at_five
+#print axioms PrimeClearing.conn_turn
+#print axioms PrimeClearing.test_three
+#print axioms PrimeClearing.test_five
+#print axioms PrimeClearing.component_has
+#print axioms PrimeClearing.connected_A
+#print axioms PrimeClearing.one_bad_prime
+#print axioms PrimeClearing.den_up
+#print axioms PrimeClearing.uncol_turn
+#print axioms PrimeClearing.denominator_three
+#print axioms PrimeClearing.denominator_five
 end

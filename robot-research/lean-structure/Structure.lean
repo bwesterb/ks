@@ -63,6 +63,7 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import EightAtTwentyThree.Main
 import OneIsolatedTriple.Main
 import WeightTwentyThree.Graph
 import WeightTwentyThree.Main
@@ -19171,4 +19172,23 @@ section
 #print axioms OneIsolatedTriple.threeTwice
 #print axioms OneIsolatedTriple.times_two
 #print axioms OneIsolatedTriple.two_ordinary
+end
+
+section
+#print axioms EightAtTwentyThree.eight
+#print axioms EightAtTwentyThree.cap
+#print axioms EightAtTwentyThree.all_weights
+#print axioms EightAtTwentyThree.third
+#print axioms EightAtTwentyThree.saturated
+#print axioms EightAtTwentyThree.external
+#print axioms EightAtTwentyThree.adjoin
+#print axioms EightAtTwentyThree.twenty_six
+#print axioms EightAtTwentyThree.list_system
+#print axioms EightAtTwentyThree.sum_avail
+#print axioms EightAtTwentyThree.lift
+#print axioms EightAtTwentyThree.four_marks
+#print axioms EightAtTwentyThree.failure
+#print axioms EightAtTwentyThree.weight_22
+#print axioms EightAtTwentyThree.prescribe
+#print axioms EightAtTwentyThree.prescribe_external
 end

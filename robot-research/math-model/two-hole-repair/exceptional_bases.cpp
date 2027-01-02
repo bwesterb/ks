@@ -6,7 +6,7 @@ using namespace std;
 cosine::Test bounds;
 long long tested,possible;
 constexpr Mask mask(Mask u){return u&-u;}
-#define EACH(i,set) for(Mask i=(set);i;i&=i-1)
+#define EACH(i,set) for(auto i=(set);i;i&=i-1)
 constexpr int M[]{0,0,1,3,4,6,7,9,11,13,16,18,21,24,26,28,31,33,36,39,42,45};
 
 int n,k,e,t;

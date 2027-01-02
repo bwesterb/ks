@@ -177,10 +177,15 @@ multiplicity bounds. The row counts are on those bare diagrams.
 
 | T | Bare | After signs | Rows | Nodes | Signs pass | First interval calls | Graphs left | Restorations | Pass |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 15 | 9,615 | 6,822 | 290,335 | 21,834,882 | 6,814,778 | 155 | 135 | 1,523 | 0 |
+| 15 | 9,615 | 6,822 | 290,335 | 21,834,873 | 6,814,778 | 181 | 138 | 1,604 | 0 |
 | 16 | 3,931 | 367 | 6,317 | 36,662 | 10,140 | 622 | 550 | 13,682 | 0 |
 | 17 | 228 | 4 | 43 | 8 | 5 | 2 | 2 | 4 | 0 |
 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Correction. The first run used a 32-bit iterator on a 64-bit
+mask when indexing the triples by row. Replaying with all
+64 bits changes the row for T = 15, with 81 further
+restorations. All fail as before.
 
 ## 6. Replay
 

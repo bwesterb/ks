@@ -63,6 +63,15 @@ import Linear.Least0
 import Linear.Order280
 import SharedWinner.Examples
 import SharedWinner.Main
+import FieldRecovered.Chain
+import FieldRecovered.Diag
+import FieldRecovered.Kept
+import FieldRecovered.Ladder
+import FieldRecovered.Main
+import FieldRecovered.NoTurn
+import FieldRecovered.Special
+import FieldRecovered.Statement
+import FieldRecovered.Two
 import InteriorChoice.Main
 import InteriorChoice.Statement
 import InteriorChoice.Table
@@ -17918,4 +17927,83 @@ section
 #print axioms InteriorChoice.edgeRule
 #print axioms InteriorChoice.pairRule
 #print axioms InteriorChoice.Table.lists
+end
+
+section
+#print axioms FieldRecovered.sum3
+#print axioms FieldRecovered.dt3
+#print axioms FieldRecovered.all3
+#print axioms FieldRecovered.third3
+#print axioms FieldRecovered.dt_comm
+#print axioms FieldRecovered.Co.axis
+#print axioms FieldRecovered.Co.axis_ne
+#print axioms FieldRecovered.Co.dot_axis
+#print axioms FieldRecovered.Co.adjF
+#print axioms FieldRecovered.Co.zero_of
+#print axioms FieldRecovered.Co.para
+#print axioms FieldRecovered.Two.out
+#print axioms FieldRecovered.Two.symm
+#print axioms FieldRecovered.Two.side
+#print axioms FieldRecovered.Two.zero
+#print axioms FieldRecovered.Two.free
+#print axioms FieldRecovered.Two.pair
+#print axioms FieldRecovered.Two.flip
+#print axioms FieldRecovered.dt_cyc
+#print axioms FieldRecovered.Co.cyc
+#print axioms FieldRecovered.Two.cyc
+#print axioms FieldRecovered.inner_vec
+#print axioms FieldRecovered.isKS
+#print axioms FieldRecovered.frame_is_base
+#print axioms FieldRecovered.one_interior
+#print axioms FieldRecovered.Same.flip
+#print axioms FieldRecovered.eta
+#print axioms FieldRecovered.Kept.cross
+#print axioms FieldRecovered.exists_nor
+#print axioms FieldRecovered.Mv.swap
+#print axioms FieldRecovered.Nor.mv
+#print axioms FieldRecovered.kill
+#print axioms FieldRecovered.para2
+#print axioms FieldRecovered.Mv.ne
+#print axioms FieldRecovered.exact
+#print axioms FieldRecovered.not_moves
+#print axioms FieldRecovered.exists_frame
+#print axioms FieldRecovered.prop_of
+#print axioms FieldRecovered.not_one
+#print axioms FieldRecovered.exists_six
+#print axioms FieldRecovered.Nor.moves
+#print axioms FieldRecovered.some_same
+#print axioms FieldRecovered.exceptional_of
+#print axioms FieldRecovered.exists_good
+#print axioms FieldRecovered.kept_case
+#print axioms FieldRecovered.Turn.cyc
+#print axioms FieldRecovered.Turn.symm
+#print axioms FieldRecovered.kept_of_differ
+#print axioms FieldRecovered.exists_turn
+#print axioms FieldRecovered.diagonal
+#print axioms FieldRecovered.sg_sq
+#print axioms FieldRecovered.sg_not
+#print axioms FieldRecovered.Ctr.leaf
+#print axioms FieldRecovered.Ctr.perp
+#print axioms FieldRecovered.Ctr.turn
+#print axioms FieldRecovered.same_of
+#print axioms FieldRecovered.exists_inv
+#print axioms FieldRecovered.ends
+#print axioms FieldRecovered.ladder_inj
+#print axioms FieldRecovered.found
+#print axioms FieldRecovered.Leaf.terms
+#print axioms FieldRecovered.leaves_free
+#print axioms FieldRecovered.Leaf.other
+#print axioms FieldRecovered.no_turn
+#print axioms FieldRecovered.dt_co
+#print axioms FieldRecovered.cosSq_co
+#print axioms FieldRecovered.sg_abs
+#print axioms FieldRecovered.exists_axes
+#print axioms FieldRecovered.co_of
+#print axioms FieldRecovered.exists_second
+#print axioms FieldRecovered.theorem107k
+#print axioms FieldRecovered.eight_of_ne
+#print axioms FieldRecovered.recovered_of_seven
+#print axioms FieldRecovered.recovered_of_one
+#print axioms FieldRecovered.recovered_of_three
+#print axioms FieldRecovered.thirteen
 end
